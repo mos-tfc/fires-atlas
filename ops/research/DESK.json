@@ -1,14 +1,7 @@
 {
   "_note": "The owner's open research prompts. Update this file whenever a report is loaded (remove its prompt, add the next) and rebuild: python3 tools/build_desk.py. The main session republishes the page to the same Research Desk link.",
   "status": "Loaded so far: the November updates and all gap fills, the December regional updates via Antigravity CLI, and Thailand as the 13th army (1 Dec).",
-  "active": [
-    {
-      "label": "Artillery in Context · Gemini Deep Research",
-      "title": "Did you know? facts",
-      "prompt": "ops/research/prompts/context-did-you-know.md",
-      "why": "Finds three surprising, sourced facts for each of the six Artillery in Context cards. I check every quote and pick the best one per card. Upload the PDF here when it is done."
-    }
-  ],
+  "active": [],
   "next": [
     {
       "when": "End of December (around 28 Dec)",

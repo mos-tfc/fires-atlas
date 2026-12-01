@@ -1,0 +1,36 @@
+1. Title: T1 shrapnel
+https://www.britannica.com/technology/artillery/Ammunition Key quote: For example, the shrapnel shell, as introduced in the 1790s by the Englishman Henry Shrapnel, was a spherical shell packed with a small charge of black powder and a number of musket balls.
+2. Title: T1 congreve
+https://www.britannica.com/technology/Congreve-rocket Key quote: Used by both the British and Americans during the War of 1812, Congreve rockets bursting during the Battle of Ft. McHenry created “the rockets' red glare” that inspired Francis Scott Key to compose “The Star Spangled Banner,” later adopted as the national anthem of the United States.
+3. Title: T1 ballistic
+https://www.britannica.com/technology/rocket-and-missile-system Key quote: A ballistic missile is propelled by a rocket engine for only the first part of its flight; for the rest of the flight the unpowered missile follows an arcing trajectory, small adjustments being made by its guidance mechanism.
+4. Title: T2 stone
+https://www.britannica.com/technology/military-technology/The-development-of-artillery Key quote: The acceleration of the wage–price spiral in the 15th and 16th centuries made stone-throwing cannon obsolete in Europe.
+5. Title: T2 paris gun
+https://www.britannica.com/technology/Paris-Gun Key quote: The extremely long range of the guns (35 km had been the previous range limit for shellfire) was achieved by sending the shells on a trajectory 39 km (24 miles) up into the stratosphere, where atmospheric drag was almost nonexistent.
+6. Title: T2 atomic cannon
+https://www.britannica.com/technology/cannon-weapon Key quote: In 1953 the U.S. Army introduced a 280-millimetre gun, the first built to fire atomic-explosive shells; it was called an atomic cannon.
+7. Title: T3 colours
+https://www.nam.ac.uk/explore/royal-artillery Key quote: Unlike infantry units, the Royal Artillery doesn't have regimental colours. Instead, its guns are accorded a similar symbolic status.
+8. Title: T3 kings troop
+https://www.nam.ac.uk/explore/royal-horse-artillery Key quote: The King’s Troop takes the lead when parading with its guns at ceremonial events, like Trooping the Colour, despite the Household Cavalry being first in the Army’s order of precedence.
+9. Title: T3 rusi
+https://www.rusi.org/explore-our-research/publications/insights-papers/emergent-approaches-combined-arms-manoeuvre-ukraine Key quote: Howitzers and mortars do not lose their effectiveness in bad weather and can be brought into action when heavy EW is reducing the efficiency of UAVs.
+10. Title: T4 korea shells
+https://www.csis.org/analysis/can-south-korean-105-millimeter-ammunition-rescue-ukraine Key quote: Estimates put South Korea's annual production rate at around 200,000 155 mm shells per year. Ukraine’s armed forces, about the same size as South Korea's, fire that many projectiles in a month of heavy fighting.
+11. Title: T4 jassm
+https://www.csis.org/analysis/munition-inventories-update-amid-renewed-war-risk Key quote: The JDAM has a maximum range of 15 miles and costs about $100,000, while the JASSM has a range of 600 miles and costs $2.4 million.
+12. Title: T4 himars count
+https://www.csis.org/analysis/rebuilding-us-inventories-six-critical-systems Key quote: Ukraine's challenge is that it has only 30 systems (including MLRS) to cover 530 miles (850 kilometers) of active front. That means just one system per 18 miles of front.
+13. Title: T5 proportionality
+https://www.icrc.org/sites/default/files/wysiwyg/war-and-law/04_proportionality-0.pdf Key quote: It is generally agreed that neither disrupting government propaganda nor undermining the morale of the population offers a concrete and direct military advantage.
+14. Title: T5 cluster decades
+https://www.icrc.org/en/article/faq-cluster-munitions Key quote: For example, Bosnia and Herzegovina declared itself free of cluster munitions more than 30 years after its conflict ended, while Laos is still clearing cluster munitions contamination from the 1970s.
+15. Title: T5 ottawa
+https://www.files.ethz.ch/isn/116092/2010_04_Brochure-MineBanConvention-Apr2010.pdf Key quote: The Convention is the first arms control / disarmament convention that takes their needs into account.
+16. Title: T6 ukraine ai
+https://www.csis.org/analysis/chapter-9-technological-evolution-battlefield Key quote: The Ukrainian Ministry of Defence is using AI software to “analyze satellite imagery, open-source data, drone footage, and reports from the ground” and provide Ukrainian commanders with lists of potential military targets.
+17. Title: T6 acoustic
+https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare Key quote: Tools like spectrogram analysis, enhanced by deep learning, allow systems to visualize and interpret acoustic signals, distinguishing between the sounds of drones, vehicles, footsteps, and even specific environmental noises.
+18. Title: T6 icrc aws
+https://www.icrc.org/en/article/autonomous-weapon-systems-and-international-humanitarian-law-selected-issues Key quote: It is not the weapon system that must comply with IHL, but the humans using it.

@@ -1,6 +1,7 @@
 // "Artillery in Context": a plain-English introduction for the general public (owner's public-level guide, Dec 2026).
 // Encyclopedia-level only: history, weapon families, roles, news debates, law and concepts. No operating instructions.
-// cards: { id, title, minutes, lead, paras [], sources [ {title, publisher, year, url} ], videos [ {v, t, ch} ] (exactly one: the clip that best shows what the card explains), diagram? }
+// cards: { id, title, minutes, lead, paras [], sources [ {title, publisher, year, url} ], videos [ {v, t, ch} ] (exactly one: the clip that best shows what the card explains), diagram?, hook (question the card answers),
+//   didYouKnow [ {text, source {title, publisher, url}} ] (filled only from a checked research report) }
 export const CONTEXT = {
   title: 'Artillery in Context',
   intro: 'New to artillery? Start here. Seven short reads explain what artillery is, where it came from, why armies have it, why it is in the news, the laws that limit it, and how modern militaries connect it to drones and sensors. No military background needed.',
@@ -8,6 +9,8 @@ export const CONTEXT = {
     {
       id: 'ctx-what', title: 'What Artillery Is', minutes: 3,
       lead: 'Artillery means an army’s heavy, crew-served weapons that strike far beyond the reach of rifles and machine guns.',
+      hook: 'What makes a weapon “artillery”, and not just a big gun?',
+      didYouKnow: [{"text": "The “rockets’ red glare” in the United States national anthem refers to real artillery rockets. Britannica says Congreve rockets bursting during the 1814 battle at Fort McHenry inspired the line.", "source": {"title": "Congreve rocket", "publisher": "Encyclopaedia Britannica", "url": "https://www.britannica.com/technology/Congreve-rocket"}}],
       paras: [
         'Britannica defines artillery as crew-served big guns, howitzers or mortars with a calibre larger than infantry small arms. Today the word also covers rocket launchers and many missiles.',
         'Guns and howitzers fire shells from a heavy barrel. A howitzer traditionally sends its shells in a high arc, over hills and other obstacles. A well-known example is the M777 towed howitzer, often seen in reporting from Ukraine.',
@@ -26,6 +29,8 @@ export const CONTEXT = {
     {
       id: 'ctx-history', title: 'A Short History', minutes: 4, diagram: 'timeline',
       lead: 'Artillery has shaped warfare for about seven centuries, and each new technology changed how armies fought and built defences.',
+      hook: 'How did a powder from China end up redesigning castles?',
+      didYouKnow: [{"text": "In the First World War, Germany’s long-range “Paris Gun” sent shells about 39 km up into the stratosphere. The air there is so thin that it barely slowed them, so they flew far beyond the earlier range limit.", "source": {"title": "Paris Gun", "publisher": "Encyclopaedia Britannica", "url": "https://www.britannica.com/technology/Paris-Gun"}}],
       paras: [
         'Gunpowder came from China. By the 15th and 16th centuries, cast bronze and iron cannons could break medieval castle walls, so engineers rebuilt fortresses low, thick and angled.',
         'In the late 19th century, rifled barrels, breech loading, smokeless powder and stronger explosives transformed guns. France’s 75mm field gun of 1897 absorbed its own recoil, so it could keep firing without being moved back into place.',
@@ -46,6 +51,8 @@ export const CONTEXT = {
     {
       id: 'ctx-why', title: 'Why Armies Have It', minutes: 3,
       lead: 'Modern armies fight with “combined arms”: infantry, armour, artillery, engineers and air power working together so each covers the others’ weaknesses.',
+      hook: 'If armies have drones and jets, why do they still need big guns?',
+      didYouKnow: [{"text": "At British ceremonies such as Trooping the Colour, the King’s Troop Royal Horse Artillery takes the lead when parading with its guns, even though the Household Cavalry normally ranks first in the Army.", "source": {"title": "Royal Horse Artillery", "publisher": "National Army Museum (UK)", "url": "https://www.nam.ac.uk/explore/royal-horse-artillery"}}],
       paras: [
         'Infantry hold and clear ground; armour moves and fights under protection; air power reaches far and fast but depends on weather and air defences.',
         'Artillery gives steady, all-weather firepower from behind the front line. It cannot hold ground by itself, and it depends on others to find targets, supply it and protect it.',
@@ -64,6 +71,7 @@ export const CONTEXT = {
     {
       id: 'ctx-news', title: 'Artillery in the News', minutes: 3,
       lead: 'Since 2022, artillery has been in the news almost every day, mainly because of the war in Ukraine.',
+      hook: 'Why did a plain artillery shell become front-page news?',
       paras: [
         'Neither side has controlled the air over the battlefield, so ground-launched weapons have done much of the long-range work that aircraft might otherwise do. An Italian research institute (IAI) notes that this has made long-range fires vital for hitting targets far behind the front.',
         'Ammunition became a policy story. After the Cold War many countries closed shell factories, expecting short wars; a long, high-intensity war used shells far faster than factories could make them. Governments in Europe, the United States and Asia have since been expanding production.',
@@ -80,6 +88,8 @@ export const CONTEXT = {
     {
       id: 'ctx-law', title: 'Law and Civilians', minutes: 4,
       lead: 'International humanitarian law, also called the laws of war, limits how any war may be fought, to protect people who are not fighting.',
+      hook: 'Are there rules for how a war may be fought?',
+      didYouKnow: [{"text": "Clearing cluster munitions can take decades. Bosnia and Herzegovina declared itself free of them more than 30 years after its conflict ended, and Laos is still clearing contamination from the 1970s.", "source": {"title": "Frequently asked questions: Cluster munitions", "publisher": "International Committee of the Red Cross", "url": "https://www.icrc.org/en/article/faq-cluster-munitions"}}],
       paras: [
         'Distinction: attacks may be aimed only at combatants and military objectives, never at civilians.',
         'Proportionality: even a lawful attack is forbidden if the expected harm to civilians would be excessive compared with the military advantage expected.',
@@ -100,6 +110,7 @@ export const CONTEXT = {
     {
       id: 'ctx-connect', title: 'How the Pieces Connect', minutes: 3, diagram: 'connect',
       lead: 'Modern militaries link three things over digital networks: ways of seeing the battlefield, the people who decide, and the weapons.',
+      hook: 'Why is it so hard to hide on a modern battlefield?',
       paras: [
         'Seeing: observers, drones, radars and satellites build up a shared picture of the battlefield.',
         'Deciding: commanders, with intelligence staff and legal advisers, judge what the picture shows and whether any use of force would be lawful.',

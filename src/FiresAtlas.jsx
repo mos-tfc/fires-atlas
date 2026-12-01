@@ -2628,55 +2628,87 @@ function InsightsPanel() {
 }
 
 // ---------- Artillery in Context: a plain-English introduction for newcomers ----------
+// Timeline: tap an era to read more (details come only from the card's own sourced text).
 const CONTEXT_ERAS = [
-  ['1300s–1500s', 'Gunpowder cannons break medieval castle walls; fortresses are rebuilt low and thick.'],
-  ['Late 1800s', 'Rifled barrels, breech loading, stronger explosives and recoil control.'],
-  ['1914–1918', 'Industrial bombardment and trench stalemate; guns fire from hidden positions.'],
-  ['1939–1945', 'Artillery on a vast scale; self-propelled guns and rocket launchers.'],
-  ['1945–1991', 'Missiles take over many roles; nuclear artillery in the Cold War.'],
-  ['1990s–today', 'Precision guidance, then drones and long-range strike alongside the guns.']
+  ['1300s–1500s', 'Gunpowder cannons break medieval castle walls; fortresses are rebuilt low and thick.', 'Gunpowder came from China. Cast bronze and iron cannons could break medieval walls, so engineers rebuilt fortresses low, thick and angled.'],
+  ['Late 1800s', 'Rifled barrels, breech loading, stronger explosives and recoil control.', 'France’s 75mm field gun of 1897 absorbed its own recoil, so it could keep firing without being moved back into place.'],
+  ['1914–1918', 'Industrial bombardment and trench stalemate; guns fire from hidden positions.', 'Massed artillery, machine guns and barbed wire drove armies into trenches. Armies used balloons, aircraft and the sound of enemy guns to find their targets.'],
+  ['1939–1945', 'Artillery on a vast scale; self-propelled guns and rocket launchers.', 'The British Royal Artillery alone grew to 960 regiments and over a million men.'],
+  ['1945–1991', 'Missiles take over many roles; nuclear artillery in the Cold War.', 'Missiles took over many roles, and both superpowers even built nuclear artillery shells.'],
+  ['1990s–today', 'Precision guidance, then drones and long-range strike alongside the guns.', 'Guided weapons became reliable from the 1990s. In Ukraine, artillery works alongside mass-produced drones and long-range missiles rather than being replaced by them.']
 ];
 
 function ContextTimeline() {
   const { t } = useApp();
+  const [sel, setSel] = useRemembered('context.era', null);
   return (
-    <ol className={`my-3 border-l-2 pl-4 space-y-3 ${t.border}`}>
-      {CONTEXT_ERAS.map(([when, what]) => (
-        <li key={when} className="relative">
-          <span className="absolute -left-[23px] top-1.5 w-3 h-3 rounded-full bg-teal-500" />
-          <div className="text-sm font-bold">{when}</div>
-          <div className={`text-sm ${t.muted}`}>{what}</div>
-        </li>
-      ))}
-    </ol>
+    <div className="my-3">
+      <div className={`text-xs mb-2 ${t.muted}`}>Tap an era to read more.</div>
+      <ol className={`border-l-2 pl-4 space-y-1 ${t.border}`}>
+        {CONTEXT_ERAS.map(([when, what, more]) => (
+          <li key={when} className="relative">
+            <span className={`absolute -left-[23px] top-3 w-3 h-3 rounded-full ${sel === when ? 'bg-amber-500 ring-4 ring-amber-500/30' : 'bg-teal-500'}`} />
+            <button type="button" onClick={() => setSel(sel === when ? null : when)} aria-expanded={sel === when}
+              className={`w-full text-left rounded-lg px-2 py-1.5 ${sel === when ? t.info : ''}`}>
+              <div className="text-sm font-bold flex items-center gap-1">{when}<ChevronDown size={14} className={`transition-transform ${sel === when ? 'rotate-180' : ''} ${t.muted}`} /></div>
+              <div className={`text-sm ${t.muted}`}>{what}</div>
+              {sel === when && <div className="mt-1 text-sm">{more}</div>}
+            </button>
+          </li>
+        ))}
+      </ol>
+    </div>
   );
 }
 
+// Seeing → Deciding → Weapons: tap a box, or play the flow step by step.
+const CONTEXT_LINKS = [
+  { title: 'Seeing', items: 'Observers, drones, radars, satellites', more: 'Observers, drones, radars and satellites build up a shared picture of the battlefield. Weather and electronic jamming still limit what drones can see.' },
+  { title: 'Deciding', items: 'Commanders, intelligence staff, legal advisers', more: 'Commanders, with intelligence staff and legal advisers, judge what the picture shows and whether any use of force would be lawful. Human judgement and the laws of war apply here.' },
+  { title: 'Weapons', items: 'Artillery, rockets, missiles, aircraft', more: 'Artillery, rockets, missiles or aircraft act only once a human decision has been made.' }
+];
 function ContextConnect() {
   const { t } = useApp();
-  const Box = ({ title, items, tone }) => (
-    <div className={`flex-1 min-w-0 rounded-lg border p-3 ${tone || t.card}`}>
-      <div className="font-bold text-sm">{title}</div>
-      <div className={`mt-1 text-xs ${t.muted}`}>{items}</div>
-    </div>
-  );
-  const Arrow = () => <div className={`flex items-center justify-center ${t.muted}`}><ArrowRight size={18} className="rotate-90 sm:rotate-0" /></div>;
+  const [sel, setSel] = useRemembered('context.link', null);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    if (!playing) return undefined;
+    let i = 0; setSel(0);
+    const id = setInterval(() => { i += 1; if (i >= CONTEXT_LINKS.length) { clearInterval(id); setPlaying(false); } else setSel(i); }, 2200);
+    return () => clearInterval(id);
+  }, [playing]);
+  const Arrow = ({ lit }) => <div className={`flex items-center justify-center ${lit ? 'text-amber-500' : t.muted}`}><ArrowRight size={18} className="rotate-90 sm:rotate-0" /></div>;
+  const cur = sel === null ? null : CONTEXT_LINKS[sel];
   return (
     <div className="my-3">
       <div className="flex flex-col sm:flex-row gap-2">
-        <Box title="Seeing" items="Observers, drones, radars, satellites" />
-        <Arrow />
-        <Box title="Deciding" items="Commanders, intelligence staff, legal advisers. Human judgement and the laws of war apply here." tone={t.info} />
-        <Arrow />
-        <Box title="Weapons" items="Artillery, rockets, missiles, aircraft" />
+        {CONTEXT_LINKS.map((b, i) => (
+          <React.Fragment key={b.title}>
+            {i > 0 && <Arrow lit={sel !== null && sel >= i} />}
+            <button type="button" onClick={() => { setPlaying(false); setSel(sel === i ? null : i); }} aria-pressed={sel === i}
+              className={`flex-1 min-w-0 text-left rounded-lg border p-3 transition ${sel === i ? 'ring-2 ring-amber-500 ' + t.info : i === 1 ? t.info : t.card}`}>
+              <div className="font-bold text-sm">{i + 1}. {b.title}</div>
+              <div className={`mt-1 text-xs ${t.muted}`}>{b.items}</div>
+            </button>
+          </React.Fragment>
+        ))}
       </div>
-      <div className={`mt-2 text-xs ${t.muted}`}>All three are linked over digital networks. A simplified picture for general readers, not a procedure.</div>
+      <div className="mt-2 flex items-center gap-3 flex-wrap">
+        <Btn kind="ghost" onClick={() => setPlaying(true)}><Play size={14} className="inline mr-1" />{playing ? 'Playing…' : 'Play the flow'}</Btn>
+        <span className={`text-xs ${t.muted}`}>Or tap a box. A simplified picture for general readers, not a procedure.</span>
+      </div>
+      {cur && (
+        <div className={`mt-2 p-3 rounded-lg border text-sm ${t.border}`} aria-live="polite">
+          <div className="font-bold">{cur.title}</div>
+          <div className="mt-1">{cur.more}</div>
+        </div>
+      )}
     </div>
   );
 }
 
 // Defined outside ContextView so an open card is not rebuilt (and its video reset) on every tap.
-function ContextCard({ card, id, n, title, minutes, children }) {
+function ContextCard({ card, id, n, title, minutes, hook, children }) {
   const { t } = useApp();
   const isOpen = card.open === id;
   return (
@@ -2685,6 +2717,7 @@ function ContextCard({ card, id, n, title, minutes, children }) {
         <span className="shrink-0 w-7 h-7 rounded-full bg-teal-600 text-white text-sm font-bold flex items-center justify-center">{n}</span>
         <span className="flex-1 min-w-0">
           <span className="block font-bold text-lg leading-snug">{title}</span>
+          {hook && <span className={`block text-sm mt-0.5 ${t.muted}`}>{hook}</span>}
           <span className={`block text-xs ${t.muted}`}>{minutes ? '~' + minutes + ' min read' : 'Reference'}</span>
         </span>
         <ArrowDown size={18} className={`shrink-0 mt-1 transition-transform ${isOpen ? 'rotate-180' : ''} ${t.muted}`} />
@@ -2698,6 +2731,7 @@ function ContextView() {
   const { t, go } = useApp();
   const [open, setOpen] = useRemembered('context.open', CONTEXT.cards[0].id);
   const terms = asList(CONTEXT.glossaryTerms).map((k) => TERMS[k]).filter(Boolean);
+
   // After a tap, bring the opened card's heading to just below the top bar (closing the card above would otherwise push it off screen).
   const [jump, setJump] = useState(null);
   useEffect(() => {
@@ -2715,7 +2749,8 @@ function ContextView() {
         <p className={`mt-1 ${t.muted}`}>{CONTEXT.intro}</p>
       </div>
       {CONTEXT.cards.map((c, i) => (
-        <ContextCard card={card} key={c.id} id={c.id} n={i + 1} title={c.title} minutes={c.minutes}>
+        <ContextCard card={card} key={c.id} id={c.id} n={i + 1} title={c.title} minutes={c.minutes} hook={c.hook}>
+          {c.hook && <p className={`text-lg font-bold leading-snug ${t.link}`}>{c.hook}</p>}
           <p className="text-base font-semibold"><TermText text={c.lead} /></p>
           {c.diagram === 'timeline' && <ContextTimeline />}
           {c.diagram === 'connect' && <ContextConnect />}
@@ -2725,6 +2760,13 @@ function ContextView() {
               <VideoClip c={{ ...c.videos[0], ok: true }} />
             </div>
           )}
+          {asList(c.didYouKnow).map((d, j) => (
+            <div key={j} className={`p-3 rounded-lg border text-sm ${t.info}`}>
+              <div className="font-bold flex items-center gap-1"><Lightbulb size={16} />Did you know?</div>
+              <div className="mt-1">{d.text}</div>
+              {d.source && <div className={`mt-1 text-xs ${t.muted}`}><a href={d.source.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>{d.source.title}</a> · {d.source.publisher}</div>}
+            </div>
+          ))}
           {asList(c.sources).length > 0 && (
             <div className={`pt-2 border-t text-xs space-y-1 ${t.border} ${t.muted}`}>
               <div className="font-bold uppercase tracking-widest">Sources</div>

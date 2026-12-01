@@ -1,0 +1,19 @@
+status	score	entry	url	quote
+BLOCKED	0.00	T1 shrapnel	https://www.britannica.com/technology/artillery/Ammunition	For example, the shrapnel shell, as introduced in the 1790s by the Englishman Henry Shrapnel, was a spherical shell pack
+BLOCKED	0.00	T1 congreve	https://www.britannica.com/technology/Congreve-rocket	Used by both the British and Americans during the War of 1812, Congreve rockets bursting during the Battle of Ft. McHenr
+BLOCKED	0.00	T1 ballistic	https://www.britannica.com/technology/rocket-and-missile-system	A ballistic missile is propelled by a rocket engine for only the first part of its flight; for the rest of the flight th
+BLOCKED	0.00	T2 stone	https://www.britannica.com/technology/military-technology/The-development-of-artillery	The acceleration of the wage–price spiral in the 15th and 16th centuries made stone-throwing cannon obsolete in Europe.
+BLOCKED	0.00	T2 paris gun	https://www.britannica.com/technology/Paris-Gun	The extremely long range of the guns (35 km had been the previous range limit for shellfire) was achieved by sending the
+BLOCKED	0.00	T2 atomic cannon	https://www.britannica.com/technology/cannon-weapon	In 1953 the U.S. Army introduced a 280-millimetre gun, the first built to fire atomic-explosive shells; it was called an
+MATCH	0.89	T3 colours	https://www.nam.ac.uk/explore/royal-artillery	Unlike infantry units, the Royal Artillery doesn't have regimental colours. Instead, its guns are accorded a similar sym
+MATCH	1.00	T3 kings troop	https://www.nam.ac.uk/explore/royal-horse-artillery	The King’s Troop takes the lead when parading with its guns at ceremonial events, like Trooping the Colour, despite the 
+MATCH	1.00	T3 rusi	https://www.rusi.org/explore-our-research/publications/insights-papers/emergent-approaches-combined-arms-manoeuvre-ukraine	Howitzers and mortars do not lose their effectiveness in bad weather and can be brought into action when heavy EW is red
+BLOCKED	0.00	T4 korea shells	https://www.csis.org/analysis/can-south-korean-105-millimeter-ammunition-rescue-ukraine	Estimates put South Korea's annual production rate at around 200,000 155 mm shells per year. Ukraine’s armed forces, abo
+BLOCKED	0.00	T4 jassm	https://www.csis.org/analysis/munition-inventories-update-amid-renewed-war-risk	The JDAM has a maximum range of 15 miles and costs about $100,000, while the JASSM has a range of 600 miles and costs $2
+BLOCKED	0.00	T4 himars count	https://www.csis.org/analysis/rebuilding-us-inventories-six-critical-systems	Ukraine's challenge is that it has only 30 systems (including MLRS) to cover 530 miles (850 kilometers) of active front.
+MATCH	1.00	T5 proportionality	https://www.icrc.org/sites/default/files/wysiwyg/war-and-law/04_proportionality-0.pdf	It is generally agreed that neither disrupting government propaganda nor undermining the morale of the population offers
+MATCH	1.00	T5 cluster decades	https://www.icrc.org/en/article/faq-cluster-munitions	For example, Bosnia and Herzegovina declared itself free of cluster munitions more than 30 years after its conflict ende
+MATCH	0.86	T5 ottawa	https://www.files.ethz.ch/isn/116092/2010_04_Brochure-MineBanConvention-Apr2010.pdf	The Convention is the first arms control / disarmament convention that takes their needs into account.
+BLOCKED	0.00	T6 ukraine ai	https://www.csis.org/analysis/chapter-9-technological-evolution-battlefield	The Ukrainian Ministry of Defence is using AI software to “analyze satellite imagery, open-source data, drone footage, a
+BLOCKED	0.00	T6 acoustic	https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare	Tools like spectrogram analysis, enhanced by deep learning, allow systems to visualize and interpret acoustic signals, d
+MATCH	1.00	T6 icrc aws	https://www.icrc.org/en/article/autonomous-weapon-systems-and-international-humanitarian-law-selected-issues	It is not the weapon system that must comply with IHL, but the humans using it.
