@@ -2712,7 +2712,9 @@ function ContextView() {
           {asList(c.sources).length > 0 && (
             <div className={`pt-2 border-t text-xs space-y-1 ${t.border} ${t.muted}`}>
               <div className="font-bold uppercase tracking-widest">Sources</div>
-              {c.sources.map((s) => <div key={s.url}><a href={s.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>{s.title}</a> · {s.publisher}{s.year && s.year !== 'undated' ? ', ' + s.year : ''}</div>)}
+              {c.sources.map((s) => { const ab = (CONTEXT.aboutSources || {})[s.publisher]; return (
+                <div key={s.url}><a href={s.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>{s.title}</a> · {s.publisher}{s.year && s.year !== 'undated' ? ', ' + s.year : ''}
+                  {ab && <span className="block">{ab.kind}. <a href={ab.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>About them</a></span>}</div>); })}
             </div>
           )}
         </Card>
@@ -2722,6 +2724,15 @@ function ContextView() {
           {terms.map((g) => <div key={g.term}><dt className="font-bold">{g.term}</dt><dd className={`text-sm ${t.muted}`}>{g.plain}</dd></div>)}
         </dl>
         <Btn kind="ghost" onClick={() => go('library')}>Open the full Glossary in the Library</Btn>
+      </Card>
+      <Card id="ctx-sources" n={CONTEXT.cards.length + 2} title="About Our Sources">
+        <p className="text-sm">Every fact here comes from a public source we checked. These are the organisations behind them:</p>
+        <dl className="space-y-2">
+          {Object.entries(CONTEXT.aboutSources || {}).map(([name, ab]) => (
+            <div key={name}><dt className="font-bold">{name}</dt><dd className={`text-sm ${t.muted}`}>{ab.kind}. <a href={ab.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>About them</a></dd></div>
+          ))}
+        </dl>
+        <p className={`text-xs ${t.muted}`}>Videos come from museums (Imperial War Museums, National Army Museum), public broadcasters (BBC, DW), news organisations (The Economist, The Wall Street Journal), the ICRC and the US Marine Corps.</p>
       </Card>
       <div className={`p-4 rounded-xl border ${t.info}`}>
         <div className="font-bold">Where next?</div>
