@@ -6,6 +6,7 @@ export const CHANGELOG = [
     date: '2026-11-16',
     summary: 'Twelve United States modules and eleven other armies (Russia, South Korea, Ukraine, China, Japan, Australia, North Korea, Indonesia, Malaysia, Singapore, India), with Developments news, Ranges, the Military Map and the Kill Chain. Added 20 November: equipment cards opened from the text, 190 short videos with a Videos tab, checked source links for most United States entries, and an A to Z Glossary.',
     changes: [
+      { kind: 'new', entryId: "rus-ttp-roving-guns", topic: "russia", summary: "New entry: Roving Guns and Self-Positioning Tablets." },
       { kind: 'updated', entryId: "sgp-ttp-fams", topic: "singapore", summary: "Meteorology and survey: public MINDEF and Pioneer detail added." },
       { kind: 'new', entryId: "ukr-ttp-met", topic: "ukraine", summary: "New entry: Balloons Behind the Strikes: Ukrainian Artillery Weather Data." },
       { kind: 'new', entryId: "ukr-ttp-positions", topic: "ukraine", summary: "New entry: Hiding Guns and Fixing Position Under Jamming." },
