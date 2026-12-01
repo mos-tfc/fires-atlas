@@ -81,3 +81,18 @@ Settled, no public copy (stay named): les-ta-ctc-weak, les-c2-ctc-trends (CALL N
 Title not found (citation probably wrong): usa-ttp-uas (no CRS "Transformation in Contact"; R47985 is about force structure and does not use the phrase); les-ukraine-cb (no CSIS piece by that title; candidates blocked here); usa-les-survivability (no such title; Field Artillery journal "Dispersed Command Posts in LSCO" 2024 is the nearest, page blocked here); les-gaza-2023 (no 2024 MWI Gaza case study; MWI #14 covers Cast Lead 2008–09, not a match).
 usa-eq-bfist: no 2022 Weapon Systems Handbook was published (series went 2020–21 then 2023, now the Acquisition Program Portfolio); asc.army.mil pages blocked here.
 The CLI gave one wrong link (item 4: an AR 350-1 PDF labelled as the ATRRS catalogue); not used.
+
+## Monthly sweep gaps, 1 Dec 2026 (for the owner; Signaller to pace)
+The sweep's country researchers could open no pages (hosts such as defense.gov, army.mil, mindef.gov.sg, defensenews.com, shephardmedia.com, antaranews.com did not resolve), so nothing was loaded. Unverified leads, none to go into the app until opened and checked:
+- United States: M109A7 $535M award date (14 May or 16 June 2026; app has 2026-06-16): check the defense.gov contract notice. Leads: Marine NMESIS battalion, Mobile Tactical Cannon, Table XVIII, 75th FA Bde at Project Convergence.
+- Russia: Sarma 300mm MLRS (no entry in app); Iskander and Tornado-S coverage; MoD summaries for 24 Nov to 1 Dec.
+- Ukraine: Bohdana first combat use, Flamingo production, USF November figures.
+- China: PCH-191 firing the 750mm army tactical missile (CCTV, Aug 2026); USCC 2026 annual report chapter 2.
+- South Korea: KTSSM-I Block II; AUSA 2026 K9 Mobile Howitzer (XM1776) option (quantities conflict, 9 or 12).
+- North Korea: KCNA reports of 25 to 26 Nov and a reported Xi–Kim state visit (30 Nov). Re-check kpa-pol-nuclear, kpa-eq-deep-fires, kpa-les-russia-interop.
+- Japan: Defense News 25 Nov, Japan–India Letter of Intent for Type 25 firing on Indian ranges (could add a line to jpn-eq-type25); Type 25 range figures conflict, give none without an official source.
+- India: winged-shell and 155mm beyond 100km item (17 Nov); Pinaka extended-range tests (year not stated); coverage of Suryastra, Shaktibaan, Shakti ACCCS, Swathi, SATA.
+- Australia: AS9 first-delivery date conflict; Huntsman delivery status; Mission Talon Strike.
+- Malaysia: whether the 36-gun LG1 Mk III letter of intent has become a contract; ARTHUR, GAPU, mortars.
+- Indonesia: 12 AAV M-35 delivered to the Marines; RRI item on Field Artillery Center modernisation.
+- Singapore: Bersama Lima start date, Agni Warrior venue, Precision Land Shooter identity (all press-only).
