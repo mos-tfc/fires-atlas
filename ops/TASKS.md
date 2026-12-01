@@ -85,6 +85,8 @@ Status: Open · In progress · Waiting on owner · Done.
 ### Adjutant
 - 2026-11-20 · Open: owner to review 36 Indonesian clips; Developments refresh about 4 Jan 2027 now includes Indonesia · Open
 
+- 2026-12-01 · Recce and Liaison, monthly sweep (branch agent/monthly/2026-12-01): all twelve country researchers run for changes since 24 Nov 2026. None could open a page (hosts not resolving in this session) and none cited a source, so nothing was loaded; no entry, news item, exercise or LAST_UPDATED date changed, and public/app.js was not rebuilt. Leads and one possible conflict (M109A7 award date) went to RESEARCH_QUEUE.md. Liaison not run: no new data to link. Sentry: node tools/check.mjs exit 0 (warnings only, unchanged). Reports are in ops/research/<country>/2026-12-01.md. The November regional updates (loaded 24 Nov) stand for this month; a re-run needs the blocked hosts allowed.
+
 ## Schedules (cloud routines, created 24 Nov 2026; manage at https://claude.ai/code/routines)
 - Weekly Review: Mon 06:00 SGT (cron 0 22 * * 0 UTC). Recce news, Armourer, Observer, Sentry, Herald, Signaller (writes ops/research/THIS_WEEK.md), Adjutant. One PR.
 - Instructor: Wed 06:00 SGT (cron 0 22 * * 2 UTC), on even ISO weeks only. One PR.
