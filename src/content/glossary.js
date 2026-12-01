@@ -477,5 +477,16 @@ export const GLOSSARY = [
   {"term": "International humanitarian law", "full": "International humanitarian law", "plain": "The rules of war that limit how conflicts are fought, to protect civilians and those no longer fighting.", "context": "General."},
   {"term": "Cluster munition", "full": "Cluster munition", "plain": "A shell, rocket or bomb that scatters many small bomblets over a wide area; banned by the 2008 Convention on Cluster Munitions for states that have joined it.", "context": "General."},
   {"term": "Unexploded ordnance", "full": "Unexploded ordnance", "plain": "Bombs, shells or bomblets that failed to explode and remain dangerous to civilians.", "context": "General."},
-  {"term": "Autonomous weapon system", "full": "Autonomous weapon system", "plain": "A weapon that could select and attack targets without a human deciding each time.", "context": "General."}
+  {"term": "Autonomous weapon system", "full": "Autonomous weapon system", "plain": "A weapon that could select and attack targets without a human deciding each time.", "context": "General."},
+  {"term": "ATMG", "full": "Autonomous Truck-Mounted Gun (M758)", "plain": "Thailand’s 155mm/52 wheeled howitzer, assembled at Lopburi from Israel’s ATMOS 2000.", "context": "Thailand. Not to be confused with ATGM (anti-tank guided missile)."},
+  {"term": "ATMM", "full": "Autonomous Truck-Mounted Mortar (M361)", "plain": "A 120mm mortar on a 4×4 truck, integrated at Lopburi.", "context": "Thailand."},
+  {"term": "D11A", "full": "DTI multi-purpose rocket launcher D11A", "plain": "Thai version of Israel’s PULS modular launcher, with two pods on a Tatra truck.", "context": "Thailand: DTI prototype."},
+  {"term": "DTI", "full": "Defence Technology Institute (สทป.)", "plain": "Thailand’s Ministry of Defence research agency that developed the DTI-1G, D11A and CS/AH2 prototypes.", "context": "Thailand."},
+  {"term": "DTI-1G", "full": "DTI-1 Guided", "plain": "Thailand’s guided multiple rocket launcher, built with Chinese technology and handed to the Artillery Division in 2025.", "context": "Thailand. Not the same as US GMLRS."},
+  {"term": "ผตน.", "full": "ผู้ตรวจการณ์หน้า (forward observer)", "plain": "The Thai artillery observer who travels with the leading infantry and calls for fire.", "context": "Thailand. The US Army says FO or FIST."},
+  {"term": "ศอย.", "full": "ศูนย์อำนวยการยิง (Fire Direction Center)", "plain": "The Thai battery cell that turns observers’ target data into firing data.", "context": "Thailand. Same as a US FDC."},
+  {"term": "พล.ป.", "full": "กองพลทหารปืนใหญ่ (Artillery Division)", "plain": "The Royal Thai Army’s single army-level artillery division, at Lopburi.", "context": "Thailand. Not the same as a US DIVARTY, which belongs to one division."},
+  {"term": "ศป.", "full": "ศูนย์การทหารปืนใหญ่ (Artillery Center)", "plain": "The Thai artillery branch centre and school at Camp Bhumibol, Lopburi.", "context": "Thailand. Similar to the US Fires Center of Excellence."},
+  {"term": "WPC", "full": "Weapon Production Center (ศอว.)", "plain": "The Lopburi plant that assembles the M758 ATMG and M361 ATMM.", "context": "Thailand: Ministry of Defence."},
+  {"term": "KB-5E", "full": "KB-5E loitering munition", "plain": "Reported: a Thai-built electric one-way attack drone used by the Royal Thai Air Force.", "context": "Thailand."}
 ];
