@@ -40,7 +40,8 @@ out.push('RESEARCH PLAN. Build your plan with one step for each TASK below, then
 out.push('SOURCE RULES (read first)', '- Every source must be a real page you opened. Give the exact page title, the publisher, the year and the full URL.',
   '- Do not build or guess URLs. If you cannot find a working link, give the title and publisher and write "No link found".',
   '- Prefer official government and armed forces pages, parliamentary and audit reports, recognised research institutes and established defence press. Mark manufacturer, state-media and single-source claims "Reported".',
-  '- If sources disagree, give each figure with its own source. Do not fill gaps with another army’s doctrine; write "Not found in open sources: ..." instead.', '');
+  '- If sources disagree, give each figure with its own source. Do not fill gaps with another army’s doctrine; write "Not found in open sources: ..." instead.',
+  '- OWN LANGUAGE FIRST: for each army, search its official sites in its own language before English (for example Japanese on mod.go.jp, Chinese on mod.gov.cn and 81.cn, Russian on mil.ru and redstar.ru, Korean on mnd.go.kr, Malay on army.mod.gov.my, Indonesian on tniad.mil.id, Hindi or English on pib.gov.in). Give the original-language title with an English translation.', '');
 out.push(`The reference already holds these ${E.length} entries for ${country}. Do not repeat them. If one is wrong or out of date, list it under "Corrections" at the end with the entry title, what is wrong and the source.`);
 E.forEach((e) => out.push(`- ${AREA[e.topic] || e.topic} — ${e.title}`));
 out.push('');
