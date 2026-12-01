@@ -28,11 +28,13 @@
       "Australia",
       "Indonesia",
       "Malaysia",
-      "Singapore"
+      "Singapore",
+      "Thailand"
     ],
     "South Asia": [
       "India"
     ]
   },
-  "India": "2026-12-01"
+  "India": "2026-12-01",
+  "Thailand": "2026-12-01"
 }

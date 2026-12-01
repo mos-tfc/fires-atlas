@@ -1,0 +1,1990 @@
+Thailand: Artillery and Fire Support
+Reference
+
+As of 1 December 2026, Thailand’s land fire support centres on the Royal Thai Army’s national
+Artillery Division and divisional artillery regiments, supplemented by the Royal Thai Marine
+Corps’ Marine Artillery Regiment and an emerging Royal Thai Air Force loitering-munition
+capability. Border combat with Cambodia in July and December 2025 accelerated a transition
+from legacy towed howitzers toward domestically assembled 155 mm/52 wheeled self-propelled
+guns, guided long-range rockets, and indigenous one-way attack drones. Open official sources
+confirm Thailand’s core artillery structure, doctrinal survey procedures, and November 2025
+prototype deliveries, whereas cumulative fleet totals, active counter-battery radar designations,
+and the final launcher and munition scope of a proposed 4-billion-baht US HIMARS acquisition
+remain unconfirmed.
+Part A: Overview
+
+1. Army Name
+
+Royal Thai Army (กองทัพบก; RTA). Two other services operate land-applicable artillery or
+loitering-munition capabilities: the Royal Thai Marine Corps (หน่วยบัญชาการนาวิกโยธิน; RTMC,
+under the Royal Thai Navy), which fields a Marine Artillery Regiment with 155 mm wheeled
+self-propelled and 105 mm towed howitzers; and the Royal Thai Air Force (กองทัพอากาศ;
+RTAF), which operates domestically produced KB-5E one-way attack loitering munitions for
+radar suppression and strike missions.
+
+2. Theme
+
+Wheeled 155 mm Guns, Multi-Source Rockets, and Indigenous Drones
+
+3. Description
+
+The Royal Thai Army divides land fire support between direct-support artillery regiments organic
+to infantry divisions across four regional Army Areas and a single army-level Artillery Division
+(กองพลทหารปืนใหญ่) in Lopburi Province holding general-support 155 mm self-propelled guns,
+rocket launchers, and target acquisition assets. Thailand relies on domestic assembly and
+technology transfer from multiple foreign partners—principally Israel, China, France, and the
+United States—to field a mixed fleet anchored by locally assembled 155 mm/52 M758 ATMG
+truck-mounted howitzers. Following two rounds of border combat with Cambodia in July and
+December 2025, Thai fire support practice prioritises shoot-and-scoot survivability, precision
+rocket artillery, and coordination between indigenous loitering munitions and strike aircraft.
+
+4. Order of Battle
+
+Official Thai government and military releases confirm the echelon structure below as of 1
+December 2026; complete battalion-by-battalion gun tables across all nine infantry divisions and
+three cavalry divisions are not published in open official sources.
+Echelon Confirmed Formations Main Systems As of Date
+ and Units (Confirmed / Reported)
+Army-Level Division Artillery Division M758 ATMG 155 mm 1 December 2026
+(Royal Thai Army) (กองพลทหารปืนใหญ่; (Confirmed in RTA
+ พล.ป.), Lopburi service; division
+ Province assignment Reported),
+ CAESAR 155 mm
+ (Confirmed in RTA
+ service), M109A5 155
+ mm (Confirmed in RTA
+ service), DTI-1 /
+ DTI-1G 302 mm MLRS
+ prototypes (Confirmed),
+ D11A MLRS prototype
+ (Confirmed), SR-4 122
+ mm MLRS (Confirmed
+ in RTA service)
+Army-Level Regiments 71st Artillery Regiment Reported: 71st Artillery 1 December 2026
+(under Artillery (กรมทหารปืนใหญ่ที่ 71; Regiment operates
+Division) ป.71), including 713th SR-4 122 mm rocket
+ Artillery Battalion (ป.71 launchers and conducts
+ พัน.713); 72nd Artillery D11A launcher trials;
+ Regiment (กรมทหารปืน 71st and 72nd
+ ใหญ่ที่ 72; ป.72), Regiments provide
+ including 722nd general-support field
+ Artillery Battalion (ป.72 and rocket artillery
+ พัน.722)
+Army-Level Battery Target Acquisition Target acquisition 27 May 2025
+(Target Acquisition) Battery (กองร้อยทหาร sensors (specific active (published June 2026)
+ ปืนใหญ่ค้นหาเป้าหมาย), weapon-locating radar
+ Lopburi Province models not confirmed
+ in open official sources)
+Branch Training Centre Artillery Center (ศูนย์การCS/AH2 105 mm towed 18 March 2026
+ ทหารปืนใหญ่; ศป.) and light howitzer prototype
+ Artillery School (Confirmed handover);
+ (โรงเรียนทหารปืนใหญ่), branch training guns
+ Camp Bhumibol, across RTA calibres
+ Lopburi Province
+Divisional Artillery Confirmed official 105 mm towed 1 December 2026
+Regiments and examples include: 1st howitzers (LG1, M119),
+Battalions (Four Army Artillery Regiment, 155 mm towed
+Areas) King’s Guard (1st, 11th, howitzers (GHN-45A1),
+ 31st Battalions); 2nd and 120 mm M361
+ Artillery Regiment, ATMM self-propelled
+ King’s Guard; 5th mortars (Reported: 24
+Echelon Confirmed Formations Main Systems As of Date
+ and Units (Confirmed / Reported)
+ Artillery Regiment (5th ATMM in RTA service)
+ Infantry Division,
+ Nakhon Si
+ Thammarat); 6th
+ Artillery Regiment (6th,
+ 16th, 106th Battalions);
+ 17th Artillery Battalion;
+ 103rd Artillery Battalion
+ (Camp Suranaree,
+ Nakhon Ratchasima)
+Marine Artillery Marine Artillery M758 ATMG 155 mm 12 November 2026
+Regiment (Royal Thai Regiment, Marine wheeled self-propelled
+Marine Corps) Division (กรมทหารปืน howitzers (Confirmed
+ ใหญ่ กองพลนาวิกโยธิน), WPC delivery to RTN;
+ including 2nd Light Reported 6-gun batch
+ Howitzer Battalion and 12 total against an
+ (กองพันทหารปืนใหญ่เบา 18-gun requirement),
+ กระสุนวิถีโค้งที่ 2) and 105 mm light howitzers,
+ Anti-Aircraft Artillery air defence guns
+ Battalion (U-Tapao,
+ Sattahip, Chonburi)
+Air Force Armament Directorate of Reported: KB-5E 30 October 2026
+Unit (Royal Thai Air Armament (กรมสรรพา electric loitering
+Force) วุธทหารอากาศ), Royal munitions formally
+ Thai Air Force received on 30 October
+ 2026 for training and
+ tactical development;
+ KB-10G under
+ development
+Not found in open sources: complete, officially dated 2026 battalion-level equipment tables
+covering every divisional artillery unit across all nine Royal Thai Army infantry divisions and
+three cavalry divisions.
+
+5. Region
+
+Southeast Asia and Oceania
+Part B: Entries
+
+Liaison and Fire Support Integration
+
+Entry 1
+
+1. Title: Royal Thai Artillery and Marine Fire Support Force Structure 2. Area: Liaison and Fire
+Support Integration 3. Section: Forces 4. Force: Royal Thai Army; Royal Thai Marine Corps 5.
+Echelon: Battalion; Regiment; Division; Corps / Army 6. What: Thailand splits land fire support
+between divisional artillery regiments assigned to regional Army Areas and a single army-level
+Artillery Division in Lopburi. The Royal Thai Marine Corps maintains a separate Marine Artillery
+Regiment for amphibious and coastal defence missions. 7. How:
+ 1. The Artillery Division (กองพลทหารปืนใหญ่) reports directly to the Royal Thai Army as the
+ general-support fires formation, controlling the 71st and 72nd Artillery Regiments and the
+ Target Acquisition Battery in Lopburi.
+ 2. Infantry divisions in the four regional Army Areas include organic artillery regiments (such
+ as the 1st, 2nd, 5th, and 6th Artillery Regiments) delivering direct support with towed 105
+ mm and 155 mm howitzers.
+ 3. The Artillery Center (ศูนย์การทหารปืนใหญ่) at Camp Bhumibol oversees branch doctrine,
+ officer and NCO instruction, and annual regimental field training.
+ 4. The Royal Thai Marine Corps fields the Marine Artillery Regiment under the Marine
+ Division, incorporating light howitzer battalions, 155 mm M758 ATMG guns, and an
+ anti-aircraft artillery battalion. 8. Why: Centralising self-propelled howitzers and
+ long-range rockets inside one Artillery Division enables Bangkok to reinforce any regional
+ Army Area during border crises, as occurred along the Cambodian frontier in 2025.
+ Dedicated Marine artillery preserves autonomous coastal and expeditionary fire support
+ for the Navy. 9. Compare with the US: Unlike the US Army, which embeds a division
+ artillery (DIVARTY) headquarters in every division and assigns corps-level field artillery
+ brigades for deep fires, the Royal Thai Army concentrates general-support heavy guns
+ and rockets in one national Artillery Division. 10. Confidence: Confirmed 11. As of:
+ December 2026 12. Sources:
+● Title: กองพลทหารปืนใหญ่ - Artillery Division Royal Thai Army (Official Website of the Artillery Division, Royal Thai Army) | Publisher: Royal Thai Army | Date: 27 October 2026 | URL: https://fadiv.rta.mi.th/test/new/ Key quote: เว็บไซต์อย่างเป็นทางการของกองพลทหาร ปืนใหญ่ กองทัพบกไทย - แหล่งข้อมูล ข่าวสารกิจกรรม ยุทโธปกรณ์ และการประสานงานราชการท หาร.
+● Title: โครงสร้างการจัดหน่วยกองทัพบก (Royal Thai Army Organisation) | Publisher: Royal Thai Army | Date: Not stated | URL: https://rta.mi.th/organization/ Key quote: กองพลทหาร ปืนใหญ่.
+● Title: หน่วยขึ้นตรงกองทัพบกตรวจสภาพความพร้อมรบ (Direct Reporting Units of the Royal Thai Army Conduct Combat Readiness Inspection) | Publisher: National News Bureau of Thailand (PRD) | Date: Not stated | URL: https://thainews.prd.go.th/thainews/news/view/1169047/?bid=2 Key quote: กองพันทหารปืน ใหญ่ที่ 713 กรมทหารปืนใหญ่ที่ 71 (ป.71 พัน.713) และกองพันทหารปืนใหญ่ที่ 722 กรมทหารปืน ใหญ่ที่ 72 (ป.72 พัน.722)
+● Title: กรมทหารปืนใหญ่ กองพลนาวิกโยธิน ตรวจความพร้อมกําลังพล อาวุธยุทโธปกรณ์ (Marine Artillery Regiment Readiness Inspection) | Publisher: Royal Thai Marine Corps, Royal Thai Navy | Date: 28 January 2025 | URL: https://marines.navy.mi.th/index.php/tp9nem2nln57 Key quote: เมื่อ ๒๘ มกราคม ๒๕๖๘ นาวาเอก ภาณุพันธ์ ศรีนวล ผู้บังคับการกรมทหารปืนใหญ่ กองพลนาวิกโยธิน และคณะตรวจความ พร้อมกําลังพล อาวุธยุทโธปกรณ์ ในการฝึกเป็นหน่วยกองพันทหารปืนใหญ่ ประจําปีงบประมาณ ๖๘
+
+Entry 2
+
+1. Title: Forward Observer Integration with Leading Infantry 2. Area: Liaison and Fire Support
+Integration 3. Section: TTPs 4. Force: Royal Thai Army; Royal Thai Marine Corps 5. Echelon:
+Company / Battery; Battalion 6. What: Royal Thai artillery doctrine integrates three forward
+observer squads directly with leading infantry companies during movement to contact.
+Observers link manoeuvre contact directly to battery Fire Direction Centers to generate timely
+indirect fire. 7. How:
+ 1. A direct-support field artillery battery splits its tactical march column into three parts,
+ detaching three forward observer squads (หมู่ตรวจการณ์หน้า; ผตน.) to travel with leading
+ infantry companies.
+ 2. Upon enemy contact, the attached forward observer transmits a fire mission request
+ directly to the supporting artillery battery.
+ 3. The battery commander and Fire Direction Center (ศูนย์อํานวยการยิง; ศอย.) process the
+ observer’s call for fire to establish azimuth and compute initial firing data.
+ 4. After the first round impacts, the Fire Direction Center processes subsequent observer
+ reports to adjust fire onto the target. 8. Why: Embedding observers inside forward infantry
+ companies removes intermediate command delays when an advance guard meets
+ opposition. Batteries can transition from road march to indirect fire without awaiting
+ higher-echelon clearance. 9. Compare with the US: Thai forward observer integration
+ mirrors legacy US Army field artillery doctrine, where company Fire Support Teams (FiST)
+ co-locate with manoeuvre companies and call fires directly into battery or battalion FDCs.
+ 10. Confidence: Confirmed 11. As of: December 2026 12. Sources:
+● Title: เรื่อง การเข้าที่ตั้งยิงฉุกเฉินของกองร้อยทหารปืนใหญ่สนาม (Emergency Firing Position Occupation of a Field Artillery Battery) | Publisher: Royal Thai Navy Combat Training and Doctrine Centre (ctbdc.navy.mi.th) | Date: Not stated | URL: https://ctbdc.navy.mi.th/storage/frontend/article/23070/file/th/59-09-gun.pdf Key quote: ปะทะกับข้าศึก ผู้ตรวจการณ์หน้า (ผตน.) ที่จัดอยู่ กับหน่วยนั้นจะขอภารกิจยิงมา
+● Title: บทความ สทป. เรื่องเหล่าทหารปืนใหญ่ (DTI Article on the Artillery Branch) | Publisher: Defence Technology Institute (DTI) | Date: Not stated | URL: https://www.dti.or.th/page_bx.php?lang=thai&cid=24&cname=&cno=3998 Key quote: ศูนย์ อํานวยการยิงเพื่อประมวลผลแล้วส่งต่อไปยังหน่วยยิง หลังจากยิงนัดแรกไปแล้ว
+
+Entry 3
+
+1. Title: Combined Arms Live-Fire and Joint Airspace Integration 2. Area: Liaison and Fire
+Support Integration 3. Section: Training 4. Force: Royal Thai Army 5. Echelon: Company /
+Battery; Battalion; Regiment 6. What: The Royal Thai Army practises combined arms fire
+integration and airspace deconfliction annually with US and regional forces during Exercises
+Cobra Gold and Hanuman Guardian. Live-fire events pair Thai howitzer and Stryker units with
+US artillery, mortars, and air-transported HIMARS. 7. How:
+ 1. During Cobra Gold 2025 on 7 March 2025 at Camp Phu Lum Yai, Korat, the RTA 6th
+ Artillery Battalion fired live howitzers in a Combined Arms Live-Fire Exercise (CALFEX)
+ alongside the US Army’s 1st Battalion, 12th Infantry Regiment.
+ 2. During Cobra Gold 2026 on 2 March 2026 at Camp Redhorse, allied artillery planners
+ coordinated airspace deconfliction for integrated fires.
+ 3. On 28 February and 1 March 2026 in Lopburi, US and allied personnel integrated a
+ C-130J-delivered HIMARS Rapid Infiltration (HIRAIN) demonstration during Cobra Gold
+ 2026.
+ 4. On 17–19 March 2026 in Lopburi during Hanuman Guardian 2026, RTA elements
+ including the 112th Stryker Regiment trained alongside US 1st Platoon, Alpha Battery,
+ 137th Field Artillery Regiment in a combined artillery and mortar CALFEX. 8. Why:
+ Annual multinational live-fire exercises test Thai liaison teams, fire-support coordination
+ measures, and airspace clearance alongside NATO-standard digital procedures. These
+ drills prepare RTA staffs for potential future operation of US HIMARS launchers. 9.
+ Compare with the US: Thai artillery units train to interoperate with US Stryker Brigade
+ Combat Team and field artillery battalion CALFEX procedures, though Thailand conducts
+ fewer multi-domain joint fires exercises at division scale than US Army Pacific. 10.
+ Confidence: Confirmed 11. As of: March 2026 12. Sources:
+● Title: CG 2025 Activities | Publisher: Joint U.S. Military Advisory Group Thailand (JUSMAGTHAI) | Date: 7 March 2025 | URL: https://jusmagthai.org/exercise-engagement/cobra-gold-exercise/cg-2025-activities/ Key quote: Royal Thai Army Soldiers assigned to 6th Artillery Battalion fire howitzers during a Combined Arms Live Fire Exercise (CALFEX) with U.S. Army 1st Battalion, 12th Infantry Regiment, 2nd Stryker Brigade Combat Team, 4th Infantry Division, to mark the end of Exercise Cobra Gold in Camp Phu Lam Yai.
+● Title: Hanuman Guardian | Combined Live Fire Exercise with RTA Partners | Publisher: Defense Visual Information Distribution Service (DVIDS) / 205th Theater Public Affairs Support Element | Date: 19 March 2026 | URL: https://www.dvidshub.net/video/1001616/hanuman-guardian-combined-live-fire-exercise-with-rta-partners Key quote: U.S. Army Soldiers assigned to 1st Platoon, Alpha Battery, 137th Field Artillery Regiment and participated in a Combined Arms Live Fire Exercise (CALFEX) March 19, 2026, during Hanuman Guardian 2026 in Lopburi, Thailand.
+● Title: Exercise Cobra Gold 2026 Joint Training Exercise | Publisher: DVIDS | Date: 2 March 2026 | URL: https://www.dvidshub.net/image/9552019/exercise-cobra-gold-2026-joint-training-exercise Key quote: Artillery, discuss operational details related to the airspace portion of the Exercise Cobra Gold 2026 at Camp Redhorse, Thailand, on March 2, 2026.
+● Title: US Army Demos HIMARS Rapid Air Deployment in Thailand Exercise | Publisher: The Defense Post | Date: 3 March 2026 | URL: https://thedefensepost.com/2026/03/03/us-army-himars-air-deployment/ Key quote: The US Army has conducted a High Mobility Artillery Rocket System Rapid Infiltration (HIRAIN) mission in Thailand during Exercise Cobra Gold.
+
+Guns, Howitzers and Mortars
+
+Entry 4
+
+1. Title: Domestic Assembly of M758 ATMG 155 mm Wheeled Howitzers 2. Area: Guns,
+Howitzers and Mortars 3. Section: Equipment 4. Force: Royal Thai Army; Royal Thai Marine
+Corps 5. Echelon: Company / Battery; Battalion; Regiment 6. What: The M758 Autonomous
+Truck-Mounted Gun (ATMG) is Thailand’s principal modern 155 mm/52 wheeled self-propelled
+howitzer, locally assembled in Lopburi from Israel’s Elbit Systems ATMOS 2000 design. Both
+the Royal Thai Army and Royal Thai Marine Corps field the system. 7. How:
+ 1. The Weapon Production Center (ศูนย์อํานวยการสร้างอาวุธ; ศอว.) in Lopburi assembles the
+ 155 mm ATMG domestically and delivers completed guns to both the Royal Thai Army
+ and Royal Thai Navy.
+ 2. Reported: The ordnance is mounted on a Tatra 6x6 truck chassis with computerised fire
+ control, inertial navigation, semi-automatic loading, and hydraulic spades, achieving 6
+ rounds per minute with a crew of 2 to 6.
+ 3. Reported: The howitzer fires NATO-standard 155 mm rounds—including M107 HE, L15
+ HE, and ERFB-BB—to ranges exceeding 40 kilometres.
+ 4. Reported: Thai press report a 6-gun ATMG handover to the Royal Thai Navy for Marine
+ Corps service, while Thai encyclopaedia summaries list 30 guns in RTA service (against a
+ 54-gun requirement) and 12 in RTMC service (against an 18-gun requirement). 8. Why:
+ Standardising Army and Marine heavy artillery on a domestically assembled wheeled 155
+ mm/52 platform improves highway deployment speed and reduces dependence on
+ foreign factories for assembly and upkeep. 9. Compare with the US: Thailand has
+ fielded dozens of 155 mm/52 wheeled self-propelled howitzers across two services,
+ whereas the US Army has not yet completed mass fielding of a wheeled 155 mm/52
+ howitzer to replace towed M777s. 10. Confidence: Confirmed (domestic WPC assembly,
+ RTA and RTMC service); Reported (chassis details, crew, firing rate, and cumulative
+ totals) 11. As of: December 2026 12. Sources:
+● Title: พิธีรับมอบปืนใหญ่สนามขนาด ๑๕๕ มิลลิเมตร แบบอัตราจรล้อยาง (ATMG) (Handover Ceremony of 155 mm Wheeled Self-Propelled Field Artillery ATMG) | Publisher: Royal Thai Navy | Date: Not stated | URL: https://www.navy.mi.th/zkk7t4j1mvqj Key quote: ผู้ บัญชาการกองเรือยุทธการเป็นประธานในพิธีรับมอบปืนใหญ่สนามขนาด ๑๕๕ มิลลิเมตร แบบอัตรา จรล้อยาง (ATMG) จากศูนย์อํานวยการสร้างอาวุธ ศูนย์การอุตสาหกรรมป้องกันประเทศ
+● Title: Defense & Security 2023: Thailand expands M758 mounted gun production | Publisher: Janes | Date: November 2023 | URL: https://www.janes.com/defence-intelligence-insights/defence-news/industry/defense-secur ity-2023-thailand-expands-m758-mounted-gun-production Key quote: The Royal Thai Army's M758 Autonomous Truck-Mounted Gun (pictured above) and the Autonomous Truck-Mounted Mortar are assembled by the RTA's production facility in Lopburi, central Thailand.
+● Title: กองทัพเรือ รับมอบปืนใหญ่ขนาด 155 มม.แบบอัตราจรล้อยาง (ATMG) จํานวน 6 กระบอก (Royal Thai Navy Receives Six 155 mm Wheeled Self-Propelled ATMG Howitzers) | Publisher: MGR Online | Date: 2025 | URL: https://mgronline.com/local/detail/9680000079882 Key quote: กองทัพเรือ รับมอบปืนใหญ่ ขนาด 155 มม.แบบอัตราจรล้อยาง (ATMG) จํานวน 6 กระบอก เสริมเขี้ยวเล็บหน่วยรบนาวิกโยธิน
+● Title: แอตโมส 2000 (ATMOS 2000) | Publisher: Thai Wikipedia | Date: 2026 | URL: https://th.wikipedia.org/wiki/%E0%B9%81%E0%B8%AD%E0%B8%95%E0%B9%82%E0 %B8%A1%E0%B8%AA_2000 Key quote: M758 ATMG มีขีดความสามารถในการยิงกระสุน มาตรฐาน NATO ได้ครบทั้ง M107 HE, L15 HE และ ERFB-BB เช่นเดียวกับ ATMOS โดยมีระยะ ยิงสูงสุดกว่า 40 กิโลเมตร ทั้งยังใช้ระบบบรรจุกระสุนแบบกึ่งอัตโนมัติช่วยเพิ่มอัตราการยิงต่อเนื่อง และมีจังปืนแบบไฮดรอลิกช่วยเพิ่มเสถียรภาพขณะยิง
+
+Entry 5
+
+1. Title: Mixed Fleet of Wheeled, Tracked, and Towed 155 mm Artillery 2. Area: Guns,
+Howitzers and Mortars 3. Section: Equipment 4. Force: Royal Thai Army 5. Echelon: Battalion;
+Regiment; Division 6. What: Alongside the M758 ATMG, the Royal Thai Army operates French
+CAESAR 155 mm/52 wheeled howitzers, US M109A5 155 mm tracked self-propelled howitzers,
+and GHN-45A1 155 mm towed howitzers. This multi-origin fleet reflects incremental acquisition
+across several decades. 7. How:
+ 1. Official Royal Thai Army equipment listings confirm active inventory categories for
+ CAESAR, M109A5, ATMG 155 mm, and GHN-45A1 155 mm howitzers.
+ 2. Reported: Six CAESAR Mk1 guns mounted on Renault Sherpa 5 6x6 trucks achieve 100
+ km/h on roads, entering action in about 60 seconds and departing in 40 seconds.
+ 3. Reported: Twenty tracked US-origin M109A5 self-propelled howitzers provide armoured
+ fire support for mechanised elements.
+ 4. Reported: Approximately 92 towed GHN-45A1 155 mm howitzers remain in the wider
+ force. 8. Why: Maintaining wheeled, tracked, and towed 155 mm families provides
+ armoured cross-country support alongside fast highway deployment for border
+ reinforcement, though it increases spare-parts and training complexity. 9. Compare with
+ the US: While the US Army standardises its tracked fleet on M109A6/A7 Paladin variants
+ and towed units on M777A2, Thailand mixes older M109A5s with French and Israeli
+ 52-calibre truck-mounted guns. 10. Confidence: Confirmed (system types in RTA
+ inventory); Reported (unit quantities and CAESAR performance figures) 11. As of:
+ December 2026 12. Sources:
+● Title: ARTILLERY And AIR DEFENSE ARTILLERY | Publisher: Royal Thai Army | Date: 2024 | URL: https://rta.mi.th/artillery-and-air-defense/ Key quote: ARTILLERY And AIR DEFENSE ARTILLERY GHN 45A1 - 155 Mm ATMG 155mm M109 A5 SR-4 M119 105mm CAESAR
+● Title: CAESAR self-propelled howitzer | Publisher: Wikipedia | Date: 2026 | URL: https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer Key quote: Tailored for shoot-and-scoot tactics, the CAESAR is fast to set up, taking around 60 seconds for the crew to be ready to fire and 40 seconds to leave after the shots.
+● Title: Thailand Army Equipment | Publisher: GlobalMilitary.net | Date: Not stated | URL: https://www.globalmilitary.net/armies/tha/ Key quote: CAESAR, 155mm, 6, —, —. M109, 155mm, 20, —, —. Towed Artillery. GHN-45, 155mm, 92, —, —.
+
+Entry 6
+
+1. Title: 105 mm Light Howitzers and 120 mm Self-Propelled Mortars 2. Area: Guns, Howitzers
+and Mortars 3. Section: Equipment 4. Force: Royal Thai Army 5. Echelon: Company / Battery;
+Battalion 6. What: Close direct-support fire for Thai infantry relies on towed 105 mm
+howitzers—including French GIAT LG1, US M119, and a newly assembled Chinese-derived
+CS/AH2 prototype—alongside domestically integrated M361 ATMM 120 mm truck-mounted
+mortars. 7. How:
+ 1. Reported: The 1,520-kilogram GIAT LG1 towed howitzer fires NATO-standard 105 mm
+ rounds at up to 12 rounds per minute and reaches 17 kilometres with HE-ER G3
+ base-bleed projectiles.
+ 2. The Royal Thai Army confirms M119 105 mm towed howitzers in its official artillery
+ inventory.
+ 3. On 13 November 2025, DTI handed over a locally assembled 105 mm CS/AH2 light
+ howitzer prototype to the Artillery Center; Reported: the gun features automated targeting
+ and a 20-kilometre maximum range.
+ 4. Reported: Thailand’s Lopburi production facility integrates Elbit Systems’ 120 mm Spear
+ mortar onto an Indian Tata 4x4 truck as the M361 ATMM, taking the RTA inventory to 24
+ systems. 8. Why: Lightweight 105 mm guns and wheeled 120 mm mortars suit Thailand’s
+ jungle, mountainous border terrain, and rapid-deployment infantry units where heavier
+ 155 mm vehicles face road and bridge constraints. 9. Compare with the US: Thailand
+ pairs M119 and French LG1 105 mm guns with a Chinese-origin CS/AH2 prototype and
+ 4x4 truck-mounted 120 mm mortars, whereas the US Army fields towed M119A3s
+ alongside Stryker-mounted 120 mm mortars. 10. Confidence: Confirmed (M119
+ inventory, CS/AH2 handover); Reported (LG1 specs, CS/AH2 range, M361 ATMM
+ inventory) 11. As of: December 2026 12. Sources:
+● Title: ข่าวการส่งมอบยุทโธปกรณ์ต้นแบบ สทป. (DTI Prototype Equipment Handover News) | Publisher: Royal Thai Army | Date: November 2025 | URL: https://rta.mi.th/44538/ Key quote: ต้นแบบปืนใหญ่เบากระสุนวิถีโค้งขนาด 105 มม. (CS/AH2) มอบให้ศูนย์การทหารปืนใหญ่ (ศป.) ต้นแบบจรวดหลายลํากล้องนําวิถีแบบ DTI-1G มอบให้กองพลทหารปืนใหญ่ (พล.ป.)
+● Title: Thailand Receives New Artillery and Rocket Systems | Publisher: The Defense Post | Date: 19 November 2025 | URL: https://thedefensepost.com/2025/11/19/thailand-artillery-rocket-systems/ Key quote: The CS/AH2 light field gun is a towed artillery system with automated targeting and a maximum range of 20 kilometers (12.4 miles), used to support field artillery units.
+● Title: Defense & Security 2023: Thailand expands M758 mounted gun production | Publisher: Janes | Date: November 2023 | URL: https://www.janes.com/defence-intelligence-insights/defence-news/industry/defense-secur ity-2023-thailand-expands-m758-mounted-gun-production Key quote: This batch will take the RTA's ATMM inventory to 24.
+● Title: GIAT LG1 | Publisher: Wikipedia | Date: Not stated | URL: https://en.wikipedia.org/wiki/GIAT_LG1 Key quote: It can fire all NATO standard 105 mm ammunition up to a range of 17 kilometres (11 mi) using HE-ER G3 base bleed rounds.
+
+Rocket and Missile Artillery
+
+Entry 7
+
+1. Title: DTI-1G 302 mm Guided Multiple Launch Rocket System 2. Area: Rocket and Missile
+Artillery 3. Section: Equipment 4. Force: Royal Thai Army 5. Echelon: Battalion; Regiment;
+Division 6. What: The DTI-1G is a 302 mm guided multiple-launch rocket system co-developed
+by Thailand’s Defence Technology Institute (DTI) and the Royal Thai Army using Chinese
+technology transfer. DTI delivered the prototype to the Artillery Division on 13 November 2025.
+7. How:
+ 1. Building on the earlier unguided DTI-1 rocket (60–180 km range), DTI integrated a
+ satellite-inertial (GNSS/INS) guidance package into the 302 mm DTI-1G.
+ 2. Official DTI research tables specify a 302 mm calibre, four launch tubes per vehicle, and a
+ 150-kilometre firing range.
+ 3. Reported: The launcher can fire its four missiles individually or in rapid succession at
+ roughly 10-second intervals.
+ 4. Reported: Doctrinal targets include deep high-value nodes such as command posts,
+ ammunition depots, airfields, and radar stations. 8. Why: Adding GNSS/INS guidance
+ converts Thailand’s 302 mm rocket programme from an area-saturation weapon into a
+ precision deep-strike system that lowers collateral risk and conserves munitions. 9.
+ Compare with the US: The four-tube 302 mm DTI-1G matches the 150-kilometre range
+ bracket of US Extended-Range GMLRS, but relies on Chinese-transferred rocket
+ propulsion rather than NATO-standardised munitions. 10. Confidence: Confirmed (13
+ November 2025 handover, receiving division, 302 mm / 150 km / 4-tube GNSS/INS
+ specs); Reported (10-second salvo interval and target set) 11. As of: December 2026 12.
+ Sources:
+● Title: สทป. ส่งมอบต้นแบบระบบจรวดหลายลํากล้องนําวิถีแบบ DTI-1G แก่กองทัพบก (DTI Delivers Prototype DTI-1G Guided Multiple Launch Rocket System to the Royal Thai Army) | Publisher: Defence Technology Institute (DTI) | Date: 13 November 2025 | URL: https://www.dti.or.th/page_bx.php?lang=eng&cid=27&cno=8146 Key quote: สทป. ส่งมอบ ต้นแบบระบบจรวดหลายลํากล้องนําวิถีแบบ DTI-1G แก่กองทัพบก เสริมศักยภาพป้องกันประเทศ ใน วันที่ 13 พฤศจิกายน พ.ศ. 2568
+● Title: ความจําเป็นในการเสริมสร้างขีดความสามารถด้านระบบจรวดหลายลํากล้องของไทย (The Necessity of Enhancing Thailand’s Multiple Launch Rocket System Capabilities) | Publisher: Defence Technology Institute (DTI) | Date: Not stated | URL: https://dspace.dti.or.th/jspui/bitstream/123456789/4435/1/%E0%B8%84%E0%B8%A7%E 0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B3%E0%B9%80%E0%B8%9B%E0% B9%87%E0%B8%99%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8% A3%E0%B9%80%E0%B8%AA%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%AA %E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B5%E0 %B8%94%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B 8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%94%E0%B9%8 9%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A% E0%B8%88%E0%B8%A3%E0%B8%A7%E0%B8%94%E0%B8%AB%E0%B8%A5%E0 %B8%B2%E0%B8%A2%E0%B8%A5%E0%B8%B3%E0%B8%81%E0%B8%A5%E0%B 9%89%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9% 84%E0%B8%97%E0%B8%A2.pdf Key quote: จลก. ดีทีไอ 1 จี (DTI-1G). 302. 150. 4. - ติดตั้งระบบนาวิถีด้วย GNS/INS
+● Title: Thailand Receives New Artillery and Rocket Systems | Publisher: The Defense Post | Date: 19 November 2025 | URL: https://thedefensepost.com/2025/11/19/thailand-artillery-rocket-systems/ Key quote: The DTI‑1G guided multiple‑launch rocket system is built for long-range strikes against high-value targets, including command posts, ammunition depots, airfields, and radar stations.
+
+Entry 8
+
+1. Title: D11A Multi-Purpose Modular Rocket Launcher Programme 2. Area: Rocket and Missile
+Artillery 3. Section: Equipment 4. Force: Royal Thai Army 5. Echelon: Battalion; Regiment;
+Division 6. What: The D11A is a Thai-localised version of Israel’s Elbit Systems PULS modular
+rocket launcher, developed by DTI and handed over as a prototype to the Royal Thai Army in
+November 2025. It carries two modular pods capable of firing multiple rocket calibres and
+potentially loitering munitions. 7. How:
+ 1. Following initial delivery reporting in August 2024, DTI conducted joint testing and
+ evaluation of the D11A prototype from 4 to 6 September 2024 and formally handed over
+ the prototype to the RTA on 13 November 2025.
+ 2. Reported: The D11A mounts two interchangeable launcher pods on a 10-ton Tatra 6x6
+ truck chassis (also observed on a Tatra 815-7), mirroring the Tatra base used by the
+ M758 ATMG.
+ 3. Reported: The Defense Post cites select D11A munitions exceeding 450 kilometres, while
+ Elbit Systems has offered the 100-kilometre SkyStriker loitering munition for launch from
+ the same pods.
+ 4. Reported: Unit trials have involved the 71st Artillery Regiment of the Artillery Division. 8.
+ Why: A modular pod-based launcher lets Thailand consolidate short-, medium-, and
+ long-range rockets onto one common Tatra chassis, simplifying logistics and widening
+ munition options. 9. Compare with the US: The D11A’s dual-pod modular design
+ matches the two-pod capacity of the US tracked M270 MLRS while retaining wheeled
+ road mobility comparable to the single-pod M142 HIMARS. 10. Confidence: Confirmed
+ (DTI development, 4–6 September 2024 trials, November 2025 handover); Reported
+ (Tatra 6x6 details, >450 km munition claim, SkyStriker offer) 11. As of: December 2026
+ 12. Sources:
+● Title: DTI ส่งมอบต้นแบบรถฐานยิงจรวดหลายลํากล้องอเนกประสงค์ D11A ให้ กองทัพบก (DTI Delivers Prototype D11A Multi-Purpose Multiple Launch Rocket Vehicle to the Royal Thai Army) | Publisher: Defence Technology Institute (DTI) | Date: November 2025 | URL: https://www.dti.or.th/page_bx.php?lang=eng&cid=27&cno=8148 Key quote: DTI ส่งมอบ ต้นแบบรถฐานยิงจรวดหลายลํากล้องอเนกประสงค์ D11A ให้ กองทัพบก เสริมขีดความสามารถให้ กับกองทัพไทย
+● Title: สทป. ทดสอบและประเมินผลโครงการต้นแบบรถฐานยิงจรวดหลายลํากล้องอเนกประสงค์ D11A (DTI Conducts Testing and Evaluation of the D11A Prototype) | Publisher: Defence Technology Institute (DTI) | Date: September 2024 | URL: https://www.dti.or.th/page_bx.php?lang=thai&cid=27&cno=7724&cno2=0&show= Key quote: วันที่ 4 - 6 กันยายน 2567 สถาบันเทคโนโลยีป้องกันประเทศ ได้ทําการทดสอบและประเมิน ผลโครงการต้นแบบรถฐานยิงจรวดหลายลํากล้องอเนกประสงค์ (D11A)
+● Title: Thailand Receives Elbit's PULS-Based D11A Rocket Launchers | Publisher: Israel Defense | Date: 13 August 2024 | URL: https://www.israeldefense.co.il/en/node/62835 Key quote: The D11A is a Thai-developed version of Elbit's PULS system that incorporates two modular launchers mounted on a 10-ton Tatra 6x6 truck chassis.
+● Title: Thailand Receives New Artillery and Rocket Systems | Publisher: The Defense Post | Date: 19 November 2025 | URL: https://thedefensepost.com/2025/11/19/thailand-artillery-rocket-systems/ Key quote: Developed with technology from Israel’s Elbit Systems, the D11A launcher can fire several rocket types, with some munitions capable of exceeding 450 kilometers (280 miles).
+
+Entry 9
+
+1. Title: SR-4 122 mm Rockets and Proposed M142 HIMARS Acquisition 2. Area: Rocket and
+Missile Artillery 3. Section: Equipment 4. Force: Royal Thai Army 5. Echelon: Battalion;
+Regiment; Division 6. What: The Royal Thai Army operates Chinese-made NORINCO SR-4
+122 mm rocket launchers for tactical area fires and is pursuing a proposed 4-billion-baht
+purchase of US M142 HIMARS precision rocket launchers announced on 18 November 2026. 7.
+How:
+ 1. The SR-4 122 mm MLRS is confirmed in official RTA artillery inventory listings.
+ 2. Reported: Defence aggregators and press report four active SR-4 launchers in the 71st
+ Artillery Regiment, with plans to acquire two additional vehicles.
+ 3. Reported: On 18 November 2026, the White House announced Thailand’s intention to
+ commit up to US$123 million (approximately 4 billion baht) toward purchasing US M142
+ HIMARS.
+ 4. Reported: HIMARS carries one pod holding six GMLRS rockets (~70 km standard, ~150
+ km extended-range), two Precision Strike Missiles (>400 km), or one ATACMS missile (up
+ to 300 km), though Thailand’s launcher count and munition mix remain unconfirmed.
+ 5. Reported: If completed, Thailand would become the first mainland Southeast Asian nation
+ and the second ASEAN member after Singapore to field HIMARS. 8. Why: Pursuing
+ HIMARS alongside domestic Chinese- and Israeli-derived rocket prototypes reflects
+ Thailand’s diplomatic balancing and operational demand for combat-proven, GPS-guided,
+ air-transportable deep fires. 9. Compare with the US: Unlike the US Army, which
+ standardises its wheeled rocket force on M142 HIMARS, Thailand combines 122 mm
+ Chinese rockets, prototype 302 mm DTI-1G and Israeli D11A launchers, and a proposed
+ US HIMARS buy. 10. Confidence: Confirmed (SR-4 in RTA inventory); Reported (SR-4
+ count and 18 November 2026 HIMARS plan) 11. As of: November 2026 12. Sources:
+● Title: ARTILLERY And AIR DEFENSE ARTILLERY | Publisher: Royal Thai Army | Date: 2024 | URL: https://rta.mi.th/artillery-and-air-defense/ Key quote: ARTILLERY And AIR DEFENSE ARTILLERY GHN 45A1 - 155 Mm ATMG 155mm M109 A5 SR-4 M119 105mm CAESAR
+● Title: Thailand Army Equipment | Publisher: GlobalMilitary.net | Date: Not stated | URL: https://www.globalmilitary.net/armies/tha/ Key quote: SR-4, 122mm, 4, —, +2.
+● Title: What is HIMARS? Thailand eyes 4-billion-baht rocket system that changed Ukraine’s battlefield | Publisher: The Nation | Date: 20 November 2026 | URL: https://www.nationthailand.com/news/general/40073718 Key quote: The White House announced on November 18, 2026, that Thailand intended to commit up to US$123 million, approximately 4 billion baht, towards purchasing HIMARS.
+
+Loitering Munitions and Armed Drones
+
+Entry 10
+
+1. Title: KB-5E and KB-10G Indigenous Loitering Munitions 2. Area: Loitering Munitions and
+Armed Drones 3. Section: Equipment 4. Force: Royal Thai Air Force 5. Echelon: Theatre 6.
+What: Reported: Thailand has developed an indigenous family of one-way attack loitering
+munitions—the battery-electric KB-5E and the longer-range gasoline-powered
+KB-10G—manufactured domestically by Thai Aviation Industries for the Royal Thai Air Force.
+On 30 October 2026, the RTAF formally received KB-5E drones for training and tactical
+development. 7. How:
+ 1. Reported: Roughly three years of development brought together the RTAF Research and
+ Development Center for Space and Aeronautical Science and Technology, the Directorate
+ of Armament, and the Navaminda Kasatriyadhiraj Air Force Academy.
+ 2. Reported: The catapult-launched KB-5E features a 1.7-metre delta wing, ~25 kg launch
+ weight (open estimates range from 15–40 kg), 5 kg HE warhead, 60-minute endurance,
+ ~150 km range, and GPS/INS anti-jamming guidance with a 3–5 metre CEP.
+ 3. Reported: The gasoline-engined KB-10G increases launch weight to ~40 kg, warhead
+ weight to 10 kg, range to ~500 km, cruise speed to ~120 km/h, and accuracy to
+ sub-3-metre CEP for deeper air-defence suppression and high-value strikes.
+ 4. Reported: Thai Aviation Industries began production around December 2025 against an
+ initial target of approximately 40 KB-series units, though actual completed stockpiles
+ remain undisclosed. 8. Why: Domestic one-way attack drones provide an expendable,
+ low-signature precision strike tool free from foreign export approvals that can absorb
+ air-defence risk ahead of manned aircraft. 9. Compare with the US: Whereas the US
+ Army fields tactical loitering munitions such as Switchblade inside manoeuvre and artillery
+ units, Thailand’s confirmed operational KB-5E programme sits under the Royal Thai Air
+ Force Directorate of Armament. 10. Confidence: Reported 11. As of: November 2026
+ 12. Sources:
+● Title: Thailand Receives KB-5E Drones After Reported Cambodia Border Debut | Publisher: Defence Security Asia | Date: 9 November 2026 | URL: https://defencesecurityasia.com/en/thailand-kb-5e-loitering-munition-delivery/ Key quote: The Royal Thai Air Force formally received domestically produced KB-5E loitering munitions from Thai Aviation Industries on 30 October 2026, giving Thailand a training and development capability after the weapon’s reported combat debut on the Cambodian border in December 2025.
+● Title: Thailand Receives KB-5E Drones After Reported Cambodia Border Debut | Publisher: Defence Security Asia | Date: 9 November 2026 | URL: https://defencesecurityasia.com/en/thailand-kb-5e-loitering-munition-delivery/ Key quote: The KB-10G pairs a gasoline piston engine with a reported range of about 500 kilometres and a ten-kilogram warhead, extending the intended reach for suppression of enemy air defences and strikes on high-value targets beyond the electric KB-5E’s reported envelope.
+
+Entry 11
+
+1. Title: Drone-to-Fighter Reconnaissance-Strike Lessons from Border Combat 2. Area:
+Loitering Munitions and Armed Drones 3. Section: Lessons 4. Force: Royal Thai Air Force;
+Royal Thai Army 5. Echelon: Division; Theatre 6. What: Reported: Renewed border fighting
+with Cambodia in December 2025 involved both sides trading artillery and loitering-munition
+strikes. Thai forces reportedly debuted KB-5E drones against Cambodian radar and jamming
+installations to open attack windows for F-16 fighters. 7. How:
+ 1. Reported: On 8–9 December 2025, renewed border clashes escalated into combined
+ artillery and loitering-munition exchanges across multiple sectors.
+ 2. Reported: Thai operators directed electric KB-5E drones—whose 5 kg warhead and
+ reduced acoustic and thermal signatures suit exposed electronic sites—against
+ Cambodian radar posts and signal-jamming towers.
+ 3. Reported: Disrupting enemy radar and jamming emitters enabled follow-on RTAF F-16
+ precision airstrikes with lower exposure for crewed fighters.
+ 4. Reported: Following December 2025 operations, the RTAF placed October 2026 KB-5E
+ deliveries into the Directorate of Armament for structured crew training, while Thailand
+ explored a US partnership on 10 August 2026 for expanded local strike drone production.
+ 8. Why: Border combat validated a layered fires division of labour: low-cost domestic
+ drones degrade hostile sensors and jammers, preserving crewed aircraft for hardened
+ targets requiring larger payloads. 9. Compare with the US: Thailand’s reported pairing of
+ domestic one-way attack drones with F-16 strikes parallels US Suppression of Enemy Air
+ Defences (SEAD) concepts, executed on a smaller, rapidly adapted theatre scale. 10.
+ Confidence: Reported 11. As of: November 2026 12. Sources:
+● Title: Thailand-Cambodia conflict: Border clashes escalate as countries trade artillery, loitering munition strikes | Publisher: Janes | Date: 9 December 2025 | URL: https://www.janes.com/defence-intelligence-insights/defence-news/defence/thailand-camb odia-conflict-border-clashes-escalate-as-countries-trade-artillery-loitering-munition-strikes Key quote: On the second day of renewed fighting, the conflict between Thailand and Cambodia has spread along the two countries' shared border.
+● Title: Thailand Receives KB-5E Drones After Reported Cambodia Border Debut | Publisher: Defence Security Asia | Date: 9 November 2026 | URL: https://defencesecurityasia.com/en/thailand-kb-5e-loitering-munition-delivery/ Key quote: The December 2025 clashes offered a reported example of that sequence, with Thai forces said to have directed KB-5Es against Cambodian radar posts and signal-jamming infrastructure in a reconnaissance-strike effort associated with follow-on F-16 precision attacks.
+
+Ammunition and Effects
+
+Entry 12
+
+1. Title: Extended-Range 155 mm and 105 mm NATO-Standard Artillery Munitions 2. Area:
+Ammunition and Effects 3. Section: Equipment 4. Force: Royal Thai Army; Royal Thai Marine
+Corps 5. Echelon: Company / Battery; Battalion 6. What: Thailand’s modern tube artillery uses
+NATO-standard 155 mm and 105 mm ammunition families, pairing 52-calibre barrels with
+base-bleed projectiles to outrange legacy adversary guns and unguided 122 mm rockets. 7.
+How:
+ 1. Reported: The M758 ATMG fires NATO-standard M107 HE, L15 HE, and Extended
+ Range Full Bore–Base Bleed (ERFB-BB) rounds, reaching over 40 kilometres with
+ ERFB-BB.
+ 2. Reported: The 52-calibre CAESAR achieves 40–42 kilometres with ERFB rounds and is
+ technically compatible with 46-kilometre Excalibur guided rounds and 55-kilometre
+ rocket-assisted shells, though Thai holdings of Excalibur are not confirmed in open
+ sources.
+ 3. Royal Thai Army LG1 crews conduct live training in Lopburi with extended-range 105 mm
+ ammunition; Reported: HE-ER G3 base-bleed rounds extend LG1 range to 17 kilometres.
+ 4. Reported: The locally assembled CS/AH2 105 mm light howitzer prototype extends towed
+ 105 mm reach further to 20 kilometres. 8. Why: Base-bleed 155 mm/52 shells allow Thai
+ wheeled howitzers to deploy beyond the 21-kilometre maximum envelope of standard
+ BM-21 122 mm rockets while still striking hostile rocket launch areas. 9. Compare with
+ the US: Thailand’s 155 mm/52 guns achieve 40+ kilometre ranges using unguided
+ ERFB-BB rounds, whereas the US Army’s 39-calibre M777A2 and M109A7 require
+ rocket-assisted or Excalibur projectiles to reach similar distances. 10. Confidence:
+ Confirmed (RTA extended-range LG1 live firing); Reported (M758 ERFB-BB and
+ CAESAR/CS/AH2 range figures) 11. As of: December 2026 12. Sources:
+● Title: แอตโมส 2000 (ATMOS 2000) | Publisher: Thai Wikipedia | Date: 2026 | URL: https://th.wikipedia.org/wiki/%E0%B9%81%E0%B8%AD%E0%B8%95%E0%B9%82%E0 %B8%A1%E0%B8%AA_2000 Key quote: M758 ATMG มีขีดความสามารถในการยิงกระสุน มาตรฐาน NATO ได้ครบทั้ง M107 HE, L15 HE และ ERFB-BB เช่นเดียวกับ ATMOS โดยมีระยะ ยิงสูงสุดกว่า 40 กิโลเมตร ทั้งยังใช้ระบบบรรจุกระสุนแบบกึ่งอัตโนมัติช่วยเพิ่มอัตราการยิงต่อเนื่อง และมีจังปืนแบบไฮดรอลิกช่วยเพิ่มเสถียรภาพขณะยิง
+● Title: GIAT LG1 | Publisher: Wikipedia | Date: Not stated | URL: https://en.wikipedia.org/wiki/GIAT_LG1 Key quote: It can fire all NATO standard 105 mm ammunition up to a range of 17 kilometres (11 mi) using HE-ER G3 base bleed rounds.
+
+Entry 13
+
+1. Title: Guided Rockets and Special Ammunition for Deep High-Value Targets 2. Area:
+Ammunition and Effects 3. Section: TTPs 4. Force: Royal Thai Army 5. Echelon: Regiment;
+Division 6. What: Official Royal Thai Army regimental training doctrine mandates long-range
+weapons and special ammunition (กระสุนพิเศษ) to destroy enemy deep-target fire support
+systems. Guided rockets and precision missiles are progressively replacing unguided area
+rockets in this role. 7. How:
+ 1. Annual Artillery Branch unit training at the Artillery Center drills regimental-level
+ engagements against hostile artillery, mortars, and deep fire-support systems using
+ long-range special munitions.
+ 2. The DTI-1G applies GNSS/INS guidance to 302 mm rockets at ranges up to 150
+ kilometres; Reported: target sets include command posts, ammunition depots, airfields,
+ and radar stations.
+ 3. Reported: The D11A modular launcher broadens munition choice across Israeli-derived
+ guided rocket families and offered SkyStriker loitering munitions.
+ 4. Reported: Thailand’s proposed HIMARS purchase aims to introduce GPS-guided GMLRS
+ rockets (~70–150 km) or longer-range tactical missiles to disrupt enemy logistics and rear
+ depots. 8. Why: Unguided rockets such as the DTI-1 (60–180 km) disperse widely and
+ pose collateral risks near populated border corridors; guided warheads enable point
+ destruction with fewer rounds. 9. Compare with the US: Thai regimental deep-fires
+ doctrine parallels US Army Deep Operations targeting of adversary fires and logistics,
+ though Thailand currently holds guided rockets in prototype quantities rather than across
+ operational battalions. 10. Confidence: Confirmed (RTA deep-target special munition
+ training doctrine and DTI-1G GNSS/INS); Reported (D11A/HIMARS munition roles and
+ DTI-1G target list) 11. As of: December 2026 12. Sources:
+● Title: การฝึกเป็นหน่วยของเหล่าทหารปืนใหญ่ ณ ศูนย์การทหารปืนใหญ่ (Artillery Branch Unit Training at the Artillery Center) | Publisher: Royal Thai Army | Date: Not stated | URL: https://rta.mi.th/19785/ Key quote: การฝึกเป็นหน่วยของเ[span_390] (end_span)หล่าทหารปืนใหญ่ ณ ศูนย์การทหารปืนใหญ่ ตามวงรอบประจําปี เป็นการฝึกทักษะการ ใช้อาวุธยุทโธปกรณ์ทางยุทธวิธีของระดับกรมทหารปืนใหญ่ ต่อต้านปืนใหญ่/เครื่องยิงลูกระเบิด และ ระบบอาวุธยิงสนับสนุนของฝ่ายตรงข้ามซึ่งจัดเป็นเป้าหมายทางลึก การโจมตีต้องใช้อาวุธกระสุนที่ สามารถทําการยิงระยะไกลโดยใช้กระสุนพิเศษในการทําลาย
+● Title: Thailand Receives New Artillery and Rocket Systems | Publisher: The Defense Post | Date: 19 November 2025 | URL: https://thedefensepost.com/2025/11/19/thailand-artillery-rocket-systems/ Key quote: The DTI‑1G guided multiple‑launch rocket system is built for long-range strikes against high-value targets, including command posts, ammunition depots, airfields, and radar stations.
+
+Target Acquisition
+Entry 14
+
+1. Title: Dedicated Target Acquisition Battery and Artillery UAV Expansion 2. Area: Target
+Acquisition 3. Section: TTPs 4. Force: Royal Thai Army 5. Echelon: Company / Battery;
+Division 6. What: The Royal Thai Army operates a dedicated Target Acquisition Battery (กองร้อย
+ทหารปืนใหญ่ค้นหาเป้าหมาย) in Lopburi Province and prioritises organic artillery UAVs and
+target-acquisition radars in its 2024–2037 modernisation White Paper. 7. How:
+ 1. Official Royal Thai Army procurement records dated 27 May 2025 (published June 2026)
+ confirm an active Target Acquisition Battery stationed in Lopburi supporting army-level
+ artillery operations.
+ 2. The Royal Thai Army White Paper B.E. 2567 (2024) designates four linked fire-system
+ priorities through 2037: long-range weapons and missiles, unmanned aerial vehicles for
+ artillery units, target acquisition radars, and fire direction systems.
+ 3. Reported: Alongside rocket artillery, DTI is conducting R&D in drone technologies, tactical
+ robots, and high-altitude surveillance platforms to extend target detection.
+ 4. Not found in open sources: official confirmation of specific active weapon-locating radar
+ models (such as AN/TPQ-36, ARTHUR, or EL/M-2084) assigned to the Target Acquisition
+ Battery as of December 2026. 8. Why: Increasing tube and rocket reach from 40
+ kilometres to 150–450 kilometres outstrips visual ground observers, making dedicated
+ artillery UAVs and radar sensors essential to closing the deep-fires kill chain. 9. Compare
+ with the US: Like a US Army Division Artillery or Field Artillery Brigade Target Acquisition
+ Battery, the RTA centralises specialist sensors in Lopburi, though open sources do not
+ show organic counter-fire radars distributed across every manoeuvre division. 10.
+ Confidence: Confirmed 11. As of: December 2026 12. Sources:
+● Title: สมุดปกขาวกองทัพบก พ.ศ. ๒๕๖๗ (Royal Thai Army White Paper B.E. 2567 / 2024) | Publisher: Royal Thai Army | Date: July 2024 | URL: https://rta.mi.th/wp-content/uploads/dlm_uploads/2024/07/%E0%B8%AA%E0%B8%A1% E0%B8%B8%E0%B8%94%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B8%B2%E0% B8%A7%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B1%E0%B8 %9E%E0%B8%9A%E0%B8%81-%E0%B8%9E.%E0%B8%A8.-%E0%B9%92%E0%B9 %95%E0%B9%96%E0%B9%97.pdf Key quote: การเสริมสร้างขีดความสามารถในระบบการยิง : ระบบอาวุธยิงระยะไกล/ขีปนาวุธ ระบบอาก าศยาน. ไร้คนขับสําหรับหน่วยทหารปืนใหญ่ ระบบ เรดาร์ตรวจจับเป้าหมาย ระบบอํานวยการยิง
+● Title: สรุปผลการจัดซื้อจัดจ้าง กรม ฝยบ. (Procurement Summary, Army Operations / Infrastructure) | Publisher: Royal Thai Army | Date: 27 May 2025 (published June 2026) | URL: https://rta.mi.th/wp-content/uploads/2026/06/o12-%E0%B8%AA%E0%B8%A3%E0%B8% B8%E0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3 %E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%8B%E0%B8%B7%E0%B9%89%E0 %B8%AD%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B9%89%E0%B 8%B2%E0%B8%87-%E0%B8%81%E0%B8%A3%E0%B8%A1-%E0%B8%9D%E0%B8 %A2%E0%B8%9A.pdf Key quote: ความสะดวก ของ กองร้อยทหารปืนใหญ่ค้นหาเป้าหมาย.
+
+Entry 15
+
+1. Title: Post-Launch Reconnaissance and Target Adjustment for Rocket Artillery 2. Area:
+Target Acquisition 3. Section: TTPs 4. Force: Royal Thai Army 5. Echelon: Battalion;
+Regiment 6. What: Reported: Thailand’s D11A rocket launcher programme incorporates
+functions for post-launch reconnaissance and target adjustment, extending traditional Fire
+Direction Center adjustment workflows into deep rocket strikes. 7. How:
+ 1. Standard Thai artillery practice routes spot reports through the Fire Direction Center (ศูนย์
+ อํานวยการยิง) to compute adjustments and transmit corrections after the opening round.
+ 2. Reported: The D11A multi-purpose rocket launcher developed with Elbit Systems
+ integrates post-launch reconnaissance and target-adjustment features to refine strikes
+ beyond visual range.
+ 3. Reported: Elbit’s SkyStriker loitering munition, offered for D11A pods, can conduct
+ reconnaissance over a 100-kilometre range, engage moving targets, or return and land
+ for relaunch.
+ 4. Not found in open sources: technical details of the datalink architecture connecting Thai
+ tactical UAVs directly to rocket battery fire-control computers. 8. Why: Deep rocket strikes
+ require timely battle damage assessment and dynamic retargeting so launchers avoid
+ expending scarce guided pods against missed or relocated targets. 9. Compare with the
+ US: This concept parallels US Army sensor-to-shooter experimentation pairing Launched
+ Effects with HIMARS, though Thailand’s D11A remains in prototype evaluation. 10.
+ Confidence: Reported 11. As of: December 2026 12. Sources:
+● Title: Thailand Receives New Artillery and Rocket Systems | Publisher: The Defense Post | Date: 19 November 2025 | URL: https://thedefensepost.com/2025/11/19/thailand-artillery-rocket-systems/ Key quote: It also features functions for post-launch reconnaissance and target adjustment.
+● Title: บทความ สทป. เรื่องเหล่าทหารปืนใหญ่ (DTI Article on the Artillery Branch) | Publisher: Defence Technology Institute (DTI) | Date: Not stated | URL: https://www.dti.or.th/page_bx.php?lang=thai&cid=24&cname=&cno=3998 Key quote: ศูนย์ อํานวยการยิงเพื่อประมวลผลแล้วส่งต่อไปยังหน่วยยิง หลังจากยิงนัดแรกไปแล้ว
+
+Technical Fire Direction and Gunnery
+
+Entry 16
+
+1. Title: Battery Reconnaissance, Survey, and Emergency Firing Position Occupation 2. Area:
+Technical Fire Direction and Gunnery 3. Section: TTPs 4. Force: Royal Thai Army; Royal Thai
+Marine Corps 5. Echelon: Company / Battery 6. What: Thai artillery doctrine prescribes a
+three-part march column and eight standing drills to reconnoitre, survey, and occupy emergency
+firing positions directly from a road march. In parallel, the Army is seeking automated survey
+and mapping tools for the Artillery Center. 7. How:
+ 1. A Battery Reconnaissance Party (คณะลาดตระเวน)—comprising the battery commander’s
+ vehicle, survey/map vehicle, signals vehicle, and second FDC vehicle—advances 3 to 4
+ kilometres ahead of the 14-vehicle main column (six gun vehicles, three ammunition
+ trucks, and support vehicles).
+ 2. Before departure, leaders mark numbered checkpoints at route landmarks on acetate
+ map overlays in indelible ink to track position continuously.
+ 3. Upon a fire request, the commander selects a roadside firing site, posts one
+ direction-pointer and one guide at the entrance, and establishes coordinates by map
+ estimation or by having survey personnel (นลว.ผท.) intersect the position with the battery
+ aiming scope.
+ 4. The azimuth of fire is plotted directly to target coordinates—or 2 to 3 kilometres beyond
+ the forward line of contact if target coordinates are absent—while the split FDC computes
+ rapid initial firing data.
+ 5. To modernise manual survey, the RTA Signals Department issued a technical RFI for
+ automated artillery mapping and survey equipment (เครื่องมือทํางานแผนที่อัตโนมัติ) for the
+ Artillery Center. 8. Why: Standardised hip-shoot drills let towed and wheeled batteries
+ transition rapidly from march to fire support during mobile operations, while automated
+ survey cuts positioning error for first-round accuracy. 9. Compare with the US: Thai
+ emergency occupation drills closely match US Army hasty-position and RSOP
+ (Reconnaissance, Selection, and Occupation of Position) doctrine, though legacy Thai
+ manuals retain acetate overlays and aiming-scope intersection alongside emerging digital
+ survey tools. 10. Confidence: Confirmed 11. As of: December 2026 12. Sources:
+● Title: เรื่อง การเข้าที่ตั้งยิงฉุกเฉินของกองร้อยทหารปืนใหญ่สนาม (Emergency Firing Position Occupation of a Field Artillery Battery) | Publisher: Royal Thai Navy Combat Training and Doctrine Centre (ctbdc.navy.mi.th) | Date: Not stated | URL: https://ctbdc.navy.mi.th/storage/frontend/article/23070/file/th/59-09-gun.pdf Key quote: การ เข้าที่ตั้งยิงฉุกเฉิน หมายถึงกองร้อย ป.สนามนําปื นเข้าที่ตั้งยิงจากขบวนเดิน เพื่อทําการยิงสนับสนุนโดยเร็วที่สุดเมื่อได้รับภารกิจยิง
+● Title: เรื่อง การเข้าที่ตั้งยิงฉุกเฉินของกองร้อยทหารปืนใหญ่สนาม (Emergency Firing Position Occupation of a Field Artillery Battery) | Publisher: Royal Thai Navy Combat Training and Doctrine Centre (ctbdc.navy.mi.th) | Date: Not stated | URL: https://ctbdc.navy.mi.th/storage/frontend/article/23070/file/th/59-09-gun.pdf Key quote: ผบ. ร้อย. อาจหาพิกัดที่ตั้งยิงด้วยการกะประมาณเอา ในแผนที่ โดยพิจารณาภูมิประเทศประกอบหรือให้นลว.ผท. สกัดหาด้วยกล้องกองร้อย
+● Title: ประกาศกองวิทยาการ กรมการทหารสื่อสาร โครงการจัดหาเครื่องมือทํางานแผนที่อัตโนมัติ สนับสนุน ศูนย์การทหารปืนใหญ่ (Signals Department RFI for Automated Survey/Mapping Equipment Supporting the Artillery Center) | Publisher: Royal Thai Army | Date: August 2025 | URL: https://rta.mi.th/41214/ Key quote: ประกาศกองวิทย าการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทางเทคนิค โครงการจัดหา เครื่องมือทํางานแผนที่อัตโนมัติ สนับสนุน ศูนย์การทหารปืนใหญ่.
+
+Entry 17
+
+1. Title: Radar-Based Meteorological Sounding for Artillery Gunnery 2. Area: Technical Fire
+Direction and Gunnery 3. Section: TTPs 4. Force: Royal Thai Army 5. Echelon: Battalion;
+Regiment; Division 6. What: The Royal Thai Army acquires radar-based meteorological
+observation equipment for artillery gunnery through the Signals Department in support of the
+Artillery Center. On 17 December 2024, the Signals Department issued a formal technical RFI
+for radar meteorological instruments. 7. How:
+ 1. The RTA Signals Department Technical Division (กองวิทยาการ กรมการทหารสื่อสาร)
+ manages technical specifications for artillery meteorological instruments alongside
+ fire-direction communications equipment.
+ 2. On 17 December 2024, the division solicited industry technical submissions for
+ communications-line radar meteorological equipment (เครื่องมือตรวจอากาศระบบเรดาร์)
+ supporting the Artillery Center.
+ 3. Not found in open sources: the exact manufacturer model in RTA service, atmospheric
+ sounding procedure, meteorological message update intervals, or digital distribution path
+ from meteorological sections to firing batteries. 8. Why: At 52-calibre 155 mm ranges
+ exceeding 40 kilometres, uncompensated upper-air wind and air-density shifts produce
+ large impact errors, making dedicated military radar weather equipment necessary when
+ civilian forecasts are unavailable or contested. 9. Compare with the US: Unlike the US
+ Army, which has largely replaced radar-tracked sounding hardware with
+ computer-modelled Profiler meteorological systems (MMS-P), the Royal Thai Army
+ continues to solicit dedicated radar-based meteorological observation systems. 10.
+ Confidence: Confirmed (17 December 2024 RTA RFI for radar meteorological
+ equipment); Analysis (operational requirement at 52-calibre ranges) 11. As of: December
+ 2026 12. Sources:
+● Title: ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทางเทคนิค สิ่งอุปกรณ์สาย สื่อสาร เครื่องมือตรวจอากาศระบบเรดาร์ สนับสนุน ศูนย์การทหารปืนใหญ่ (Signals Department Technical RFI for Radar Meteorological Equipment Supporting the Artillery Center) | Publisher: Royal Thai Army | Date: 17 December 2024 | URL: https://rta.mi.th/28406/Key quote: ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทางเทคนิค สิ่งอุปกรณ์ สายสื่อสาร เครื่องมือตรวจอากาศระบบเรดาร์ สนับสนุน ศูนย์การทหารปืนใหญ่.
+
+Entry 18
+
+1. Title: Artillery Center Regimental Gunnery and Specialist Schooling 2. Area: Technical Fire
+Direction and Gunnery 3. Section: Training 4. Force: Royal Thai Army 5. Echelon: Company /
+Battery; Battalion; Regiment 6. What: The Artillery Center (ศูนย์การทหารปืนใหญ่) and its
+subordinate Artillery School (โรงเรียนทหารปืนใหญ่) at Camp Bhumibol, Lopburi Province, serve
+as the institutional home for Royal Thai Army gunnery instruction, NCO commissioning, and
+annual regimental field training. 7. How:
+ 1. Under Royal Thai Army Order 278/68 dated 31 July 2025, the Commander of the Artillery
+ Center holds delegated authority to appoint and commission non-commissioned officers
+ trained at the Artillery Branch School.
+ 2. The Artillery School conducts specialist NCO courses and hosts annual field exercises for
+ 2nd-year Chulachomklao Royal Military Academy cadets—observed in person by
+ Princess Maha Chakri Sirindhorn on 18 March 2026.
+ 3. Annual Artillery Branch unit training (การฝึกเป็นหน่วยของเหล่าทหารปืนใหญ่) in Lopburi
+ evaluates regimental tactical gunnery, counter-artillery and counter-mortar engagements,
+ and deep-target destruction.
+ 4. The Artillery Center acts as the Army’s prototype testbed, accepting the 105 mm CS/AH2
+ howitzer and supporting RFIs for automated fire direction and laying equipment. 8. Why:
+ Co-locating the Artillery School, the Artillery Division, and the Weapon Production Center
+ in Lopburi tightly links gunnery instruction, doctrine evaluation, and local artillery
+ assembly. 9. Compare with the US: Camp Bhumibol functions as Thailand’s direct
+ equivalent to the US Army Fires Center of Excellence at Fort Sill, combining branch
+ schooling, prototype evaluation, and regimental live-fire ranges. 10. Confidence:
+ Confirmed 11. As of: March 2026 12. Sources:
+● Title: คําสั่ง ทบ. 278/68 ลง 31 ก.ค. 68 การมอบอํานาจสั่งการ (Royal Thai Army Order 278/68 on Delegation of Command Authority) | Publisher: Royal Thai Army | Date: 31 July 2025 | URL: https://rta.mi.th/wp-content/uploads/2026/06/%E0%B8%84%E0%B8%B3%E0%B8%AA% E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%97%E0%B8%9A.-278_68-%E0%B8 %A5%E0%B8%87-31-%E0%B8%81.%E0%B8%84.-68-%E0%B8%81%E0%B8%B2%E0 %B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%9A%E0%B8%AD%E0%B8%B3%E0% B8%99%E0%B8%B2%E0%B8%88%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8 %87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%99%E0%B8%99 .pdf Key quote: ๓๐. ผู้บัญชาการศูนย์การทหารปืนใหญ่ มีอํานาจหน้าที่บรรจุและแต่[span_450] (start_span)งตั้งยศนายทหาร. ประทวน จากแหล่งผลิตของโรงเรียนเหล่า สายวิทยาการ ป.
+● Title: สมเด็จพระกนิษฐาธิราชเจ้า เสด็จทอดพระเนตรการฝึกภาคสนามนักเรียนนายร้อย ชั้นปีที่ 2 ณ ศูนย์การทหารปืนใหญ่ (Princess Sirindhorn Observes 2nd-Year Cadet Field Training at the Artillery Center) | Publisher: Royal Thai Army | Date: 18 March 2026 | URL: https://rta.mi.th/49081/ Key quote: สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี เสด็จพระราชดําเนินไปยัง ศูนย์การทหารปืนใหญ่ จังหวัดลพบุรี เพื่อ ทอดพระเนตรการฝึกภาคสนาม
+● Title: ทบ. เชิดชูเกียรติเหล่าทหารปืนใหญ่ “ราชาแห่งสนามรบ” (RTA Honours the Artillery Branch, "King of Battle") | Publisher: Royal Thai Army | Date: 5 September 2025 | URL: https://rta.mi.th/41495/ Key quote: วันนี้ (5 ก.ย.68) ณ ศูนย์การทหารปืนใหญ่ ค่ายภูมิพล จ.ลพบุรี พล.อ. ณัฐวุฒิ นาคะนคร รองผู้บัญชาการทหารบก ผู้แทนผู้บัญชาการทหารบก
+
+Digital Fires and Targeting
+
+Entry 19
+
+1. Title: Five-Year Shift to Networked Deep Precision Fires (2021–2026) 2. Area: Digital Fires
+and Targeting 3. Section: TTPs 4. Force: Royal Thai Army; Royal Thai Air Force 5. Echelon:
+Regiment; Division; Theatre 6. What: Between 2021 and 2026, Thailand’s concept of operations
+for fires shifted from divisional towed direct support and unguided area rockets toward mobile
+52-calibre counter-battery guns, 150–450 km guided rockets, and indigenous loitering
+munitions. 7. How:
+ 1. The Royal Thai Army White Paper B.E. 2567 (2024) formalised a doctrinal plan through
+ 2037 combining long-range missiles, dedicated artillery UAVs, target acquisition radars,
+ and automated fire direction into an integrated fires architecture.
+ 2. Domestic assembly scaled wheeled M758 ATMG 155 mm/52 guns across both the Army
+ and Marine Corps, reducing reliance on static towed guns in contested border sectors.
+ 3. Prototype deliveries of the GNSS/INS-guided DTI-1G and modular D11A on 13 November
+ 2025—followed by the Reported 18 November 2026 plan to purchase US
+ HIMARS—shifted deep fires toward precision strikes.
+ 4. Reported: Border combat in December 2025 introduced indigenous KB-5E loitering
+ munitions to suppress hostile radars ahead of F-16 airstrikes, prompting formal RTAF
+ training deliveries on 30 October 2026. 8. Why: Regional proliferation of long-range
+ rockets, drones, and air defences along Thailand’s land borders exposed the vulnerability
+ of slow-to-displace towed batteries and unguided salvoes. 9. Compare with the US:
+ Thailand’s five-year trajectory mirrors the US Army’s Multi-Domain Operations focus on
+ Long-Range Precision Fires and Launched Effects, pursued through smaller multi-vendor
+ prototypes and local assembly. 10. Confidence: Confirmed (2024 White Paper priorities
+ and 13 November 2025 DTI handovers); Reported (combat debut and 2026
+ HIMARS/drone developments) 11. As of: December 2026 12. Sources:
+● Title: สมุดปกขาวกองทัพบก พ.ศ. ๒๕๖๗ (Royal Thai Army White Paper B.E. 2567 / 2024) | Publisher: Royal Thai Army | Date: July 2024 | URL: https://rta.mi.th/wp-content/uploads/dlm_uploads/2024/07/%E0%B8%AA%E0%B8%A1% E0%B8%B8%E0%B8%94%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B8%B2%E0% B8%A7%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B1%E0%B8 %9E%E0%B8%9A%E0%B8%81-%E0%B8%9E.%E0%B8%A8.-%E0%B9%92%E0%B9 %95%E0%B9%96%E0%B9%97.pdf Key quote: เอกสารฉบับนี้ได้ทบทวนนโยบายระดับ ยุทธศาสตร์ของกองทัพบกโดยครอบคลุมประเด็นสภาพแวดล้อมด้านความมั่นคงที่มีความท้าทายและ เป็นอุปสรรคสําคัญต่อการปฏิบัติการทางทหารของกองทัพบก ในระยะปัจจุบันจนถึงปี๒๕๘๐ เพื่อนํา ไปสู่การเสริมสร้างขีดความ[span_203] (start_span)สามารถ ให้เกิดความพร้อมในการรับมือกับภัยคุกคามได้ในทุกมิติ
+● Title: Thailand Receives New Artillery and Rocket Systems | Publisher: The Defense Post | Date: 19 November 2025 | URL: https://thedefensepost.com/2025/11/19/thailand-artillery-rocket-systems/ Key quote: The handover included a prototype of the D11A multi-purpose rocket launcher vehicle, a 105mm CS/AH2 light field gun for the Artillery Center, and the DTI-1G guided multiple-launch rocket system for the Field Artillery Division.
+
+Entry 20
+
+1. Title: Automated Fire Direction and Computerised Laying Modernisation 2. Area: Digital Fires
+and Targeting 3. Section: Equipment 4. Force: Royal Thai Army 5. Echelon: Company /
+Battery; Battalion 6. What: The Royal Thai Army is automating technical fire direction and gun
+laying across towed and self-propelled units to shorten sensor-to-shooter times. 7. How:
+ 1. The RTA Signals Department Technical Division issued a technical RFI for an Automated
+ Artillery Fire Direction System (ระบบอํานวยการยิงปืนใหญ่อัตโนมัติ) to support the Artillery
+ Center.
+ 2. On 27 August 2025, the Army published a Phase 1 procurement notice for automated
+ gun-laying and direction equipment for 105 mm artillery at the Artillery Center.
+ 3. Reported: Modern wheeled howitzers (M758 ATMG and CAESAR) and the CS/AH2 105
+ mm prototype incorporate onboard ballistic computers, satellite/inertial navigation, and
+ automated laying.
+ 4. Not found in open sources: confirmation of a single unified army-wide digital fires C2
+ network linking Israeli, French, Chinese, and US-origin fire-control computers. 8. Why:
+ Automating ballistic computation and laying removes manual plotting delays and shortens
+ the time a battery spends stationary in a firing position, improving survival against
+ counter-fire. 9. Compare with the US: Whereas the US Army links all batteries through
+ one standardised AFATDS digital fires backbone, Thailand must integrate separate Israeli,
+ French, Chinese, and locally acquired C2 subsystems. 10. Confidence: Confirmed (RTA
+ automated FDC and 105 mm laying RFIs); Reported (onboard ATMG/CAESAR/CS/AH2
+ computerisation) 11. As of: December 2026 12. Sources:
+● Title: ประกาศกองวิทยาการ กรมการทหารสื่อสาร โครงการจัดหาระบบอํานวยการยิงปืนใหญ่ อัตโนมัติ สนับสนุน ศูนย์การทหารปืนใหญ่ (Signals Department Technical RFI for Automated Artillery Fire Direction System) | Publisher: Royal Thai Army | Date: August 2025 | URL: https://rta.mi.th/41217/ Key quote: ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ ส่งข้อมูลทางเทคนิค โครงการจัดหาระบบอํานวย การยิงปืนใหญ่อัตโนมัติ สนับสนุน ศูนย์การทหารปืนใหญ่.
+● Title: ประกาศจัดซื้อจัดจ้าง อุปกรณ์ตั้งปืนตรงทิศสําหรับปืนใหญ่ ขนาด 105 มม. ระยะที่ 1 (Procurement Notice: 105 mm Artillery Laying Equipment Phase 1) | Publisher: Royal Thai Army | Date: 27 August 2025 | URL: https://rta.mi.th/41220/ Key quote: ปืนใหญ่และ ตั้งปืนตรงทิศสําหรับปืนใหญ่ ขนาด 105 มม. ระยะที่ 1 สนับสนุน ศูนย์การทหารปืนใหญ่.
+
+Counter-Fire and Force Protection
+
+Entry 21
+
+1. Title: Counter-Battery Shoot-and-Scoot Lessons Against Border Rocket Fire 2. Area:
+Counter-Fire and Force Protection 3. Section: Lessons 4. Force: Royal Thai Army 5. Echelon:
+Company / Battery; Battalion; Division 6. What: Combat along the Thai–Cambodian border in
+July and December 2025 tested Thai counter-fire and defensive artillery against adversary
+BM-21 122 mm rocket salvos and indirect fire. Thai forces used responsive artillery fires to repel
+ground advances and press reports credited M758 ATMG howitzers with destroying Cambodian
+rocket launchers. 7. How:
+ 1. On 27 July 2025, the Second Army Area Operations Center reported that after
+ Cambodian troops advanced east of Ta Muen Thom Temple, Thai forces executed a
+ tactical withdrawal and responded with artillery fire that forced Cambodian units to pull
+ back.
+ 2. On 27 July 2025, a Cambodian BM-21 rocket struck civilian homes in Si Sa Ket Province
+ and four rockets from Krung Samrong Airport damaged border houses, underlining the
+ need for rapid counter-battery suppression.
+ 3. Reported: On 24 July 2025, Thai newspaper Thansettakij, citing a Thai military news
+ page, reported that 155 mm/52 M758 ATMG wheeled howitzers engaged and destroyed
+ Cambodian BM-21 launchers in Choam Khsant district.
+ 4. Official RTA statements noted that Cambodian units positioned artillery, ammunition
+ dumps, and anti-drone systems inside ancient temple complexes, complicating Thai
+ counter-fire rules of engagement. 8. Why: Fighting showed that 40-kilometre
+ shoot-and-scoot wheeled 155 mm/52 howitzers can outrange 21-kilometre BM-21
+ launchers, but shielding border towns also requires faster counter-battery sensing and
+ precision munitions. 9. Compare with the US: Thai border counter-fire mirrors US Army
+ counter-fire priorities against adversary rocket artillery, while operating under strict rules of
+ engagement around populated border towns and historic temples. 10. Confidence:
+ Confirmed (27 July 2025 Second Army Area artillery response and BM-21 strikes);
+ Reported (M758 ATMG destruction of BM-21 launchers) 11. As of: December 2026 12.
+ Sources:
+● Title: Incident Report on the Thai-Cambodian Border Clashes on 27 July 2025 | Publisher: Foreign Affairs Office, Government Public Relations Department (PRD), Thailand | Date: 28 July 2025 | URL: https://thailand.prd.go.th/en/content/category/detail/id/3243/iid/409646 Key quote: - Ta Muen Thom Temple Area: Cambodian forces advanced from the east throughout the day, prompting a tactical withdrawal by Thai forces, who responded with artillery fire, resulting in the withdrawal of Cambodian troops.
+● Title: Incident Report on the Thai-Cambodian Border Clashes on 27 July 2025 | Publisher: Foreign Affairs Office, Government Public Relations Department (PRD), Thailand | Date: 28 July 2025 | URL: https://thailand.prd.go.th/en/content/category/detail/id/3243/iid/409646 Key quote: The latest tragic incident indicates that a Cambodian BM-21 rocket struck the area of Sao Thong Chai Subdistrict, Kantharalak District, Si Sa Ket Province, causing damage to civilian homes and resulting in one fatality and one injury.
+● Title: รู้จักปืนใหญ่อัตตาจร ATMG 155 mm ระยะยิงไกล ทําลาย BM-21 กัมพูชาสําเร็จ (Meet the Long-Range ATMG 155 mm Self-Propelled Howitzer That Destroyed Cambodian BM-21s) | Publisher: Thansettakij | Date: 24 July 2025 | URL: https://www.thansettakij.com/politics/633990 Key quote: ปืนใหญ่อัตตาจรล้อยาง M758 ATMG ขนาดลํากล้อง 155 มม. 52 คาลิเบอร์ ได้ เข้าพื้นที่เพื่อยิงสนับสนุน กําหนดเป้าหมายและทําลายระบบยิงจรวดหลายลํากล้อง BM-21 (MLRS) ของกัมพูชา ซึ่งตั้งอยู่ในอําเภอจอมกระสานต์ ประเทศกัมพูชา
+
+Entry 22
+
+1. Title: Counter-UAS Protection for Border and Artillery Forces 2. Area: Counter-Fire and
+Force Protection 3. Section: Equipment 4. Force: Royal Thai Army 5. Echelon: Company /
+Battery; Division 6. What: To shield border garrisons and artillery sites from reconnaissance and
+attack drones, Thailand has fielded domestically built handheld jamming guns alongside
+imported Israeli anti-drone rifle fire-control kits. 7. How:
+ 1. On 17 September 2025, Bangkok University’s Center of Specialty Innovation delivered
+ portable anti-drone jamming guns developed with the RTA Anti-Aircraft Artillery Division
+ for border operations.
+ 2. The domestic jammer disrupts two main frequencies, runs on solar-chargeable
+ long-duration batteries suited to remote border posts, and incorporates an anti-tamper
+ usage lock.
+ 3. Reported: In October 2026 (reported 26 October 2026), Thailand fitted Israeli anti-drone
+ fire-control kits onto existing service rifles alongside an approved US$104.4 million
+ defence fund for new weapons.
+ 4. The Royal Thai Army also integrates counter-UAS tactical drills into annual Cobra Gold
+ training with US forces. 8. Why: Adversary surveillance and loitering drones expose
+ stationary firing batteries and forward troops; distributed jammers and smart rifle optics
+ provide immediate local protection without awaiting heavy air-defence radars. 9.
+ Compare with the US: Thailand’s university-partnered jammers and rifle-mounted
+ counter-drone optics provide a lower-cost tactical analogue to US Army dismounted
+ C-UAS kits, though Thailand lacks integrated kinetic SHORAD networks across every
+ artillery battalion. 10. Confidence: Confirmed (17 September 2025 Bangkok
+ University–AAA Division delivery); Reported (October 2026 Israeli rifle kit procurement)
+ 11. As of: October 2026 12. Sources:
+● Title: BU Delivers Anti-Drone Guns from Extended Research to Military for Operational Use | Publisher: Bangkok University | Date: 17 September 2025 | URL: https://www.bu.ac.th/en/featured-stories/2039 Key quote: The distinctive feature of this device is its ability to jam signals on 2 main frequencies, equipped with long-lasting battery systems that can connect to solar charging stations installed along borders.
+● Title: Thailand equips rifles with Israeli anti-drone fire control kits | Publisher: The Jerusalem Post | Date: October 2026 | URL: https://www.jpost.com/defense-and-tech/article-912865 Key quote: The anti-drone system was integrated onto existing rifles; Thailand approved a $104.4 million defense fund for new weapons.
+Sustainment
+
+Entry 23
+
+1. Title: Domestic Ordnance Production and Depot-Level Artillery Maintenance 2. Area:
+Sustainment 3. Section: TTPs 4. Force: Royal Thai Army; Royal Thai Navy 5. Echelon:
+Battalion; Corps / Army; Theatre 6. What: Thailand sustains its artillery through a domestic
+industrial and depot structure led by the Weapon Production Center (ศอว.) in Lopburi, the Royal
+Thai Army Ordnance Department, and the Royal Thai Navy Ordnance Department. 7. How:
+ 1. The Weapon Production Center (ศูนย์อํานวยการสร้างอาวุธ), under the Ministry of Defence’s
+ Defence Industry and Energy Center, locally assembles the M758 ATMG 155 mm
+ howitzer and M361 ATMM 120 mm mortar for Army and Marine units.
+ 2. The RTA Ordnance Department’s Ordnance Repair and Manufacturing Center (ศูนย์ซ่อม
+ สร้างสิ่งอุปกรณ์สายสรรพาวุธ กรมสรรพาวุธทหารบก) conducts depot-level artillery repairs,
+ including dedicated maintenance contracts covering five M758 ATMG guns and medium
+ howitzer cooling assemblies.
+ 3. In the Royal Thai Navy, the Marine Artillery Regiment coordinates directly with the Naval
+ Ordnance Department’s Repair and Manufacturing Center for weapon sustainment.
+ 4. At battery level, a standard march column includes three ammunition trucks, one supply
+ vehicle, and one organic maintenance vehicle supporting six guns.
+ 5. Reported: Regional maintenance bases such as Surathamphithak Camp in Nakhon
+ Ratchasima Province receive and refurbish artillery systems withdrawn from forward
+ border deployments. 8. Why: Domestic final assembly and organic ordnance repair
+ centres reduce turnaround time and insulate Thailand against foreign supply-chain
+ disruptions across its mixed Israeli, French, US, and Chinese artillery fleet. 9. Compare
+ with the US: Thailand’s Lopburi Weapon Production Center and Ordnance Repair Center
+ combine roles split in the United States between organic Army depots (such as Watervliet
+ Arsenal and Letterkenny) and private prime contractors. 10. Confidence: Confirmed
+ (WPC production, RTA/RTN ordnance maintenance, battery logistics); Reported
+ (Surathamphithak Camp consolidation) 11. As of: November 2026 12. Sources:
+● Title: โครงการจ้างซ่อมปืนใหญ่หนัก M758 (ATMG) จํานวน 5 กระบอก (Contracted Repair Project for Five M758 ATMG Heavy Howitzers) | Publisher: Ordnance Department, Royal Thai Army (procureordrta.com) | Date: 2025 | URL: https://www.procureordrta.com/files/17609508291.pdf Key quote: ตามที่ กองทัพบก โดยศูนย์ ซ่อมสร้างสิ่งอุปกรณ์สายสรรพาวุธ กรมสรรพาวุธทหารบก. ได้มีโครงการจ้างซ่อมปืนใหญ่หนัก
+● Title: Thai military withdraws artillery from Cambodian border under ASEAN observation | Publisher: Asia News Network / The Nation | Date: 18 October 2026 | URL: https://asianews.network/thai-military-withdraws-artillery-from-cambodian-border-under-as ean-observation/ Key quote: All four artillery systems were safely moved from their forward positions along the frontier and consolidated at their final destination at the Surathamphithak Camp in Nakhon Ratchasima Province, a maintenance base in Nakhon Ratchasima.
+
+Entry 24
+
+1. Title: Electronic Warfare Resilience and Munition Stockpile Lessons 2. Area: Sustainment 3.
+Section: Lessons 4. Force: Royal Thai Army; Royal Thai Air Force 5. Echelon: Division;
+Theatre 6. What: Reported: Thai defence planners and analysts assessing both the war in
+Ukraine and the 2025 Cambodian border clashes have drawn two sustainment conclusions:
+counter-jamming resilience for GPS-guided munitions and repeatable domestic munition
+replenishment. 7. How:
+ 1. Reported: Thai analysis of HIMARS operations in Ukraine notes that while guided rockets
+ disrupted Russian logistics, Russian electronic warfare interfered with satellite navigation
+ signals and degraded some GPS-guided strikes.
+ 2. Both the RTA’s DTI-1G rocket (Confirmed GNSS/INS) and the RTAF’s KB-5E loitering
+ munition (Reported anti-jam GPS/INS) pair inertial navigation with satellite guidance to
+ retain accuracy under jamming.
+ 3. Reported: Defence analysts evaluating the 30 October 2026 KB-5E handover warn that
+ initial small production runs (roughly 40 planned KB-series units) cannot sustain
+ prolonged combat unless Thai Aviation Industries establishes repeatable replenishment
+ cycles.
+ 4. Reported: Likewise, effective operation of any future HIMARS battery relies not solely on
+ launcher delivery, but on sustained guided-rocket resupply and reliable targeting
+ intelligence. 8. Why: Fielding small prototype batches of guided rockets or drones
+ provides peacetime deterrence, but high-tempo border combat quickly depletes
+ inventories unless domestic factories and foreign supply agreements can replenish
+ expended rounds. 9. Compare with the US: Thailand faces a scaled-down version of the
+ US Army’s own munitions-industrial base constraint, balancing finite budgets across
+ multiple incompatible rocket and drone production lines. 10. Confidence: Reported /
+ Analysis 11. As of: November 2026 12. Sources:
+● Title: What is HIMARS? Thailand eyes 4-billion-baht rocket system that changed Ukraine’s battlefield | Publisher: The Nation | Date: 20 November 2026 | URL: https://www.nationthailand.com/news/general/40073718 Key quote: Russian forces have increasingly employed electronic warfare systems to interfere with satellite navigation signals, reducing the effectiveness of some GPS-guided munitions.
+● Title: Thailand Receives KB-5E Drones After Reported Cambodia Border Debut | Publisher: Defence Security Asia | Date: 9 November 2026 | URL: https://defencesecurityasia.com/en/thailand-kb-5e-loitering-munition-delivery/ Key quote: Production by Thai Aviation Industries reportedly began around December 2025, giving the RTAF a domestic manufacturer that could use operator feedback to improve fabrication and integration, provided the resulting changes can be validated for subsequent batches.
+Part C: Systems
+
+Thailand’s fire support portfolio spans four distinct range tiers, moving from 17–20 km 105 mm
+towed light howitzers to 40–55 km 155 mm/52 wheeled self-propelled guns and 150–500 km
+prototype rockets and indigenous loitering munitions. The chart below compares maximum
+reported firing ranges across the principal weapon systems; note that the M109A5 figure shown
+in the chart reflects a Thai commercial blog estimate whose underlying source excerpt omitted
+the system heading and misstated barrel length, so the verified table below records M109A5
+range as Not stated.
+Every weapon, sensor, and command system named in Part B is listed below. Where retrieved
+open sources provide no figure, the entry states Not stated without estimation.
+Name (Official, Type Designed In Key Figures Range by Main Weapon
+Common, and (and Other Round Type
+Thai Script) Known Users)
+M758 ATMG Guns and Israel (Soltam / 155 mm / 52 Reported: >40 Yes (Main
+(ATMOS 2000) Howitzers Elbit Systems); calibre; combat km (ERFB-BB); weapon)
+/ ปืนใหญ่อัตตา locally weight: Not fires NATO
+จรล้อยางขนาด assembled in stated; crew: M107 HE and
+155 มม. แบบ Thailand by Reported 2–6; L15 HE (exact
+M758 (ATMG) Weapon rate of fire: ranges Not
+ Production Reported 6 rpm stated) (Thai
+ Center. Other (burst), Wikipedia /
+ users: sustained Not Thansettakij /
+ Philippines, stated; mobility: Valor-PX).
+ Azerbaijan. Reported Tatra
+ 6x6 truck; time
+ into/out of
+ action: Not
+ stated.
+CAESAR 155 Guns and France (GIAT / 155 mm / 52 Reported: No
+mm / ปืนใหญ่ Howitzers KNDS France). calibre; combat 4.5–40 km
+อัตตาจรขนาด Other users: weight: (ERFB), 42 km,
+155 มม. 52 คาลิ France, Czech Reported 17.7 t 46 km
+เบอร์ แบบ ซีซาร์ Republic, (Mk1 6x6); (Excalibur
+ Armenia, crew: Reported guided), 55 km
+ Croatia, 5–6 (3 (rocket-assiste
+ Estonia. emergency); d shell)
+ rate of fire: (Wikipedia /
+ Reported 6 Valor-PX).
+ rpm, sustained
+ Not stated;
+ mobility:
+ Renault Sherpa
+ 5 6x6, road 100
+ km/h, off-road
+ 50 km/h,
+ operational
+ range 600 km;
+ into action:
+ Reported ~60
+ s; out of action:
+ Reported ~40
+ s.
+M109A5 / ปืน Guns and United States. 155 mm; Not stated No
+ใหญ่อัตตาจร Howitzers Other users: combat weight: (unattributed
+ขนาด 155 มม. Not stated in Not stated; blog excerpt
+แบบ M109A5 retrieved crew: Not omits model
+ sources. stated; rate of heading).
+Name (Official, Type Designed In Key Figures Range by Main Weapon
+Common, and (and Other Round Type
+Thai Script) Known Users)
+ fire: Not stated;
+ mobility:
+ Tracked
+ armoured
+ self-propelled
+ howitzer; time
+ into/out of
+ action: Not
+ stated.
+GHN-45A1 / ปืนGuns and Not stated in 155 mm towed Not stated. No
+ใหญ่ขนาด 155 Howitzers retrieved howitzer;
+มม. แบบ sources. Other combat weight,
+GHN-45A1 users: Not crew, rate of
+ stated. fire, mobility
+ (towed), time
+ into/out of
+ action: Not
+ stated.
+GIAT LG1 (Mk Guns and France (GIAT / 105 mm towed Reported: 17 No
+II / Mk III) / ปืน Howitzers Nexter). Other howitzer; km (HE-ER G3
+ใหญ่เบา users: Canada, combat weight: base-bleed)
+กระสุนวิถีโค้ง Colombia, Reported 1,520 (Wikipedia).
+ขนาด 105 มม. Malaysia, kg; crew: Not
+แบบ LG1 France. stated; rate of
+ fire: Reported
+ 12 rpm,
+ sustained Not
+ stated; mobility:
+ Towed by 4x4
+ truck; time
+ into/out of
+ action: Not
+ stated.
+CS/AH2 Guns and China; locally 105 mm towed Reported: 20 No
+(Prototype) / Howitzers assembled in light howitzer km max (round
+ต้นแบบปืนใหญ่ Thailand by with automated type Not
+เบากระสุนวิถีโค้ง DTI under targeting; stated) (The
+ขนาด 105 มม. Chinese combat weight, Defense Post).
+(CS/AH2) technology crew, rate of
+ transfer. Other fire, time
+ users: Not into/out of
+ stated. action: Not
+ stated.
+M119 105 mm / Guns and Not stated in 105 mm towed Not stated. No
+Name (Official, Type Designed In Key Figures Range by Main Weapon
+Common, and (and Other Round Type
+Thai Script) Known Users)
+ปืนใหญ่ขนาด Howitzers retrieved howitzer;
+105 มม. แบบ sources. Other combat weight,
+M119 users: Not crew, rate of
+ stated. fire, mobility,
+ time into/out of
+ action: Not
+ stated.
+M361 ATMM Mortars Israel (Elbit 120 mm Not stated. No
+(Autonomous Systems 120 self-propelled
+Truck-Mounted mm Spear mortar on Tata
+Mortar) / เครื่อง mortar); locally 4x4 wheeled
+ยิงลูกระเบิด integrated in chassis;
+อัตตาจรขนาด Thailand on combat weight,
+120 มม. แบบ Indian Tata 4x4 crew, rate of
+M361 ATMM truck. Other fire, time
+ users: Not into/out of
+ stated. action: Not
+ stated.
+DTI-1 Rockets and Thailand (DTI) Unguided Confirmed: No
+(Prototype) / Missiles with Chinese MLRS; max 60–180 km
+จรวดหลาย technology rocket speed (unguided
+ลํากล้องแบบ transfer. Other Mach 5.2; rocket) (DTI
+DTI-1 users: launcher research
+ Thailand. operational publication).
+ range 300 km;
+ calibre, combat
+ weight, crew,
+ rate of fire, time
+ into/out of
+ action: Not
+ stated.
+DTI-1G Rockets and Thailand (DTI) 302 mm; 4 Confirmed: 150 No
+(Prototype) / Missiles under Chinese launch tubes; km (GNSS/INS
+ระบบจรวดหลาย technology GNSS/INS guided rocket)
+ลํากล้องนําวิถี transfer. Other guidance; rate (DTI research
+แบบ DTI-1G users: of fire: publication).
+ Thailand. Reported single
+ or rapid fire at
+ ~10 s intervals;
+ combat weight,
+ crew, mobility,
+ time into/out of
+ action: Not
+ stated.
+Name (Official, Type Designed In Key Figures Range by Main Weapon
+Common, and (and Other Round Type
+Thai Script) Known Users)
+D11A Rockets and Israel (Elbit Dual modular Reported: >450 No
+(Prototype, Missiles Systems launcher pods km with select
+PULS-based) / PULS); on Reported munitions (The
+ต้นแบบรถฐานยิง localised in 10-ton Tatra Defense Post);
+จรวดหลาย Thailand by 6x6 (also standard PULS
+ลํากล้อง DTI. Other observed on brackets cited
+อเนกประสงค์ users (PULS Tatra 815-7); at 30–300 km
+D11A family): Israel, combat weight, (Wikipedia).
+ Netherlands, crew, rate of
+ Germany, fire, time
+ Greece, India. into/out of
+ action: Not
+ stated.
+SR-4 / จรวด Rockets and China 122 mm Not stated. No
+หลายลํากล้อง Missiles (NORINCO). wheeled
+ขนาด 122 มม. Other users: MLRS; combat
+แบบ SR-4 Not stated in weight, crew,
+ retrieved rate of fire,
+ sources. mobility, time
+ into/out of
+ action: Not
+ stated.
+M142 HIMARS Rockets and United States 6-wheeled Reported: ~70 No
+(Proposed) / Missiles (Lockheed truck, C-130 km (GMLRS),
+ระบบจรวดหลาย Martin / BAE air-transportabl ~150 km (ER
+ลํากล้อง Systems). e, 1 pod (6 GMLRS), up to
+HIMARS Other users: GMLRS, 2 300 km
+ United States, PrSM, or 1 (ATACMS),
+ Singapore, ATACMS); >400 km / >499
+ Australia, UAE, combat weight, km advertised
+ Jordan, crew, rate of (PrSM) (The
+ Ukraine. fire, time Nation citing
+ into/out of Lockheed
+ action: Not Martin).
+ stated in
+ Thai-specific
+ sources.
+KB-5E / โดรน Drones and Thailand (RTAF Battery-electric, Reported: ~150 No
+โจมตีพลีชีพแบบ Loitering R&D Center, 1.5 m length, km (one-way
+KB-5E Munitions Directorate of 1.7 m attack)
+ Armament, Air wingspan, (Defence
+ Force catapult-launch Security Asia).
+ Academy; built ed; launch
+ by Thai weight:
+Name (Official, Type Designed In Key Figures Range by Main Weapon
+Common, and (and Other Round Type
+Thai Script) Known Users)
+ Aviation Reported ~25
+ Industries). kg (15–40 kg
+ Other users: estimates);
+ Thailand. warhead:
+ Reported 5 kg
+ HE; cruise 90
+ km/h (alt.
+ 130–150 km/h),
+ dive 180–220
+ km/h;
+ endurance 60
+ min; GPS/INS
+ anti-jam, CEP
+ 3–5 m.
+KB-10G / โดรน Drones and Thailand (RTAF Gasoline piston Reported: ~500 No
+โจมตีพลีชีพแบบ Loitering / Thai Aviation engine, 1.7 m km (one-way
+KB-10G Munitions Industries). wingspan; attack)
+ Other users: launch weight: (Defence
+ Thailand. Reported ~40 Security Asia).
+ kg; warhead:
+ Reported 10
+ kg; cruise ~120
+ km/h, dive
+ ~220 km/h;
+ CEP <3 m.
+SkyStriker Drones and Israel (Elbit Reported: 6 Reported: >100 No
+(Offered for Loitering Systems). drones packed km (Wikipedia
+D11A) Munitions Other users: per container citing Elbit
+ Offered to pod; engages Systems).
+ Greece and moving targets
+ India alongside or returns after
+ PULS. reconnaissance
+ for relaunch.
+ Weight, speed:
+ Not stated.
+Automated Command and Under technical Not stated. Not applicable. No
+Artillery Fire Control RFI by RTA
+Direction Signals
+System (RFI Department for
+Programme) / the Artillery
+ระบบอํานวยการ Center.
+ยิงปืนใหญ่
+อัตโนมัติ
+105 mm Sensors and Under Phase 1 Not stated. Not applicable. No
+Name (Official, Type Designed In Key Figures Range by Main Weapon
+Common, and (and Other Round Type
+Thai Script) Known Users)
+Artillery Targeting procurement by
+Laying RTA supporting
+Equipment the Artillery
+(Phase 1) Center (notice
+(Procurement dated 27
+Programme) / August 2025).
+อุปกรณ์ตั้งปืนตรง
+ทิศสําหรับปืน
+ใหญ่ ขนาด 105
+มม. ระยะที่ 1
+Radar Sensors and Under technical Radar-based Not stated. No
+Meteorologica Targeting RFI by RTA meteorological
+l Sounding Signals observation
+System (RFI Department for hardware;
+Programme) / the Artillery technical
+เครื่องมือตรวจ Center (notice figures: Not
+อากาศระบบ dated 17 stated.
+เรดาร์ December
+ 2024).
+Automated Sensors and Under technical Automated Not stated. No
+Survey and Targeting RFI by RTA artillery
+Mapping Signals survey/mappin
+Equipment Department for g
+(RFI the Artillery instrumentation
+Programme) / Center. ; technical
+เครื่องมือทํางาน figures: Not
+แผนที่อัตโนมัติ stated.
+ BU–AAA Air Defence Thailand Portable, Not stated.
+ Division (Bangkok lightweight;
+ Anti-Drone University CoSI jams 2 main
+ Gun / ปืนต่อต้าน and RTA frequencies;
+ โดรนแบบพกพา Anti-Aircraft solar-chargeabl
+ Artillery e battery;
+ Division). Other anti-tamper
+ users: usage lock.
+ Thailand.
+Israeli Air Defence Israel; Rifle-mounted Not stated. No
+Anti-Drone integrated onto anti-drone
+Rifle existing Thai fire-control
+Fire-Control service rifles. optics; weight,
+Kits Other users: range, and
+ Not stated in model
+ retrieved designation:
+ sources. Not stated.
+Part D: Kill Chain
+
+Name: Field Artillery Target-to-Strike Chain
+Nodes: Sensor (Forward Observer, Target Acquisition Battery, or Artillery UAV) → Command /
+Fire Direction Node (Fire Direction Center; ศูนย์อํานวยการยิง / ศอย.) → Shooter (M758 ATMG,
+CAESAR, Towed Howitzer, or Rocket Battery) → Target
+In Thai practice, this six-step chain operates as a closed loop rather than a single one-way shot.
+Sensors pass target coordinates directly to the Fire Direction Center, which integrates survey
+and meteorological inputs before tasking wheeled self-propelled howitzers or rocket launchers
+to fire, displace immediately to avoid counter-battery retaliation, and refine follow-on salvos
+through post-launch observation and adjustment.
+Step Action Operational Stated Timing Supporting Part B
+ Description Entry
+1 Find Forward observers Forward Observer
+ travelling with Integration with
+ leading infantry Leading Infantry;
+ companies, the Dedicated Target
+ Target Acquisition Acquisition Battery
+ Battery, or artillery and Artillery UAV
+ unmanned aerial Expansion
+ vehicles locate
+ enemy troops,
+ firing batteries, or
+ deep military
+ facilities.
+2 Report The forward Forward Observer
+ observer or sensor Integration with
+ detachment Leading Infantry
+ transmits target
+ coordinates and a
+ fire mission
+ request directly to
+ the supporting field
+ artillery battery or
+ regimental fire
+ direction net.
+3 Decide The Fire Direction Reported: ~60 Automated Fire
+ Center (ศูนย์อํานวย seconds into Direction and
+ การยิง) verifies the action for Computerised
+ mission, integrates CAESAR wheeled Laying
+ survey coordinates howitzer Modernisation;
+ and radar (Wikipedia citing Battery
+ meteorological Eurosatory 2016 Reconnaissance,
+ data, computes specs) Survey, and
+ ballistic firing data, Emergency Firing
+ and assigns the Position
+ firing unit and Occupation
+Step Action Operational Stated Timing Supporting Part B
+ Description Entry
+ ammunition type.
+4 Fire The designated Reported: 6 Domestic
+ gun or rocket rounds/min for Assembly of M758
+ battery lays onto M758 ATMG ATMG 155 mm
+ the azimuth of fire (Thansettakij) and Wheeled
+ and executes the CAESAR Howitzers; DTI-1G
+ mission using (Wikipedia); ~10 302 mm Guided
+ standard, seconds between Multiple Launch
+ extended-range DTI-1G rocket Rocket System
+ base-bleed, or launches (The
+ guided munitions. Defense Post)
+5 Move Self-propelled Reported: ~40 Counter-Battery
+ wheeled batteries seconds out of Shoot-and-Scoot
+ pack up and action for Lessons Against
+ displace from the CAESAR Border Rocket Fire
+ firing position (Wikipedia)
+ immediately after
+ completing the
+ salvo to evade
+ adversary
+ counter-battery
+ rockets or loitering
+ munitions.
+6 Assess Observers, UAVs, Post-Launch
+ or integrated Reconnaissance
+ rocket post-launch and Target
+ reconnaissance Adjustment for
+ functions verify Rocket Artillery
+ effects on the
+ target and transmit
+ corrections back to
+ the Fire Direction
+ Center for
+ follow-on
+ adjustment.
+Part E: Exercises and Partnerships
+
+Multinational Exercises with Fires Elements (1 December 2024 – 1
+December 2026)
+
+Exercise Latest Dates Host & Participating Fires Practised Sources and
+ Location Nations Key Quotes
+Cobra Gold 24 February – Thailand 30 nations US Army M142 US National
+2026 6 March 2026 (Lopburi, including HIMARS Rapid Guard,
+Exercise Latest Dates Host & Participating Fires Practised Sources and
+ Location Nations Key Quotes
+ Rayong, Camp Thailand and Infiltration Washington
+ Redhorse, and the United (HIRAIN) via Guard,
+ other sites) States USAF C-130J Thailand
+ (co-hosts); full at Lopburi (28 Partners Train
+ 30-nation roster February – 1 Through Cobra
+ not listed in March 2026) Gold 2026, 27
+ retrieved with allied February 2026,
+ summaries integration; https://www.nati
+ joint artillery onalguard.mil/N
+ airspace ews/Article-Vie
+ coordination at w/Article/44186
+ Camp 01/washington-
+ Redhorse (2 guard-thailand-
+ March 2026); partners-train-t
+ counter-UAS hrough-cobra-g
+ training old-2026/ (Key
+ quote: The U.S.
+ and Thailand
+ host the 45th
+ annual Cobra
+ Gold from Feb.
+ 24 to March 6,
+ with about
+ 8,000
+ participants
+ from 30 nations
+ to engage in
+ military training
+ and
+ humanitarian
+ projects.); The
+ Defense Post,
+ US Army
+ Demos
+ HIMARS Rapid
+ Air Deployment
+ in Thailand
+ Exercise, 3
+ March 2026,
+ https://thedefen
+ sepost.com/20
+ 26/03/03/us-ar
+ my-himars-air-d
+ eployment/
+ (Key quote:
+Exercise Latest Dates Host & Participating Fires Practised Sources and
+ Location Nations Key Quotes
+ The US Army
+ has conducted
+ a High Mobility
+ Artillery Rocket
+ System Rapid
+ Infiltration
+ (HIRAIN)
+ mission in
+ Thailand during
+ Exercise Cobra
+ Gold.)
+Cobra Gold 25 February – Thailand (Korat Thailand, Combined JUSMAGTHAI,
+2025 7 March 2025 / Camp Phu United States, Arms Live-Fire CG 2025
+ Lum Yai, Hat Indonesia, Exercise Activities, 7
+ Yao / Chonburi, Japan, (CALFEX) on 7 March 2025,
+ Chachoengsao Malaysia, March 2025 at https://jusmagt
+ ) Singapore, Camp Phu Lum hai.org/exercis
+ South Korea, Yai featuring e-engagement/
+ and other RTA 6th cobra-gold-exer
+ nations Artillery cise/cg-2025-a
+ Battalion firing ctivities/ (Key
+ live howitzers quote: Royal
+ with US Army Thai Army
+ 1st Battalion, Soldiers
+ 12th Infantry assigned to 6th
+ Regiment / 2nd Artillery
+ SBCT Battalion fire
+ howitzers
+ during a
+ Combined
+ Arms Live Fire
+ Exercise
+ (CALFEX) with
+ U.S. Army 1st
+ Battalion, 12th
+ Infantry
+ Regiment, 2nd
+ Stryker Brigade
+ Combat Team,
+ 4th Infantry
+ Division, to
+ mark the end of
+ [span_152](star
+ t_span)[span_1
+ 52](end_span)
+Exercise Latest Dates Host & Participating Fires Practised Sources and
+ Location Nations Key Quotes
+ Exercise Cobra
+ Gold in Camp
+ Phu Lam Yai.)
+Hanuman March 2026 Thailand Thailand, Combined DVIDS / 205th
+Guardian 2026 (CALFEX (Lopburi, United States Arms Live-Fire Theater Public
+ 17–19 March including RTA Exercise (19 Affairs Support
+ 2026) Artillery Center) March 2026) Element,
+ with US 1st Hanuman
+ Platoon, Alpha Guardian |
+ Battery, 137th Combined Live
+ Field Artillery Fire Exercise
+ Regiment firing with RTA
+ mortars and Partners, 19
+ artillery March 2026,
+ alongside RTA https://www.dvi
+ units including dshub.net/vide
+ 112th Stryker o/1001616/han
+ Regiment uman-guardian
+ -combined-live-
+ fire-exercise-wit
+ h-rta-partners
+ (Key quote:
+ U.S. Army
+ Soldiers
+ assigned to 1st
+ Platoon, Alpha
+ Battery, 137th
+ Field Artillery
+ Regiment and
+ participated in
+ a Combined
+ Arms Live Fire
+ Exercise
+ (CALFEX)
+ March 19,
+ 2026, during
+ Hanuman
+ Guardian 2026
+ in Lopburi,
+ Thailand.)
+Hanuman March 2025 Thailand Thailand, Combined Thai defence
+Guardian 2025 (concluding United States Arms Live-Fire press
+ ~21 March Exercise (AAG_th),
+ 2025) (CALFEX) and Hanuman
+ combined arms Guardian 2025,
+Exercise Latest Dates Host & Participating Fires Practised Sources and
+ Location Nations Key Quotes
+ manoeuvre March 2025,
+ with US 2nd https://aagth1.b
+ SBCT, 4th logspot.com/20
+ Infantry 25/03/hanuman
+ Division -guardian-2025
+ .html (Key
+ quote: Royal
+ Thai Army
+ (RTA) and US
+ Army
+ conducted
+ Combined
+ Arms Live-Fire
+ Exercise
+ (CALFEX) and
+ held closing
+ ceremony for
+ the exercise
+ Hanuman
+ Guardian 2025)
+Talisman 13 July – 4 Australia 19 nations Confirmation / Wonderwall.sg
+Sabre 2025 August 2025 (Shoalwater including Correction of (MINDEF
+ Bay and Australia, Thailand’s feature), Inside
+ multiple United States, role: The Mega
+ Australian Thailand, Confirmed that Military Collab
+ sites) Indonesia, Thailand Where
+ Japan, participated Singapore
+ Singapore, among the 19 Finally Got To
+ South Korea, nations. While Play, 19 August
+ United Australia, the 2025,
+ Kingdom, United States, https://wonderw
+ Philippines, and Singapore all.sg/people/in
+ Tonga, executed live side-the-mega-
+ Canada, HIMARS and military-collab-
+ France, New M777 firing, where-singapor
+ Zealand, open sources e-finally-got-to-
+ Papua New do not confirm play (Key
+ Guinea, and Thailand quote: A total of
+ others deploying 19 nations
+ artillery or participated in
+ conducting live the exercise,
+ fires (dates including
+ overlapped with Thailand,
+ the 24–28 July Indonesia, the
+ 2025 Philippines,
+Exercise Latest Dates Host & Participating Fires Practised Sources and
+ Location Nations Key Quotes
+ Thai–Cambodi Britain and
+ an border Japan.);
+ clashes). Australian
+ Department of
+ Defence,
+ Largest
+ iteration of
+ Talisman Sabre
+ comes to an
+ end, 8 August
+ 2025,
+ https://www.def
+ ence.gov.au/ne
+ ws-events/new
+ s/2025-08-08/la
+ rgest-iteration-t
+ alisman-sabre-
+ comes-end
+ (Key quote:
+ Thailand,
+ Tonga and the
+ United
+ Kingdom
+ trained with the
+ United States)
+Reference-nation exercise coverage across the 12 armies tracked in the reference stands as
+follows: United States, Australia, Indonesia, Japan, Malaysia, Singapore, and South Korea
+all exercised alongside Thailand through Cobra Gold 2025–2026 or Talisman Sabre 2025.
+Thailand also joined Super Garuda Shield 2024 in Indonesia (14 nations including Australia,
+India, Indonesia, Japan, Singapore, South Korea, Thailand, the United Kingdom, and the United
+States), which included "Exercise Joint Strike" combined ISR and rapid targeting. However,
+Thailand did not appear on the 13-nation participant roster for Super Garuda Shield 2025, and
+Thai involvement in Super Garuda Shield 2026 (31 August – 11 September 2026) was not found
+in open sources. Thailand and Singapore also maintain the standing bilateral army exercise
+Kocha Singa (culminating in an integrated battalion assault), though specific 2025–2026 dates
+and fires elements were not found in open sources. For China, India, North Korea, Russia,
+and Ukraine, no bilateral or multilateral exercises with a Thai fires element during December
+2024 – December 2026 were found in open sources.
+
+Standing Alliances, Partnerships, and Defence Arrangements
+
+ 1. United States Treaty Alliance and Security Cooperation: Anchored by a bilateral
+ relationship dating to 1833, implemented through JUSMAGTHAI, the Washington National
+ Guard State Partnership Program (SPP), annual Cobra Gold and Hanuman Guardian
+ exercises, and a Reported 18 November 2026 intention to purchase US$123 million in
+ M142 HIMARS.
+ ○ Source: US Army Reserve, Hanuman Guardian: U.S. Army Reserve engineers train
+ for demolition operations with Royal Thai Army partners, 11 March 2026,
+ https://www.usar.army.mil/News/News-Display/Article/4436314/hanuman-guardian-
+ us-army-reserve-engineers-train-for-demolition-operations-with/. Key quote: Now in
+ its 17th year, the exercise enhances readiness through realistic training while
+ reinforcing the enduring
+ U.S.–Thailand alliance, one of
+ America's oldest partnerships, dating back to 1833, and a shared commitment to a
+ free and open Indo-Pacific.
+ 2. Israel Defence Industry Co-Production and Technology Transfer: Ongoing industrial
+ partnership with Elbit Systems (and Soltam Systems) underpins local assembly of the
+ M758 ATMG 155 mm howitzer and M361 ATMM 120 mm mortar at the Lopburi Weapon
+ Production Center, DTI co-development of the PULS-based D11A rocket launcher, and
+ October 2026 rifle anti-drone fire-control kits.
+ ○ Source: Israel Defense, Thailand Receives Elbit's PULS-Based D11A Rocket
+ Launchers, 13 August 2024, https://www.israeldefense.co.il/en/node/62835. Key
+ quote: Elbit Systems has also offered the SkyStriker autonomous loitering munition,
+ which can be launched from the D11A.
+ 3. China Technology Transfer and Artillery Supply: Bilateral technology transfers via DTI
+ produced the DTI-1 and DTI-1G 302 mm rocket prototypes and the locally assembled
+ CS/AH2 105 mm light howitzer, complementing direct NORINCO SR-4 122 mm rocket
+ acquisitions.
+ ○ Source: The Defense Post, Thailand Receives New Artillery and Rocket Systems,
+ 19 November 2025,
+ https://thedefensepost.com/2025/11/19/thailand-artillery-rocket-systems/. Key
+ quote: Following technology transfers from China, Thailand assembled the 105mm
+ gun and the DTI‑1G for use by its artillery units.
+ 4. France Artillery Equipment Partnership: Procurement from GIAT Industries (now
+ KNDS France) supplies the Royal Thai Army’s CAESAR 155 mm/52 wheeled
+ self-propelled howitzers and LG1 105 mm towed light howitzers.
+ ○ Source: Wikipedia, CAESAR self-propelled howitzer, 2026,
+ https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer. Key quote: The
+ CAESAR was developed by the French defence contractor GIAT Industries (now
+ KNDS France), and has been exported to various countries.
+Part F: Glossary
+
+Term Full Form Plain Meaning Context US Army
+ Distinction
+ทบ. (RTA) กองทัพบก (Royal Thailand’s primary Royal Thai Armed In US military
+ Thai Army) land force owning Forces usage, RTA can
+ the Artillery denote Regional
+ Division and Training Area or
+ divisional artillery Real-Time
+ regiments. Analysis.
+พล.ป. กองพลทหารปืน The Royal Thai Royal Thai Army Distinct from US
+Term Full Form Plain Meaning Context US Army
+ Distinction
+ ใหญ่ (Artillery Army’s sole DIVARTY, which is
+ Division) army-level field a brigade-level
+ artillery division, headquarters
+ based in Lopburi. organic to each
+ manoeuvre
+ division.
+ศป. ศูนย์การทหารปืน The RTA artillery Royal Thai Army Equivalent to the
+ ใหญ่ (Artillery branch US Army Fires
+ Center) headquarters, Center of
+ school, and test Excellence
+ centre at Camp (FCoE).
+ Bhumibol, Lopburi.
+ป. เหล่าทหารปืนใหญ่ / Standard Thai Royal Thai Army None.
+ กรมทหารปืนใหญ่ military
+ (Artillery Branch / abbreviation for
+ Regiment) field artillery units
+ (for example, ป.71
+ = 71st Artillery
+ Regiment).
+ศอย. ศูนย์อํานวยการยิง The command RTA & RTMC Equivalent to US
+ (Fire Direction element that doctrine Army FDC.
+ Center) converts observer
+ target data into
+ ballistic firing
+ solutions.
+ผตน. ผู้ตรวจการณ์หน้า Artillery specialist RTA & RTMC Thai
+ (Forward embedded with doctrine English-language
+ Observer) leading infantry sources also use
+ companies to FOO (Forward
+ locate targets and Observation
+ adjust fire. Officer), whereas
+ the US Army uses
+ FO or FiST.
+รปจ. ระเบียบปฏิบัติประจํา Standing unit drills RTA & RTMC Equivalent to US
+ (Standard governing rapid doctrine Army SOP.
+ Operating position
+ Procedure) occupation and
+ gun laying.
+นลว.ผท. นายสิบลาดตระเวน Battery specialist RTA & RTMC Comparable to US
+ แผนที่ (Survey / who determines doctrine Army 13J/survey
+ Map firing-position section personnel.
+ Reconnaissance coordinates using
+ NCO) map and
+ aiming-scope
+ intersection.
+Term Full Form Plain Meaning Context US Army
+ Distinction
+นย. (RTMC) หน่วยบัญชาการ Naval infantry Royal Thai Navy Comparable in role
+ นาวิกโยธิน (Royal branch operating to the US Marine
+ Thai Marine its own Marine Corps (USMC).
+ Corps) Artillery Regiment
+ with M758 ATMG
+ and 105 mm guns.
+สทป. (DTI) สถาบันเทคโนโลยี Ministry of Ministry of No direct US Army
+ ป้องกันประเทศ Defence R&D Defence equivalent.
+ (Defence agency developing
+ Technology the DTI-1G, D11A,
+ Institute) and CS/AH2
+ prototypes.
+ศอว. (WPC) ศูนย์อํานวยการสร้าง Lopburi ordnance Ministry of In US/NATO
+ อาวุธ (Weapon factory assembling Defence (DIEC) contexts, WPC
+ Production Center) M758 ATMG commonly refers
+ howitzers and to the Warrior
+ M361 ATMM Preparation
+ mortars. Center.
+ATMG Autonomous Locally assembled RTA & RTMC Not a US Army
+ Truck-Mounted Israeli ATMOS acronym; visually
+ Gun (M758) 2000 155 mm/52 close to ATGM
+ wheeled (Anti-Tank Guided
+ self-propelled Missile), causing
+ howitzer on a Tatra frequent
+ 6x6 truck. misreading.
+ATMM Autonomous Locally integrated Royal Thai Army Not a US Army
+ Truck-Mounted Elbit 120 mm designation.
+ Mortar (M361) Spear mortar
+ mounted on a Tata
+ 4x4 truck.
+DTI-1G Defence Thai-assembled DTI / Royal Thai Press sometimes
+ Technology 302 mm, 4-tube, Army calls DTI-1G a
+ Institute–1 Guided 150 km GMLRS, whereas
+ GNSS/INS-guided in the US Army
+ rocket launcher. GMLRS strictly
+ refers to 227 mm
+ M30/M31 rockets
+ for M270/HIMARS.
+D11A DTI Multi-Purpose Thai-localised Elbit DTI / Royal Thai No US Army
+ Launcher D11A PULS dual-pod Army equivalent.
+ modular rocket
+ launcher on a
+ Tatra 6x6 chassis.
+HIRAIN HIMARS Rapid Rapid tactical airlift Cobra Gold Identical US Army
+ Infiltration of an M142 (US–Thailand) / USINDOPACOM
+Term Full Form Plain Meaning Context US Army
+ Distinction
+ HIMARS launcher doctrinal term.
+ by C-130 aircraft
+ to fire and relocate
+ immediately.
+Part G: Recent Developments
+
+Between 1 June 2026 and 1 December 2026, Thailand’s fire support posture transitioned from
+active border confrontation toward managed frontier de-escalation paired with accelerated
+initiatives in precision rocketry, indigenous loitering munitions, and counter-drone defence.
+ 1. 18 November 2026 — Thailand Plans 4-Billion-Baht Acquisition of US M142 HIMARS
+ ○ What: Reported: The White House announced on 18 November 2026 that Thailand
+ intended to commit up to US$123 million (approximately 4 billion baht) toward
+ purchasing US M142 HIMARS rocket launchers. Launcher quantities, delivery
+ schedules, and munition types (GMLRS, ER GMLRS, ATACMS, or PrSM) have not
+ yet been publicly confirmed.
+ ○ So What: If finalised, HIMARS will give the Royal Thai Army combat-proven,
+ air-transportable precision rocket artillery interoperable with US and Singaporean
+ forces, while creating a three-way integration choice alongside the prototype D11A
+ and DTI-1G.
+ ○ Confidence: Reported
+ ○ Source: The Nation, What is HIMARS? Thailand eyes 4-billion-baht rocket system
+ that changed Ukraine’s battlefield, 20 November 2026,
+ https://www.nationthailand.com/news/general/40073718. Key quote: The White
+ House announced on November 18, 2026, that Thailand intended to commit up to
+ US$123 million, approximately 4 billion baht, towards purchasing HIMARS.
+ 2. 30 October 2026 — Royal Thai Air Force Accepts Domestically Built KB-5E
+ Loitering Munitions
+ ○ What: Reported: On 30 October 2026, the Royal Thai Air Force Directorate of
+ Armament formally accepted domestically manufactured KB-5E electric loitering
+ munitions from Thai Aviation Industries. The handover supports reserve training,
+ tactical familiarisation, and air-defence suppression procedures following the
+ weapon’s reported December 2025 combat debut along the Cambodian border.
+ ○ So What: Transitioning the KB-5E from emergency combat trials into structured
+ armament-directorate training institutionalises an indigenous, low-signature
+ precision strike layer ahead of manned fighters.
+ ○ Confidence: Reported
+ ○ Source: Defence Security Asia, Thailand Receives KB-5E Drones After Reported
+ Cambodia Border Debut, 9 November 2026,
+ https://defencesecurityasia.com/en/thailand-kb-5e-loitering-munition-delivery/. Key
+ quote: The Royal Thai Air Force formally received
+ domestically produced KB-5E
+ loitering munitions from Thai Aviation Industries on 30 October 2026, giving
+ Thailand a training and development
+ capability after the
+ weap[span_30
+ 6](end_span)on’s reported combat debut on the Cambodian border in December
+ 2025.
+3. 26 October 2026 — Thailand Fields Israeli Anti-Drone Rifle Fire-Control Kits Under
+ Weapons Fund
+ ○ What: Reported: Thailand integrated Israeli anti-drone fire-control kits onto existing
+ service rifles alongside a US$104.4 million defence fund approved for new
+ weapons procurement (reported by The Defense Post on 26 October 2026 and
+ covered by The Jerusalem Post).
+ ○ So What: Equipping ground units with fire-control optics for countering small
+ unmanned aircraft adds a kinetic point-defence layer to protect border garrisons
+ and artillery firing sites from reconnaissance and attack drones.
+ ○ Confidence: Reported
+ ○ Source: The Jerusalem Post, Thailand equips rifles with Israeli anti-drone fire
+ control kits, October 2026, https://www.jpost.com/defense-and-tech/article-912865
+ (date corroborated via The Defense Post listing, 26 October 2026,
+ https://thedefensepost.com/2026/09/25/thailand-indra-long-range-radar/). Key
+ quote: The anti-drone system was integrated onto existing rifles; Thailand approved
+ a $104.4 million defense fund for new weapons.
+4. 18 October 2026 — Thai Military Withdraws Four Artillery Systems from Cambodian
+ Border Under ASEAN Observation
+ ○ What: Reported: Thai military forces safely withdrew four artillery systems from
+ forward firing positions along the Cambodian frontier under ASEAN observation and
+ consolidated them at Surathamphithak Camp, a maintenance base in Nakhon
+ Ratchasima Province.
+ ○ So What: Moving forward guns back to a regional maintenance base signals
+ controlled border de-escalation while enabling depot overhaul of systems deployed
+ during the 2025 clashes.
+ ○ Confidence: Reported
+ ○ Source: Asia News Network / The Nation, Thai military withdraws artillery from
+ Cambodian border under ASEAN observation, 18 October 2026,
+ https://asianews.network/thai-military-withdraws-artillery-from-cambodian-border-un
+ der-asean-observation/. Key quote: All four artillery systems were safely moved
+ from their forward positions along the frontier and consolidated at their final
+ destination at the Surathamphithak
+ Camp in Nakhon Ratchasima Province, a maintenance base in Nakhon
+ Ratchasima.
+5. 10 August 2026 — Thailand Explores US Partnership for Local Strike Drone
+ Production
+ ○ What: Reported: On 10 August 2026, defence press reported that Thailand was
+ pursuing a partnership with the United States to establish domestic manufacturing
+ of strike drones.
+ ○ So What: Pairing US unmanned strike technology with local production addresses
+ Thailand’s industrial-base bottleneck in replenishing expendable drones during
+ sustained border crises.
+ ○ Confidence: Reported
+ ○ Source: Army Recognition, Thailand Eyes US Partnership for Local Strike Drone
+ Production, 10 August 2026,
+ https://www.armyrecognition.com/news/army-news/2026/thailand-eyes-us-partners
+ hip-for-local-strike-drone-production. Key quote: Thailand Eyes US Partnership for
+ Local Strike Drone Production.
+Part H: Video Sources
+
+Official Channels
+
+● Royal Thai Army: กองทัพบก Royal Thai Army (handle: @royalthaiarmyRTA)
+● Directorate of Civil Affairs, Royal Thai Army: กรมกิจการพลเรือนทหารบก
+● Defence Technology Institute (DTI): @dtithailand
+● Not found in open sources: verified official YouTube channel names for the Ministry of Defence Thailand or the Artillery Center (Artillery Center footage appears primarily on RTA and Thai television news channels).
+
+Local-Language Search Terms by Main System
+
+● M758 ATMG (155 mm wheeled howitzer): ปืนใหญ่อัตตาจรล้อยาง M758 ATMG, ปืนใหญ่ ATMG 155 มม. กองทัพบก, รับมอบปืนใหญ่ ATMG นาวิกโยธิน
+● CAESAR (155 mm wheeled howitzer): ปืนใหญ่อัตตาจรซีซาร์ กองทัพบก, ปืนใหญ่ CAESAR 155 มม.
+● M109A5 (155 mm tracked howitzer): ปืนใหญ่อัตตาจร M109A5 กองทัพบก
+● GIAT LG1 and CS/AH2 (105 mm towed howitzers): ปืนใหญ่เบากระสุนวิถีโค้ง 105 มม. LG1, ปืนใหญ่ CS/AH2 ศูนย์การทหารปืนใหญ่
+● M361 ATMM (120 mm self-propelled mortar): เครื่องยิงลูกระเบิดอัตตาจร M361 ATMM
+● DTI-1 and DTI-1G (302 mm rockets): จรวดหลายลํากล้องนําวิถี DTI-1G, จรวด DTI-1 สทป.
+● D11A (modular rocket launcher): รถฐานยิงจรวดหลายลํากล้องอเนกประสงค์ D11A
+● SR-4 (122 mm rocket launcher): จรวดหลายลํากล้อง SR-4 กองทัพบก
+● KB-5E and KB-10G (loitering munitions): โดรนพลีชีพ KB-5E กองทัพอากาศ, โดรนโจมตี KB-10G
+● Artillery Center and FDC operations: ศูนย์การทหารปืนใหญ่ ค่ายภูมิพล, ศูนย์อํานวยการยิง เหล่าทหารปืนใหญ่ Part I: Open Questions and Conflicts
+
+ 1. D11A Maximum Range Discrepancy: The Defense Post (19 November 2025) reports that
+ select D11A munitions exceed 450 kilometres, whereas public reporting on Elbit’s base
+ PULS family cites standard rocket and missile range brackets of 30–300 kilometres and
+ SkyStriker loitering munitions at 100 kilometres. Official DTI releases confirm the D11A
+ prototype handover but do not publish certified Thai test-firing range figures.
+ 2. Transition of DTI-1G, D11A, and CS/AH2 from Prototype to Serial Production: Official
+ Royal Thai Army and DTI releases dated November 2025 explicitly classify the DTI-1G,
+ D11A, and CS/AH2 handovers as prototypes (ต้[span_45]
+ (end_span)นแบบ) delivered for evaluation and integration. Open sources do not confirm
+ whether serial production contracts have been signed as of 1 December 2026.
+ 3. Overlap Between Proposed US HIMARS and Domestic Rocket Programmes: The
+ Nation (20 November 2026) reports Thailand’s proposed 4-billion-baht (~US$123 million)
+ commitment to purchase US M142 HIMARS without confirming launcher counts, delivery
+ schedules, or munition variants. Whether HIMARS will replace, complement, or compete
+ for funding with the Israeli-derived D11A and Chinese-derived DTI-1G inside the Artillery
+ Division remains unclear in open sources.
+ 4. M758 ATMG Cumulative Inventory Totals: Thai Wikipedia lists 30 M758 ATMG guns in
+ Royal Thai Army service (against a 54-gun requirement) and 12 in Royal Thai Marine
+ Corps service (against an 18-gun requirement). Official Royal Thai Navy releases and
+ Thai press confirm a 6-gun Marine handover and an RTA Ordnance contract covers five
+ guns for repair, but neither service publishes audited cumulative totals.
+ 5. KB-5E Performance Spread and Stockpile Size: Defence Security Asia (9 November
+ 2026) documents wide open-source variation in KB-5E launch weight (15–20 kg, ~25 kg,
+ or near 40 kg) and cruise speed (90 km/h versus 130–150 km/h), and notes that
+ completed production figures remain undisclosed against an initial target of roughly 40
+ KB-series units.
+ 6. Active Counter-Battery Radar Designations and Digital Fires Backbone: Official RTA
+ documents confirm an active Target Acquisition Battery in Lopburi, a 2024 White Paper
+ priority for target-acquisition radars and artillery UAVs, and 2024–2025 Signals
+ Department RFIs for automated fire direction, automated survey/mapping, and radar
+ meteorological sounding. Official open sources do not name the active weapon-locating
+ radar models in service or confirm whether a single digital fires C2 network connects
+ Israeli, French, Chinese, and US-origin weapons.
+ 7. 2025 Border Conflict Artillery Battle Damage and Expenditure: Casualty and
+ equipment loss totals from the July and December 2025 Thai–Cambodian clashes
+ diverge sharply across Cambodian official statements, Thai claims, and independent
+ estimates. While Thansettakij (citing a military news page) reported M758 ATMG
+ destruction of Cambodian BM-21s and Defence Security Asia reported KB-5E strikes on
+ Cambodian radars, the Royal Thai Armed Forces have not published official battle
+ damage assessments or ammunition expenditure figures.
+ 8. Thai Artillery Role in Talisman Sabre 2025 and Super Garuda Shield 2025–2026:
+ Official Australian and US releases confirm Thailand’s participation among 19 nations in
+ Talisman Sabre 2025, but do not confirm Thai artillery deployment or live fires. Similarly,
+ Thailand participated in Super Garuda Shield 2024 (including combined ISR/targeting
+ drills), was absent from the 2025 13-nation participant list, and has no confirmed
+ open-source fires role in the 31 August – 11 September 2026 iteration.
+
+Works cited
+
+1. กองพลทหารปืนใหญ่ - Artillery Division Royal Thai Army, https://fadiv.rta.mi.th/test/new/ 2. กรม
+ทหารปืนใหญ่ กองพลนาวิกโยธิน, https://marines.navy.mi.th/site/artilleryreg 3. Thailand Receives
+KB-5E Drones After Reported Cambodia Border,
+https://defencesecurityasia.com/en/thailand-kb-5e-loitering-munition-delivery/ 4. 2025
+Cambodian–Thai border crisis - Wikipedia,
+https://en.wikipedia.org/wiki/2025_Cambodian%E2%80%93Thai_border_crisis 5. รู้จักปืนใหญ่
+อัตตาจร ATMG 155 mm ระยะยิงไกล ทําลาย BM-21 กัมพูชา,
+https://www.thansettakij.com/politics/633990 6. ทบ. รับมอบพิธีรับมอบต้นแบบยุทธโธปกรณ์ 3 รายการ
+จาก สทป. เพื่อใช้ใน, https://rta.mi.th/44538/ 7. สมุดปกขาวกองทัพบก พ.ศ. ๒๕๖๗,
+https://rta.mi.th/wp-content/uploads/dlm_uploads/2024/07/%E0%B8%AA%E0%B8%A1%E0%B
+8%B8%E0%B8%94%E0%B8%9B%E0%B8%81%E0%B8%82%E0%B8%B2%E0%B8%A7%E0
+%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B1%E0%B8%9E%E0%B8%9A
+%E0%B8%81-%E0%B8%9E.%E0%B8%A8.-%E0%B9%92%E0%B9%95%E0%B9%96%E0%B
+9%97.pdf 8. เรื่อง การเข้าที่ตั้งยิงฉุกเฉินของกองร้อยทหารปืนใหญ่สนาม,
+https://ctbdc.navy.mi.th/storage/frontend/article/23070/file/th/59-09-gun.pdf 9. ศูนย์การทหารปืน
+ใหญ่ - กองทัพบก,
+https://rta.mi.th/tag/%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C%E0
+%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%AB%E0%B8%B2%E0%B8%A3
+%E0%B8%9B%E0%B8%B7%E0%B8%99%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9
+%88/ 10. กองพัน ทหาร ปืน ใหญ่ เบา กระสุนวิถี โค้ง ที่ ๒ กรม ทหาร ปืน ใหญ่ กองพล,
+https://www.navy.mi.th/index.php/lmeeadvriqgt 11. กองทัพเรือ รับมอบปืนใหญ่ขนาด 155 มม.เสริม
+เขี้ยวเล็บหน่วยรบนาวิกโยธิน, https://mgronline.com/local/detail/9680000079882 12. ผู้บัญชาการกอง
+เรือยุทธการเป็นประธานในพิธีรับมอบปืนใหญ่สนามขนาด, https://www.navy.mi.th/zkk7t4j1mvqj 13.
+Organization - กองทัพบก, https://rta.mi.th/organization/ 14. กองพลทหารปืนใหญ่ ราชาแห่งสนามรบ
+ตรวจสภาพความพร้อมรบ ยืนยัน, https://thainews.prd.go.th/thainews/news/view/1169047/?bid=2
+15. แบบสรุปผลการดําเนินการจัดซื้อจัดจ าง 2568 กรมก - กองทัพบก,
+https://rta.mi.th/wp-content/uploads/2026/06/o12-%E0%B8%AA%E0%B8%A3%E0%B8%B8%E
+0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%8
+8%E0%B8%B1%E0%B8%94%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B
+8%88%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%87-%E
+0%B8%81%E0%B8%A3%E0%B8%A1-%E0%B8%9D%E0%B8%A2%E0%B8%9A.pdf 16. royal
+thai army news - กองทัพบก,
+https://rta.mi.th/wp-content/uploads/2024/01/%E0%B8%9B%E0%B8%B5%E0%B8%97%E0%B
+8%B5%E0%B9%88-%E0%B9%93%E0%B9%90-%E0%B8%89%E0%B8%9A%E0%B8%B1%E
+0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-%E0%B9%91%E0%B9%91-%E0%B8%A
+7%E0%B8%B1%E0%B8%99%E0%B8%9E%E0%B8%B8%E0%B8%98%E0%B8%97%E0%B8
+%B5%E0%B9%88-%E0%B9%93-%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E
+0%B8%84%E0%B8%A1-%E0%B9%92%E0%B9%95%E0%B9%96%E0%B9%94.pdf 17.
+Defense & Security 2023: Thailand expands M758 mounted gun,
+https://www.janes.com/defence-intelligence-insights/defence-news/industry/defense-security-20
+23-thailand-expands-m758-mounted-gun-production 18. CAESAR self-propelled howitzer -
+Wikipedia, https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer 19. Incident Report on
+the Thai-Cambodian Border Clashes on 27 July,
+https://thailand.prd.go.th/en/content/category/detail/id/3243/iid/409646 20. Royal Thai Army -
+Military Wiki | Fandom, https://military-history.fandom.com/wiki/Royal_Thai_Army 21. อาคารกอง
+บังคับการ กองพันทหารปืนใหญ่ต่อสู้อากาศยาน กรม ... - MARINES,
+https://marines.navy.mi.th/fueoasfow3wk 22. ประกาศสานักนายกรัฐมนตรี - ราชกิจจานุเบกษา,
+https://ratchakitcha.soc.go.th/documents/17077887.pdf 23. ทบ. แจงข้อเท็จจริง กรณีชายแดนไทย–
+กัมพูชา หลังพบการรายงานข่าว, https://rta.mi.th/48592/ 24. ข่าว ทบ ฉ5.indd - กองทัพบก,
+https://rta.mi.th/wp-content/uploads/2024/01/%E0%B8%9B%E0%B8%B5%E0%B8%97%E0%B
+8%B5%E0%B9%88-%E0%B9%93%E0%B9%91-%E0%B8%89%E0%B8%9A%E0%B8%B1%E
+0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-%E0%B9%95-%E0%B8%A7%E0%B8%
+B1%E0%B8%99%E0%B8%A8%E0%B8%B8%E0%B8%81%E0%B8%A3%E0%B9%8C%E0%
+B8%97%E0%B8%B5%E0%B9%88-%E0%B9%93-%E0%B8%98%E0%B8%B1%E0%B8%99%
+E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-%E0%B9%92%E0%B9%95%E0%B9%
+96%E0%B9%94-1.pdf 25. ทบ. เชิดชูเกียรติเหล่าทหารปืนใหญ่ “ราชาแห่งสนามรบ” ยึดมั่นอุดมการณ์,
+https://rta.mi.th/41495/ 26. การฝึกยิงปืนใหญ่ด้วยกระสุนพิเศษ - กองทัพบก, https://rta.mi.th/19785/
+27. คําสั่งกองทัพบก ที่ ๒๗๘/๒๕๖๘ เรื่อง การมอบอํานาจ,
+https://rta.mi.th/wp-content/uploads/2026/06/%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B
+8%B1%E0%B9%88%E0%B8%87-%E0%B8%97%E0%B8%9A.-278_68-%E0%B8%A5%E0%B
+8%87-31-%E0%B8%81.%E0%B8%84.-68-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8
+%A1%E0%B8%AD%E0%B8%9A%E0%B8%AD%E0%B8%B3%E0%B8%99%E0%B8%B2%E0
+%B8%88%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%81%E0%B8%B2
+%E0%B8%A3%E0%B9%83%E0%B8%99%E0%B8%99.pdf 28. ผู้บังคับการกรมทหารปืนใหญ่
+กองพลนาวิกโยธิน และคณะตรวจความพร้อม, https://marines.navy.mi.th/index.php/tp9nem2nln57
+29. เทคโนโลยีระบบอํานวยการยิงปืนใหญ่ (Fire Control System) - DTI,
+https://www.dti.or.th/page_bx.php?lang=thai&cid=24&cname=&cno=3998 30. CG 2025 Activities
+- JUSMAGTHAI,
+https://jusmagthai.org/exercise-engagement/cobra-gold-exercise/cg-2025-activities/ 31.
+Exercise Cobra Gold 2026 joint training exercise [Image 1 of 2],
+https://www.dvidshub.net/image/9552019/exercise-cobra-gold-2026-joint-training-exercise 32.
+Hanuman Guardian | Combined Live Fire Exercise with RTA Partners,
+https://www.dvidshub.net/video/1001616/hanuman-guardian-combined-live-fire-exercise-with-rta
+-partners 33. US Army Demos HIMARS Rapid Air Deployment in Thailand Exercise,
+https://thedefensepost.com/2026/03/03/us-army-himars-air-deployment/ 34. Hanuman Guardian
+- DVIDS, https://www.dvidshub.net/feature/hanumanguardian 35. Cobra Gold 26: HIRAIN
+Operation [Image 13 of 16] - DVIDS,
+https://www.dvidshub.net/image/9545742/cobra-gold-26-hirain-operation 36. Allied Forces
+integrate rapid HIMARS capability during Cobra Gold,
+https://www.dvidshub.net/video/997939/allied-forces-integrate-rapid-himars-capability-during-co
+bra-gold-2026 37. แอตโมส 2000 - วิกิพีเดีย,
+https://th.wikipedia.org/wiki/%E0%B9%81%E0%B8%AD%E0%B8%95%E0%B9%82%E0%B8%
+A1%E0%B8%AA_2000 38. โคตรแม่น M758 ATMG รถปืนใหญ่อัตตาจร ไทยทํา - Thairath,
+https://www.thairath.co.th/news/auto/news/2900629 39. ทําเองได้! ศูนย์อํานวยการสร้างอาวุธของ
+ไทยผลิตปืนใหญ่ใช้ในหน่วยกองทัพ, https://mgronline.com/local/detail/9660000114406 40. อาวุธปืน
+ใหญ่ไทย อดีตถึงปัจจุบัน เขี้ยวเล็บกองทัพบก - valor px,
+https://valor-px.com/blogs/blog/thai-artillery-weapons 41. ARTILLERY And AIR DEFENSE -
+กองทัพบก, https://rta.mi.th/artillery-and-air-defense/ 42. Thailand Army - Tanks, Artillery &
+Vehicles - GlobalMilitary.net, https://www.globalmilitary.net/armies/tha/ 43. List of equipment of
+the Royal Thai Army - Grokipedia,
+https://grokipedia.com/page/List_of_equipment_of_the_Royal_Thai_Army 44. GIAT LG1 -
+Wikipedia, https://en.wikipedia.org/wiki/GIAT_LG1 45. Army Receives New Rocket System,
+Artillery & Launch Vehicles,
+https://aseannow.com/topic/1378751-army-receives-new-rocket-system-artillery-launch-vehicles
+/ 46. Thai Army - NamuWiki,
+https://en.namu.wiki/w/%ED%83%9C%EA%B5%AD%20%EC%9C%A1%EA%B5%B0 47. สทป.
+ส่งมอบต้นแบบระบบจรวดหลายลํากล้องนําวิถีแบบ DTI-1G แก่กองทัพ,
+https://www.dti.or.th/page_bx.php?lang=eng&cid=27&cno=8146 48. การยิงทดสอบจรวดหลาย
+ลํากล้องนําวิถีพื้นสู่พื้นแบบ DTI-1G,
+https://www.dti.or.th/page_bx.php?lang=thai&cid=27&cno=7627&cno2=0&show=72 49. ความจา
+เป็นในการเสริมสร้างขีดความสามารถด้าน - DTI,
+https://dspace.dti.or.th/jspui/bitstream/123456789/4435/1/%E0%B8%84%E0%B8%A7%E0%B8
+%B2%E0%B8%A1%E0%B8%88%E0%B8%B3%E0%B9%80%E0%B8%9B%E0%B9%87%E0
+%B8%99%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80
+%E0%B8%AA%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%AA%E0%B8%A3%E0%B9
+%89%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%B5%E0%B8%94%E0%B8%84%E0
+%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B2
+%E0%B8%A3%E0%B8%96%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8
+%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%88%E0%B8%A3%E0%B8%A7%E0
+%B8%94%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%A5%E0%B8%B3
+%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8
+%AD%E0%B8%87%E0%B9%84%E0%B8%97%E0%B8%A2.pdf 50. สทป.ส่งมอบต้นแบบจรวด
+หลายลํากล้องแบบ DTI-1 ให้แก่กองทัพบก,
+https://www.dti.or.th/page_bx.php?lang=eng&cid=27&cno=79&cno2=0&show= 51. จรวดหลาย
+ลากล้อง ยุทโธปกรณ์หลักสาหรับสนามรบใ - DTI,
+https://dspace.dti.or.th/jspui/bitstream/123456789/3794/1/Q2-57%20P.20-25%20%E0%B8%88
+%E0%B8%A3%E0%B8%A7%E0%B8%94%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8
+%A2%E0%B8%A5%E0%B8%B3%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%AD%E0
+%B8%87%20%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B9%82%E0%B8%98%E0%B8
+%9B%E0%B8%81%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%AB%E0%B8%A5%E0
+%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1
+%E0%B8%9A%E0%B8%AA%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8
+%9A%E0%B9%83%E0%B8%99%E0%B8%97%E0%B8%A8%E0%B8%A7%E0%B8%A3%E0
+%B8%A3%E0%B8%A9%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88.pdf 52. DTI ส่ง
+มอบต้นแบบรถฐานยิงจรวดหลายลํากล้องอเนกประสงค์ D11A ให้,
+https://www.dti.or.th/page_bx.php?lang=eng&cid=27&cno=8148 53. PULS (multiple rocket
+launcher) - Wikipedia, https://en.wikipedia.org/wiki/PULS_(multiple_rocket_launcher) 54.
+Thailand Receives Elbit's PULS-Based D11A Rocket Launchers,
+https://www.israeldefense.co.il/en/node/62835 55. สทป. ทดสอบและประเมินผลโครงการต้นแบบรถ
+ฐานยิงจรวดหลายลํากล้อง,
+https://www.dti.or.th/page_bx.php?lang=thai&cid=27&cno=7724&cno2=0&show= 56. Thailand's
+D11A MLRS Based on Israeli PULS Approaches,
+https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2024/thailands-
+d11a-mlrs-based-on-israeli-puls-approaches-production 57. Thailand plans to acquire two
+additional Chinese SR4 MLRS rocket,
+https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2024/thailand-pl
+ans-to-acquire-two-additional-chinese-sr4-mlrs-from-norinco 58. Thailand's deployment of the
+KB-5E kamikaze drone in the 2025,
+https://defencesecurityasia.com/en/thailand-kb5e-kamikaze-drone-shahed-like-2025-border-war
+-cambodia/ 59. Thailand-Cambodia conflict: Border clashes escalate as countries,
+https://www.janes.com/defence-intelligence-insights/defence-news/defence/thailand-cambodia-c
+onflict-border-clashes-escalate-as-countries-trade-artillery-loitering-munition-strikes 60.
+Summary of Thai-Cambodian Border Situation on 8 December 2025,
+https://thailand.prd.go.th/en/content/category/detail/id/3243/iid/452189 61. Thailand Eyes US
+Partnership for Local Strike Drone Production,
+https://www.armyrecognition.com/news/army-news/2026/thailand-eyes-us-partnership-for-local-
+strike-drone-production 62. File:Royal Thai Army firing LG1 howitzer with extended range,
+https://commons.wikimedia.org/wiki/File:Royal_Thai_Army_firing_LG1_howitzer_with_extended
+_range_ammunition.jpg 63. ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทาง
+เทคนิค, https://rta.mi.th/41217/ 64. December 17, 2024 - กองทัพบก,
+https://rta.mi.th/date/2024/12/17/ 65. Download - ระบบบัญชีข้อมูลหน่วยงาน (Agency Data
+Catalog) ของ สดช.,
+https://datacatalog.bde.go.th/dataset/36cb5a90-678b-4861-a38d-4ee8fc7a65c1/resource/0cbae
+f11-4a47-442a-9176-50bff47fe24f/download/untitled.csv 66. จังหวัดลพบุรี 311068 ทหารปืนใหญ่จัด
+พิธีประดับยศนักเรียน - อปท.นิวส์, https://www.opt-news.com/news/54123 67. สมเด็จพระกนิษฐาธิราช
+เจ้า เสด็จทอดพระเนตรการฝึกภาคสนามนักเรียนนาย, https://rta.mi.th/49081/ 68. ขีดความสามารถ
+อุตสาหกรรมปองกันประเทศ ความท้า - วุฒิสภา,
+https://web94.senate.go.th/assets/portals/410/fileups/1118/files/%E0%B8%A7%E0%B8%B2%E
+0%B8%A3%E0%B8%B03.6.2%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B
+8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%B4%E
+0%B8%88%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B8%B2%E0%B8%A8%E0%B8%B
+6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B
+8%AA%E0%B8%B2%E0%B8%AB%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E
+0%B8%9B%E0%B9%89%E0%B8%AD.pdf 69. Thai–Cambodia border clash exposes
+expanding arms pipeline,
+https://asianews.network/thai-cambodia-border-clash-exposes-expanding-arms-pipeline/ 70.
+Rumors of a Third Round of Fighting Between Thailand and Cambodia,
+https://en.thairath.co.th/scoop/theissue/2922562 71. ทบ. ยํ้าชัดกัมพูชาละเมิดอนุสัญญากรุงเฮก นํา
+ทหารและอาวุธหนักตั้งฐานใน, https://rta.mi.th/58353/ 72. BU Delivers Anti-Drone Guns from
+Extended Research to Military for, https://www.bu.ac.th/en/featured-stories/2039 73. Thailand
+receives IWI's ARBEL anti-drone solution,
+https://www.jpost.com/defense-and-tech/article-912865 74. Thailand Orders Indra Long-Range
+Radar for Phuket Air Base,
+https://thedefensepost.com/2026/09/25/thailand-indra-long-range-radar/ 75. Cobra Gold | U.S.
+Department of War, https://www.war.gov/Topics/Cobra-Gold/ 76. กรมสรรพาวุธทหารเรือ รับการเยี่ยม
+คํานับจากผู้บังคับการกรมทหารปืนใหญ่, https://ordn.navy.mi.th/p7gmul76ny04 77. เรื่อง ยกเลิกการ
+ดําเนินกรรมวิธีจ้างซ่อมปืนใหญ่หนักกระสุนวิถีราบ ขนาด ๑๕๕,
+https://www.procureordrta.com/files/17609508291.pdf 78. ประกาศกองวิทยาการ กรมสรรพาวุธทหาร
+บก ขอเชิญชวนเสนอข้อมูลทาง, https://rta.mi.th/59871/ 79. ศูนย์ซ่อมสร้างสรรพาวุธ กรมสรรพาวุธทหาร
+เรือ กองพลนาวิกโยธิน และคณะฯ, https://ordn.navy.mi.th/ccabkyqw6gji 80. Thai military withdraws
+artillery from Cambodian border under,
+https://asianews.network/thai-military-withdraws-artillery-from-cambodian-border-under-asean-o
+bservation/ 81. Inside The Mega Military Collab Where Singapore Finally Got To Play,
+https://wonderwall.sg/people/inside-the-mega-military-collab-where-singapore-finally-got-to-play
+82. Super Garuda Shield - Indo-Pacific Defense FORUM,
+https://ipdefenseforum.com/super-garuda-shield/ 83. Indonesian Navy deploys Vampire MLRS
+in Super Garuda Shield,
+https://en.antaranews.com/news/430091/indonesian-navy-deploys-vampire-mlrs-in-super-garud
+a-shield-exercise 84. Overseas exercises | Singapore Army,
+https://www.army.gov.sg/career/overseas-exercises/ 85. Washington Guard, Thailand Partners
+Train Through Cobra Gold 2026,
+https://www.nationalguard.mil/News/Article-View/Article/4418601/washington-guard-thailand-par
+tners-train-through-cobra-gold-2026/ 86. Hanuman Guardian: U.S. Army Reserve engineers
+train for,
+https://www.usar.army.mil/News/News-Display/Article/4436314/hanuman-guardian-us-army-rese
+rve-engineers-train-for-demolition-operations-with/ 87. กองทัพบก Royal Thai Army - YouTube,
+https://www.youtube.com/@royalthaiarmyRTA/posts 88. 681003 จังหวัดลพบุรี ศูนย์การทหารปืน
+ใหญ่ จัดพิธี รับ–ส่ง หน้าที่ - YouTube, https://www.youtube.com/watch?v=VthcsrXKRQY 89.
+Presentation Introduction The Defence Technology Institute (English),
+https://www.youtube.com/watch?v=ldMyiqA9EN0 90. 680707 ศูนย์การทหารปืนใหญ่ เปิดค่ายภูมิพล
+ฯ ต้อนรับญาติทหารใหม่, https://www.youtube.com/watch?v=piiQ_q5rqV8 91. Thailand, Cambodia
+exchange heavy artillery as fighting rages for a,
+https://www.bangkokpost.com/thailand/general/3075501/thailand-cambodia-exchange-heavy-art
+illery-as-fighting-rages-for-a-second-day 92. Largest iteration of Talisman Sabre comes to an
+end - Defence,
+https://www.defence.gov.au/news-events/news/2025-08-08/largest-iteration-talisman-sabre-com
+es-end 93. 38th Air Defense Artillery Brigade Strengthens Alliance ... - Army.mil,
+https://www.army.mil/article/287316/38th_air_defense_artillery_brigade_strengthens_alliance_wi
+th_australian_defence_force_during_talisman_sabre_2025

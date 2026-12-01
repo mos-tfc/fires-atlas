@@ -737,7 +737,7 @@ function SideHead({ country, sub }) {
   );
 }
 // One colour per country, used in both views (readable on light and dark backgrounds).
-const COUNTRY_COLOUR = { 'United States': '#3b82f6', Russia: '#ef4444', 'South Korea': '#14b8a6', Ukraine: '#eab308', China: '#ec4899', Japan: '#8b5cf6', Australia: '#f97316', 'North Korea': '#84cc16', Indonesia: '#f43f5e', Malaysia: '#0ea5e9', Singapore: '#b45309', India: '#15803d' };
+const COUNTRY_COLOUR = { 'United States': '#3b82f6', Russia: '#ef4444', 'South Korea': '#14b8a6', Ukraine: '#eab308', China: '#ec4899', Japan: '#8b5cf6', Australia: '#f97316', 'North Korea': '#84cc16', Indonesia: '#f43f5e', Malaysia: '#0ea5e9', Singapore: '#b45309', India: '#15803d', Thailand: '#6366f1' };
 const countryColour = (c) => COUNTRY_COLOUR[c] || '#94a3b8';
 const DASHES = ['', '7 5', '2 4', '10 4 2 4'];
 const RANGE_KINDS = ['Guns', 'Mortars', 'Rockets and Missiles'];
