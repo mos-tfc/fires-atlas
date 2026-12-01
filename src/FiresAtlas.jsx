@@ -606,20 +606,28 @@ function Library() {
   );
 }
 
-// Compare sides: one per country and force, for example "United States · US Army".
-// Entries marked Multiple cover several forces of one country, so they appear only on that country's sides.
-const COMPARE_SIDES = (() => {
-  const seen = [];
-  APP_DATA.forEach((e) => {
-    if (!e.force || e.force === 'Multiple') return;
-    const key = (e.country || '') + ' · ' + e.force;
-    if (!seen.includes(key)) seen.push(key);
-  });
-  const countriesWithForce = uniq(seen.map((k) => k.split(' · ')[0]));
-  uniq(APP_DATA.map((e) => e.country)).filter((c) => c && !countriesWithForce.includes(c)).forEach((c) => seen.push(c + ' · Multiple'));
-  // Stable sort: countries in picker order, forces within a country in the order they first appear.
-  return seen.slice().sort((x, y) => byCountry(x.split(' · ')[0], y.split(' · ')[0]));
-})();
+// Compare sides: one per country, its main army (owner rule, 1 Dec 2026). The United States is the exception and keeps
+// US Army and USMC. Other spellings of the same army are counted together; other services are left out of Compare.
+// Entries marked Multiple cover several forces of one country, so they appear on that country's sides.
+const MAIN_ARMY = {
+  'United States': [['US Army'], ['USMC']],
+  'Australia': [['Australian Army']],
+  'China': [['PLA Ground Force']],
+  'India': [['Indian Army']],
+  'Indonesia': [['Indonesian Army (TNI-AD)', 'Indonesian Army (TNI AD)']],
+  'Japan': [['Japan Ground Self-Defense Force']],
+  'Malaysia': [['Malaysian Army']],
+  'North Korea': [['Korean People’s Army', 'Korean People’s Army Ground Force']],
+  'Russia': [['Russian Ground Forces']],
+  'Singapore': [['Singapore Army']],
+  'South Korea': [['ROK Army', 'Republic of Korea Army']],
+  'Thailand': [['Royal Thai Army']],
+  'Ukraine': [['Armed Forces of Ukraine']]
+};
+const FORCE_ALIASES = {};
+const COMPARE_SIDES = uniq(APP_DATA.map((e) => e.country)).filter(Boolean)
+  .sort(byCountry)
+  .flatMap((c) => (MAIN_ARMY[c] || [['Multiple']]).map((names) => { const key = c + ' · ' + names[0]; FORCE_ALIASES[key] = names; return key; }));
 
 const SECTION_LABELS = { Forces: 'Organisation', TTPs: 'Procedures', Equipment: 'Equipment', Training: 'Training', Lessons: 'Lessons' };
 
@@ -647,7 +655,7 @@ function Compare() {
     return APP_DATA.filter((e) => e.module === section &&
       e.country === country &&
       (!topic || e.topic === topic) &&
-      (e.force === force || e.force === 'Multiple') &&
+      ((FORCE_ALIASES[side] || [force]).includes(e.force) || e.force === 'Multiple') &&
       (!ech || inEchelon(e, ech)));
   };
   const left = find(a), right = find(b);
