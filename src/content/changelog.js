@@ -6,6 +6,13 @@ export const CHANGELOG = [
     date: '2026-11-16',
     summary: 'Twelve United States modules and eleven other armies (Russia, South Korea, Ukraine, China, Japan, Australia, North Korea, Indonesia, Malaysia, Singapore, India), with Developments news, Ranges, the Military Map and the Kill Chain. Added 20 November: equipment cards opened from the text, 190 short videos with a Videos tab, checked source links for most United States entries, and an A to Z Glossary.',
     changes: [
+      { kind: 'new', entryId: "ukr-ttp-met", topic: "ukraine", summary: "New entry: Balloons Behind the Strikes: Ukrainian Artillery Weather Data." },
+      { kind: 'new', entryId: "ukr-ttp-positions", topic: "ukraine", summary: "New entry: Hiding Guns and Fixing Position Under Jamming." },
+      { kind: 'new', entryId: "ind-ttp-met", topic: "india", summary: "New entry: Anuman and Radiosondes: Indian Artillery Weather Data." },
+      { kind: 'new', entryId: "ind-ttp-position-recce", topic: "india", summary: "New entry: Inertial Navigation, SANJAY and the 85-Second Gun." },
+      { kind: 'new', entryId: "chn-eq-met", topic: "china", summary: "New entry: Type 702D Met Radar and Met Vehicles in Rocket Battalions." },
+      { kind: 'new', entryId: "kor-eq-positioning", topic: "south-korea", summary: "New entry: K9 Positioning: TALIN Built at Home and Anti-Jam GPS." },
+      { kind: 'new', entryId: "idn-eq-met-fc", topic: "indonesia", summary: "New entry: AV-MET Weather Vehicles and the TSY-23H Fire Control." },
       { kind: 'new', entryId: "rus-ttp-cop", topic: "russia", summary: "New entry: Artillery Commanders Sit With the Manoeuvre Commander." },
       { kind: 'new', entryId: "rus-ttp-fire-norms", topic: "russia", summary: "New entry: Fire Norms: Annihilation, Destruction, Suppression, Harassment." },
       { kind: 'new', entryId: "rus-trn-schools", topic: "russia", summary: "New entry: Training Artillery Officers and Specialists." },
