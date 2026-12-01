@@ -2283,10 +2283,10 @@ function VideoLibrary() {
   const all = [];
   Object.keys(VIDEO_LINKS).sort((a, b) => a.localeCompare(b)).forEach((n) => {
     const m = VIDEO_META[n] || { c: ['Others'], k: '', o: '' };
-    videosFor(n).forEach((c) => all.push({ n, c, m }));
+    const clips = videosFor(n); if (clips.length) all.push({ n, c: clips[0], m, count: clips.length }); // one tile per system; its card shows every clip
   });
   // A clip filed under two systems (e.g. a gun and its resupply vehicle) is shown once.
-  { const seen = new Set(); for (let i = all.length - 1; i >= 0; i--) { if (seen.has(all[i].c.v)) all.splice(i, 1); else seen.add(all[i].c.v); } }
+
   // Country: one of the eight armies matches a system it uses or designed (NASAMS, Norway and US, is under United States);
   // Others matches a system serving with any other army.
   const main = MAIN_ARMIES();
@@ -2305,12 +2305,12 @@ function VideoLibrary() {
       </div>
       <div className={`text-xs ${t.faint}`}>Country shows what that army uses (in service, ordered or on trial) and what that country designed. “Others · Germany” marks an army outside the eight in this app.</div>
       <div className={`flex items-center justify-between text-sm ${t.muted}`}>
-        <span>{list.length} videos · {systems} systems</span>
+        <span>{list.length} systems · {list.reduce((a, x) => a + x.count, 0)} videos</span>
         {(country || kind || needle) && <button type="button" className={`font-semibold ${t.link}`} onClick={() => { setCountry(null); setKind(null); setQ(''); }}>Clear filters</button>}
       </div>
       {list.length === 0 ? <Empty>No video matches. Clear a filter or try another word.</Empty> : (
         <div className="grid grid-cols-2 gap-2 sm:gap-3">
-          {list.map(({ n, c, m }) => (
+          {list.map(({ n, c, m, count }) => (
             <button key={n + c.v} type="button" onClick={() => go('kit', { n, q: kitQuery(n), tab: 'watch' })}
               className={`text-left rounded-xl border overflow-hidden min-w-0 ${t.border} ${t.card}`}>
               <div className="relative w-full bg-black" style={{ aspectRatio: '16 / 9' }}>
@@ -2324,6 +2324,7 @@ function VideoLibrary() {
                     <span className="absolute inset-0 flex items-center justify-center"><span className="rounded-full bg-black/70 p-2 text-white"><Play size={18} /></span></span>
                   </>
                 )}
+                {count > 1 && <span className="absolute bottom-1.5 right-1.5 rounded bg-black/80 text-white text-xs font-semibold px-1.5 py-0.5">{count} videos</span>}
               </div>
               <div className="p-2.5 sm:p-3">
                 <div className="font-bold text-sm sm:text-base leading-snug break-words">{n}</div>
