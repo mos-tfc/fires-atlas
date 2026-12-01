@@ -2627,49 +2627,126 @@ function InsightsPanel() {
 }
 
 // ---------- Artillery in Context: a plain-English introduction for newcomers ----------
+// Timeline: tap an era to read more (details come only from the card's own sourced text).
 const CONTEXT_ERAS = [
-  ['1300s–1500s', 'Gunpowder cannons break medieval castle walls; fortresses are rebuilt low and thick.'],
-  ['Late 1800s', 'Rifled barrels, breech loading, stronger explosives and recoil control.'],
-  ['1914–1918', 'Industrial bombardment and trench stalemate; guns fire from hidden positions.'],
-  ['1939–1945', 'Artillery on a vast scale; self-propelled guns and rocket launchers.'],
-  ['1945–1991', 'Missiles take over many roles; nuclear artillery in the Cold War.'],
-  ['1990s–today', 'Precision guidance, then drones and long-range strike alongside the guns.']
+  ['1300s–1500s', 'Gunpowder cannons break medieval castle walls; fortresses are rebuilt low and thick.', 'Gunpowder came from China. Cast bronze and iron cannons could break medieval walls, so engineers rebuilt fortresses low, thick and angled.'],
+  ['Late 1800s', 'Rifled barrels, breech loading, stronger explosives and recoil control.', 'France’s 75mm field gun of 1897 absorbed its own recoil, so it could keep firing without being moved back into place.'],
+  ['1914–1918', 'Industrial bombardment and trench stalemate; guns fire from hidden positions.', 'Massed artillery, machine guns and barbed wire drove armies into trenches. Armies used balloons, aircraft and the sound of enemy guns to find their targets.'],
+  ['1939–1945', 'Artillery on a vast scale; self-propelled guns and rocket launchers.', 'The British Royal Artillery alone grew to 960 regiments and over a million men.'],
+  ['1945–1991', 'Missiles take over many roles; nuclear artillery in the Cold War.', 'Missiles took over many roles, and both superpowers even built nuclear artillery shells.'],
+  ['1990s–today', 'Precision guidance, then drones and long-range strike alongside the guns.', 'Guided weapons became reliable from the 1990s. In Ukraine, artillery works alongside mass-produced drones and long-range missiles rather than being replaced by them.', { kind: 'kit', n: 'M982 Excalibur', label: 'See a guided shell: Excalibur' }]
 ];
+
+// Opens one "See it in the app" link: an equipment card, a Library tab, a topic or a page.
+function useCtxGo() {
+  const { go, lib, setLib } = useApp();
+  return (x) => {
+    if (x.kind === 'kit') go('kit', { n: x.n, q: kitQuery(x.n) });
+    else if (x.kind === 'lib') { setLib({ ...lib, tab: x.tab }); go('library'); }
+    else if (x.kind === 'topic') go('topic', x.key);
+    else if (x.kind === 'view') go(x.v);
+  };
+}
 
 function ContextTimeline() {
   const { t } = useApp();
+  const open = useCtxGo();
+  const [sel, setSel] = useRemembered('context.era', null);
   return (
-    <ol className={`my-3 border-l-2 pl-4 space-y-3 ${t.border}`}>
-      {CONTEXT_ERAS.map(([when, what]) => (
-        <li key={when} className="relative">
-          <span className="absolute -left-[23px] top-1.5 w-3 h-3 rounded-full bg-teal-500" />
-          <div className="text-sm font-bold">{when}</div>
-          <div className={`text-sm ${t.muted}`}>{what}</div>
-        </li>
-      ))}
-    </ol>
+    <div className="my-3">
+      <div className={`text-xs mb-2 ${t.muted}`}>Tap an era to read more.</div>
+      <ol className={`border-l-2 pl-4 space-y-1 ${t.border}`}>
+        {CONTEXT_ERAS.map(([when, what, more, link]) => (
+          <li key={when} className="relative">
+            <span className={`absolute -left-[23px] top-3 w-3 h-3 rounded-full ${sel === when ? 'bg-amber-500 ring-4 ring-amber-500/30' : 'bg-teal-500'}`} />
+            <button type="button" onClick={() => setSel(sel === when ? null : when)} aria-expanded={sel === when}
+              className={`w-full text-left rounded-lg px-2 py-1.5 ${sel === when ? t.info : ''}`}>
+              <div className="text-sm font-bold flex items-center gap-1">{when}<ChevronDown size={14} className={`transition-transform ${sel === when ? 'rotate-180' : ''} ${t.muted}`} /></div>
+              <div className={`text-sm ${t.muted}`}>{what}</div>
+              {sel === when && <div className="mt-1 text-sm">{more}</div>}
+            </button>
+            {sel === when && link && <button type="button" onClick={() => open(link)} className={`ml-2 mb-1 text-sm font-semibold ${t.link}`}>{link.label} →</button>}
+          </li>
+        ))}
+      </ol>
+    </div>
   );
 }
 
+// Seeing → Deciding → Weapons: tap a box, or play the flow step by step.
+const CONTEXT_LINKS = [
+  { title: 'Seeing', items: 'Observers, drones, radars, satellites', more: 'Observers, drones, radars and satellites build up a shared picture of the battlefield. Weather and electronic jamming still limit what drones can see.', link: { kind: 'kit', n: 'AN/TPQ-53', label: 'See a radar that spots incoming shells' } },
+  { title: 'Deciding', items: 'Commanders, intelligence staff, legal advisers', more: 'Commanders, with intelligence staff and legal advisers, judge what the picture shows and whether any use of force would be lawful. Human judgement and the laws of war apply here.', link: { kind: 'lib', tab: 'Kill Chain', label: 'See how real armies link the steps' } },
+  { title: 'Weapons', items: 'Artillery, rockets, missiles, aircraft', more: 'Artillery, rockets, missiles or aircraft act only once a human decision has been made.', link: { kind: 'kit', n: 'M142 HIMARS', label: 'See a rocket launcher: HIMARS' } }
+];
 function ContextConnect() {
   const { t } = useApp();
-  const Box = ({ title, items, tone }) => (
-    <div className={`flex-1 min-w-0 rounded-lg border p-3 ${tone || t.card}`}>
-      <div className="font-bold text-sm">{title}</div>
-      <div className={`mt-1 text-xs ${t.muted}`}>{items}</div>
-    </div>
-  );
-  const Arrow = () => <div className={`flex items-center justify-center ${t.muted}`}><ArrowRight size={18} className="rotate-90 sm:rotate-0" /></div>;
+  const open = useCtxGo();
+  const [sel, setSel] = useRemembered('context.link', null);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    if (!playing) return undefined;
+    let i = 0; setSel(0);
+    const id = setInterval(() => { i += 1; if (i >= CONTEXT_LINKS.length) { clearInterval(id); setPlaying(false); } else setSel(i); }, 2200);
+    return () => clearInterval(id);
+  }, [playing]);
+  const Arrow = ({ lit }) => <div className={`flex items-center justify-center ${lit ? 'text-amber-500' : t.muted}`}><ArrowRight size={18} className="rotate-90 sm:rotate-0" /></div>;
+  const cur = sel === null ? null : CONTEXT_LINKS[sel];
   return (
     <div className="my-3">
       <div className="flex flex-col sm:flex-row gap-2">
-        <Box title="Seeing" items="Observers, drones, radars, satellites" />
-        <Arrow />
-        <Box title="Deciding" items="Commanders, intelligence staff, legal advisers. Human judgement and the laws of war apply here." tone={t.info} />
-        <Arrow />
-        <Box title="Weapons" items="Artillery, rockets, missiles, aircraft" />
+        {CONTEXT_LINKS.map((b, i) => (
+          <React.Fragment key={b.title}>
+            {i > 0 && <Arrow lit={sel !== null && sel >= i} />}
+            <button type="button" onClick={() => { setPlaying(false); setSel(sel === i ? null : i); }} aria-pressed={sel === i}
+              className={`flex-1 min-w-0 text-left rounded-lg border p-3 transition ${sel === i ? 'ring-2 ring-amber-500 ' + t.info : i === 1 ? t.info : t.card}`}>
+              <div className="font-bold text-sm">{i + 1}. {b.title}</div>
+              <div className={`mt-1 text-xs ${t.muted}`}>{b.items}</div>
+            </button>
+          </React.Fragment>
+        ))}
       </div>
-      <div className={`mt-2 text-xs ${t.muted}`}>All three are linked over digital networks. A simplified picture for general readers, not a procedure.</div>
+      <div className="mt-2 flex items-center gap-3 flex-wrap">
+        <Btn kind="ghost" onClick={() => setPlaying(true)}><Play size={14} className="inline mr-1" />{playing ? 'Playing…' : 'Play the flow'}</Btn>
+        <span className={`text-xs ${t.muted}`}>Or tap a box. A simplified picture for general readers, not a procedure.</span>
+      </div>
+      {cur && (
+        <div className={`mt-2 p-3 rounded-lg border text-sm ${t.border}`} aria-live="polite">
+          <div className="font-bold">{cur.title}</div>
+          <div className="mt-1">{cur.more}</div>
+          <button type="button" onClick={() => open(cur.link)} className={`mt-1 font-semibold ${t.link}`}>{cur.link.label} →</button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+// One question at the end of each card; answers come only from that card's text. Kept on this device only.
+const CTX_KEY = 'fa.contextChecks';
+const readChecks = () => { try { return JSON.parse(localStorage.getItem(CTX_KEY) || '{}') || {}; } catch (e) { return {}; } };
+function ContextCheck({ id, check, onAnswer, picked }) {
+  const { t } = useApp();
+  if (!check) return null;
+  const done = picked !== undefined && picked !== null;
+  return (
+    <div className={`p-3 rounded-lg border ${t.border}`}>
+      <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Quick check</div>
+      <div className="mt-1 font-semibold">{check.q}</div>
+      <div className="mt-2 grid gap-2">
+        {check.options.map((o, i) => {
+          const right = i === check.answer;
+          const tone = !done ? t.card : right ? t.good : i === picked ? t.bad : t.card;
+          return (
+            <button key={i} type="button" disabled={done} onClick={() => onAnswer(id, i)}
+              className={`text-left rounded-lg border px-3 py-2 min-h-[44px] text-sm flex items-center gap-2 ${tone}`}>
+              {done && right && <Check size={16} className="shrink-0" />}
+              {done && !right && i === picked && <X size={16} className="shrink-0" />}
+              <span>{o}</span>
+            </button>
+          );
+        })}
+      </div>
+      {done && <div className="mt-2 text-sm"><span className="font-semibold">{picked === check.answer ? 'Right. ' : 'Not quite. '}</span>{check.why}</div>}
     </div>
   );
 }
@@ -2678,13 +2755,20 @@ function ContextView() {
   const { t, go } = useApp();
   const [open, setOpen] = useRemembered('context.open', CONTEXT.cards[0].id);
   const terms = asList(CONTEXT.glossaryTerms).map((k) => TERMS[k]).filter(Boolean);
-  const Card = ({ id, n, title, minutes, children }) => (
+  const openLink = useCtxGo();
+  const [checks, setChecks] = useState(readChecks);
+  const answer = (id, i) => { const nx = { ...checks, [id]: i }; setChecks(nx); try { localStorage.setItem(CTX_KEY, JSON.stringify(nx)); } catch (e) { /* private mode: keep for this visit */ } };
+  const asked = CONTEXT.cards.filter((c) => c.check);
+  const answered = asked.filter((c) => checks[c.id] !== undefined).length;
+  const right = asked.filter((c) => checks[c.id] === c.check.answer).length;
+  const Card = ({ id, n, title, minutes, hook, children }) => (
     <div className={`rounded-xl border ${t.card}`}>
       <button type="button" className="w-full text-left p-4 flex items-start gap-3" onClick={() => setOpen(open === id ? null : id)} aria-expanded={open === id}>
         <span className="shrink-0 w-7 h-7 rounded-full bg-teal-600 text-white text-sm font-bold flex items-center justify-center">{n}</span>
         <span className="flex-1 min-w-0">
           <span className="block font-bold text-lg leading-snug">{title}</span>
-          <span className={`block text-xs ${t.muted}`}>{minutes ? '~' + minutes + ' min read' : 'Reference'}</span>
+          {hook && <span className={`block text-sm mt-0.5 ${t.muted}`}>{hook}</span>}
+          <span className={`block text-xs ${t.muted}`}>{minutes ? '~' + minutes + ' min read' : 'Reference'}{checks[id] !== undefined ? (checks[id] === (CONTEXT.cards.find((c) => c.id === id) || {}).check?.answer ? ' · ✓ checked' : ' · checked') : ''}</span>
         </span>
         <ArrowDown size={18} className={`shrink-0 mt-1 transition-transform ${open === id ? 'rotate-180' : ''} ${t.muted}`} />
       </button>
@@ -2697,9 +2781,14 @@ function ContextView() {
         <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Start here</div>
         <h1 className="text-2xl font-bold">{CONTEXT.title}</h1>
         <p className={`mt-1 ${t.muted}`}>{CONTEXT.intro}</p>
+        <div className="mt-3">
+          <div className={`flex justify-between text-xs ${t.muted}`}><span>Quick checks: {answered} of {asked.length} done</span>{answered > 0 && <span>{right} right</span>}</div>
+          <div className={`mt-1 h-2 rounded-full overflow-hidden ${t.border} border`}><div className="h-full bg-teal-600" style={{ width: (asked.length ? (answered / asked.length) * 100 : 0) + '%' }} /></div>
+        </div>
       </div>
       {CONTEXT.cards.map((c, i) => (
-        <Card key={c.id} id={c.id} n={i + 1} title={c.title} minutes={c.minutes}>
+        <Card key={c.id} id={c.id} n={i + 1} title={c.title} minutes={c.minutes} hook={c.hook}>
+          {c.hook && <p className={`text-lg font-bold leading-snug ${t.link}`}>{c.hook}</p>}
           <p className="text-base font-semibold"><TermText text={c.lead} /></p>
           {c.diagram === 'timeline' && <ContextTimeline />}
           {c.diagram === 'connect' && <ContextConnect />}
@@ -2709,6 +2798,27 @@ function ContextView() {
               <VideoClip c={{ ...c.videos[0], ok: true }} />
             </div>
           )}
+          {asList(c.didYouKnow).map((d, j) => (
+            <div key={j} className={`p-3 rounded-lg border text-sm ${t.info}`}>
+              <div className="font-bold flex items-center gap-1"><Lightbulb size={16} />Did you know?</div>
+              <div className="mt-1">{d.text}</div>
+              {d.source && <div className={`mt-1 text-xs ${t.muted}`}><a href={d.source.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>{d.source.title}</a> · {d.source.publisher}</div>}
+            </div>
+          ))}
+          {asList(c.seeIt).length > 0 && (
+            <div>
+              <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>See it in the app</div>
+              <div className="mt-1 grid gap-2 sm:grid-cols-2">
+                {c.seeIt.map((x) => (
+                  <button key={x.label} type="button" onClick={() => openLink(x)}
+                    className={`text-left rounded-lg border px-3 py-2 min-h-[44px] text-sm font-semibold flex items-center justify-between gap-2 ${t.card}`}>
+                    <span className="min-w-0">{x.label}</span><ChevronRight size={16} className="shrink-0" />
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+          <ContextCheck id={c.id} check={c.check} picked={checks[c.id]} onAnswer={answer} />
           {asList(c.sources).length > 0 && (
             <div className={`pt-2 border-t text-xs space-y-1 ${t.border} ${t.muted}`}>
               <div className="font-bold uppercase tracking-widest">Sources</div>
