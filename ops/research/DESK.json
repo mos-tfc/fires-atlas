@@ -1,7 +1,14 @@
 {
   "_note": "The owner's open research prompts. Update this file whenever a report is loaded (remove its prompt, add the next) and rebuild: python3 tools/build_desk.py. The main session republishes the page to the same Research Desk link.",
   "status": "Loaded so far: the November updates and all gap fills (24–27 Nov), and the December regional updates via Antigravity CLI (1 Dec).",
-  "active": [],
+  "active": [
+    {
+      "label": "New army · Gemini Deep Research",
+      "title": "Thailand",
+      "prompt": "ops/research/prompts/new-thailand.md",
+      "why": "Adds Thailand as the 13th army, in the same shape as the others: entries, systems, kill chain, exercises, glossary, news and video channels. Thai-language official sources first; a word-for-word quote for every fact. Upload the PDF here when it is done."
+    }
+  ],
   "next": [
     {
       "when": "End of December (around 28 Dec)",
