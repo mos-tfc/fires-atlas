@@ -2341,12 +2341,22 @@ function OtherVideos({ clips }) {
   return (
     <div className="mt-2 text-sm">
       <div className="font-semibold">{clips.length > 1 ? 'Other videos' : 'Another video'}</div>
-      <ul className="mt-1 space-y-1">
-        {clips.map((c) => (
-          <li key={c.v}><a href={'https://www.youtube.com/watch?v=' + c.v + (c.s ? '&t=' + c.s + 's' : '')} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${t.link}`}>{c.en || c.t}</a>
-            <span className={`text-xs ${t.muted}`}> · {c.lang ? 'In ' + c.lang + ' · ' : ''}{c.ch}{c.ok === false ? ' · pending review' : ''}</span>
-            {c.warn && <span className="ml-1"><Tag tone="bad">Combat footage</Tag></span>}</li>
-        ))}
+      <ul className="mt-1 space-y-2">
+        {clips.map((c) => { const url = 'https://www.youtube.com/watch?v=' + c.v + (c.s ? '&t=' + c.s + 's' : ''); return (
+          <li key={c.v} className="flex gap-3 items-start">
+            {/* Small still from YouTube; combat footage shows no preview image, as in the main player. */}
+            <a href={url} target="_blank" rel="noreferrer" aria-label={'Open on YouTube: ' + (c.en || c.t)} className="relative shrink-0 w-28 rounded-md overflow-hidden bg-black" style={{ aspectRatio: '16 / 9' }}>
+              {c.warn
+                ? <span className="absolute inset-0 flex items-center justify-center bg-slate-900"><span className="rounded-full bg-red-700 p-1.5 text-white"><Play size={14} /></span></span>
+                : <><img src={'https://i.ytimg.com/vi/' + c.v + '/mqdefault.jpg'} alt="" loading="lazy" className="w-full h-full object-cover" />
+                  <span className="absolute inset-0 flex items-center justify-center"><span className="rounded-full bg-black/70 p-1.5 text-white"><Play size={14} /></span></span></>}
+            </a>
+            <div className="min-w-0">
+              <a href={url} target="_blank" rel="noreferrer" className={`underline underline-offset-2 leading-snug ${t.link}`}>{c.en || c.t}</a>
+              <div className={`text-xs ${t.muted}`}>{c.lang ? 'In ' + c.lang + ' · ' : ''}{c.ch} · YouTube{c.ok === false ? ' · pending review' : ''}</div>
+              {c.warn && <div className="mt-1"><Tag tone="bad">Combat footage</Tag></div>}
+            </div>
+          </li>); })}
       </ul>
     </div>
   );
