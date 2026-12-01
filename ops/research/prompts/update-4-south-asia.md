@@ -2,7 +2,7 @@ You are researching artillery and fire support for a learning reference used by 
 
 UPDATE 4 of 4: South Asia. This prompt covers 1 army: India.
 
-Today’s date is 25 November 2026. Use it as the end of every period below.
+Today’s date is 1 December 2026. Use it as the end of every period below.
 
 RESEARCH PLAN. Build your plan with one step per army (India), each searching all six headings for that army’s own period, then a final step to check every source link. Do not merge armies into one step or drop any heading.
 
@@ -27,8 +27,8 @@ SEARCH BEFORE ANSWERING. For every army, search each of the six headings before 
 
 Only report what has happened or been officially confirmed. Skip plans, rumours and speculation unless an official source confirms them.
 
-=== INDIA — changes from 25 October 2026 to 25 November 2026 ===
-Already recorded (20 entries; do not repeat): The Regiment of Artillery: Organisation; Fire Support with Infantry and Armour; The Field Artillery Rationalisation Plan: Everything to 155mm; Dhanush 155mm/45 Towed Howitzer; ATAGS: The Indian 155mm/52 Towed Gun; K9 Vajra-T Tracked Self-Propelled Howitzer; Pinaka Rocket Launcher; BM-30 Smerch: Deep Rocket Fire; Loitering Munitions in the Artillery: Shaktibaan and Divyastra; 155mm Ammunition: One Family for Every Gun; Swathi Weapon Locating Radar; Gun Computers, Muzzle Velocity Radars and Automatic Laying; Shakti: India’s Artillery Command and Control System; Shoot and Scoot; Building Guns at Home: State Factories and Private Firms; The School of Artillery, Deolali; Yudh Abhyas 2026: Indian and US Gunners Fire Together; Kargil 1999: Massed Guns and the Missing Radars; Why India Is Buying Mobility and Loitering Munitions; Guns for the Mountains: M777 and a Paradroppable 105mm.
+=== INDIA — changes from 1 November 2026 to 1 December 2026 ===
+Already recorded (30 entries; do not repeat): The Regiment of Artillery: Organisation; Fire Support with Infantry and Armour; The Field Artillery Rationalisation Plan: Everything to 155mm; Dhanush 155mm/45 Towed Howitzer; ATAGS: The Indian 155mm/52 Towed Gun; K9 Vajra-T Tracked Self-Propelled Howitzer; Pinaka Rocket Launcher; BM-30 Smerch: Deep Rocket Fire; Loitering Munitions in the Artillery: Shaktibaan and Divyastra; 155mm Ammunition: One Family for Every Gun; Swathi Weapon Locating Radar; Gun Computers, Muzzle Velocity Radars and Automatic Laying; Shakti: India’s Artillery Command and Control System; Shoot and Scoot; Building Guns at Home: State Factories and Private Firms; The School of Artillery, Deolali; Yudh Abhyas 2026: Indian and US Gunners Fire Together; Kargil 1999: Massed Guns and the Missing Radars; Why India Is Buying Mobility and Loitering Munitions; Guns for the Mountains: M777 and a Paradroppable 105mm; Operation Sindoor: Guns Flown In and Counter-Battery on the LoC; Operation Sindoor: Loitering Munitions, Drones and Missile Duels; After Sindoor: New Units, Networks and Faster Buying; Excalibur Guided Shells in Indian Service; Modular Charges, Electronic Fuzes and New Pinaka Rockets; SATA Units: Radars, Long-Range Optics and Drones; SANJAY: The Battlefield Surveillance System; Weapons Without Networks: The Gap Below Brigade; War Wastage Reserves: The Ammunition Audits; From Ordnance Factories to Defence Companies.
 Systems already covered: Dhanush, ATAGS, K9 Vajra-T, Pinaka, BM-30 Smerch, Swathi WLR, M777A2, Shakti ACCCS.
 Exercises already covered: Super Garuda Shield; Talisman Sabre; Yudh Abhyas; Agni Warrior.
 News already recorded: 2026-10-26 India Approves More K9 Vajra-T Howitzers; 2026-10-27 Sri Lankan Gunners Train at India’s School of Artillery; 2026-09-24 Yudh Abhyas 2026: Pinaka, Dhanush and M777 Fire with US Troops; 2026-08-14 ₹1,577 Crore of Loitering Munitions for India’s Artillery; 2026-07-08 Guided Pinaka Rocket Tested at Its 60 km Minimum Range.

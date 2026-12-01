@@ -34,7 +34,7 @@ Status: Open · In progress · Waiting on owner · Done.
 - [ ] Optional: the March 2026 Singapore Parliament discussion of Indonesia's KHAN missile, only if the official Hansard record (sprs.parl.gov.sg) is found; the report cited a third-party site.
 - [ ] Phone test (owner): Developments (News / Key Insights tabs, footnotes), lesson cards, Videos, Glossary A to Z, More (progress card).
 - [ ] Owner: renew the GitHub token ("fires-atlas-push") before about 25 Feb 2027.
-- [ ] Owner (optional): Cloudflare Workers Builds, non-production branch build command still says "None" (false red check on agent pull requests).
+- [x] Owner: Cloudflare preview builds for non-production branches turned off (1 Dec 2026).
 - [ ] Owner: confirm Ask works on the site (needs the GEMINI_API_KEY secret in Cloudflare) and send one "Test" through More > Feedback.
 - [ ] Owner: unpublish the retired Google Sites front page, if not done.
 - [ ] Owner decides: keep scroll position on Back (offered, not built); ask GitHub Support to purge cached old commits (optional).

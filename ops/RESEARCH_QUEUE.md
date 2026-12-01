@@ -96,3 +96,8 @@ The sweep's country researchers could open no pages (hosts such as defense.gov, 
 - Malaysia: whether the 36-gun LG1 Mk III letter of intent has become a contract; ARTHUR, GAPU, mortars.
 - Indonesia: 12 AAV M-35 delivered to the Marines; RRI item on Field Artillery Center modernisation.
 - Singapore: Bersama Lima start date, Agni Warrior venue, Precision Land Shooter identity (all press-only).
+
+## December 2026 regional updates loaded (1 Dec 2026, via Antigravity CLI)
+Four reports, about 12,500 words, 78 source pages; 58 opened here, the rest blocked (Janes partly, IISS, Consilium, several army.mil pages). 23 news items loaded, each checked against an opened page; Albania HIMARS item re-dated to 17 Nov with the State Department notice.
+Not loaded (unverified or source mismatch): K9 GPS fuze contract (link pointed to an unrelated tugboat article); Sarma combat claim (Deagel only); Pokrov Cossack battalion (ISW page not opened); Japan C2 integration budget (Taiwan News citing Nikkei; not opened); Ivy Sting 7 (army.mil blocked); EUMAM extension (Consilium blocked); USF casualty claims; Agni Warrior 2026 TTX (tag page, not an article); Trident 2026, Latopsfib and ARTP 26.3 (limited fires content).
+Entry updates suggested by the reports but not yet applied: Flamingo in ukr-eq-neptune; RCH 155 in Ukraine's gun list; 1/10 Marines Medium Missile Battalion (9 Oct); PrSM combat use in Operation Epic Fury.
