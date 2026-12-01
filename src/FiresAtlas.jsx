@@ -2732,7 +2732,7 @@ function ContextView() {
             <div key={name}><dt className="font-bold">{name}</dt><dd className={`text-sm ${t.muted}`}>{ab.kind}. <a href={ab.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>About them</a></dd></div>
           ))}
         </dl>
-        <p className={`text-xs ${t.muted}`}>Videos come from museums (Imperial War Museums, National Army Museum), public broadcasters (BBC, DW), news organisations (The Economist, The Wall Street Journal), the ICRC and the US Marine Corps.</p>
+        <p className={`text-xs ${t.muted}`}>Videos come from the Imperial War Museums (UK), the public broadcaster DW (Germany), The Wall Street Journal, The Economist and the ICRC.</p>
       </Card>
       <div className={`p-4 rounded-xl border ${t.info}`}>
         <div className="font-bold">Where next?</div>
