@@ -2707,25 +2707,40 @@ function ContextConnect() {
   );
 }
 
-function ContextView() {
-  const { t, go } = useApp();
-  const [open, setOpen] = useRemembered('context.open', CONTEXT.cards[0].id);
-  const terms = asList(CONTEXT.glossaryTerms).map((k) => TERMS[k]).filter(Boolean);
-
-  const Card = ({ id, n, title, minutes, hook, children }) => (
-    <div className={`rounded-xl border ${t.card}`}>
-      <button type="button" className="w-full text-left p-4 flex items-start gap-3" onClick={() => setOpen(open === id ? null : id)} aria-expanded={open === id}>
+// Defined outside ContextView so an open card is not rebuilt (and its video reset) on every tap.
+function ContextCard({ card, id, n, title, minutes, hook, children }) {
+  const { t } = useApp();
+  const isOpen = card.open === id;
+  return (
+    <div id={id} className={`rounded-xl border ${t.card}`} style={{ scrollMarginTop: 'calc(4.5rem + env(safe-area-inset-top, 0px))' }}>
+      <button type="button" className="w-full text-left p-4 flex items-start gap-3" onClick={() => card.toggle(id)} aria-expanded={isOpen}>
         <span className="shrink-0 w-7 h-7 rounded-full bg-teal-600 text-white text-sm font-bold flex items-center justify-center">{n}</span>
         <span className="flex-1 min-w-0">
           <span className="block font-bold text-lg leading-snug">{title}</span>
           {hook && <span className={`block text-sm mt-0.5 ${t.muted}`}>{hook}</span>}
           <span className={`block text-xs ${t.muted}`}>{minutes ? '~' + minutes + ' min read' : 'Reference'}</span>
         </span>
-        <ArrowDown size={18} className={`shrink-0 mt-1 transition-transform ${open === id ? 'rotate-180' : ''} ${t.muted}`} />
+        <ArrowDown size={18} className={`shrink-0 mt-1 transition-transform ${isOpen ? 'rotate-180' : ''} ${t.muted}`} />
       </button>
-      {open === id && <div className="px-4 pb-4 space-y-3">{children}</div>}
+      {isOpen && <div className="px-4 pb-4 space-y-3">{children}</div>}
     </div>
   );
+}
+
+function ContextView() {
+  const { t, go } = useApp();
+  const [open, setOpen] = useRemembered('context.open', CONTEXT.cards[0].id);
+  const terms = asList(CONTEXT.glossaryTerms).map((k) => TERMS[k]).filter(Boolean);
+
+  // After a tap, bring the opened card's heading to just below the top bar (closing the card above would otherwise push it off screen).
+  const [jump, setJump] = useState(null);
+  useEffect(() => {
+    if (!jump) return;
+    const el = document.getElementById(jump);
+    if (el && el.scrollIntoView) el.scrollIntoView({ block: 'start' });
+    setJump(null);
+  }, [jump]);
+  const card = { open, toggle: (id) => { const next = open === id ? null : id; setOpen(next); if (next) setJump(next); } };
   return (
     <div className="space-y-4">
       <div>
@@ -2734,7 +2749,7 @@ function ContextView() {
         <p className={`mt-1 ${t.muted}`}>{CONTEXT.intro}</p>
       </div>
       {CONTEXT.cards.map((c, i) => (
-        <Card key={c.id} id={c.id} n={i + 1} title={c.title} minutes={c.minutes} hook={c.hook}>
+        <ContextCard card={card} key={c.id} id={c.id} n={i + 1} title={c.title} minutes={c.minutes} hook={c.hook}>
           {c.hook && <p className={`text-lg font-bold leading-snug ${t.link}`}>{c.hook}</p>}
           <p className="text-base font-semibold"><TermText text={c.lead} /></p>
           {c.diagram === 'timeline' && <ContextTimeline />}
@@ -2760,15 +2775,15 @@ function ContextView() {
                   {ab && <span className="block">{ab.kind}. <a href={ab.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>About them</a></span>}</div>); })}
             </div>
           )}
-        </Card>
+        </ContextCard>
       ))}
-      <Card id="ctx-glossary" n={CONTEXT.cards.length + 1} title="Words You Will Meet">
+      <ContextCard card={card} id="ctx-glossary" n={CONTEXT.cards.length + 1} title="Words You Will Meet">
         <dl className="space-y-2">
           {terms.map((g) => <div key={g.term}><dt className="font-bold">{g.term}</dt><dd className={`text-sm ${t.muted}`}>{g.plain}</dd></div>)}
         </dl>
         <Btn kind="ghost" onClick={() => go('library')}>Open the full Glossary in the Library</Btn>
-      </Card>
-      <Card id="ctx-sources" n={CONTEXT.cards.length + 2} title="About Our Sources">
+      </ContextCard>
+      <ContextCard card={card} id="ctx-sources" n={CONTEXT.cards.length + 2} title="About Our Sources">
         <p className="text-sm">Every fact here comes from a public source we checked. These are the organisations behind them:</p>
         <dl className="space-y-2">
           {Object.entries(CONTEXT.aboutSources || {}).map(([name, ab]) => (
@@ -2776,7 +2791,7 @@ function ContextView() {
           ))}
         </dl>
         <p className={`text-xs ${t.muted}`}>Videos come from the Imperial War Museums (UK), the public broadcaster DW (Germany), The Wall Street Journal, The Economist and the ICRC.</p>
-      </Card>
+      </ContextCard>
       <div className={`p-4 rounded-xl border ${t.info}`}>
         <div className="font-bold">Where next?</div>
         <div className="mt-1 text-sm">The Learn page has lessons on how real armies organise and use their artillery. Equipment names, Ranges and the Kill Chain view are in the Library.</div>
