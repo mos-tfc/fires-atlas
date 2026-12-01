@@ -2275,7 +2275,7 @@ function VideoLibrary() {
   const all = [];
   Object.keys(VIDEO_LINKS).sort((a, b) => a.localeCompare(b)).forEach((n) => {
     const m = VIDEO_META[n] || { c: ['Others'], k: '', o: '' };
-    videosFor(n).forEach((c) => all.push({ n, c, m }));
+    videosFor(n).slice(0, 1).forEach((c) => all.push({ n, c, m })); // the card's main video only
   });
   // A clip filed under two systems (e.g. a gun and its resupply vehicle) is shown once.
   { const seen = new Set(); for (let i = all.length - 1; i >= 0; i--) { if (seen.has(all[i].c.v)) all.splice(i, 1); else seen.add(all[i].c.v); } }
@@ -2333,16 +2333,34 @@ function VideoLibrary() {
   );
 }
 
+// One video plays per card (the first, chosen as the shorter and easier one, in English where possible);
+// the others are offered as plain links underneath.
+function OtherVideos({ clips }) {
+  const { t } = useApp();
+  if (!clips.length) return null;
+  return (
+    <div className="mt-2 text-sm">
+      <div className="font-semibold">{clips.length > 1 ? 'Other videos' : 'Another video'}</div>
+      <ul className="mt-1 space-y-1">
+        {clips.map((c) => (
+          <li key={c.v}><a href={'https://www.youtube.com/watch?v=' + c.v + (c.s ? '&t=' + c.s + 's' : '')} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${t.link}`}>{c.en || c.t}</a>
+            <span className={`text-xs ${t.muted}`}> · {c.lang ? 'In ' + c.lang + ' · ' : ''}{c.ch}{c.ok === false ? ' · pending review' : ''}</span>
+            {c.warn && <span className="ml-1"><Tag tone="bad">Combat footage</Tag></span>}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 function KitVideos({ clips }) {
   const { t } = useApp();
   if (!clips.length) return null;
   return (
     <div>
       <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Watch</div>
-      <div className="grid grid-cols-1 gap-3">
-        {clips.map((c) => <VideoClip key={c.v} c={c} />)}
-      </div>
-      {clips.some((c) => c.lang) && <div className={`mt-1 text-xs ${t.muted}`}>Not in English? Captions start in English where YouTube has them. Otherwise tap CC, then Settings › Subtitles › Auto-translate › English.</div>}
+      <VideoClip c={clips[0]} />
+      <OtherVideos clips={clips.slice(1)} />
+      {clips[0].lang && <div className={`mt-1 text-xs ${t.muted}`}>Not in English? Captions start in English where YouTube has them. Otherwise tap CC, then Settings › Subtitles › Auto-translate › English.</div>}
       <div className={`mt-1 text-xs ${t.faint}`}>Videos play from YouTube. Their content and any claims in them are the uploader’s, not this app’s.</div>
     </div>
   );
