@@ -121,6 +121,16 @@ export const CONTEXT = {
       ]
     }
   ],
+  // Who each source is, in plain words, with a link to the organisation's own About page.
+  aboutSources: {
+    'Encyclopaedia Britannica': { kind: 'General encyclopaedia, first published in Edinburgh in 1768; articles by experts and checked by its editors', url: 'https://corporate.britannica.com/about-us' },
+    'National Army Museum (UK)': { kind: 'The British Army’s national museum in London', url: 'https://www.nam.ac.uk/about' },
+    'International Committee of the Red Cross': { kind: 'Neutral, independent humanitarian organisation and guardian of the laws of war', url: 'https://www.icrc.org/en/who-we-are' },
+    'Royal United Services Institute': { kind: 'Independent UK defence and security research institute, founded in 1831', url: 'https://www.rusi.org/about/our-purpose' },
+    'Istituto Affari Internazionali (IAI)': { kind: 'Independent Italian research institute on international affairs', url: 'https://www.iai.it/en/about-us' },
+    'Congressional Research Service': { kind: 'Non-partisan research service of the US Congress, part of the Library of Congress', url: 'https://www.loc.gov/crsinfo/' },
+    'EWIPA': { kind: 'Official site of the international declaration on explosive weapons in populated areas (UN Office for Disarmament Affairs)', url: 'https://ewipa.org/' }
+  },
   // Words added to the app's Glossary for this section (shown as the seventh card).
   glossaryTerms: ['Artillery', 'Howitzer', 'Mortar', 'Shell', 'Calibre', 'Battery', 'Self-propelled artillery', 'Rocket artillery', 'Missile', 'Ballistic missile', 'Cruise missile', 'Precision-guided munition', 'Proximity fuze', 'Loitering munition', 'Combined arms', 'Counter-battery fire', 'Kill chain', 'Sensor-to-shooter', 'Transparent battlefield', 'International humanitarian law', 'Cluster munition', 'Unexploded ordnance', 'Autonomous weapon system']
 };
