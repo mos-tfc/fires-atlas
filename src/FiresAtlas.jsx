@@ -11,7 +11,7 @@ import {
   CONTENT, FEEDBACK_FORM_URL, APP_LINK, CHANGELOG, PARTS,
   TOPICS, DEVELOPMENTS, EQUIPMENT_LINKS, EQUIPMENT_SPECS, VIDEO_LINKS,
   VIDEO_META, RANGE_DATA, EXERCISES, KILL_CHAINS, APP_DATA,
-  GLOSSARY, LEVELS, LESSONS
+  GLOSSARY, LEVELS, LESSONS, CONTEXT
 } from './content/index.js';
 
 // ==========================================
@@ -118,7 +118,7 @@ const previousVersion = () => {
 const STORE_KEY = 'fires_atlas_state_v1';
 const DEFAULT_STATE = {
   dark: true, freeStudy: false, progress: {}, review: {}, bookmarks: [], notes: {},
-  seenVersion: null, feedback: [], last: null, welcomed: false
+  seenVersion: null, feedback: [], last: null, welcomed: false, track: null
 };
 
 function loadState() {
@@ -1353,6 +1353,14 @@ function HomeView() {
         </button>
       )}
       <UpdateDue />
+
+      {state.track !== 'expert' && (
+        <button type="button" onClick={() => go('context')} className={`w-full text-left p-4 rounded-xl border ${state.track === 'new' || !state.track ? t.info : t.card}`}>
+          <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Start here</div>
+          <div className="mt-0.5 flex items-center gap-2 font-bold text-lg"><BookOpen size={18} /> {CONTEXT.title}</div>
+          <div className="mt-1 text-sm">New to artillery? Seven short plain-English reads, with videos, before the lessons.</div>
+        </button>
+      )}
 
       <div>
         <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>Explore</div>
@@ -2618,6 +2626,123 @@ function InsightsPanel() {
   );
 }
 
+// ---------- Artillery in Context: a plain-English introduction for newcomers ----------
+const CONTEXT_ERAS = [
+  ['1300s–1500s', 'Gunpowder cannons break medieval castle walls; fortresses are rebuilt low and thick.'],
+  ['Late 1800s', 'Rifled barrels, breech loading, stronger explosives and recoil control.'],
+  ['1914–1918', 'Industrial bombardment and trench stalemate; guns fire from hidden positions.'],
+  ['1939–1945', 'Artillery on a vast scale; self-propelled guns and rocket launchers.'],
+  ['1945–1991', 'Missiles take over many roles; nuclear artillery in the Cold War.'],
+  ['1990s–today', 'Precision guidance, then drones and long-range strike alongside the guns.']
+];
+
+function ContextTimeline() {
+  const { t } = useApp();
+  return (
+    <ol className={`my-3 border-l-2 pl-4 space-y-3 ${t.border}`}>
+      {CONTEXT_ERAS.map(([when, what]) => (
+        <li key={when} className="relative">
+          <span className="absolute -left-[23px] top-1.5 w-3 h-3 rounded-full bg-teal-500" />
+          <div className="text-sm font-bold">{when}</div>
+          <div className={`text-sm ${t.muted}`}>{what}</div>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+function ContextConnect() {
+  const { t } = useApp();
+  const Box = ({ title, items, tone }) => (
+    <div className={`flex-1 min-w-0 rounded-lg border p-3 ${tone || t.card}`}>
+      <div className="font-bold text-sm">{title}</div>
+      <div className={`mt-1 text-xs ${t.muted}`}>{items}</div>
+    </div>
+  );
+  const Arrow = () => <div className={`flex items-center justify-center ${t.muted}`}><ArrowRight size={18} className="rotate-90 sm:rotate-0" /></div>;
+  return (
+    <div className="my-3">
+      <div className="flex flex-col sm:flex-row gap-2">
+        <Box title="Seeing" items="Observers, drones, radars, satellites" />
+        <Arrow />
+        <Box title="Deciding" items="Commanders, intelligence staff, legal advisers. Human judgement and the laws of war apply here." tone={t.info} />
+        <Arrow />
+        <Box title="Weapons" items="Artillery, rockets, missiles, aircraft" />
+      </div>
+      <div className={`mt-2 text-xs ${t.muted}`}>All three are linked over digital networks. A simplified picture for general readers, not a procedure.</div>
+    </div>
+  );
+}
+
+function ContextView() {
+  const { t, go } = useApp();
+  const [open, setOpen] = useRemembered('context.open', CONTEXT.cards[0].id);
+  const terms = asList(CONTEXT.glossaryTerms).map((k) => TERMS[k]).filter(Boolean);
+  const Card = ({ id, n, title, minutes, children }) => (
+    <div className={`rounded-xl border ${t.card}`}>
+      <button type="button" className="w-full text-left p-4 flex items-start gap-3" onClick={() => setOpen(open === id ? null : id)} aria-expanded={open === id}>
+        <span className="shrink-0 w-7 h-7 rounded-full bg-teal-600 text-white text-sm font-bold flex items-center justify-center">{n}</span>
+        <span className="flex-1 min-w-0">
+          <span className="block font-bold text-lg leading-snug">{title}</span>
+          <span className={`block text-xs ${t.muted}`}>{minutes ? '~' + minutes + ' min read' : 'Reference'}</span>
+        </span>
+        <ArrowDown size={18} className={`shrink-0 mt-1 transition-transform ${open === id ? 'rotate-180' : ''} ${t.muted}`} />
+      </button>
+      {open === id && <div className="px-4 pb-4 space-y-3">{children}</div>}
+    </div>
+  );
+  return (
+    <div className="space-y-4">
+      <div>
+        <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Start here</div>
+        <h1 className="text-2xl font-bold">{CONTEXT.title}</h1>
+        <p className={`mt-1 ${t.muted}`}>{CONTEXT.intro}</p>
+      </div>
+      {CONTEXT.cards.map((c, i) => (
+        <Card key={c.id} id={c.id} n={i + 1} title={c.title} minutes={c.minutes}>
+          <p className="text-base font-semibold"><TermText text={c.lead} /></p>
+          {c.diagram === 'timeline' && <ContextTimeline />}
+          {c.diagram === 'connect' && <ContextConnect />}
+          {c.paras.map((p, j) => <p key={j} className="text-base leading-relaxed"><TermText text={p} /></p>)}
+          {asList(c.videos).length > 0 && (
+            <div className="pt-1 sm:max-w-md">
+              <VideoClip c={{ ...c.videos[0], ok: true }} />
+            </div>
+          )}
+          {asList(c.sources).length > 0 && (
+            <div className={`pt-2 border-t text-xs space-y-1 ${t.border} ${t.muted}`}>
+              <div className="font-bold uppercase tracking-widest">Sources</div>
+              {c.sources.map((s) => { const ab = (CONTEXT.aboutSources || {})[s.publisher]; return (
+                <div key={s.url}><a href={s.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>{s.title}</a> · {s.publisher}{s.year && s.year !== 'undated' ? ', ' + s.year : ''}
+                  {ab && <span className="block">{ab.kind}. <a href={ab.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>About them</a></span>}</div>); })}
+            </div>
+          )}
+        </Card>
+      ))}
+      <Card id="ctx-glossary" n={CONTEXT.cards.length + 1} title="Words You Will Meet">
+        <dl className="space-y-2">
+          {terms.map((g) => <div key={g.term}><dt className="font-bold">{g.term}</dt><dd className={`text-sm ${t.muted}`}>{g.plain}</dd></div>)}
+        </dl>
+        <Btn kind="ghost" onClick={() => go('library')}>Open the full Glossary in the Library</Btn>
+      </Card>
+      <Card id="ctx-sources" n={CONTEXT.cards.length + 2} title="About Our Sources">
+        <p className="text-sm">Every fact here comes from a public source we checked. These are the organisations behind them:</p>
+        <dl className="space-y-2">
+          {Object.entries(CONTEXT.aboutSources || {}).map(([name, ab]) => (
+            <div key={name}><dt className="font-bold">{name}</dt><dd className={`text-sm ${t.muted}`}>{ab.kind}. <a href={ab.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>About them</a></dd></div>
+          ))}
+        </dl>
+        <p className={`text-xs ${t.muted}`}>Videos come from the Imperial War Museums (UK), the public broadcaster DW (Germany), The Wall Street Journal, The Economist and the ICRC.</p>
+      </Card>
+      <div className={`p-4 rounded-xl border ${t.info}`}>
+        <div className="font-bold">Where next?</div>
+        <div className="mt-1 text-sm">The Learn page has lessons on how real armies organise and use their artillery. Equipment names, Ranges and the Kill Chain view are in the Library.</div>
+        <div className="mt-2 flex flex-wrap gap-2"><Btn onClick={() => go('home')}>Go to Learn</Btn></div>
+      </div>
+    </div>
+  );
+}
+
 function DevelopmentsView() {
   const { t } = useApp();
   const [country, setCountry] = useRemembered('dev.country', null);
@@ -2890,7 +3015,7 @@ function SampleEntry() {
 }
 
 function WelcomeView({ first }) {
-  const { t, update, back } = useApp();
+  const { t, update, back, go } = useApp();
   const [supporters, setSupporters] = useState(null);
   const [supported, setSupported] = useState(!!remember.get('fires_atlas_supported_' + COUNTER_ID));
   const [supportError, setSupportError] = useState(false);
@@ -2912,7 +3037,7 @@ function WelcomeView({ first }) {
       .catch(() => setSupportError(true))
       .finally(() => setBusy(false));
   };
-  const start = () => { update({ welcomed: true }); if (!first) back(); };
+  const start = (track) => { update({ welcomed: true, track: track || null }); if (track === 'new') go('context'); else if (!first) back(); };
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
     ['Learn', 'Short lessons. Each covers what, how and why, then checks your understanding.'],
@@ -2929,7 +3054,17 @@ function WelcomeView({ first }) {
       <section className="space-y-3 pt-2">
         <h1 className="text-4xl font-bold tracking-tight">Fires Atlas</h1>
         <p className={`text-lg ${t.muted}`}>A learning reference on artillery and fire support worldwide, built from open sources.</p>
-        {first && <div className="flex flex-wrap gap-2 pt-1"><Btn onClick={start}><Play size={18} /> Start learning</Btn></div>}
+        {first && (
+          <div className="pt-1 space-y-2">
+            <div className="font-semibold">How much do you know about artillery?</div>
+            <div className="flex flex-wrap gap-2">
+              <Btn onClick={() => start('new')}><Play size={18} /> I'm new to it</Btn>
+              <Btn kind="ghost" onClick={() => start('some')}>Some military background</Btn>
+              <Btn kind="ghost" onClick={() => start('expert')}>Gunner or staff</Btn>
+            </div>
+            <div className={`text-xs ${t.muted}`}>New readers start with a short plain-English introduction. You can change this later in More.</div>
+          </div>
+        )}
         <p className={`text-sm ${t.muted}`}>{APP_DATA.length} entries · {LESSONS.length} lessons · {ALL_COUNTRIES.length} armies · {Object.keys(VIDEO_META).length} equipment cards · {Object.values(VIDEO_LINKS).reduce((a, l) => a + l.filter((c) => c.ok).length, 0)} videos</p>
       </section>
 
@@ -3099,6 +3234,7 @@ function MoreView() {
       <Card>
         <div className={`divide-y ${t.dark ? 'divide-slate-800' : 'divide-slate-200'}`}>
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
+          <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<BookOpen size={20} />} label="Coverage" hint="How many entries each army has in each topic" onClick={() => go('coverage')} />
           <NavRow icon={<Lightbulb size={20} />} label="Developments" hint={'Artillery news and what it means. Updated ' + DEVELOPMENTS.updated} onClick={() => go('developments')} />
           <NavRow icon={<Star size={20} />} label="What's new" hint={'Content version ' + CONTENT.version + ', released ' + CONTENT.released} onClick={() => go('news')} />
@@ -3111,6 +3247,14 @@ function MoreView() {
         <div className={`divide-y ${t.dark ? 'divide-slate-800' : 'divide-slate-200'}`}>
           <Switch label="Dark theme" on={state.dark} onChange={(v) => update({ dark: v })} />
           <Switch label="Free study" hint="Open every lesson without passing the one before it" on={state.freeStudy} onChange={(v) => update({ freeStudy: v })} />
+          <div className="py-3">
+            <div className="font-semibold">Your starting point</div>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {[['new', 'New to artillery'], ['some', 'Some background'], ['expert', 'Gunner or staff']].map(([k, label]) => (
+                <Chip key={k} on={state.track === k} onClick={() => update({ track: k })}>{label}</Chip>
+              ))}
+            </div>
+          </div>
         </div>
       </Card>
 
@@ -3368,7 +3512,7 @@ const TABS = [
   { view: 'more', label: 'More', Icon: Settings }
 ];
 // The tab that stays lit while a deeper page is open.
-const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'saved', more: 'more', news: 'more', developments: 'more', dev: 'more', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'more' };
+const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'saved', more: 'more', news: 'more', developments: 'more', dev: 'more', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'more' };
 
 export default function App() {
   const [state, update, storageOk] = useStore();
@@ -3412,6 +3556,7 @@ export default function App() {
   else if (cur.view === 'saved') page = <SavedView />;
   else if (cur.view === 'news') page = <NewsView />;
   else if (cur.view === 'developments') page = <DevelopmentsView />;
+  else if (cur.view === 'context') page = <ContextView />;
   else if (cur.view === 'videoreview') page = <VideoReview />;
   else if (cur.view === 'kit') page = cur.param && cur.param.n ? <KitCard key={paramKey} k={cur.param} onClose={back} /> : <Empty>Equipment not found.</Empty>;
   else if (cur.view === 'dev') { const it = DEVELOPMENTS.items.find((x) => x.id === cur.param); page = it ? <DevelopmentCard key={paramKey} item={it} startOpen onClose={back} /> : <Empty>This item is no longer listed.</Empty>; }

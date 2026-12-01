@@ -18,3 +18,4 @@ export { APP_DATA } from './app_data.js';
 export { GLOSSARY } from './glossary.js';
 export { LEVELS } from './levels.js';
 export { LESSONS } from './lessons.js';
+export { CONTEXT } from './context.js';
