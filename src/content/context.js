@@ -1,6 +1,6 @@
 // "Artillery in Context": a plain-English introduction for the general public (owner's public-level guide, Dec 2026).
 // Encyclopedia-level only: history, weapon families, roles, news debates, law and concepts. No operating instructions.
-// cards: { id, title, minutes, lead, paras [], sources [ {title, publisher, year, url} ], videos [ {v, t, ch} ], diagram? }
+// cards: { id, title, minutes, lead, paras [], sources [ {title, publisher, year, url} ], videos [ {v, t, ch} ] (the first plays; the rest show as links), diagram? }
 export const CONTEXT = {
   title: 'Artillery in Context',
   intro: 'New to artillery? Start here. Seven short reads explain what artillery is, where it came from, why armies have it, why it is in the news, the laws that limit it, and how modern militaries connect it to drones and sensors. No military background needed.',
@@ -20,8 +20,8 @@ export const CONTEXT = {
         { title: 'Royal Artillery', publisher: 'National Army Museum (UK)', year: 'undated', url: 'https://www.nam.ac.uk/explore/royal-artillery' }
       ],
       videos: [
-        { v: 'Tf5rcvCsL3A', t: 'The Restoration of an 18-pounder Field Gun', ch: 'National Army Museum (UK)' },
-        { v: 'b60E3yEubAg', t: 'Germany to send self-propelled howitzer artillery to Ukraine | DW News', ch: 'DW News' }
+        { v: 'b60E3yEubAg', t: 'Germany to send self-propelled howitzer artillery to Ukraine | DW News', ch: 'DW News' },
+        { v: 'Tf5rcvCsL3A', t: 'The Restoration of an 18-pounder Field Gun', ch: 'National Army Museum (UK)' }
       ]
     },
     {

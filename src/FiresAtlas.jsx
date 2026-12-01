@@ -2723,8 +2723,9 @@ function ContextView() {
           {c.diagram === 'connect' && <ContextConnect />}
           {c.paras.map((p, j) => <p key={j} className="text-base leading-relaxed"><TermText text={p} /></p>)}
           {asList(c.videos).length > 0 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-              {c.videos.map((v) => <VideoClip key={v.v} c={{ ...v, ok: true }} />)}
+            <div className="pt-1 sm:max-w-md">
+              <VideoClip c={{ ...c.videos[0], ok: true }} />
+              <OtherVideos clips={c.videos.slice(1).map((v) => ({ ...v, ok: true }))} />
             </div>
           )}
           {asList(c.sources).length > 0 && (
