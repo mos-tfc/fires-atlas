@@ -1,6 +1,6 @@
 // "Artillery in Context": a plain-English introduction for the general public (owner's public-level guide, Dec 2026).
 // Encyclopedia-level only: history, weapon families, roles, news debates, law and concepts. No operating instructions.
-// cards: { id, title, minutes, lead, paras [], sources [ {title, publisher, year, url} ], videos [ {v, t, ch} ] (the first plays; the rest show as links), diagram? }
+// cards: { id, title, minutes, lead, paras [], sources [ {title, publisher, year, url} ], videos [ {v, t, ch} ] (exactly one: the clip that best shows what the card explains), diagram? }
 export const CONTEXT = {
   title: 'Artillery in Context',
   intro: 'New to artillery? Start here. Seven short reads explain what artillery is, where it came from, why armies have it, why it is in the news, the laws that limit it, and how modern militaries connect it to drones and sensors. No military background needed.',
@@ -20,8 +20,7 @@ export const CONTEXT = {
         { title: 'Royal Artillery', publisher: 'National Army Museum (UK)', year: 'undated', url: 'https://www.nam.ac.uk/explore/royal-artillery' }
       ],
       videos: [
-        { v: 'b60E3yEubAg', t: 'Germany to send self-propelled howitzer artillery to Ukraine | DW News', ch: 'DW News' },
-        { v: 'Tf5rcvCsL3A', t: 'The Restoration of an 18-pounder Field Gun', ch: 'National Army Museum (UK)' }
+        { v: 'b60E3yEubAg', t: 'Germany to send self-propelled howitzer artillery to Ukraine | DW News', ch: 'DW News' }
       ]
     },
     {
@@ -41,8 +40,7 @@ export const CONTEXT = {
         { title: 'Proliferation of Precision Strike: Issues for Congress (R42539)', publisher: 'Congressional Research Service', year: 'undated', url: 'https://www.everycrsreport.com/reports/R42539.html' }
       ],
       videos: [
-        { v: '1pjY9W-S3cI', t: 'Sound Ranging and the End of The War', ch: 'Imperial War Museums' },
-        { v: 'rMCZHdAshaE', t: 'Why did the British Army build fake trees?', ch: 'Imperial War Museums' }
+        { v: '1pjY9W-S3cI', t: 'Sound Ranging and the End of The War', ch: 'Imperial War Museums' }
       ]
     },
     {
@@ -76,8 +74,7 @@ export const CONTEXT = {
         { title: 'Artillery in Present and Future High-Intensity Operations', publisher: 'Istituto Affari Internazionali (IAI)', year: '2024', url: 'https://www.iai.it/sites/default/files/iai2410.pdf' }
       ],
       videos: [
-        { v: 'NZOEgFLCvLU', t: 'Why the 155mm Shell Is One of the World’s Most Wanted Objects Now | WSJ', ch: 'The Wall Street Journal' },
-        { v: 'RLmGoKiPDcw', t: 'How long range missiles striking inside Russia will change the Ukraine war | BBC News', ch: 'BBC News' }
+        { v: 'NZOEgFLCvLU', t: 'Why the 155mm Shell Is One of the World’s Most Wanted Objects Now | WSJ', ch: 'The Wall Street Journal' }
       ]
     },
     {
@@ -97,8 +94,7 @@ export const CONTEXT = {
         { title: 'FAQ: Anti-personnel mine ban convention', publisher: 'International Committee of the Red Cross', year: '2026', url: 'https://www.icrc.org/en/article/FAQ-anti-personnel-mine-ban-convention-ottawa-treaty' }
       ],
       videos: [
-        { v: 'HwpzzAefx9M', t: 'What are the Rules of War? | The Laws of War | ICRC', ch: 'ICRC' },
-        { v: 'ImEseoqWpm8', t: 'This is how explosive weapons cause harm to civilians in populated areas', ch: 'ICRC' }
+        { v: 'HwpzzAefx9M', t: 'What are the Rules of War? | The Laws of War | ICRC', ch: 'ICRC' }
       ]
     },
     {
@@ -116,8 +112,7 @@ export const CONTEXT = {
         { title: 'Autonomous Weapon Systems and International Humanitarian Law: Selected Issues', publisher: 'International Committee of the Red Cross', year: '2026', url: 'https://www.icrc.org/en/article/autonomous-weapon-systems-and-international-humanitarian-law-selected-issues' }
       ],
       videos: [
-        { v: 'xOyrr_hTUHo', t: 'Why it’s so much harder to hide on the battlefield | The Economist', ch: 'The Economist' },
-        { v: 'kIZEaw74Uiw', t: 'Autonomous weapons: Who is responsible when AI decides to kill?', ch: 'ICRC' }
+        { v: 'xOyrr_hTUHo', t: 'Why it’s so much harder to hide on the battlefield | The Economist', ch: 'The Economist' }
       ]
     }
   ],
