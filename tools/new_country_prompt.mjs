@@ -34,6 +34,7 @@ p('SOURCE RULES (read first)',
   '- When a claim rests on a named outlet (for example a defence magazine or think tank), link that outlet’s own article, not a page that repeats it.',
   '- If sources disagree, give each figure with its own source. Do not average them.',
   '- OWN LANGUAGE FIRST: for each army, search its official sites in its own language before English (for example Japanese on mod.go.jp, Chinese on mod.gov.cn and 81.cn, Russian on mil.ru and redstar.ru, Korean on mnd.go.kr, Malay on army.mod.gov.my, Indonesian on tniad.mil.id, Hindi or English on pib.gov.in). Give the original-language title with an English translation.',
+  '- QUOTE EVERY FACT: after each source, add "Key quote:" and copy, word for word in the page’s original language, the sentence that supports the fact (one to two sentences, no paraphrase, no ellipses inside). A fact without a matching quote will be dropped.',
   '- Do not fill gaps with doctrine or figures from other armies. Write "Not found in open sources: ..." instead.',
   '- Do not use personal social-media accounts as sources for organisation or order of battle.', '');
 
