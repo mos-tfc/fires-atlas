@@ -2283,7 +2283,7 @@ function VideoLibrary() {
   const all = [];
   Object.keys(VIDEO_LINKS).sort((a, b) => a.localeCompare(b)).forEach((n) => {
     const m = VIDEO_META[n] || { c: ['Others'], k: '', o: '' };
-    videosFor(n).slice(0, 1).forEach((c) => all.push({ n, c, m })); // one tile per system (its main clip); the card shows all its clips
+    videosFor(n).forEach((c) => all.push({ n, c, m }));
   });
   // A clip filed under two systems (e.g. a gun and its resupply vehicle) is shown once.
   { const seen = new Set(); for (let i = all.length - 1; i >= 0; i--) { if (seen.has(all[i].c.v)) all.splice(i, 1); else seen.add(all[i].c.v); } }
