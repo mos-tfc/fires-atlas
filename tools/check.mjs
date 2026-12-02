@@ -125,6 +125,25 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const name of dataNames) if (!cov[name]) fail(`Data set ${name} is not in ops/research/PROMPT_COVERAGE.json: add a part to tools/new_country_prompt.mjs that asks for it, then list it there`);
 }
 
+// L34: armies that train together should have linked entries (Map > Linked Entries), so a learner can compare them.
+{
+  const byId = new Map(D.APP_DATA.map((e) => [e.id, e]));
+  const linked = new Set();
+  for (const e of D.APP_DATA) for (const r of e.relatedIds || []) {
+    const o = byId.get(r);
+    if (o && o.country && e.country && o.country !== e.country) linked.add([e.country, o.country].sort().join('|'));
+  }
+  const missing = new Map();
+  for (const x of D.EXERCISES) {
+    const a = x.armies || [];
+    for (let i = 0; i < a.length; i++) for (let j = i + 1; j < a.length; j++) {
+      const k = [a[i], a[j]].sort().join('|');
+      if (!linked.has(k)) missing.set(k, (missing.get(k) || []).concat(x.name));
+    }
+  }
+  for (const [k, ex] of missing) warn(`Map: ${k.replace('|', ' and ')} train together (${[...new Set(ex)].join(', ')}) but have no linked entries (Liaison, L34)`);
+}
+
 // L33: the site serves the committed public/app.js, so it must match a fresh build of src/.
 {
   const { spawnSync } = await import('node:child_process');

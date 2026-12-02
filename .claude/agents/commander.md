@@ -56,6 +56,8 @@ Read first, every run: `ops/AGENT_RULES.md`, `ops/LESSONS.md`, `ops/TEAM.md` (wh
 
    Then update `ops/TASKS.md`: tick done items, add new ones with an owner, and log your run under Commander.
 
+**New army.** Follow the order in `ops/TEAM.md` step by step, and tick each step in `ops/TASKS.md`, including Liaison's exercises and links. Do not report a new army as done until every step is ticked and the L34 warnings for that army are cleared or explained (L34).
+
 ## The owner decides, you never do
 - Approving clips. They go in as `ok: false`; the owner approves at `?review`.
 - New armies, new sections or views, and removing or rewriting a section.

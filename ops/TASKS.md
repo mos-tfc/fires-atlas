@@ -56,6 +56,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 ### Commander
 - 2026-12-02 · Team set up: Commander (manager) and Engineer added, recce-thailand added, ops/TEAM.md coverage map; Adjutant now reports to Commander; research runs through the Antigravity CLI · Done
 - 2026-12-02 · Cloud routines changed to checks only (owner decision): Weekly Checks and Instructor Checks write task reports to ops/inbox/ on branch agent/checks; Commander reads them each run · Done
+- 2026-12-02 · Singapore–Thailand Map link fixed: Kocha Singa added (MINDEF, 25th and 26th editions), Cobra Gold participants completed (MINDEF 6 Mar 2026), 10 reciprocal entry links. L34 check added · Done
 ### Engineer
 - 2026-12-02 · tools/check.mjs now fails when public/app.js is out of date (L33) · Done
 ### Herald
@@ -81,6 +82,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-11-21 · Malaysia: 5 lessons, 35 exercises, comparisons with the US and Indonesia · Done
 - 2026-11-20 · Indonesia: 5 lessons, 35 exercises (mostly scenario, one predict each on Indonesia's choices) · Done
 ### Liaison
+- 2026-12-02 · OPEN (tasked by Commander): 16 army pairs exercise together but have no linked entries (check.mjs L34 warnings). Priority: bilateral partners first (Australia–Indonesia, Australia–Malaysia, Malaysia–Thailand), then Cobra Gold and Talisman Sabre pairs where a comparison teaches something; confirm full participant lists from official releases (Talisman Sabre 2025, Super Garuda Shield 2025) · Open
 - 2026-11-21 · 19 links: added Freedom Shield (US–ROK), Southern Jackaroo (AUS–US–JPN–ROK), Joint Sea (China–Russia, naval), Operation Interflex/Kudu (Ukraine–Australia, training programme), Kursk (North Korea–Russia, operational cooperation); full 2025 participant lists for Super Garuda Shield (13 nations) and Talisman Sabre (19 nations). Every army now linked. Sources: official releases and established press; defence.gov.au and .mil pages verified by search (blocked to scripts) · Done
 - 2026-11-21 · EXERCISES data (14 exercises, 9 army-to-army links) built from entries; Military Map 'Joint Exercises' mode; 'Trains with' on country pages; check.mjs validates exercises. Next: confirm full participant lists against official releases (e.g. other nations at Super Garuda Shield and Talisman Sabre), add Korean and Japanese–Australian exercises · Open
 - 2026-11-21 · Created. Exercises previously lived only inside each army's entries (17 named: Super Garuda Shield, Talisman Sabre, Keris Strike, Lembing Sakti, Wallaby, Tiger Balm, Forging Sabre, Thunder Warrior, Keris MAREX, Bersama Shield, Bersama Lima, Dynamic Front, Bold Quest, Orient Shield, CSTO exercises); no cross-army exercise view yet · Open (owner decision)
