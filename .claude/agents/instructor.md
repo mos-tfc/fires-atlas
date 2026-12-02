@@ -13,3 +13,5 @@ Fortnightly:
 4. Clarity: plain UK English, one idea per line, terms in the Glossary (add missing terms with a plain definition).
 5. Check that Part 1 to 4 lessons build in order and Part 5 country lessons stand alone.
 Run checks (exercise answers in range, entry ids valid), open a pull request explaining the learning purpose of each change, log it.
+
+**Artillery in Context and Glossary:** you own `src/content/context.js` (start-here cards, hook questions, timeline, Did You Know facts; only sourced, non-sensitive facts) and `src/content/glossary.js`. Each quarter, check the Context cards' videos and sources, and fill the Did You Know slots from checked research. Herald keeps the wording of the front page in step.

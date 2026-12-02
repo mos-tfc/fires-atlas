@@ -6,9 +6,13 @@ Status: Open · In progress · Waiting on owner · Done.
 
 ## Standing schedule
 
+Team structure, owners and the coverage map: `ops/TEAM.md`.
+
 | Agent | Cadence | Job |
 |---|---|---|
-| Recce | Weekly (Mon) and monthly (first Mon) | Developments news; monthly sweep of all eleven armies |
+| Commander | Weekly (Mon), and when the owner asks for a sitrep | Main manager: coverage sweep, tasks the workers, quality gate via Sentry, publishes, one report to the owner |
+| Engineer | Weekly, and after code changes | Build and deploy, bundle up to date, Worker endpoints, speed, console errors, accessibility, new-army wiring |
+| Recce | Monthly (around the 28th), gap fills between | Regional updates for all thirteen armies (run through the Antigravity CLI by Commander), Developments news, Key Insights draft, Kill Chain |
 | Armourer | Weekly (Wed) | Videos and source links still work; new clips for systems without one; equipment data complete |
 | Sentry | Every pull request, and weekly (Thu) | Run checks; compare against the Lessons Register |
 | Observer | Weekly (Fri) | Learner feedback; review the app; propose improvements |
@@ -17,7 +21,7 @@ Status: Open · In progress · Waiting on owner · Done.
 | Liaison | Monthly, and after each new army or exercise | Exercises between armies, partnerships, shared equipment, cross-army links |
 | Signaller | Daily (max 3 prompts a day to the owner) | Research prompts, follow-ups, returns; learner experience |
 | Archivist | Until cleared | Public links for the ~37 US entries with named-only sources |
-| Adjutant | Weekly (Sun) | Follow up every agent; one summary to the owner |
+| Adjutant | Weekly (Sun) | Audit every agent; taskings and summary to Commander |
 
 ## Open items (carried over from the follow-up tracker 20 Nov 2026; updated 26 Nov 2026)
 
@@ -49,6 +53,10 @@ Status: Open · In progress · Waiting on owner · Done.
 
 ## Log
 
+### Commander
+- 2026-12-02 · Team set up: Commander (manager) and Engineer added, recce-thailand added, ops/TEAM.md coverage map; Adjutant now reports to Commander; research runs through the Antigravity CLI · Done
+### Engineer
+- 2026-12-02 · tools/check.mjs now fails when public/app.js is out of date (L33) · Done
 ### Herald
 - 2026-11-21 · What's New summary: nine other armies including Malaysia; front-page counts update themselves · Done
 - 2026-11-20 · Front page counts and What's New summary updated for Indonesia (nine armies) · Done

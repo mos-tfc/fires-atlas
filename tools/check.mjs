@@ -125,6 +125,23 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const name of dataNames) if (!cov[name]) fail(`Data set ${name} is not in ops/research/PROMPT_COVERAGE.json: add a part to tools/new_country_prompt.mjs that asks for it, then list it there`);
 }
 
+// L33: the site serves the committed public/app.js, so it must match a fresh build of src/.
+{
+  const { spawnSync } = await import('node:child_process');
+  const os = await import('node:os');
+  const path = await import('node:path');
+  const root = new URL('..', import.meta.url).pathname;
+  const tmp = path.join(os.tmpdir(), `fa-app-check-${process.pid}.js`);
+  const r = spawnSync('bun', ['build', 'src/main.jsx', '--production', '--external', 'react', '--external', 'react-dom',
+    '--external', 'lucide-react', '--outfile', tmp], { cwd: root, env: { ...process.env, NODE_ENV: 'production' }, encoding: 'utf8' });
+  if (r.error || r.status !== 0) warn('Could not rebuild to check public/app.js (bun missing or build failed): run ./build.sh before publishing');
+  else {
+    const fresh = fs.readFileSync(tmp), committed = fs.readFileSync(path.join(root, 'public/app.js'));
+    if (!fresh.equals(committed)) fail('public/app.js is out of date with src/: run ./build.sh and commit public/app.js (L33)');
+    fs.rmSync(tmp, { force: true });
+  }
+}
+
 console.log(`Content ${D.CONTENT.version}: ${D.APP_DATA.length} entries, ${D.GLOSSARY.length} terms, ${D.LESSONS.length} lessons, ${exercises} exercises, ${D.TOPICS.length} topics`);
 console.log(`Equipment ${kits.size} systems; videos ${clips} clips (${live} live, ${clips - live} pending)`);
 warns.forEach((w) => console.log('WARN ' + w));

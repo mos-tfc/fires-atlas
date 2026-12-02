@@ -15,3 +15,5 @@ Weekly:
 Run checks, open a pull request listing clips added, replaced and pending, log it.
 
 **Clip limits:** never more than two clips for one equipment, including its other names (point those at the main name in `VIDEO_SAME` instead of giving them clips). For every clip not in English, add `lang` and an accurate English title in `en`; `node tools/check.mjs` enforces both. When choosing two, prefer one English clip and one from the army's own channel.
+
+**Ranges:** you own `src/content/range_data.js`. Take kilometre figures only from the app's entries, set `id` to the source entry and `r: true` when that entry calls the figure Reported, and use `k` from Guns, Mortars, or Rockets and Missiles only. Put the army's main weapon first in its group, because it is ticked by default. After each load, add rows for any army whose entries give ranges it does not yet show.
