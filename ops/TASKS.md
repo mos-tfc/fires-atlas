@@ -55,6 +55,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 
 ### Commander
 - 2026-12-02 · Team set up: Commander (manager) and Engineer added, recce-thailand added, ops/TEAM.md coverage map; Adjutant now reports to Commander; research runs through the Antigravity CLI · Done
+- 2026-12-02 · Cloud routines changed to checks only (owner decision): Weekly Checks and Instructor Checks write task reports to ops/inbox/ on branch agent/checks; Commander reads them each run · Done
 ### Engineer
 - 2026-12-02 · tools/check.mjs now fails when public/app.js is out of date (L33) · Done
 ### Herald

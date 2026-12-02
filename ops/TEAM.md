@@ -23,7 +23,7 @@ Owner (decides: clips, new armies, Key Insights, merges of new features, rules)
 
 **Workers launch only from the main session.** Subagents cannot launch subagents, so Commander runs as the main session. Run it with `claude --agent commander`, or tell the session "act as Commander". Commander launches every worker, including Recce's country researchers.
 
-Cloud routines run as subagents with most websites blocked. They do checks and produce taskings, not research. Research that needs the web runs in the main session on the VPS, through the Antigravity CLI (`/workspace/.tools/agy-research.sh`).
+**Cloud routines check only (owner decision, 2 Dec 2026).** The Weekly Checks (Mon 06:00 SGT) and Instructor Checks (alternate Wed 06:00 SGT) run in the cloud, where most websites are blocked. They never edit the app and never hand prompts to the owner. Each writes one report of findings and tasks to `ops/inbox/<date>-<routine>.md` on the branch `agent/checks`. Commander reads that inbox at the start of every run and decides what to act on. Research that needs the web runs in the main session on the VPS, through the Antigravity CLI (`/workspace/.tools/agy-research.sh`).
 
 ## Coverage map
 
