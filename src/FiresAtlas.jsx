@@ -3494,6 +3494,15 @@ const authorMode = (() => {
   } catch (err) { return false; }
 })();
 
+// Public visitor total (the true count from the website's own counter). Today, week and month are on the author's private page.
+function VisitTotal() {
+  const { t } = useApp();
+  const [n, setN] = useState(null);
+  useEffect(() => { if (counterBase()) counter('get', 'visits').then(setN).catch(() => {}); }, []);
+  if (n === null) return null;
+  return <div className={`text-sm ${t.muted}`}>Total visits: <span className="font-semibold">{n.toLocaleString('en-GB')}</span></div>;
+}
+
 function MoreView() {
   const { t, state, update, go, storageOk } = useApp();
   const [paste, setPaste] = useState('');
@@ -3573,8 +3582,13 @@ function MoreView() {
         <div className="font-bold">For the author</div>
         <p className={`mt-1 text-sm ${t.muted}`}>A plain-text copy of every entry. Paste it into the monthly research prompt so the check starts from what the app says now.</p>
         <div className="mt-3"><CopyBox text={contentAsText} label="Copy all content as text" /></div>
+        {counterBase() && <div className="mt-3">
+          <a href="/admin/stats" target="_blank" rel="noreferrer" className={`inline-flex items-center gap-2 min-h-[44px] px-4 rounded-lg text-base font-semibold ${t.btn2}`}>Open visitor statistics</a>
+          <p className={`mt-1 text-xs ${t.muted}`}>Today, last 7 days, this month and the total. Uses the same password as the feedback page.</p>
+        </div>}
       </Card>}
 
+      <VisitTotal />
       <div className={`text-sm leading-relaxed ${t.faint}`}>
         Fires Atlas · content version {CONTENT.version} · {APP_DATA.length} entries, {LESSONS.length} lessons, {GLOSSARY.length} terms.
         Built from open sources only. Each entry carries a confidence label and its sources; check the source before relying on a detail.

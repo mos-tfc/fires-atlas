@@ -24,6 +24,7 @@ A preference stays in force until the owner changes it. A change replaces the ro
 | P10 | The credit at the foot of every page reads "Curated by Ivan Toh" (the owner's choice, 3 Dec 2026; it replaces "ITCH"). Keep the front page's "Who it is for" line as the owner wrote it. The owner's name appears only in that credit and the README, never in commits, which use the noreply address. | 18 Nov and 3 Dec 2026 | Herald | Herald |
 | P11 | Learn is the home section. Lessons show a time label per lesson only, with no totals or countdowns. | 24 Nov 2026 | Herald, Engineer | Observer |
 | P12 | One force per country, its main army (`MAIN_ARMY`), in Compare and in the Library Force filter; the US keeps both the US Army and the USMC. | 1 and 3 Dec 2026 | Engineer | Engineer (new army wiring) |
+| P39 | Visitor statistics: the site shows only the total visits, and only the true count from its own counter. Today, last 7 days and this month are for the owner only, on the password-protected /admin/stats page (same password as feedback). Never display figures that did not come from the app's own counter. | 3 Dec 2026 | Engineer | Engineer |
 | **Glossary** | | | | |
 | P13 | Every term names the armies that use it (`armies`). It is General (`[]`) only if every army uses it the same way. | 3 Dec 2026 | Instructor | check.mjs (fails) |
 | P14 | Glossary cards are closed until tapped (Open all / Close all), so the list stays short. | 3 Dec 2026 | Engineer | Observer |

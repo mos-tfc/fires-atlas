@@ -118,6 +118,51 @@ ${list || '<p>No feedback yet.</p>'}</body></html>`;
 // ---------- shared totals ----------
 // GET /api/count/<name> reads a total; POST adds one. Totals carried over from the earlier counter service on 19 Nov 2026.
 const COUNT_START = { supporters: 7, visits: 27 };
+// Singapore date (UTC+8), daysAgo days back, as YYYY-MM-DD.
+function sgDate(daysAgo) {
+  return new Date(Date.now() + 8 * 3600 * 1000 - daysAgo * 86400 * 1000).toISOString().slice(0, 10);
+}
+
+// GET /admin/stats: visitor statistics for the author only, behind the same password as /admin/feedback.
+// Public pages show only the total. Daily tallies start on the day this page was added (3 Dec 2026).
+async function adminStats(request, env) {
+  if (!env.FEEDBACK_PASSWORD) return new Response('Set the FEEDBACK_PASSWORD secret first.', { status: 503 });
+  if (!authorised(request, env)) {
+    return new Response('Password required', { status: 401, headers: { 'WWW-Authenticate': 'Basic realm="Fires Atlas statistics", charset="UTF-8"', 'Cache-Control': 'no-store' } });
+  }
+  if (!env.FEEDBACK) return new Response('Storage is not set up yet.', { status: 503 });
+  let total = parseInt((await env.FEEDBACK.get('count:visits')) || '', 10);
+  if (!Number.isFinite(total)) total = COUNT_START.visits;
+  const days = [];
+  for (let i = 0; i < 60; i++) days.push(sgDate(i));
+  const vals = await Promise.all(days.map(async (d) => parseInt((await env.FEEDBACK.get('day:visits:' + d)) || '0', 10) || 0));
+  const byDay = Object.fromEntries(days.map((d, i) => [d, vals[i]]));
+  const today = vals[0];
+  const week = vals.slice(0, 7).reduce((a, b) => a + b, 0);
+  const month = days.filter((d) => d.slice(0, 7) === days[0].slice(0, 7)).reduce((a, d) => a + byDay[d], 0);
+  const data = { today, last7Days: week, thisMonth: month, total, dates: 'Singapore time; daily tallies start 3 Dec 2026', byDay };
+  if (new URL(request.url).searchParams.get('format') === 'json') {
+    return new Response(JSON.stringify(data, null, 2), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+  }
+  const fmt = (n) => n.toLocaleString('en-GB');
+  const rows = days.slice(0, 30).map((d) => `<tr><td>${d}</td><td>${fmt(byDay[d])}</td></tr>`).join('');
+  const html = `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Fires Atlas statistics</title><style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px;background:#f8fafc;color:#0f172a}
+@media (prefers-color-scheme:dark){body{background:#0f172a;color:#e2e8f0}td,th{border-color:#334155}.tile{background:#1e293b;border-color:#334155}}
+h1{font-size:24px;margin:8px 0 16px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{border:1px solid #e2e8f0;border-radius:12px;padding:12px;background:#fff}.n{font-size:28px;font-weight:700}.l{font-size:14px;opacity:.75}
+table{width:100%;border-collapse:collapse;margin-top:16px}td,th{text-align:left;padding:6px 4px;border-bottom:1px solid #e2e8f0}p{font-size:14px;opacity:.75}
+</style></head><body><h1>Visitor statistics</h1>
+<div class="grid"><div class="tile"><div class="n">${fmt(today)}</div><div class="l">Today</div></div>
+<div class="tile"><div class="n">${fmt(week)}</div><div class="l">Last 7 days</div></div>
+<div class="tile"><div class="n">${fmt(month)}</div><div class="l">This month</div></div>
+<div class="tile"><div class="n">${fmt(total)}</div><div class="l">Total (shown publicly)</div></div></div>
+<p>A visit is counted once per browser, the first time it opens Fires Atlas. Dates are Singapore time. Daily tallies start on 3 December 2026; the total includes earlier visits.</p>
+<table><thead><tr><th>Date</th><th>Visits</th></tr></thead><tbody>${rows}</tbody></table></body></html>`;
+  return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
+}
+
 async function count(request, env, name) {
   if (!Object.prototype.hasOwnProperty.call(COUNT_START, name)) return new Response('Not found', { status: 404 });
   if (!env.FEEDBACK) return new Response('Storage is not set up yet.', { status: 503 });
@@ -129,6 +174,12 @@ async function count(request, env, name) {
     if (origin && new URL(origin).host !== new URL(request.url).host) return new Response('Forbidden', { status: 403 });
     n += 1;
     await env.FEEDBACK.put(key, String(n));
+    // Visits are also tallied per day (Singapore date) for the author's private statistics page.
+    if (name === 'visits') {
+      const dayKey = 'day:visits:' + sgDate(0);
+      const d = parseInt((await env.FEEDBACK.get(dayKey)) || '0', 10) || 0;
+      await env.FEEDBACK.put(dayKey, String(d + 1));
+    }
   } else if (request.method !== 'GET') {
     return new Response('Method not allowed', { status: 405 });
   }
@@ -142,6 +193,7 @@ export default {
     if (url.pathname === '/api/feedback') return feedback(request, env);
     if (url.pathname.startsWith('/api/count/')) return count(request, env, url.pathname.slice('/api/count/'.length));
     if (url.pathname === '/admin/feedback') return adminFeedback(request, env);
+    if (url.pathname === '/admin/stats') return adminStats(request, env);
     if (url.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
     return env.ASSETS.fetch(request);
   }
