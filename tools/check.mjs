@@ -125,6 +125,17 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const name of dataNames) if (!cov[name]) fail(`Data set ${name} is not in ops/research/PROMPT_COVERAGE.json: add a part to tools/new_country_prompt.mjs that asks for it, then list it there`);
 }
 
+// Glossary terms name the armies that use them (empty list = a general term); country topics need a flag.
+{
+  const armies = new Set((src.match(/const COUNTRY_COLOUR = \{([^}]*)\}/) || ['', ''])[1].match(/'[^']+'|[A-Z][a-z]+(?=:)/g).map((x) => x.replace(/'/g, '')));
+  for (const g of D.GLOSSARY) {
+    if (!Array.isArray(g.armies)) fail(`Glossary ${g.term}: no armies list (use [] for a general term)`);
+    else for (const a of g.armies) if (!armies.has(a)) fail(`Glossary ${g.term}: unknown army "${a}"`);
+  }
+  const { FLAG_SVG } = await import('../src/content/flags.js');
+  for (const tp of D.TOPICS) if (tp.country && !FLAG_SVG[tp.country]) fail(`Topic ${tp.key}: no flag for ${tp.country} in src/content/flags.js`);
+}
+
 // L34: armies that train together should have linked entries (Map > Linked Entries), so a learner can compare them.
 {
   const byId = new Map(D.APP_DATA.map((e) => [e.id, e]));

@@ -13,6 +13,7 @@ import {
   VIDEO_META, RANGE_DATA, EXERCISES, KILL_CHAINS, APP_DATA,
   GLOSSARY, LEVELS, LESSONS, CONTEXT
 } from './content/index.js';
+import { flagSrc } from './content/flags.js';
 
 // ==========================================
 // APP LOGIC (nothing below needs to change when content is added or updated)
@@ -87,6 +88,13 @@ const TOPIC_ICON = { liaison: Users, 'cannon-artillery': Crosshair, 'rocket-miss
   'ammunition-effects': Zap, 'target-acquisition': Target, 'technical-fire-direction': Calculator, 'digital-fires-c2': Cpu,
   'counterfire-survivability': Shield, sustainment: Truck };
 const topicIcon = (topic) => (topic && (topic.country ? Flag : TOPIC_ICON[topic.key])) || BookOpen;
+// A country topic shows its national flag (4:3, outlined so white flags stay visible); other topics keep their icon.
+function TopicIcon({ topic, size, className }) {
+  const src = topic && topic.country ? flagSrc(topic.country) : null;
+  if (src) return <img src={src} alt="" aria-hidden="true" width={Math.round(size * 4 / 3)} height={size}
+    className={`inline-block shrink-0 rounded-[2px] ring-1 ring-black/15 object-cover ${className || ''}`} style={{ width: Math.round(size * 4 / 3), height: size }} />;
+  return React.createElement(topicIcon(topic), { size, className });
+}
 const topicName = (key) => { const x = TOPICS.find((y) => y.key === key); return x ? (x.country ? x.country + ': ' + x.name : x.name) : key; };
 
 // Glossary lookup, including aliases (for example CFL and FSCL).
@@ -597,7 +605,7 @@ function Library() {
               return (
                 <div key={tp.key}>
                   <div className={`flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>
-                    {React.createElement(topicIcon(tp), { size: 14 })} {tp.name} · {inTopic.length}
+                    <TopicIcon topic={tp} size={14} /> {tp.name} · {inTopic.length}
                   </div>
                   <div className="grid grid-cols-2 gap-2 sm:gap-3">
                     {inTopic.map((e) => <EntryTile key={e.id} entry={e} query={q} />)}
@@ -1244,18 +1252,30 @@ function GlossaryList() {
   const { t } = useApp();
   const [q, setQ] = useState('');
   const [letter, setLetter] = useRemembered('glossary.letter', 'A');
+  const [army, setArmy] = useRemembered('glossary.army', null);
   const needle = q.trim().toLowerCase();
-  const has = new Set(GLOSSARY.map((g) => termLetter(g.term)));
-  // A search looks through every letter; otherwise only the chosen letter is shown.
-  const list = GLOSSARY.filter((g) => needle
+  // armies: the armies that use a term; an empty list means a general term used by every army.
+  const armiesOf = (g) => asList(g.armies);
+  const inArmy = (g) => !army || (army === 'General' ? armiesOf(g).length === 0 : armiesOf(g).includes(army));
+  const pool = GLOSSARY.filter(inArmy);
+  const has = new Set(pool.map((g) => termLetter(g.term)));
+  const armyCount = (a) => GLOSSARY.filter((g) => (a === 'General' ? armiesOf(g).length === 0 : armiesOf(g).includes(a))).length;
+  const armyOptions = [{ value: 'General', label: 'General (' + armyCount('General') + ')' }]
+    .concat(Object.keys(COUNTRY_COLOUR).sort(byCountry).filter((a) => armyCount(a)).map((a) => ({ value: a, label: a + ' (' + armyCount(a) + ')' })));
+  // A search looks through every letter; otherwise only the chosen letter is shown. The army filter applies to both.
+  const list = pool.filter((g) => needle
     ? (g.term + ' ' + g.full + ' ' + (g.plain || '')).toLowerCase().includes(needle)
-    : (letter === 'All' || termLetter(g.term) === letter))
+    : (letter === 'All' || army || termLetter(g.term) === letter))
     .slice().sort((x, y) => x.term.localeCompare(y.term));
   return (
     <div className="space-y-3">
       <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Find a term or abbreviation"
         className={`w-full min-h-[44px] rounded-lg border px-3 text-base ${t.input}`} />
-      <div className="flex flex-wrap gap-1" role="group" aria-label="First letter">
+      <div className="flex flex-wrap items-center gap-2">
+        <Pick label="Used by" value={army} options={armyOptions} onChange={setArmy} />
+        {army && <button type="button" onClick={() => setArmy(null)} className={`text-sm font-semibold ${t.link}`}>Clear</button>}
+      </div>
+      {!army && <div className="flex flex-wrap gap-1" role="group" aria-label="First letter">
         {['All'].concat(GLOSSARY_LETTERS).map((L) => {
           const on = !needle && letter === L;
           const off = L !== 'All' && !has.has(L);
@@ -1264,12 +1284,19 @@ function GlossaryList() {
               className={`min-w-[36px] h-9 px-2 rounded-lg border text-sm font-semibold ${on ? t.chipOn : t.chip} ${off ? 'opacity-30' : ''}`}>{L}</button>
           );
         })}
-      </div>
-      <div className={`text-sm ${t.muted}`}>{needle ? list.length + ' matches across all letters' : list.length + ' of ' + GLOSSARY.length + ' terms' + (letter === 'All' ? '' : ' · ' + letter)}</div>
+      </div>}
+      <div className={`text-sm ${t.muted}`}>{needle ? list.length + ' matches across all letters' + (army ? ' · ' + army : '')
+        : army ? list.length + (army === 'General' ? ' general terms, used by every army' : ' terms used by ' + army)
+        : list.length + ' of ' + GLOSSARY.length + ' terms' + (letter === 'All' ? '' : ' · ' + letter)}</div>
       <div className="grid grid-cols-2 gap-2 sm:gap-3">
         {list.map((g) => (
           <div key={g.term} className={`rounded-xl border p-3 sm:p-4 min-w-0 ${t.card}`}>
             <div className="font-bold text-sm sm:text-base break-words">{g.term}</div>
+            <div className={`mt-0.5 flex flex-wrap gap-x-2 gap-y-0.5 text-xs font-medium ${t.muted}`}>
+              {armiesOf(g).length ? armiesOf(g).map((a) => (
+                <span key={a} className="inline-flex items-center gap-1"><span className="w-2 h-2 rounded-full shrink-0" style={{ background: countryColour(a) }} />{a}</span>
+              )) : <span>General</span>}
+            </div>
             <div className={`text-xs sm:text-sm ${t.muted}`}>{g.full}</div>
             <p className="mt-1.5 text-sm leading-relaxed">{g.plain || 'Definition not yet added.'}</p>
             {g.context && <p className={`mt-1 text-xs ${t.faint}`}>{g.context}</p>}
@@ -1449,7 +1476,7 @@ function HomeView() {
                         <button key={topic.key} type="button" onClick={() => go('topic', topic.key)} className={`flex flex-col text-left rounded-xl border p-3 sm:p-4 min-w-0 ${t.card}`}>
                           {topic.country && <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.country}`}>{topic.country}</div>}
                           <div className="flex items-start gap-1.5 sm:gap-2">
-                            {React.createElement(topicIcon(topic), { size: 18, className: `shrink-0 mt-0.5 sm:mt-1 ${topic.country ? t.country : t.link}` })}
+                            <TopicIcon topic={topic} size={18} className={`shrink-0 mt-0.5 sm:mt-1 ${topic.country ? t.country : t.link}`} />
                             <div className="font-bold text-sm sm:text-lg leading-snug">{topic.name}</div>
                           </div>
                           <div className={`mt-1 text-xs sm:text-sm line-clamp-3 sm:line-clamp-none ${t.muted}`}>{topic.description}</div>
