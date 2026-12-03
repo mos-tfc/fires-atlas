@@ -2007,27 +2007,27 @@ function ConflictTimeline({ cf, rows }) {
   return (
     <div className={`rounded-xl border p-4 ${t.card}`}>
       <div className="font-semibold">Timeline</div>
-      <div className={`text-xs mt-0.5 mb-3 ${t.muted}`}>Tap a date to read more and see its sources.</div>
+      <div className={`text-xs mt-0.5 mb-3 ${t.muted}`}>Tap a date to see what happened and its sources.</div>
       <ol className={`border-l-2 pl-4 space-y-1 ${t.border}`}>
         {rows.map((r, i) => {
           const ev = splitEvent(r.t); const on = sel === i;
           return (
             <li key={i} className="relative">
               <span className={`absolute -left-[23px] top-3 w-3 h-3 rounded-full ${on ? 'bg-amber-500 ring-4 ring-amber-500/30' : 'bg-teal-500'}`} />
-              <button type="button" onClick={() => setSel(on ? null : i)} aria-expanded={on}
-                className={`w-full text-left rounded-lg px-2 py-1.5 ${on ? t.info : ''}`}>
-                {ev.when && <div className="text-sm font-bold flex items-center gap-1">{ev.when}<ChevronDown size={14} className={`transition-transform ${on ? 'rotate-180' : ''} ${t.muted}`} /></div>}
-                <div className={`text-sm ${on ? '' : t.muted}`}>{ev.head}</div>
-              </button>
-              {on && (
-                <div className="px-2 pb-2">
-                  {ev.more && <p className="text-sm leading-relaxed max-w-[70ch]">{ev.more}</p>}
-                  <div className={`mt-2 text-xs font-bold uppercase tracking-wide ${t.muted}`}>{asList(r.s).length === 1 ? 'Source' : 'Sources'}</div>
-                  <ul className="mt-1 space-y-1.5">
-                    {asList(r.s).map((src, j) => <li key={j} className="text-sm leading-snug"><SourceLine src={src} /></li>)}
-                  </ul>
-                </div>
-              )}
+              <div className={`rounded-lg ${on ? t.info : ''}`}>
+                <button type="button" onClick={() => setSel(on ? null : i)} aria-expanded={on} className="w-full text-left px-2 py-1.5">
+                  <div className="text-sm font-bold flex items-center gap-1">{ev.when || ev.head}<ChevronDown size={14} className={`shrink-0 transition-transform ${on ? 'rotate-180' : ''} ${t.muted}`} /></div>
+                </button>
+                {on && (
+                  <div className="px-2 pb-2.5">
+                    <p className="text-sm leading-relaxed max-w-[70ch]">{ev.when ? ev.head + (ev.more ? ' ' + ev.more : '') : ev.more}</p>
+                    <div className={`mt-2 text-xs font-bold uppercase tracking-wide ${t.muted}`}>{asList(r.s).length === 1 ? 'Source' : 'Sources'}</div>
+                    <ul className="mt-1 space-y-1.5">
+                      {asList(r.s).map((src, j) => <li key={j} className="text-sm leading-snug"><SourceLine src={src} /></li>)}
+                    </ul>
+                  </div>
+                )}
+              </div>
             </li>
           );
         })}
@@ -2091,7 +2091,6 @@ function CaseStudy({ cf }) {
                 </div>
               );
             })()}
-            )}
           </div>
         );
       })}
