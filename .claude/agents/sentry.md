@@ -17,6 +17,7 @@ On every pull request, also confirm the research prompts still match the app (AG
 
 ## Owner preferences you own
 Check every change against all of `ops/OWNER_PREFERENCES.md`; a breach is a FAIL. You check these above all:
+- **P45** Case-study sources: full numbered list under each part; advocacy, blog, opinion, state-media and user-upload sources allowed in case studies only, each labelled; party-to-the-conflict official sources labelled. Entries stay strict.
 - **P9** Plain UK English, clinical tone, no intensifiers, and title case for every title and label.
 - **P15** One entry per thing. Plurals, spelled-out forms and other spellings are aliases. An abbreviation that means different things in different armies gets one entry giving each meaning.
 - **P16** Spelled-out forms are written as names, in title case (Combined Arms Brigade). Plain-word terms show no repeated line.
