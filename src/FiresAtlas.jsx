@@ -88,7 +88,14 @@ const TOPIC_ICON = { liaison: Users, 'cannon-artillery': Crosshair, 'rocket-miss
   'ammunition-effects': Zap, 'target-acquisition': Target, 'technical-fire-direction': Calculator, 'digital-fires-c2': Cpu,
   'counterfire-survivability': Shield, sustainment: Truck };
 const topicIcon = (topic) => (topic && (topic.country ? Flag : TOPIC_ICON[topic.key])) || BookOpen;
-// A country topic shows its national flag (4:3, outlined so white flags stay visible); other topics keep their icon.
+// A national flag (4:3, outlined so white flags stay visible), shown beside an army's name.
+function CountryFlag({ country, size }) {
+  const src = flagSrc(country);
+  if (!src) return null;
+  const w = Math.round(size * 4 / 3);
+  return <img src={src} alt="" aria-hidden="true" width={w} height={size} className="inline-block shrink-0 rounded-[2px] ring-1 ring-black/15 object-cover" style={{ width: w, height: size }} />;
+}
+// A country topic shows its national flag; other topics keep their icon.
 function TopicIcon({ topic, size, className }) {
   const src = topic && topic.country ? flagSrc(topic.country) : null;
   if (src) return <img src={src} alt="" aria-hidden="true" width={Math.round(size * 4 / 3)} height={size}
@@ -1253,6 +1260,8 @@ function GlossaryList() {
   const [q, setQ] = useState('');
   const [letter, setLetter] = useRemembered('glossary.letter', 'A');
   const [army, setArmy] = useRemembered('glossary.army', null);
+  const [open, setOpen] = useState(() => new Set());
+  const [allOpen, setAllOpen] = useState(false);
   const needle = q.trim().toLowerCase();
   // armies: the armies that use a term; an empty list means a general term used by every army.
   const armiesOf = (g) => asList(g.armies);
@@ -1287,21 +1296,36 @@ function GlossaryList() {
       </div>}
       <div className={`text-sm ${t.muted}`}>{needle ? list.length + ' matches across all letters' + (army ? ' · ' + army : '')
         : army ? list.length + (army === 'General' ? ' general terms, used by every army' : ' terms used by ' + army)
-        : list.length + ' of ' + GLOSSARY.length + ' terms' + (letter === 'All' ? '' : ' · ' + letter)}</div>
+        : list.length + ' of ' + GLOSSARY.length + ' terms' + (letter === 'All' ? '' : ' · ' + letter)}
+        {list.length > 0 && <button type="button" onClick={() => { setAllOpen(!allOpen); setOpen(new Set()); }} className={`ml-3 font-semibold ${t.link}`}>{allOpen ? 'Close all' : 'Open all'}</button>}</div>
       <div className="grid grid-cols-2 gap-2 sm:gap-3">
-        {list.map((g) => (
-          <div key={g.term} className={`rounded-xl border p-3 sm:p-4 min-w-0 ${t.card}`}>
-            <div className="font-bold text-sm sm:text-base break-words">{g.term}</div>
-            <div className={`mt-0.5 flex flex-wrap gap-x-2 gap-y-0.5 text-xs font-medium ${t.muted}`}>
-              {armiesOf(g).length ? armiesOf(g).map((a) => (
-                <span key={a} className="inline-flex items-center gap-1"><span className="w-2 h-2 rounded-full shrink-0" style={{ background: countryColour(a) }} />{a}</span>
-              )) : <span>General</span>}
+        {list.map((g) => {
+          // Closed: term, full form and who uses it. Tap to open the meaning and the note. A search with three or fewer results opens them.
+          const isOpen = allOpen ? !open.has(g.term) : (open.has(g.term) || (needle && list.length <= 3));
+          const toggle = () => setOpen((o) => { const n = new Set(o); if (n.has(g.term)) n.delete(g.term); else n.add(g.term); return n; });
+          return (
+            <div key={g.term} className={`rounded-xl border min-w-0 ${t.card} ${isOpen ? 'col-span-2' : ''}`}>
+              <button type="button" onClick={toggle} aria-expanded={!!isOpen} className="w-full text-left p-3 sm:p-4 flex items-start gap-2">
+                <span className="min-w-0 flex-1">
+                  <span className="block font-bold text-sm sm:text-base break-words">{g.term}</span>
+                  <span className={`block text-xs sm:text-sm ${t.muted}`}>{g.full}</span>
+                  <span className={`mt-1 flex flex-wrap gap-x-2 gap-y-0.5 text-xs font-medium ${t.muted}`}>
+                    {armiesOf(g).length ? armiesOf(g).map((a) => (
+                      <span key={a} className="inline-flex items-center gap-1"><span className="w-2 h-2 rounded-full shrink-0" style={{ background: countryColour(a) }} />{a}</span>
+                    )) : <span>General</span>}
+                  </span>
+                </span>
+                <ChevronDown size={18} aria-hidden="true" className={`shrink-0 mt-0.5 transition-transform ${t.faint} ${isOpen ? 'rotate-180' : ''}`} />
+              </button>
+              {isOpen && (
+                <div className="px-3 sm:px-4 pb-3 sm:pb-4 -mt-1">
+                  <p className="text-sm leading-relaxed">{g.plain || 'Definition not yet added.'}</p>
+                  {g.context && <p className={`mt-1 text-xs ${t.faint}`}>{g.context}</p>}
+                </div>
+              )}
             </div>
-            <div className={`text-xs sm:text-sm ${t.muted}`}>{g.full}</div>
-            <p className="mt-1.5 text-sm leading-relaxed">{g.plain || 'Definition not yet added.'}</p>
-            {g.context && <p className={`mt-1 text-xs ${t.faint}`}>{g.context}</p>}
-          </div>
-        ))}
+          );
+        })}
       </div>
     </div>
   );
@@ -1474,9 +1498,9 @@ function HomeView() {
                       const count = uniq(list.flatMap((l) => l.entryIds)).length;
                       return (
                         <button key={topic.key} type="button" onClick={() => go('topic', topic.key)} className={`flex flex-col text-left rounded-xl border p-3 sm:p-4 min-w-0 ${t.card}`}>
-                          {topic.country && <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.country}`}>{topic.country}</div>}
+                          {topic.country && <div className={`flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest mb-1 ${t.country}`}><CountryFlag country={topic.country} size={12} />{topic.country}</div>}
                           <div className="flex items-start gap-1.5 sm:gap-2">
-                            <TopicIcon topic={topic} size={18} className={`shrink-0 mt-0.5 sm:mt-1 ${topic.country ? t.country : t.link}`} />
+                            {!topic.country && <TopicIcon topic={topic} size={18} className={`shrink-0 mt-0.5 sm:mt-1 ${t.link}`} />}
                             <div className="font-bold text-sm sm:text-lg leading-snug">{topic.name}</div>
                           </div>
                           <div className={`mt-1 text-xs sm:text-sm line-clamp-3 sm:line-clamp-none ${t.muted}`}>{topic.description}</div>
@@ -1506,7 +1530,7 @@ function TopicView({ topicKey }) {
   return (
     <div className="space-y-5">
       <div>
-        {topic.country && <div className={`text-sm font-bold uppercase tracking-widest mb-1 ${t.country}`}>{topic.country}</div>}
+        {topic.country && <div className={`flex items-center gap-2 text-sm font-bold uppercase tracking-widest mb-1 ${t.country}`}><CountryFlag country={topic.country} size={14} />{topic.country}</div>}
         <h1 className="text-2xl font-bold">{topic.name}</h1>
         <p className={`mt-1 ${t.muted}`}>{topic.description}</p>
         {topic.country && EXERCISES.some((x) => x.armies.includes(topic.country)) && (
