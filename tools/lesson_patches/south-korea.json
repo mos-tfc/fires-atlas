@@ -1,0 +1,514 @@
+{
+  "kor-1-1": {
+    "title": "An Army Built to Win the Counter-Battery Fight",
+    "objective": "After this lesson you can explain why South Korea's artillery puts counter-battery fire first, and how it survives the reply.",
+    "intro": "Seoul lies within range of thousands of North Korean guns and rocket launchers. South Korea's artillery is built first of all to silence them.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "kor-doc-counterbattery",
+        "q": "What is the first wartime priority of South Korea's artillery?",
+        "options": [
+          "Counter-battery fire, to silence enemy guns before they hit cities",
+          "Close support to infantry",
+          "Deep strikes on airfields",
+          "Coastal defence"
+        ],
+        "answer": 0,
+        "hint": "What threatens millions of civilians from the first minute of a war?",
+        "why": "Seoul lies within range of massed enemy guns, so silencing them comes first."
+      },
+      {
+        "type": "order",
+        "entryId": "kor-doc-counterbattery",
+        "q": "Put South Korea's shoot-and-scoot cycle in order.",
+        "steps": [
+          "A radar computes the enemy firing point",
+          "Firing data goes digitally to the guns",
+          "Guns leave hardened shelters for surveyed firing points",
+          "They fire a burst and move before return fire arrives"
+        ],
+        "why": "Both sides have mapped each other's fixed sites, so speed and hardened shelters are the protection."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-org-echelons",
+        "q": "Why did South Korea give each infantry brigade its own artillery battalion?",
+        "options": [
+          "So each brigade can fight on its own",
+          "To cut the number of guns",
+          "To replace corps artillery",
+          "To free guns for export"
+        ],
+        "answer": 0,
+        "hint": "What can a brigade do with its own guns that it could not before?",
+        "why": "Independent brigades with their own direct support artillery can fight without waiting for division."
+      },
+      {
+        "type": "scenario",
+        "entryId": "kor-doc-history",
+        "situation": "A learner assumes artillery is only a supporting arm everywhere.",
+        "q": "Why is that not so in South Korea?",
+        "options": [
+          "Its artillery is a strategic deterrent, protecting Seoul from massed enemy fire",
+          "Korea has no infantry",
+          "All its artillery is missiles",
+          "Its artillery only defends the coast"
+        ],
+        "answer": 0,
+        "hint": "What lies within range of the enemy's guns?",
+        "why": "The Korean War left a lasting rule: never again be outgunned on the ground."
+      },
+      {
+        "type": "predict",
+        "entryId": "kor-org-fso",
+        "q": "Why does South Korea organise its fire support liaison the same way as its ally?",
+        "options": [
+          "Matching roles and procedures make combined operations smooth",
+          "It is cheaper to train",
+          "It removes the need for observers"
+        ],
+        "answer": 0,
+        "hint": "Who does South Korea expect to fight alongside?",
+        "a": "Same roles mean requests and coordination work across the alliance without translation of procedures.",
+        "why": "Same roles mean requests and coordination work across the alliance without translation of procedures."
+      }
+    ]
+  },
+  "kor-1-2": {
+    "title": "Radars, Fire Direction and Networks",
+    "objective": "After this lesson you can explain how South Korea finds enemy guns, computes fire and shares one picture with its ally.",
+    "intro": "Radars find the enemy gun, computers work out the reply, and networks give every headquarters the same picture.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "kor-eq-tpq74k",
+        "q": "Why does South Korea run weapon-locating radars around the clock?",
+        "options": [
+          "To warn residents within seconds and find the firing point for immediate return fire",
+          "To guide its own aircraft",
+          "To track the weather",
+          "To jam enemy radios"
+        ],
+        "answer": 0,
+        "hint": "What do the people near the border need, and what do the guns need?",
+        "why": "Constant radar watch gives a short warning to civilians and the data for an immediate reply."
+      },
+      {
+        "type": "match",
+        "entryId": "kor-eq-atcis",
+        "q": "Match each need to the system that meets it.",
+        "pairs": [
+          [
+            "Compute firing data for a battalion's guns",
+            "The battalion fire direction computer"
+          ],
+          [
+            "One picture of the whole army's situation",
+            "The army command network"
+          ],
+          [
+            "One counter-fire picture shared with an ally",
+            "A joint fires system linked to the ally's"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Each level needs its own tool, and the top one links two national systems."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-eq-btcs",
+        "q": "Why does the battalion fire direction computer still print on paper?",
+        "options": [
+          "To keep a record if digital systems fail",
+          "To print maps",
+          "To send messages",
+          "For training only"
+        ],
+        "answer": 0,
+        "hint": "What survives when the screen goes dark?",
+        "why": "A paper record is a simple backup in harsh conditions."
+      },
+      {
+        "type": "scenario",
+        "entryId": "kor-eq-jfos",
+        "situation": "An enemy gun is located. Both a South Korean howitzer battalion and an allied rocket battery are in range.",
+        "q": "What does the combined fires system do?",
+        "options": [
+          "Gives the target to the best weapon of either nation and deconflicts the airspace",
+          "Fires every weapon in range at once",
+          "Waits for a voice call",
+          "Sends it to the nearest unit only"
+        ],
+        "answer": 0,
+        "hint": "Two nations' weapons, one airspace: what must be decided?",
+        "why": "A shared picture lets the allies pick the best shooter and keep their fires from colliding."
+      },
+      {
+        "type": "predict",
+        "entryId": "kor-eq-tpq74k",
+        "q": "Why did South Korea build its own radar when an imported one worked?",
+        "options": [
+          "To remove dependence on foreign supply for its most critical sensor",
+          "Imported radars were banned",
+          "Its own radar is cheaper to run"
+        ],
+        "answer": 0,
+        "hint": "What happens if spare parts must come from abroad in a crisis?",
+        "a": "Home production means faster repairs and upgrades, with no foreign supply risk.",
+        "why": "Home production means faster repairs and upgrades, with no foreign supply risk."
+      }
+    ]
+  },
+  "kor-1-3": {
+    "title": "Self-Propelled Guns, Truck Guns and Mortars",
+    "objective": "After this lesson you can explain how South Korea's guns survive counter-battery fire, and why it automates and recycles them.",
+    "intro": "South Korea's guns are built to get in and out of action fast. It is automating them as conscripts become fewer, and turning old guns into mobile ones.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "kor-eq-k9",
+        "q": "Match each need to the feature of South Korea's self-propelled gun that meets it.",
+        "pairs": [
+          [
+            "Hit the target with several rounds at the same moment",
+            "Rounds fired on different paths to land together"
+          ],
+          [
+            "Fire without waiting for a survey team",
+            "Its own inertial navigation"
+          ],
+          [
+            "Escape the enemy's reply",
+            "It stops, fires within a minute and moves off in 30 seconds"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Speed into and out of action is its protection against counter-battery fire."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-eq-k9a2",
+        "q": "Why automate the gun's turret?",
+        "options": [
+          "Fewer crew are needed as conscripts become fewer, and the rate of fire rises",
+          "To change its calibre",
+          "To put it on wheels",
+          "To let it fire rockets"
+        ],
+        "answer": 0,
+        "hint": "What is happening to the number of young men available to serve?",
+        "why": "Automation answers a shrinking conscript pool and fires faster."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-eq-k10",
+        "q": "Why does the ammunition vehicle dock a conveyor to the gun?",
+        "options": [
+          "Guns are rearmed under fire or in contaminated areas without crews going outside",
+          "It lets the gun fire while reloading",
+          "It replaces ammunition trucks",
+          "It is the only way to lift 155mm shells"
+        ],
+        "answer": 0,
+        "hint": "Where would the crew be at risk while reloading?",
+        "why": "Rearming under armour protects crews from fire and contamination."
+      },
+      {
+        "type": "scenario",
+        "entryId": "kor-eq-k105ht",
+        "situation": "Infantry brigades need mobile guns, and the army holds large stocks of 105mm shells and old towed-gun barrels.",
+        "q": "What did South Korea do?",
+        "options": [
+          "Put the old 105mm guns on trucks with digital fire control",
+          "Bought new 155mm towed guns",
+          "Kept the old heavy mortars",
+          "Scrapped the 105mm stock"
+        ],
+        "answer": 0,
+        "hint": "How can old guns be made fast and digital?",
+        "why": "The truck gun fires within a minute and moves in 30 seconds, against about ten minutes to set up a towed gun."
+      },
+      {
+        "type": "predict",
+        "entryId": "kor-eq-ksm120",
+        "q": "Why does the tracked 120mm mortar have a lifter for its bombs?",
+        "options": [
+          "120mm bombs are heavy; lifting them by hand quickly tires the crew",
+          "The crew is too small to reach the muzzle",
+          "It makes the bombs fly further"
+        ],
+        "answer": 0,
+        "hint": "What happens to a crew lifting heavy bombs for minutes on end?",
+        "a": "The lifter lets a crew of four keep up a high rate of fire.",
+        "why": "The lifter lets a crew of four keep up a high rate of fire."
+      }
+    ]
+  },
+  "kor-1-4": {
+    "title": "Rockets, the Artillery-Killer Missile and Drones",
+    "objective": "After this lesson you can explain how South Korea attacks guns hidden in tunnels and launchers that move after firing.",
+    "intro": "North Korean guns hide in tunnels and launchers move after firing. South Korea answers with mixed rocket pods, a tunnel-busting missile and loitering munitions.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "kor-eq-chunmoo",
+        "q": "South Korea's launcher can mix rocket pods. Match each need to the pod that meets it.",
+        "pairs": [
+          [
+            "Saturate an area close in",
+            "Many small unguided rockets"
+          ],
+          [
+            "Hit a precise point about 80 km away",
+            "Large guided rockets"
+          ],
+          [
+            "Use the rocket stocks of an allied launcher",
+            "Pods that take the ally's munitions"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Mixed pods let one launcher switch between area fire and precision."
+      },
+      {
+        "type": "scenario",
+        "entryId": "kor-eq-ktssm",
+        "situation": "An enemy gun rolls out of a mountain tunnel, fires, and rolls back behind blast doors.",
+        "q": "Which weapon is built for this?",
+        "options": [
+          "A fast ballistic missile with a thermobaric warhead aimed at the tunnel mouth",
+          "A self-propelled gun firing extended-range shells",
+          "A truck-mounted 105mm gun",
+          "A 120mm mortar"
+        ],
+        "answer": 0,
+        "hint": "The gun is back behind blast doors before a shell could arrive.",
+        "why": "The missile can collapse the tunnel without hitting the gun directly."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-eq-warmate",
+        "q": "Why does a loitering munition need to stay in the air for a long time?",
+        "options": [
+          "It hunts launchers that moved after firing",
+          "It must wait for daylight",
+          "It refuels in flight",
+          "It must wait for a pilot to take over"
+        ],
+        "answer": 0,
+        "hint": "Where is the launcher once it has fired?",
+        "why": "Long endurance lets it search for targets that have moved."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-eq-ktssm",
+        "q": "What problem does the tunnel-busting missile solve?",
+        "options": [
+          "Guns that fire from hardened tunnels and roll back before a shell can reply",
+          "Warships near the coast",
+          "Aircraft over the capital",
+          "Enemy radars"
+        ],
+        "answer": 0,
+        "hint": "How long is the gun outside its shelter?",
+        "why": "It reaches a target that tube artillery cannot hit in time."
+      },
+      {
+        "type": "predict",
+        "entryId": "kor-eq-warmate",
+        "q": "Why add loitering munitions when radars already locate enemy launchers?",
+        "options": [
+          "Radar positions go stale once a launcher moves; a loitering munition can find it again",
+          "Radars cannot see launchers",
+          "Loitering munitions are cheaper than radars"
+        ],
+        "answer": 0,
+        "hint": "What does the radar give you, and how long is it true?",
+        "a": "A loitering munition turns an old position into a new search.",
+        "why": "A loitering munition turns an old position into a new search."
+      }
+    ]
+  },
+  "kor-1-5": {
+    "title": "Drones, Longer Reach and Rocket Defence",
+    "objective": "After this lesson you can explain how South Korea extends its reach and defends against rockets it cannot stop at the source.",
+    "intro": "South Korea is buying drones in mass, shells that reach further, its own long-endurance surveillance drone, and a rocket defence system.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "kor-les-drones",
+        "situation": "In 2025 the ROK military planned to abolish the Drone Operations Command after its role in the December 2024 martial law affair.",
+        "q": "What did the Ministry do instead, and why?",
+        "options": [
+          "Disbanded it and moved all drones to the Air Force",
+          "Kept it unchanged as an operational strike command",
+          "Turned it into a policy body, later replaced by the Defense Drone Headquarters, because drones proved decisive in Ukraine and the US–Iran war",
+          "Handed drone policy to the US under Combined Forces Command"
+        ],
+        "answer": 2,
+        "why": "Korea JoongAng Daily reports the Ministry reversed the abolition plan because of drone lessons from Ukraine and the US–Iran war. The Defense Drone Headquarters replaced the command on 2 November 2026.",
+        "retired": true
+      },
+      {
+        "type": "match",
+        "entryId": "kor-org-drone-hq",
+        "q": "Match each part of the June 2026 drone policy to its figure or system.",
+        "pairs": [
+          [
+            "Expendable drones to buy",
+            "More than 20,000"
+          ],
+          [
+            "Drone operators to train",
+            "500,000"
+          ],
+          [
+            "Training drones",
+            "About 60,000 home-made commercial drones"
+          ],
+          [
+            "Long-range loitering munition",
+            "K-LUCAS"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "kor-eq-er-shell",
+        "situation": "A howitzer battery must engage enemy long-range guns while staying as far as possible from their reply.",
+        "q": "What does the new extended-range shell change?",
+        "options": [
+          "It reaches about 60 km, over 30% further, by combining base bleed with a rocket motor",
+          "It doubles the rate of fire",
+          "It replaces counter-battery radar",
+          "It lets the gun fire heavier shells"
+        ],
+        "answer": 0,
+        "hint": "Two ways to add range: less drag, and extra thrust.",
+        "why": "Longer reach lets batteries fire from further back, out of reach of most replies."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-eq-lamd",
+        "q": "Why does South Korea need rocket defence as well as counter-battery fire?",
+        "options": [
+          "Counter-battery fire cannot stop rockets already in flight",
+          "Rocket defence replaces its howitzers",
+          "Rocket defence is an attack weapon",
+          "It guides friendly shells"
+        ],
+        "answer": 0,
+        "hint": "What about the rockets fired before the launcher is hit?",
+        "why": "Counter-battery fire destroys launchers; rocket defence is the other half of the fight, against rounds already airborne."
+      },
+      {
+        "type": "predict",
+        "entryId": "kor-eq-muav",
+        "q": "What does a long-endurance surveillance drone add to South Korea's deep-strike missiles and rockets?",
+        "options": [
+          "Its own eye on deep targets for long periods, though it still needs fast links to the shooters",
+          "It strikes the targets itself",
+          "It replaces the missiles"
+        ],
+        "answer": 0,
+        "hint": "Before a deep strike, someone must find and watch the target.",
+        "a": "A national sensor can watch deep targets without relying on an ally's aircraft, but only fast links turn sight into strikes.",
+        "why": "A national sensor can watch deep targets without relying on an ally's aircraft, but only fast links turn sight into strikes."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-org-drone-hq",
+        "q": "Why does South Korea want every unit able to fly drones?",
+        "options": [
+          "Small loitering munitions then become a common fire asset, not a specialist one",
+          "To replace all artillery",
+          "To cut the size of the army",
+          "Drones need no training"
+        ],
+        "answer": 0,
+        "hint": "What changes when drones are everyone's weapon?",
+        "why": "Mass drone skills spread cheap precision strike across the whole force."
+      }
+    ]
+  },
+  "kor-1-6": {
+    "title": "Training Together and the Lessons of Yeonpyeong",
+    "objective": "After this lesson you can explain how South Korea and its ally train air and artillery together, and what the 2010 shelling taught.",
+    "intro": "Air and artillery share the same sky over the peninsula, and the 2010 shelling of Yeonpyeong Island showed that small attacks need fast local replies.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "kor-ttp-air-ground",
+        "situation": "Rockets, attack jets and attack helicopters must strike the same target area in quick succession.",
+        "q": "How were they kept from endangering each other?",
+        "options": [
+          "Artillery and aircraft were kept apart sideways, and jets and helicopters by height",
+          "Each struck on a different day",
+          "All aircraft flew above 10 km",
+          "Rockets fired only after the aircraft had landed"
+        ],
+        "answer": 0,
+        "hint": "Think in two directions: across the ground and up in the air.",
+        "why": "Agreed separation rules let air and artillery strike in quick succession without fratricide."
+      },
+      {
+        "type": "scenario",
+        "entryId": "kor-trn-kctc",
+        "situation": "An allied battalion fires 1,362 mortar rounds during a rotation at South Korea's combat training centre, but only six are scored.",
+        "q": "What caused this, and what is the training risk?",
+        "options": [
+          "The training centre's laser kit could not register those mortars, so units may learn to ignore indirect fire",
+          "The mortars were out of range",
+          "The enemy force was immune to mortars by rule",
+          "Most rounds were duds"
+        ],
+        "answer": 0,
+        "hint": "How are hits scored at the training centre?",
+        "why": "Training that cannot score indirect fire teaches units to discount it."
+      },
+      {
+        "type": "order",
+        "entryId": "kor-les-yeonpyeong",
+        "q": "Put South Korea's response to the Yeonpyeong shelling in order.",
+        "steps": [
+          "North Korea shells Yeonpyeong Island",
+          "A combined plan for answering provocations is signed",
+          "Radars run around the clock to give residents a 90-second warning",
+          "A tunnel-busting missile enters service"
+        ],
+        "why": "The attack came first; plans, sensors and new weapons followed.",
+        "reviewedP36": true
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-trn-counterfire-ftx",
+        "q": "Why is counter-fire rehearsed as one combined sequence, not unit by unit?",
+        "options": [
+          "It is the first wartime task, and it only works as a linked system of sensors and weapons",
+          "Single units cannot fire live",
+          "It saves ammunition",
+          "Each unit is too small to fire alone"
+        ],
+        "answer": 0,
+        "hint": "What must happen between the radar and the missile, howitzer and launcher?",
+        "why": "Counter-fire is a system: finding, deciding and striking must be practised together."
+      },
+      {
+        "type": "predict",
+        "entryId": "kor-sus-shell-stocks",
+        "q": "South Korea lent 155mm shells to its ally in 2023. What does that show, and what is the risk?",
+        "options": [
+          "It held large peacetime stocks, but lending draws them down",
+          "It had too many shells to store",
+          "Its own guns could not fire them"
+        ],
+        "answer": 0,
+        "hint": "Stocks deter, but only while they are there.",
+        "a": "Large stocks are a deterrent; lending them shows how fast they can shrink, so production matters.",
+        "why": "Large stocks are a deterrent; lending them shows how fast they can shrink, so production matters."
+      }
+    ]
+  }
+}

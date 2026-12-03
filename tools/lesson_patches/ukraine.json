@@ -1,0 +1,254 @@
+{
+  "ukr-1-1": {
+    "title": "Outgunned: Structure for a Long War",
+    "objective": "After this lesson you can explain how Ukraine organised its army and artillery to fight a larger enemy.",
+    "intro": "Ukraine could not match Russia's mass of guns and shells. It reorganised into corps and put artillery groups inside its brigades.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "ukr-doc-baseline",
+        "q": "By mid-2022 Russia was firing about ten times as many shells. What did Ukraine seek instead of matching that mass?",
+        "options": [
+          "Precision, digital links and agile command",
+          "More fixed defensive sites",
+          "Larger batteries in one place",
+          "Longer barrages"
+        ],
+        "answer": 0,
+        "hint": "If you cannot fire more, what can you do better?",
+        "why": "Unable to match mass, Ukraine chose precision, digital integration and agile command.",
+        "reviewedP36": true
+      },
+      {
+        "type": "choice",
+        "entryId": "ukr-org-corps",
+        "q": "Why did Ukraine build corps but skip divisions?",
+        "options": [
+          "It lacked trained staff to build corps, division and brigade headquarters all at once",
+          "Divisions are too small",
+          "Corps need fewer staff than divisions",
+          "Brigades could not be grouped any other way"
+        ],
+        "answer": 0,
+        "hint": "What does every new headquarters need?",
+        "why": "Trained staff were the limit, so Ukraine built the level it needed most above the brigades."
+      },
+      {
+        "type": "match",
+        "entryId": "ukr-org-corps",
+        "q": "Match each service to its number of corps.",
+        "pairs": [
+          [
+            "Ground Forces",
+            "13"
+          ],
+          [
+            "Air Assault Forces",
+            "2"
+          ],
+          [
+            "National Guard",
+            "2"
+          ],
+          [
+            "Marines",
+            "1"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "ukr-org-bag",
+        "situation": "A brigade commander is fighting an enemy battalion in contact.",
+        "q": "Who plans fires and routes days ahead?",
+        "options": [
+          "The corps headquarters above the brigades",
+          "The brigade commander alone",
+          "The battery commander",
+          "Each gun crew"
+        ],
+        "answer": 0,
+        "hint": "Who has time to look beyond today's fight?",
+        "why": "A brigade is consumed by the close fight; someone above it must synchronise fires and logistics over days."
+      },
+      {
+        "type": "predict",
+        "entryId": "ukr-org-bag",
+        "q": "How does organising artillery across a corps help Ukraine's fire mission software?",
+        "options": [
+          "It gives the software a large pool of guns across many brigades to choose from",
+          "It lets each brigade keep its guns to itself",
+          "It removes the need for drones"
+        ],
+        "answer": 0,
+        "hint": "What does the software need in order to pick the best shooter?",
+        "a": "The more guns it can see, the better the shooter it can choose.",
+        "why": "The more guns it can see, the better the shooter it can choose."
+      }
+    ]
+  },
+  "ukr-1-2": {
+    "title": "The Digital Kill Chain",
+    "objective": "After this lesson you can explain how Ukraine's software links sensors to guns and drones, and why that matters for survival.",
+    "intro": "Ukraine joined drones, radars and guns through shared software. A hidden single gun can now join a massed strike.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "ukr-eq-gisarta",
+        "q": "Match each need to the kind of tool Ukraine uses for it.",
+        "pairs": [
+          [
+            "Everyone sees the same picture of the battle",
+            "A shared, cloud-based situation map"
+          ],
+          [
+            "Pick the best shooter for a new target",
+            "Fire mission software that weighs position, ammunition and chance of success"
+          ],
+          [
+            "Work out the firing data at the gun",
+            "A ballistic calculator"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Each tool handles one step; together they turn a sighting into a strike in seconds."
+      },
+      {
+        "type": "order",
+        "entryId": "ukr-eq-gisarta",
+        "q": "Put a software-run fire mission in order.",
+        "steps": [
+          "A drone or observer reports a target",
+          "The software checks position, ammunition and chance of success",
+          "It assigns the best available shooter",
+          "The gun fires and moves"
+        ],
+        "why": "Layers of manual approval are skipped, so mission time falls from tens of minutes to under a minute (reported)."
+      },
+      {
+        "type": "choice",
+        "entryId": "ukr-eq-delta",
+        "q": "What holds the situation map's many apps together?",
+        "options": [
+          "A shared data model with documented interfaces",
+          "A single supplier",
+          "One radio network",
+          "A paper map"
+        ],
+        "answer": 0,
+        "hint": "What lets one app fail without breaking the picture?",
+        "why": "The data model, not any single app, holds the system together."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ukr-ttp-sensors",
+        "situation": "A drone spots one target 6 km away and another, armoured, 25 km away.",
+        "q": "How are they usually split?",
+        "options": [
+          "A small attack drone for the near one, a 155mm gun for the far one",
+          "Both to 155mm guns",
+          "Both to small attack drones",
+          "Both to rockets"
+        ],
+        "answer": 0,
+        "hint": "What is the cheapest way to hit something close?",
+        "why": "Small drones are the cheapest strike within about 10 km; deeper, armoured targets go to guns."
+      },
+      {
+        "type": "predict",
+        "entryId": "ukr-ttp-sensors",
+        "q": "Why does Ukraine deploy decoy radars?",
+        "options": [
+          "Emitting radars are found and attacked; decoys draw strikes away from the real ones",
+          "Decoys are cheaper to run than real radars",
+          "Decoys detect drones"
+        ],
+        "answer": 0,
+        "hint": "What happens to a radar once it starts transmitting?",
+        "a": "Deception and short emission windows keep scarce radars alive.",
+        "why": "Deception and short emission windows keep scarce radars alive."
+      }
+    ]
+  },
+  "ukr-1-3": {
+    "title": "Precision, Survival and Supply",
+    "objective": "After this lesson you can explain why Ukraine values precision rounds and fast guns, and what limits its ammunition supply.",
+    "intro": "Every Ukrainian firing draws a reply. Precision rounds and guns that move quickly reduce exposure, and home production reduces dependence.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "ukr-eq-sfm",
+        "q": "Match each round to how its submunitions descend.",
+        "pairs": [
+          [
+            "SMArt 155",
+            "Parachute"
+          ],
+          [
+            "BONUS MkII",
+            "Winglets, spinning"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "ukr-ttp-roving-gun",
+        "q": "What did simulations find matters most for a gun's survival?",
+        "options": [
+          "Cutting the time it is exposed",
+          "Longer range",
+          "Heavier armour",
+          "Larger batteries"
+        ],
+        "answer": 0,
+        "hint": "Is distance or time the better protection?",
+        "why": "Speed into and out of action beats standoff."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ukr-ttp-roving-gun",
+        "situation": "A towed gun needs about 100 seconds to move after firing. The enemy can strike back in under a minute.",
+        "q": "What is likely?",
+        "options": [
+          "The gun is hit before it moves",
+          "Nothing: its range protects it",
+          "The enemy gives up",
+          "The gun outranges the reply"
+        ],
+        "answer": 0,
+        "hint": "Compare the two times.",
+        "why": "When the enemy closes its kill chain in under a minute, a gun that needs 100 seconds to move is likely to be hit; this is why Ukraine values guns that fire and move within seconds."
+      },
+      {
+        "type": "choice",
+        "entryId": "ukr-sus-industry",
+        "q": "What still limits Ukraine's assembly of complete rounds?",
+        "options": [
+          "A global shortage of imported explosives",
+          "A lack of shell casings",
+          "A lack of factories",
+          "A lack of gun crews"
+        ],
+        "answer": 0,
+        "hint": "Casings are now made at home; what is still imported?",
+        "why": "Home-made casings cut dependence, but the explosive filling still comes from abroad."
+      },
+      {
+        "type": "predict",
+        "entryId": "ukr-eq-sfm",
+        "q": "Why do sensor-fused rounds suit a force that is outgunned?",
+        "options": [
+          "A few rounds can kill armour that would take hundreds of unguided shells, and every firing risks a reply",
+          "They are cheaper than ordinary shells",
+          "They need no gun"
+        ],
+        "answer": 0,
+        "hint": "Count the firings, and the risk each one carries.",
+        "a": "Fewer firings for the same effect means fewer chances for the enemy to find the gun.",
+        "why": "Fewer firings for the same effect means fewer chances for the enemy to find the gun."
+      }
+    ]
+  }
+}

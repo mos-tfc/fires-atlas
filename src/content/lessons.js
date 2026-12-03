@@ -7673,8 +7673,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "How Russia Thinks About Fire",
-    "objective": "After this lesson you can describe the reconnaissance-fire and reconnaissance-strike complexes, Russian fire patterns and the artillery in a motor rifle brigade.",
-    "intro": "Artillery as “the God of War”. Use the US lessons as your comparison.",
+    "objective": "After this lesson you can explain how Russian doctrine links sensors and weapons, and why it shapes fire into set patterns.",
+    "intro": "Russian doctrine treats artillery as the main way to break an enemy before contact. It links sensors and weapons into systems and plans fire to shape how the enemy moves.",
     "entryIds": [
       "rus-doc-rfc-rsc",
       "rus-doc-fire-forms",
@@ -7685,69 +7685,83 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "rus-doc-rfc-rsc",
-        "q": "Match each complex to its reach.",
+        "q": "Match each aim to the linked system Russia uses for it.",
         "pairs": [
           [
-            "Reconnaissance-Fire Complex",
-            "Tactical, out to about 40 km"
+            "Destroy high-value targets near the front in near real time",
+            "Sensors linked to tactical artillery"
           ],
           [
-            "Reconnaissance-Strike Complex",
-            "Operational, out to 200 km and more"
+            "Strike enemy supply and command far behind the lines",
+            "Sensors linked to rockets, ballistic missiles and aircraft"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Both join sensors, command and weapons; one works at short range, the other at operational depth."
       },
       {
         "type": "match",
         "entryId": "rus-doc-fire-forms",
-        "q": "Match each fire pattern to its purpose.",
+        "q": "Match each aim to the pattern of fire that achieves it.",
         "pairs": [
           [
-            "Fire Sweep",
-            "Drives the enemy towards a kill zone"
+            "Drive enemy forces towards a chosen kill zone",
+            "A moving barrage behind them"
           ],
           [
-            "Fire Corridor",
-            "Opens a safe axis for an advance"
+            "Give friendly troops a safe route forward",
+            "Fire on both sides of the planned axis"
           ],
           [
-            "Fire Vise",
-            "Closes from the edges onto a trapped force"
+            "Finish off a trapped force",
+            "Barrage lines on its edges, closing towards the centre"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each pattern shapes how the enemy moves; the aim is paralysis, not only destruction."
       },
       {
         "type": "choice",
-        "entryId": "rus-org-mrb",
-        "q": "How many artillery battalions does a motor rifle brigade traditionally have?",
+        "entryId": "rus-doc-rfc-rsc",
+        "q": "Why does Russian doctrine give its brigades so much artillery?",
         "options": [
-          "Four",
-          "One",
-          "Two",
-          "Six"
+          "It sees artillery as the main way to weaken the enemy before direct contact",
+          "Its infantry cannot fight without it",
+          "Artillery is cheaper than tanks",
+          "Its rules require one gun per vehicle"
         ],
         "answer": 0,
-        "why": "Two self-propelled howitzer, one rocket and one anti-tank."
+        "hint": "What does Russian thought call artillery?",
+        "why": "Artillery, “the God of War”, is meant to break the enemy before the troops meet."
       },
       {
         "type": "scenario",
         "entryId": "rus-org-vdv-nbc",
-        "situation": "A TOS-1A thermobaric launcher appears in a Russian order of battle.",
-        "q": "Which branch is it likely to belong to?",
+        "situation": "A heavy thermobaric rocket launcher appears in a Russian order of battle, but not under the artillery.",
+        "q": "Why does it sit with the chemical protection troops?",
         "options": [
-          "The NBC Protection Troops",
-          "The artillery brigade",
-          "The Airborne Forces",
-          "The Aerospace Forces"
+          "Because of what it does: overpressure and heat that destroy fortifications",
+          "Its range is too short for the artillery",
+          "Artillery crews are not trained to drive it",
+          "It is built on a tank chassis"
         ],
         "answer": 0,
-        "why": "Thermobaric launchers are assigned to NBC troops."
+        "hint": "Think about how a thermobaric weapon causes damage.",
+        "why": "Russia groups thermobaric launchers with the troops that handle blast and heat effects, not with the guns."
       },
       {
         "type": "predict",
         "entryId": "rus-org-mrb",
-        "q": "Why did Russia restore divisions and corps?",
-        "a": "To reduce the span of control: commanders had too many separate brigades to manage on a fast-moving battlefield."
+        "q": "Why did Russia restore divisions and corps above its brigades?",
+        "options": [
+          "Commanders had too many separate brigades to control",
+          "Brigades were too expensive",
+          "Divisions have more guns per soldier"
+        ],
+        "answer": 0,
+        "hint": "How many units can one headquarters handle on a fast-moving battlefield?",
+        "a": "Restoring higher formations reduces the span of control.",
+        "why": "Restoring higher formations reduces the span of control."
       }
     ],
     "addedIn": "2026.12"
@@ -7758,8 +7772,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Russian Guns",
-    "objective": "After this lesson you can compare the Msta-S, Koalitsiya-SV and Malva and say what each trades off.",
-    "intro": "Three 152mm guns, three answers to survival. The Tyulpan heavy mortar shows the cost of being slow.",
+    "objective": "After this lesson you can explain what Russia's tracked, robotic and wheeled guns each trade for what they gain.",
+    "intro": "Russia fields armoured tracked guns, a gun with an unmanned turret, and a new wheeled gun. Each answers a different problem.",
     "entryIds": [
       "rus-eq-msta",
       "rus-eq-koalitsiya",
@@ -7770,34 +7784,37 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "rus-eq-malva",
-        "q": "Match each gun to its chassis.",
+        "q": "Match each need to the gun design that meets it.",
         "pairs": [
           [
-            "2S19 Msta-S",
-            "Tracked, T-72/T-80 parts"
+            "Keep up with tank units under armour",
+            "A well-armoured tracked gun"
           ],
           [
-            "2S35 Koalitsiya-SV",
-            "Tracked, T-90"
+            "Fire faster while keeping the crew away from the gun",
+            "An unmanned turret, with the crew in the hull"
           ],
           [
-            "2S43 Malva",
-            "Wheeled 8x8"
+            "Long road marches and quick moves against drones",
+            "A wheeled gun"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each design trades something: armour, cost, or speed on the road."
       },
       {
         "type": "choice",
         "entryId": "rus-eq-koalitsiya",
-        "q": "What does the Koalitsiya-SV’s unmanned turret change?",
+        "q": "Why put the gun in an unmanned turret?",
         "options": [
-          "Crew of three in a hull capsule, up to 16 rounds a minute",
+          "Automation raises the rate of fire and keeps the crew away from the gun",
           "It doubles the calibre",
           "It removes the need for ammunition supply",
-          "It fires only guided rounds"
+          "It lets the gun fire only guided rounds"
         ],
         "answer": 0,
-        "why": "Automation raises the rate and protects the crew."
+        "hint": "Where do the crew sit, and what loads the gun?",
+        "why": "A robotic turret fires faster and protects the crew in an armoured capsule."
       },
       {
         "type": "choice",
@@ -7810,7 +7827,8 @@ export const LESSONS = [
           "15 km"
         ],
         "answer": 0,
-        "why": "24.7 km with standard high explosive."
+        "why": "24.7 km with standard high explosive.",
+        "retired": true
       },
       {
         "type": "scenario",
@@ -7818,19 +7836,28 @@ export const LESSONS = [
         "situation": "A force must move guns long distances by road and fire and move quickly against drones.",
         "q": "Which gun suits it, and what does it give up?",
         "options": [
-          "Malva: it gives up armour",
-          "Koalitsiya: it gives up rate of fire",
-          "Msta-S: it gives up range",
-          "Tyulpan: it gives up calibre"
+          "The wheeled gun: it gives up armour",
+          "The unmanned-turret gun: it gives up rate of fire",
+          "The older tracked gun: it gives up range",
+          "The heavy mortar: it gives up calibre"
         ],
         "answer": 0,
-        "why": "Malva trades protection for road speed and lower maintenance."
+        "hint": "Which gun is built for roads and quick moves?",
+        "why": "Wheels give road speed and less maintenance, at the cost of protection."
       },
       {
         "type": "predict",
         "entryId": "rus-eq-tyulpan",
-        "q": "Why is the 2S4 Tyulpan so vulnerable today?",
-        "a": "It displaces slowly, so counter-battery fire and drones can find and hit it before it moves."
+        "q": "Why is Russia's heavy self-propelled mortar so vulnerable today?",
+        "options": [
+          "It moves away slowly, so counter-battery fire and drones find it first",
+          "Its bombs are too light",
+          "It cannot fire at high angle"
+        ],
+        "answer": 0,
+        "hint": "What must every gun do quickly after firing?",
+        "a": "Slow displacement leaves it exposed to drones and counter-battery fire.",
+        "why": "Slow displacement leaves it exposed to drones and counter-battery fire."
       }
     ],
     "addedIn": "2026.12"
@@ -7841,8 +7868,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Rockets and Missiles",
-    "objective": "After this lesson you can describe Iskander brigades, the Tornado launchers and the thermobaric systems.",
-    "intro": "From 122mm salvoes to 500 km missiles.",
+    "objective": "After this lesson you can explain what Russia's rocket launchers and ballistic missiles each add, and why it uses them together.",
+    "intro": "Russia pairs rocket launchers that deliver mass with ballistic missiles that deliver precision, and fields thermobaric rockets against fortifications.",
     "entryIds": [
       "rus-eq-iskander",
       "rus-eq-tornado-g",
@@ -7853,67 +7880,80 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "rus-eq-iskander",
-        "q": "How many launchers is an Iskander brigade growing to?",
+        "q": "Why does each Russian army have its own ballistic missile brigade?",
         "options": [
-          "16",
-          "12",
-          "8",
-          "24"
+          "It gives the army its own precision strike at operational depth",
+          "To defend against aircraft",
+          "To replace its guns",
+          "To clear minefields"
         ],
         "answer": 0,
-        "why": "Each launcher carries two missiles of up to 500 km."
+        "hint": "How far does a ballistic missile reach compared with a gun?",
+        "why": "The army does not have to wait for the air force to strike deep, precise targets."
       },
       {
         "type": "match",
         "entryId": "rus-eq-tornado-s",
-        "q": "Match each launcher to its calibre.",
+        "q": "Match each need to the launcher design that meets it.",
         "pairs": [
           [
-            "Tornado-G",
-            "122mm, 40 tubes"
+            "Keep the volume of an old launcher but cut the crew's exposure",
+            "Automated fire control: a full salvo in seconds, from the cab"
           ],
           [
-            "Tornado-S",
-            "300mm, 12 tubes"
+            "Heavy area fire and precision at long range",
+            "Large guided rockets reaching well beyond 70 km"
           ],
           [
-            "TOS-1A",
-            "220mm, 24 tubes"
+            "Destroy fortifications with blast and heat",
+            "Thermobaric rockets"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each launcher answers a different need: speed, reach or effect against cover."
       },
       {
         "type": "choice",
         "entryId": "rus-eq-tornado-g",
-        "q": "How long does a full Tornado-G salvo take?",
+        "q": "Why does it matter that the crew fires a full salvo without leaving the cab?",
         "options": [
-          "20 seconds",
-          "2 minutes",
-          "5 seconds",
-          "40 seconds"
+          "The crew is exposed for less time",
+          "It doubles the range",
+          "It removes the need to reload",
+          "It lets the launcher fire while moving"
         ],
         "answer": 0,
-        "why": "The crew fires without leaving the armoured cab."
+        "hint": "What is dangerous about getting out after firing?",
+        "why": "Automated fire control keeps the volume of fire while cutting the crew's exposure."
       },
       {
         "type": "scenario",
         "entryId": "rus-eq-tos",
-        "situation": "A TOS-1A must engage dug-in infantry, but the enemy has anti-tank missiles and FPV drones.",
-        "q": "Why is the TOS-2 better placed?",
+        "situation": "The older tracked thermobaric launcher must engage dug-in infantry, but the enemy has anti-tank missiles and attack drones.",
+        "q": "Why is the newer wheeled thermobaric launcher better placed?",
         "options": [
-          "Its range of up to 20 km keeps it outside most line-of-sight missiles",
+          "Its longer range keeps it outside most line-of-sight missiles",
           "It has thicker armour",
-          "It fires guided rockets only",
+          "It fires only guided rockets",
           "It is crewed remotely"
         ],
         "answer": 0,
-        "why": "The TOS-1A reaches only about 6 km."
+        "hint": "How close to the front must the older launcher go?",
+        "why": "The older launcher reaches only about 6 km; the newer one's 20 km keeps it out of most anti-tank missile range."
       },
       {
         "type": "predict",
         "entryId": "rus-eq-iskander",
-        "q": "Why pair Iskander with Tornado-S in one strike complex?",
-        "a": "Rockets bring mass and missiles bring precision; together they can overwhelm and hit key points at operational depth."
+        "q": "Why use ballistic missiles and long-range rockets together in one strike?",
+        "options": [
+          "Rockets bring mass, missiles bring precision; together they overwhelm and hit key points",
+          "Missiles guide the rockets in flight",
+          "Rockets clear airspace for the missiles"
+        ],
+        "answer": 0,
+        "hint": "What does each weapon do best?",
+        "a": "Combining mass and precision lets Russia strike hard at operational depth.",
+        "why": "Combining mass and precision lets Russia strike hard at operational depth."
       }
     ],
     "addedIn": "2026.12"
@@ -7923,9 +7963,9 @@ export const LESSONS = [
     "topic": "russia",
     "level": 1,
     "order": 4,
-    "title": "Precision: Mortars, Krasnopol and the Laser Drone",
-    "objective": "After this lesson you can explain how Russia gets precision from mortars and guns by laser.",
-    "intro": "Russia steers by laser, not GPS.",
+    "title": "Precision: Mortars, Laser-Guided Shells and Drones",
+    "objective": "After this lesson you can explain how Russia makes artillery precise, and why its reconnaissance drones are hard to counter.",
+    "intro": "Most Russian fire is massed, but laser-guided shells and drones add precision. The drones are the artillery's eyes.",
     "entryIds": [
       "rus-eq-mortars",
       "rus-eq-krasnopol",
@@ -7935,53 +7975,57 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "rus-eq-krasnopol",
-        "q": "How does Krasnopol find its target?",
+        "q": "How does Russia's laser-guided shell find its target?",
         "options": [
           "It homes on a spot lit by a laser designator",
-          "It uses GPS only",
-          "It uses radar",
+          "It uses satellite navigation only",
+          "It uses its own radar",
           "It follows a wire"
         ],
         "answer": 0,
-        "why": "The designator is often on an Orlan-30."
+        "hint": "Something has to mark the target.",
+        "why": "A drone or observer lights the target, and the shell steers onto the spot."
       },
       {
         "type": "choice",
         "entryId": "rus-eq-mortars",
-        "q": "What does the 2S12A’s winch kit allow?",
+        "q": "Why fit the battalion's 120mm mortar with a winch kit?",
         "options": [
-          "Bringing the 230 kg mortar into action in under three minutes",
-          "Firing on the move",
-          "Doubling the range",
-          "Remote firing"
+          "The crew can bring the heavy mortar into action in under three minutes",
+          "To fire on the move",
+          "To double its range",
+          "To fire it remotely"
         ],
         "answer": 0,
-        "why": "The 2F32 kit uses an electric winch."
+        "hint": "How heavy is the mortar, and how fast must it be ready?",
+        "why": "A winch gets a heavy mortar into action quickly, giving the battalion its own fast high-angle fire."
       },
       {
         "type": "match",
         "entryId": "rus-eq-orlan",
-        "q": "Match each Orlan role in a group to its task.",
+        "q": "Russian reconnaissance drones often fly in groups. Match each need to the drone that meets it.",
         "pairs": [
           [
-            "First drone",
-            "Optical and thermal reconnaissance"
+            "Find targets by day and night",
+            "A drone with optical and thermal cameras"
           ],
           [
-            "Second drone",
-            "Electronic warfare"
+            "Jam or intercept enemy signals",
+            "A drone carrying electronic warfare equipment"
           ],
           [
-            "Third drone",
-            "Communications relay"
+            "Reach far beyond the ground station",
+            "A drone acting as a radio relay"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Working as a group, the drones find, listen and relay, extending range to hundreds of kilometres."
       },
       {
         "type": "scenario",
         "entryId": "rus-eq-krasnopol",
         "situation": "GPS is heavily jammed, and a moving armoured vehicle must be hit with one round.",
-        "q": "Why might Krasnopol still work when a GPS-guided shell would not?",
+        "q": "Why might a laser-guided shell still work when a GPS-guided one would not?",
         "options": [
           "It is guided by laser, which GPS jamming does not affect",
           "It is faster",
@@ -7989,13 +8033,22 @@ export const LESSONS = [
           "It needs no observer"
         ],
         "answer": 0,
-        "why": "It still needs a designator in view of the target."
+        "hint": "Which signal is being jammed?",
+        "why": "Laser guidance ignores GPS jamming, though it still needs a designator that can see the target."
       },
       {
         "type": "predict",
         "entryId": "rus-eq-orlan",
-        "q": "Why is the Orlan-10 hard to deal with economically?",
-        "a": "It flies above most short-range air defence and is too cheap to justify firing expensive missiles at it."
+        "q": "Why are Russia's reconnaissance drones hard to deal with economically?",
+        "options": [
+          "They fly above most short-range air defence and are too cheap to justify expensive missiles",
+          "They are invisible to radar",
+          "They never land"
+        ],
+        "answer": 0,
+        "hint": "Compare the price of the drone with the price of the missile.",
+        "a": "Cheap, high-flying drones turn air defence into a losing exchange.",
+        "why": "Cheap, high-flying drones turn air defence into a losing exchange."
       }
     ],
     "addedIn": "2026.12"
@@ -8006,8 +8059,8 @@ export const LESSONS = [
     "level": 2,
     "order": 1,
     "title": "Drones and Sensors That Find Guns",
-    "objective": "After this lesson you can describe Rubicon, the Lancet, Russian counter-battery radars and the Penicillin locator.",
-    "intro": "Russia’s answer to finding and killing enemy artillery.",
+    "objective": "After this lesson you can explain how Russia pairs reconnaissance and strike drones, and why it uses both radars and passive sensors.",
+    "intro": "Russia finds enemy guns with drones, radars and listening sensors, and strikes them with loitering munitions as well as artillery.",
     "entryIds": [
       "rus-org-rubicon",
       "rus-eq-lancet",
@@ -8018,66 +8071,78 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "rus-eq-lancet",
-        "q": "Put a Lancet strike in order.",
+        "q": "Put a loitering munition strike in order.",
         "steps": [
-          "Lancet orbits over the area",
-          "An Orlan-10 finds a high-value target",
-          "Lancet receives the target data",
-          "Lancet dives onto the target"
+          "A loitering munition circles over the area",
+          "A reconnaissance drone finds a high-value target",
+          "The loitering munition receives the target data",
+          "It dives onto the target"
         ],
-        "why": "Reconnaissance and strike drones work as a pair."
+        "why": "Reconnaissance and strike drones work as a pair, so moving guns and radars can be hit without artillery."
       },
       {
         "type": "choice",
         "entryId": "rus-org-rubicon",
-        "q": "When was the Rubicon centre set up?",
+        "q": "Why did Russia create a single centre for its drone units?",
         "options": [
-          "August 2024",
-          "March 2022",
-          "January 2026",
-          "May 2023"
+          "To bring scattered drone efforts under one body and speed up innovation",
+          "To replace the artillery",
+          "To build drones for export",
+          "To train aircraft pilots"
         ],
         "answer": 0,
-        "why": "It brought scattered drone efforts under one body."
+        "hint": "What was the problem with many separate drone efforts?",
+        "why": "One body for research, buying and operations joins reconnaissance and strike at the front line."
       },
       {
         "type": "match",
         "entryId": "rus-eq-cb-radars",
-        "q": "Match each sensor to its type.",
+        "q": "Match each need to the sensor that meets it.",
         "pairs": [
           [
-            "Zoopark-1M",
-            "Active counter-battery radar"
+            "Locate enemy guns from their shells in flight",
+            "An active counter-battery radar"
           ],
           [
-            "SNAR-10M1",
-            "Battlefield surveillance radar"
+            "Watch for vehicles and infantry far out",
+            "A battlefield surveillance radar"
           ],
           [
-            "Penicillin",
-            "Passive acoustic and thermal locator"
+            "Locate guns without giving off any signal",
+            "Listening and thermal sensors"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Radars are fast but give themselves away; passive sensors are quieter."
       },
       {
         "type": "scenario",
         "entryId": "rus-eq-penicillin",
         "situation": "The enemy uses anti-radiation missiles against radars.",
-        "q": "Why is Penicillin harder to target?",
+        "q": "Why is a listening and thermal sensor harder to target?",
         "options": [
-          "It emits nothing",
+          "It sends out no signal",
           "It is armoured",
           "It moves constantly",
           "It is very small"
         ],
         "answer": 0,
-        "why": "It listens and looks rather than transmits."
+        "hint": "What do anti-radiation missiles home on?",
+        "why": "It listens and looks rather than transmits, so there is nothing to home on."
       },
       {
         "type": "predict",
         "entryId": "rus-org-rubicon",
-        "q": "What did Rubicon’s success cost it?",
-        "a": "Its command posts and stores became priority targets, and fast growth diluted the quality of its recruits."
+        "q": "What did the drone centre's success cost it?",
+        "options": [
+          "Its command posts and stores became priority targets, and fast growth weakened its recruiting",
+          "It lost its funding",
+          "Its drones were withdrawn"
+        ],
+        "answer": 0,
+        "hint": "What does the enemy go after once a unit proves effective?",
+        "a": "Success drew enemy long-range strikes, and rapid growth diluted the quality of its recruits.",
+        "why": "Success drew enemy long-range strikes, and rapid growth diluted the quality of its recruits."
       }
     ],
     "addedIn": "2026.12"
@@ -8087,9 +8152,9 @@ export const LESSONS = [
     "topic": "russia",
     "level": 2,
     "order": 2,
-    "title": "Command, Fallback and the Real Kill Chain",
-    "objective": "After this lesson you can describe Russian artillery command vehicles, manual fallback and why counter-battery is slower than claimed.",
-    "intro": "The entries on 1V198 and on the real kill chain are reported or analysis, not confirmed.",
+    "title": "Command and Fallback",
+    "objective": "After this lesson you can explain how Russian artillery keeps firing when digital systems and satellite navigation fail.",
+    "intro": "Russia's artillery command moves with the guns in armoured vehicles, and its crews still train on manual methods for when electronics fail.",
     "entryIds": [
       "rus-eq-c2-legacy",
       "rus-eq-1v198",
@@ -8114,20 +8179,22 @@ export const LESSONS = [
             "1V16",
             "Battalion fire direction"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "rus-ttp-manual-met",
-        "q": "What do Russian crews use to orient a battery when GLONASS is jammed?",
+        "q": "When satellite navigation is jammed, how do Russian crews orient a battery?",
         "options": [
-          "The PAB-2M aiming circle",
-          "The Strelets computer",
-          "The 1B44 met vehicle",
-          "The Orlan-10"
+          "By hand, with an optical aiming circle and compass",
+          "By waiting for the signal to return",
+          "From the drone's position",
+          "From the counter-battery radar"
         ],
         "answer": 0,
-        "why": "A Cold War theodolite and compass."
+        "hint": "What worked before satellites?",
+        "why": "A simple optical instrument still orients the guns when the electronics cannot."
       },
       {
         "type": "choice",
@@ -8140,7 +8207,8 @@ export const LESSONS = [
           "BMP-3"
         ],
         "answer": 0,
-        "why": "Its twin engines are hard to maintain."
+        "why": "Its twin engines are hard to maintain.",
+        "retired": true
       },
       {
         "type": "scenario",
@@ -8148,19 +8216,28 @@ export const LESSONS = [
         "situation": "Digital fire control fails during a mission.",
         "q": "What keeps the battery firing?",
         "options": [
-          "Manual orientation with the PAB-2M and met data from the 1B44",
-          "Waiting for repairs",
-          "Firing by observer correction only",
-          "Moving to another sector"
+          "Orient by hand with the aiming circle, and use local weather data from the met vehicle",
+          "Wait for repairs",
+          "Fire only by observer correction",
+          "Move to another sector"
         ],
         "answer": 0,
-        "why": "Manual drills are trained for exactly this."
+        "hint": "What fallback do the crews train for?",
+        "why": "Manual orientation and locally measured weather keep unguided fire accurate."
       },
       {
         "type": "predict",
         "entryId": "rus-ttp-manual-met",
-        "q": "Why keep a Cold War aiming circle in an automated army?",
-        "a": "Digital systems and satellite navigation can be jammed or fail; manual orientation keeps the guns firing."
+        "q": "Why keep an old optical aiming circle in an automated army?",
+        "options": [
+          "Digital systems and satellite navigation can be jammed or fail",
+          "It is more accurate than satellites",
+          "It is required for parades"
+        ],
+        "answer": 0,
+        "hint": "What happens to the guns if only the electronics can aim them?",
+        "a": "Firing must continue in a jammed environment, so the manual method stays.",
+        "why": "Firing must continue in a jammed environment, so the manual method stays."
       }
     ],
     "addedIn": "2026.12"
@@ -8170,9 +8247,9 @@ export const LESSONS = [
     "topic": "russia",
     "level": 4,
     "order": 1,
-    "title": "Barrels, Shells, Allies and the Law",
-    "objective": "After this lesson you can explain what limits Russian mass fire and how Russian targeting law compares with practice.",
-    "intro": "The entry on the law in practice is analysis, not confirmed.",
+    "title": "Barrels, Shells and Allies",
+    "objective": "After this lesson you can explain what limits Russia's mass fire, beyond the number of shells.",
+    "intro": "Russian doctrine demands huge volumes of fire. That depends on cheap shells, on barrels that wear out, and on allies.",
     "entryIds": [
       "rus-sus-barrels",
       "rus-sus-ammunition",
@@ -8183,47 +8260,51 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "rus-sus-barrels",
-        "q": "Why does Russia import chromium?",
+        "q": "Why does Russia import high-grade chromium for its guns?",
         "options": [
-          "Its own ore is low quality, and chromium lining extends barrel life",
+          "Its own ore is low grade, and chromium lining makes barrels last longer",
           "It has no chromium at all",
-          "For shells",
-          "For radar"
+          "For shell casings",
+          "For radars"
         ],
         "answer": 0,
-        "why": "Imports come from Kazakhstan and re-exported South African ore."
+        "hint": "What does a chromium lining do for a barrel?",
+        "why": "Chromium lining can triple barrel life, and home ore is low grade, so barrel output depends on imports."
       },
       {
         "type": "choice",
         "entryId": "rus-sus-ammunition",
-        "q": "About what does a Russian 152mm shell cost to make?",
+        "q": "How does Russia afford to fire so many shells?",
         "options": [
-          "Under 100,000 roubles (about €1,050)",
-          "About €8,000",
-          "About €84,000",
-          "About €500,000"
+          "State subsidies keep each shell cheap to make",
+          "It fires only old stock",
+          "It uses smaller calibres",
+          "It fires only guided rounds"
         ],
         "answer": 0,
-        "why": "State subsidies keep it cheap."
+        "hint": "Who pays part of the cost?",
+        "why": "Subsidies keep a 152mm shell under 100,000 roubles; reported imports from partners make up the shortfall."
       },
       {
         "type": "match",
         "entryId": "rus-org-csto",
-        "q": "Match each purpose of the CSTO exercises.",
+        "q": "Match each aim of Russia's exercises with its allies to what is practised.",
         "pairs": [
           [
-            "Interoperability",
-            "Allied units in Russian command and control"
+            "Allied units must fight under Russian command",
+            "Bringing them into Russian command and control"
           ],
           [
-            "Lessons",
-            "Drone swarms, electronic warfare, route protection"
+            "Recent wars changed the threats",
+            "Drills against drone swarms, jamming and attacks on supply routes"
           ],
           [
-            "Signalling",
-            "Unity and strength towards NATO"
+            "Deter outsiders",
+            "A public show of unity and strength"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "The exercises share Russia's war experience with allies and send a political signal."
       },
       {
         "type": "scenario",
@@ -8232,18 +8313,27 @@ export const LESSONS = [
         "q": "What happens to its guns?",
         "options": [
           "Barrels wear out, accuracy falls and bursts become likely",
-          "Nothing until 20,000 rounds",
+          "Nothing until many more rounds",
           "Only the range improves",
           "The calibre changes"
         ],
         "answer": 0,
-        "why": "Barrels last about 2,000 to 6,000 rounds."
+        "hint": "Every round wears the barrel a little.",
+        "why": "Barrels last about 2,000 to 6,000 rounds; after that, accuracy and safety suffer."
       },
       {
         "type": "predict",
         "entryId": "rus-sus-barrels",
-        "q": "Why is the “wall of fire” limited by more than shells?",
-        "a": "Barrels wear out, only a few plants can make them, and they depend on imported chromium."
+        "q": "Why is Russia's “wall of fire” limited by more than shells?",
+        "options": [
+          "Barrels wear out, only a few plants can make them, and they depend on imported chromium",
+          "Gun crews refuse to fire more",
+          "Shells cannot be transported"
+        ],
+        "answer": 0,
+        "hint": "What part of the gun is used up as it fires?",
+        "a": "Barrel wear and barrel production limit mass fire as much as ammunition does.",
+        "why": "Barrel wear and barrel production limit mass fire as much as ammunition does."
       }
     ],
     "addedIn": "2026.12"
@@ -8254,8 +8344,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "An Army Built to Win the Counter-Battery Fight",
-    "objective": "After this lesson you can explain why ROK artillery puts counter-battery first and how it is organised.",
-    "intro": "Seoul is in range of North Korean guns. Compare with the US lessons as you go.",
+    "objective": "After this lesson you can explain why South Korea's artillery puts counter-battery fire first, and how it survives the reply.",
+    "intro": "Seoul lies within range of thousands of North Korean guns and rocket launchers. South Korea's artillery is built first of all to silence them.",
     "entryIds": [
       "kor-doc-history",
       "kor-doc-counterbattery",
@@ -8266,60 +8356,71 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "kor-doc-counterbattery",
-        "q": "What is the first priority of ROK artillery in war?",
+        "q": "What is the first wartime priority of South Korea's artillery?",
         "options": [
-          "Counter-battery fire against North Korean artillery",
+          "Counter-battery fire, to silence enemy guns before they hit cities",
           "Close support to infantry",
-          "Deep strike on airfields",
+          "Deep strikes on airfields",
           "Coastal defence"
         ],
         "answer": 0,
-        "why": "Seoul lies within range of thousands of North Korean guns and launchers."
+        "hint": "What threatens millions of civilians from the first minute of a war?",
+        "why": "Seoul lies within range of massed enemy guns, so silencing them comes first."
       },
       {
         "type": "order",
         "entryId": "kor-doc-counterbattery",
-        "q": "Put the ROK shoot-and-scoot cycle in order.",
+        "q": "Put South Korea's shoot-and-scoot cycle in order.",
         "steps": [
-          "Radar computes the enemy firing point",
-          "Data goes digitally to the guns",
-          "Guns move from hardened sites to surveyed points",
-          "They fire a burst and move before return fire"
+          "A radar computes the enemy firing point",
+          "Firing data goes digitally to the guns",
+          "Guns leave hardened shelters for surveyed firing points",
+          "They fire a burst and move before return fire arrives"
         ],
-        "why": "Speed and hardened sites are the protection."
+        "why": "Both sides have mapped each other's fixed sites, so speed and hardened shelters are the protection."
       },
       {
         "type": "choice",
         "entryId": "kor-org-echelons",
-        "q": "What did the ROK Army do with division regiments in December 2020?",
+        "q": "Why did South Korea give each infantry brigade its own artillery battalion?",
         "options": [
-          "Made them independent brigades with their own artillery",
-          "Disbanded them",
-          "Merged them into corps",
-          "Gave their artillery to corps"
+          "So each brigade can fight on its own",
+          "To cut the number of guns",
+          "To replace corps artillery",
+          "To free guns for export"
         ],
         "answer": 0,
-        "why": "Giving each brigade its own artillery lets it fight on its own."
+        "hint": "What can a brigade do with its own guns that it could not before?",
+        "why": "Independent brigades with their own direct support artillery can fight without waiting for division."
       },
       {
         "type": "scenario",
         "entryId": "kor-doc-history",
-        "situation": "A learner assumes artillery is a supporting arm everywhere.",
+        "situation": "A learner assumes artillery is only a supporting arm everywhere.",
         "q": "Why is that not so in South Korea?",
         "options": [
-          "Artillery is a strategic deterrent protecting Seoul from massed enemy fire",
+          "Its artillery is a strategic deterrent, protecting Seoul from massed enemy fire",
           "Korea has no infantry",
-          "Its guns are all missiles",
-          "The US provides all fire support"
+          "All its artillery is missiles",
+          "Its artillery only defends the coast"
         ],
         "answer": 0,
-        "why": "The Korean War left a rule: never be outgunned again."
+        "hint": "What lies within range of the enemy's guns?",
+        "why": "The Korean War left a lasting rule: never again be outgunned on the ground."
       },
       {
         "type": "predict",
         "entryId": "kor-org-fso",
-        "q": "Why does ROK fire support liaison mirror the US model?",
-        "a": "It eases combined operations with US forces: the same roles (FSO, FSCOORD, FSE) mean requests and coordination work across the alliance."
+        "q": "Why does South Korea organise its fire support liaison the same way as its ally?",
+        "options": [
+          "Matching roles and procedures make combined operations smooth",
+          "It is cheaper to train",
+          "It removes the need for observers"
+        ],
+        "answer": 0,
+        "hint": "Who does South Korea expect to fight alongside?",
+        "a": "Same roles mean requests and coordination work across the alliance without translation of procedures.",
+        "why": "Same roles mean requests and coordination work across the alliance without translation of procedures."
       }
     ],
     "addedIn": "2026.12"
@@ -8330,8 +8431,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Radars, Fire Direction and Networks",
-    "objective": "After this lesson you can describe the ROK sensor-to-shooter chain from radar to combined US-ROK fires.",
-    "intro": "From one radar to a combined counter-fire picture.",
+    "objective": "After this lesson you can explain how South Korea finds enemy guns, computes fire and shares one picture with its ally.",
+    "intro": "Radars find the enemy gun, computers work out the reply, and networks give every headquarters the same picture.",
     "entryIds": [
       "kor-eq-tpq74k",
       "kor-eq-btcs",
@@ -8342,67 +8443,80 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "kor-eq-tpq74k",
-        "q": "What range does the TPQ-74K radar reach?",
+        "q": "Why does South Korea run weapon-locating radars around the clock?",
         "options": [
-          "Over 60 km",
-          "About 40 km",
-          "About 20 km",
-          "Over 200 km"
+          "To warn residents within seconds and find the firing point for immediate return fire",
+          "To guide its own aircraft",
+          "To track the weather",
+          "To jam enemy radios"
         ],
         "answer": 0,
-        "why": "ARTHUR-K reaches about 40 km."
+        "hint": "What do the people near the border need, and what do the guns need?",
+        "why": "Constant radar watch gives a short warning to civilians and the data for an immediate reply."
       },
       {
         "type": "match",
         "entryId": "kor-eq-atcis",
-        "q": "Match each system to its level.",
+        "q": "Match each need to the system that meets it.",
         "pairs": [
           [
-            "BTCS",
-            "Battalion fire direction"
+            "Compute firing data for a battalion's guns",
+            "The battalion fire direction computer"
           ],
           [
-            "ATCIS",
-            "Army command network"
+            "One picture of the whole army's situation",
+            "The army command network"
           ],
           [
-            "JFOS-K",
-            "Combined ROK-US joint fires"
+            "One counter-fire picture shared with an ally",
+            "A joint fires system linked to the ally's"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each level needs its own tool, and the top one links two national systems."
       },
       {
         "type": "choice",
         "entryId": "kor-eq-btcs",
-        "q": "Why does the BTCS keep a dot-matrix printer?",
+        "q": "Why does the battalion fire direction computer still print on paper?",
         "options": [
-          "For a paper record if digital systems fail",
+          "To keep a record if digital systems fail",
           "To print maps",
           "To send messages",
           "For training only"
         ],
         "answer": 0,
-        "why": "Redundancy in harsh conditions."
+        "hint": "What survives when the screen goes dark?",
+        "why": "A paper record is a simple backup in harsh conditions."
       },
       {
         "type": "scenario",
         "entryId": "kor-eq-jfos",
-        "situation": "A North Korean gun is located; both a ROK K9 battalion and a US MLRS battery are in range.",
-        "q": "What does JFOS-K do?",
+        "situation": "An enemy gun is located. Both a South Korean howitzer battalion and an allied rocket battery are in range.",
+        "q": "What does the combined fires system do?",
         "options": [
-          "Assigns the target to the best national weapon and deconflicts airspace",
-          "Sends it only to US forces",
+          "Gives the target to the best weapon of either nation and deconflicts the airspace",
+          "Fires every weapon in range at once",
           "Waits for a voice call",
-          "Fires both automatically"
+          "Sends it to the nearest unit only"
         ],
         "answer": 0,
-        "why": "It links to US JADOCS for one shared picture."
+        "hint": "Two nations' weapons, one airspace: what must be decided?",
+        "why": "A shared picture lets the allies pick the best shooter and keep their fires from colliding."
       },
       {
         "type": "predict",
         "entryId": "kor-eq-tpq74k",
-        "q": "Why build a home-made radar when ARTHUR worked?",
-        "a": "To remove dependence on foreign supply for the most critical sensor, with faster repairs and upgrades at home."
+        "q": "Why did South Korea build its own radar when an imported one worked?",
+        "options": [
+          "To remove dependence on foreign supply for its most critical sensor",
+          "Imported radars were banned",
+          "Its own radar is cheaper to run"
+        ],
+        "answer": 0,
+        "hint": "What happens if spare parts must come from abroad in a crisis?",
+        "a": "Home production means faster repairs and upgrades, with no foreign supply risk.",
+        "why": "Home production means faster repairs and upgrades, with no foreign supply risk."
       }
     ],
     "addedIn": "2026.12"
@@ -8412,9 +8526,9 @@ export const LESSONS = [
     "topic": "south-korea",
     "level": 1,
     "order": 3,
-    "title": "The K9 Family, the K105HT and the Skyfall Mortar",
-    "objective": "After this lesson you can compare the main ROK guns and mortars and their resupply.",
-    "intro": "Fast in, fast out, and fed under armour.",
+    "title": "Self-Propelled Guns, Truck Guns and Mortars",
+    "objective": "After this lesson you can explain how South Korea's guns survive counter-battery fire, and why it automates and recycles them.",
+    "intro": "South Korea's guns are built to get in and out of action fast. It is automating them as conscripts become fewer, and turning old guns into mobile ones.",
     "entryIds": [
       "kor-eq-k9",
       "kor-eq-k9a2",
@@ -8426,67 +8540,80 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "kor-eq-k9",
-        "q": "Match each K9 round to its range.",
+        "q": "Match each need to the feature of South Korea's self-propelled gun that meets it.",
         "pairs": [
           [
-            "M107 HE",
-            "18 km"
+            "Hit the target with several rounds at the same moment",
+            "Rounds fired on different paths to land together"
           ],
           [
-            "K307 base bleed HE",
-            "40 to 41 km"
+            "Fire without waiting for a survey team",
+            "Its own inertial navigation"
           ],
           [
-            "K315 extended range",
-            "54 to 55 km"
+            "Escape the enemy's reply",
+            "It stops, fires within a minute and moves off in 30 seconds"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Speed into and out of action is its protection against counter-battery fire."
       },
       {
         "type": "choice",
         "entryId": "kor-eq-k9a2",
-        "q": "What does the K9A2’s automated turret change?",
+        "q": "Why automate the gun's turret?",
         "options": [
-          "Crew from five to three and 9 to 10 rounds a minute",
-          "Calibre to 175mm",
-          "It becomes wheeled",
-          "It fires rockets"
+          "Fewer crew are needed as conscripts become fewer, and the rate of fire rises",
+          "To change its calibre",
+          "To put it on wheels",
+          "To let it fire rockets"
         ],
         "answer": 0,
-        "why": "Automation answers a shrinking conscript pool."
+        "hint": "What is happening to the number of young men available to serve?",
+        "why": "Automation answers a shrinking conscript pool and fires faster."
       },
       {
         "type": "choice",
         "entryId": "kor-eq-k10",
-        "q": "How many rounds does the K10 carry?",
+        "q": "Why does the ammunition vehicle dock a conveyor to the gun?",
         "options": [
-          "104",
-          "48",
-          "60",
-          "200"
+          "Guns are rearmed under fire or in contaminated areas without crews going outside",
+          "It lets the gun fire while reloading",
+          "It replaces ammunition trucks",
+          "It is the only way to lift 155mm shells"
         ],
         "answer": 0,
-        "why": "It docks a conveyor to the K9 turret."
+        "hint": "Where would the crew be at risk while reloading?",
+        "why": "Rearming under armour protects crews from fire and contamination."
       },
       {
         "type": "scenario",
         "entryId": "kor-eq-k105ht",
-        "situation": "An infantry brigade needs mobile guns but has large stocks of 105mm shells and old M101 barrels.",
-        "q": "What was Korea’s answer?",
+        "situation": "Infantry brigades need mobile guns, and the army holds large stocks of 105mm shells and old towed-gun barrels.",
+        "q": "What did South Korea do?",
         "options": [
-          "Mount the M101 on a truck with digital fire control",
-          "Buy new 155mm towed guns",
-          "Keep the 4.2-inch mortars",
-          "Scrap the 105mm stock"
+          "Put the old 105mm guns on trucks with digital fire control",
+          "Bought new 155mm towed guns",
+          "Kept the old heavy mortars",
+          "Scrapped the 105mm stock"
         ],
         "answer": 0,
-        "why": "The K105HT fires within a minute and moves in 30 seconds."
+        "hint": "How can old guns be made fast and digital?",
+        "why": "The truck gun fires within a minute and moves in 30 seconds, against about ten minutes to set up a towed gun."
       },
       {
         "type": "predict",
         "entryId": "kor-eq-ksm120",
-        "q": "Why does the KSM-120 use a semi-automatic lifter?",
-        "a": "120mm bombs are heavy; lifting them by hand quickly tires the crew, so the lifter lets four people sustain 8 rounds a minute."
+        "q": "Why does the tracked 120mm mortar have a lifter for its bombs?",
+        "options": [
+          "120mm bombs are heavy; lifting them by hand quickly tires the crew",
+          "The crew is too small to reach the muzzle",
+          "It makes the bombs fly further"
+        ],
+        "answer": 0,
+        "hint": "What happens to a crew lifting heavy bombs for minutes on end?",
+        "a": "The lifter lets a crew of four keep up a high rate of fire.",
+        "why": "The lifter lets a crew of four keep up a high rate of fire."
       }
     ],
     "addedIn": "2026.12"
@@ -8497,8 +8624,8 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "title": "Rockets, the Artillery-Killer Missile and Drones",
-    "objective": "After this lesson you can explain how Chunmoo, KTSSM and Warmate 3 fill gaps that tube artillery cannot.",
-    "intro": "The entry on future trends is analysis, not confirmed.",
+    "objective": "After this lesson you can explain how South Korea attacks guns hidden in tunnels and launchers that move after firing.",
+    "intro": "North Korean guns hide in tunnels and launchers move after firing. South Korea answers with mixed rocket pods, a tunnel-busting missile and loitering munitions.",
     "entryIds": [
       "kor-eq-chunmoo",
       "kor-eq-ktssm",
@@ -8509,67 +8636,80 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "kor-eq-chunmoo",
-        "q": "Match each Chunmoo rocket to its pod load.",
+        "q": "South Korea's launcher can mix rocket pods. Match each need to the pod that meets it.",
         "pairs": [
           [
-            "130mm unguided",
-            "20 per pod"
+            "Saturate an area close in",
+            "Many small unguided rockets"
           ],
           [
-            "227mm unguided",
-            "6 per pod"
+            "Hit a precise point about 80 km away",
+            "Large guided rockets"
           ],
           [
-            "239mm guided",
-            "6 per pod, about 80 km"
+            "Use the rocket stocks of an allied launcher",
+            "Pods that take the ally's munitions"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Mixed pods let one launcher switch between area fire and precision."
       },
       {
         "type": "scenario",
         "entryId": "kor-eq-ktssm",
-        "situation": "A North Korean gun rolls out of a mountain tunnel, fires and rolls back behind blast doors.",
-        "q": "Which ROK weapon is built for this?",
+        "situation": "An enemy gun rolls out of a mountain tunnel, fires, and rolls back behind blast doors.",
+        "q": "Which weapon is built for this?",
         "options": [
-          "KTSSM with a thermobaric warhead at the tunnel mouth",
-          "K9 with base bleed HE",
-          "K105HT",
-          "KSM-120"
+          "A fast ballistic missile with a thermobaric warhead aimed at the tunnel mouth",
+          "A self-propelled gun firing extended-range shells",
+          "A truck-mounted 105mm gun",
+          "A 120mm mortar"
         ],
         "answer": 0,
-        "why": "It can collapse the tunnel without hitting the gun directly."
+        "hint": "The gun is back behind blast doors before a shell could arrive.",
+        "why": "The missile can collapse the tunnel without hitting the gun directly."
       },
       {
         "type": "choice",
         "entryId": "kor-eq-warmate",
-        "q": "How long can Warmate 3 loiter?",
+        "q": "Why does a loitering munition need to stay in the air for a long time?",
         "options": [
-          "Up to 70 minutes",
-          "About 10 minutes",
-          "About 6 hours",
-          "About 2 days"
+          "It hunts launchers that moved after firing",
+          "It must wait for daylight",
+          "It refuels in flight",
+          "It must wait for a pilot to take over"
         ],
         "answer": 0,
-        "why": "It hunts launchers that moved after firing."
+        "hint": "Where is the launcher once it has fired?",
+        "why": "Long endurance lets it search for targets that have moved."
       },
       {
         "type": "choice",
         "entryId": "kor-eq-ktssm",
-        "q": "What prompted KTSSM development?",
+        "q": "What problem does the tunnel-busting missile solve?",
         "options": [
-          "The 2010 shelling of Yeonpyeong Island",
-          "The Korean War",
-          "The 2022 war in Ukraine",
-          "A US request"
+          "Guns that fire from hardened tunnels and roll back before a shell can reply",
+          "Warships near the coast",
+          "Aircraft over the capital",
+          "Enemy radars"
         ],
         "answer": 0,
-        "why": "It targets artillery in hardened sites."
+        "hint": "How long is the gun outside its shelter?",
+        "why": "It reaches a target that tube artillery cannot hit in time."
       },
       {
         "type": "predict",
         "entryId": "kor-eq-warmate",
         "q": "Why add loitering munitions when radars already locate enemy launchers?",
-        "a": "Radar coordinates go stale once a launcher moves; a loitering munition can search and find it again."
+        "options": [
+          "Radar positions go stale once a launcher moves; a loitering munition can find it again",
+          "Radars cannot see launchers",
+          "Loitering munitions are cheaper than radars"
+        ],
+        "answer": 0,
+        "hint": "What does the radar give you, and how long is it true?",
+        "a": "A loitering munition turns an old position into a new search.",
+        "why": "A loitering munition turns an old position into a new search."
       }
     ],
     "addedIn": "2026.12"
@@ -8580,8 +8720,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "Outgunned: Structure for a Long War",
-    "objective": "After this lesson you can explain Ukraine’s starting position and why it reorganised into corps and Brigade Artillery Groups.",
-    "intro": "From 2 to 1 against, to 10 to 1. The lessons entry is analysis, not confirmed.",
+    "objective": "After this lesson you can explain how Ukraine organised its army and artillery to fight a larger enemy.",
+    "intro": "Ukraine could not match Russia's mass of guns and shells. It reorganised into corps and put artillery groups inside its brigades.",
     "entryIds": [
       "ukr-doc-baseline",
       "ukr-les-lessons",
@@ -8592,28 +8732,31 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "ukr-doc-baseline",
-        "q": "About how much more did Russia fire by June 2022?",
+        "q": "By mid-2022 Russia was firing about ten times as many shells. What did Ukraine seek instead of matching that mass?",
         "options": [
-          "About ten times as much",
-          "About twice as much",
-          "About the same",
-          "About fifty times as much"
+          "Precision, digital links and agile command",
+          "More fixed defensive sites",
+          "Larger batteries in one place",
+          "Longer barrages"
         ],
         "answer": 0,
-        "why": "Ukraine kept parity for about six weeks."
+        "hint": "If you cannot fire more, what can you do better?",
+        "why": "Unable to match mass, Ukraine chose precision, digital integration and agile command.",
+        "reviewedP36": true
       },
       {
         "type": "choice",
         "entryId": "ukr-org-corps",
-        "q": "Why did Ukraine build corps rather than divisions?",
+        "q": "Why did Ukraine build corps but skip divisions?",
         "options": [
-          "It lacked trained staff for corps, division and brigade headquarters at once",
-          "NATO forbade divisions",
+          "It lacked trained staff to build corps, division and brigade headquarters all at once",
           "Divisions are too small",
-          "To copy Russia"
+          "Corps need fewer staff than divisions",
+          "Brigades could not be grouped any other way"
         ],
         "answer": 0,
-        "why": "The corps became the main battle-management echelon."
+        "hint": "What does every new headquarters need?",
+        "why": "Trained staff were the limit, so Ukraine built the level it needed most above the brigades."
       },
       {
         "type": "match",
@@ -8636,27 +8779,37 @@ export const LESSONS = [
             "Marines",
             "1"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "ukr-org-bag",
         "situation": "A brigade commander is fighting an enemy battalion in contact.",
-        "q": "Who plans fires and routes two days ahead?",
+        "q": "Who plans fires and routes days ahead?",
         "options": [
-          "The corps headquarters",
+          "The corps headquarters above the brigades",
           "The brigade commander alone",
           "The battery commander",
-          "Nobody"
+          "Each gun crew"
         ],
         "answer": 0,
-        "why": "Brigades are consumed by the close fight."
+        "hint": "Who has time to look beyond today's fight?",
+        "why": "A brigade is consumed by the close fight; someone above it must synchronise fires and logistics over days."
       },
       {
         "type": "predict",
         "entryId": "ukr-org-bag",
-        "q": "How does the corps structure help GIS Arta?",
-        "a": "It gives the software a large pool of guns across many brigades to choose the best shooter from."
+        "q": "How does organising artillery across a corps help Ukraine's fire mission software?",
+        "options": [
+          "It gives the software a large pool of guns across many brigades to choose from",
+          "It lets each brigade keep its guns to itself",
+          "It removes the need for drones"
+        ],
+        "answer": 0,
+        "hint": "What does the software need in order to pick the best shooter?",
+        "a": "The more guns it can see, the better the shooter it can choose.",
+        "why": "The more guns it can see, the better the shooter it can choose."
       }
     ],
     "addedIn": "2026.12"
@@ -8667,8 +8820,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "The Digital Kill Chain",
-    "objective": "After this lesson you can describe Delta, GIS Arta and the gun-level apps, and how sensors feed them.",
-    "intro": "Software from volunteers became the backbone of Ukrainian fires.",
+    "objective": "After this lesson you can explain how Ukraine's software links sensors to guns and drones, and why that matters for survival.",
+    "intro": "Ukraine joined drones, radars and guns through shared software. A hidden single gun can now join a massed strike.",
     "entryIds": [
       "ukr-eq-delta",
       "ukr-eq-gisarta",
@@ -8679,70 +8832,78 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "ukr-eq-gisarta",
-        "q": "Match each tool to its job.",
+        "q": "Match each need to the kind of tool Ukraine uses for it.",
         "pairs": [
           [
-            "Delta",
-            "Shared battle picture"
+            "Everyone sees the same picture of the battle",
+            "A shared, cloud-based situation map"
           ],
           [
-            "GIS Arta",
-            "Picks the best shooter for a target"
+            "Pick the best shooter for a new target",
+            "Fire mission software that weighs position, ammunition and chance of success"
           ],
           [
-            "Kropyva",
-            "Ballistic calculation at the gun"
-          ],
-          [
-            "KRIP-A",
-            "Automated laying on the Bohdana"
+            "Work out the firing data at the gun",
+            "A ballistic calculator"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each tool handles one step; together they turn a sighting into a strike in seconds."
       },
       {
         "type": "order",
         "entryId": "ukr-eq-gisarta",
-        "q": "Put a GIS Arta mission in order.",
+        "q": "Put a software-run fire mission in order.",
         "steps": [
           "A drone or observer reports a target",
-          "GIS Arta checks position, ammunition and chance of success",
+          "The software checks position, ammunition and chance of success",
           "It assigns the best available shooter",
           "The gun fires and moves"
         ],
-        "why": "Layers of manual approval are skipped."
+        "why": "Layers of manual approval are skipped, so mission time falls from tens of minutes to under a minute (reported)."
       },
       {
         "type": "choice",
         "entryId": "ukr-eq-delta",
-        "q": "What holds Delta’s many apps together?",
+        "q": "What holds the situation map's many apps together?",
         "options": [
           "A shared data model with documented interfaces",
-          "A single vendor",
+          "A single supplier",
           "One radio network",
           "A paper map"
         ],
         "answer": 0,
-        "why": "An app can fail without breaking the picture."
+        "hint": "What lets one app fail without breaking the picture?",
+        "why": "The data model, not any single app, holds the system together."
       },
       {
         "type": "scenario",
         "entryId": "ukr-ttp-sensors",
-        "situation": "A drone spots a target 6 km away; another target is 25 km away and armoured.",
+        "situation": "A drone spots one target 6 km away and another, armoured, 25 km away.",
         "q": "How are they usually split?",
         "options": [
-          "FPV drone for the near one, 155mm via GIS Arta for the far one",
-          "Both to 155mm",
-          "Both to FPV",
+          "A small attack drone for the near one, a 155mm gun for the far one",
+          "Both to 155mm guns",
+          "Both to small attack drones",
           "Both to rockets"
         ],
         "answer": 0,
-        "why": "FPVs are the cheapest strike within about 10 km."
+        "hint": "What is the cheapest way to hit something close?",
+        "why": "Small drones are the cheapest strike within about 10 km; deeper, armoured targets go to guns."
       },
       {
         "type": "predict",
         "entryId": "ukr-ttp-sensors",
-        "q": "Why deploy decoy radars?",
-        "a": "Emitting radars are found and attacked; decoys draw precision strikes and drones away from the real ones."
+        "q": "Why does Ukraine deploy decoy radars?",
+        "options": [
+          "Emitting radars are found and attacked; decoys draw strikes away from the real ones",
+          "Decoys are cheaper to run than real radars",
+          "Decoys detect drones"
+        ],
+        "answer": 0,
+        "hint": "What happens to a radar once it starts transmitting?",
+        "a": "Deception and short emission windows keep scarce radars alive.",
+        "why": "Deception and short emission windows keep scarce radars alive."
       }
     ],
     "addedIn": "2026.12"
@@ -8753,8 +8914,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Precision, Survival and Supply",
-    "objective": "After this lesson you can explain sensor-fuzed rounds, roving guns and Ukraine’s domestic production.",
-    "intro": "The entries on dropping shells from drones and on civilian harm are reported or analysis, not confirmed.",
+    "objective": "After this lesson you can explain why Ukraine values precision rounds and fast guns, and what limits its ammunition supply.",
+    "intro": "Every Ukrainian firing draws a reply. Precision rounds and guns that move quickly reduce exposure, and home production reduces dependence.",
     "entryIds": [
       "ukr-eq-sfm",
       "ukr-ttp-drone-drop",
@@ -8776,53 +8937,65 @@ export const LESSONS = [
             "BONUS MkII",
             "Winglets, spinning"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "ukr-ttp-roving-gun",
-        "q": "What did simulations find matters most for gun survival?",
+        "q": "What did simulations find matters most for a gun's survival?",
         "options": [
-          "Cutting exposure time",
+          "Cutting the time it is exposed",
           "Longer range",
           "Heavier armour",
           "Larger batteries"
         ],
         "answer": 0,
-        "why": "Speed in and out of action beats standoff."
+        "hint": "Is distance or time the better protection?",
+        "why": "Speed into and out of action beats standoff."
       },
       {
         "type": "scenario",
         "entryId": "ukr-ttp-roving-gun",
-        "situation": "A towed gun needs about 100 seconds to move after firing; the enemy closes its kill chain in under a minute.",
+        "situation": "A towed gun needs about 100 seconds to move after firing. The enemy can strike back in under a minute.",
         "q": "What is likely?",
         "options": [
           "The gun is hit before it moves",
-          "Nothing, range protects it",
+          "Nothing: its range protects it",
           "The enemy gives up",
           "The gun outranges the reply"
         ],
         "answer": 0,
-        "why": "This is why Ukraine values Archer and CAESAR."
+        "hint": "Compare the two times.",
+        "why": "When the enemy closes its kill chain in under a minute, a gun that needs 100 seconds to move is likely to be hit; this is why Ukraine values guns that fire and move within seconds."
       },
       {
         "type": "choice",
         "entryId": "ukr-sus-industry",
-        "q": "What still limits Ukraine’s assembly of complete rounds?",
+        "q": "What still limits Ukraine's assembly of complete rounds?",
         "options": [
           "A global shortage of imported explosives",
-          "Lack of casings",
-          "Lack of factories",
-          "NATO rules"
+          "A lack of shell casings",
+          "A lack of factories",
+          "A lack of gun crews"
         ],
         "answer": 0,
-        "why": "Casings are now made at home."
+        "hint": "Casings are now made at home; what is still imported?",
+        "why": "Home-made casings cut dependence, but the explosive filling still comes from abroad."
       },
       {
         "type": "predict",
         "entryId": "ukr-eq-sfm",
-        "q": "Why do sensor-fuzed rounds suit an outgunned force?",
-        "a": "A few rounds can kill armour that would need hundreds of unguided shells, and every firing risks counter-battery fire."
+        "q": "Why do sensor-fused rounds suit a force that is outgunned?",
+        "options": [
+          "A few rounds can kill armour that would take hundreds of unguided shells, and every firing risks a reply",
+          "They are cheaper than ordinary shells",
+          "They need no gun"
+        ],
+        "answer": 0,
+        "hint": "Count the firings, and the risk each one carries.",
+        "a": "Fewer firings for the same effect means fewer chances for the enemy to find the gun.",
+        "why": "Fewer firings for the same effect means fewer chances for the enemy to find the gun."
       }
     ],
     "addedIn": "2026.12"
@@ -8833,8 +9006,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "A Joint Army Built for System Destruction",
-    "objective": "After this lesson you can describe the PLA’s theatre and group army structure and its idea of system destruction warfare.",
-    "intro": "Compare with US and Russian structures as you go.",
+    "objective": "After this lesson you can explain how China organises for joint war and why it aims to paralyse an enemy's systems.",
+    "intro": "China reorganised its forces around joint theatre commands. Its doctrine aims to break the links in an enemy's force rather than wear it down.",
     "entryIds": [
       "chn-org-reform",
       "chn-org-group-army",
@@ -8845,61 +9018,73 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "chn-org-reform",
-        "q": "What replaced China’s seven Military Regions in 2016?",
+        "q": "Why did China replace its military regions with joint theatre commands?",
         "options": [
-          "Five joint Theatre Commands",
-          "Thirteen group armies",
-          "Four Operational Commands",
-          "Three fleets"
+          "Joint war needs one commander per theatre over all services",
+          "To halve the size of the army",
+          "To let each service fight its own war",
+          "To move forces abroad"
         ],
         "answer": 0,
-        "why": "Services train and equip; theatres fight."
+        "hint": "Who commands the army, navy and air force in one fight?",
+        "why": "Services now train and equip; the theatres fight joint operations."
       },
       {
         "type": "match",
         "entryId": "chn-org-group-army",
-        "q": "Match each echelon to its artillery.",
+        "q": "Match each task to the level of artillery that does it.",
         "pairs": [
           [
-            "Combined arms brigade",
-            "Artillery battalion, 122mm and 120mm, out to about 30 km"
+            "Tactical fire for a brigade, out to about 30 km",
+            "The brigade's own howitzers and mortars"
           ],
           [
-            "Group army",
-            "Artillery brigade with long-range rockets and 155mm guns"
+            "Deep strike for the whole group army",
+            "The group army's artillery brigade, with long-range rockets and heavy guns"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Brigades fight on their own; the group army keeps the long-range weapons."
       },
       {
         "type": "order",
         "entryId": "chn-doc-system-destruction",
-        "q": "Put a Multidomain Precision Warfare strike in order.",
+        "q": "Put the steps of China's system-destruction strike in order.",
         "steps": [
-          "Find the enemy’s key nodes",
+          "Find the enemy's key nodes",
           "Cyber and electronic attack blinds their sensors",
           "Long-range artillery and missiles destroy the isolated nodes"
         ],
-        "why": "The aim is paralysis, not attrition."
+        "why": "Blind first, then strike: the aim is paralysis, not attrition."
       },
       {
         "type": "scenario",
         "entryId": "chn-org-amphib",
         "situation": "Brigades must land on a defended beach.",
-        "q": "What fire support do PLA amphibious brigades bring?",
+        "q": "What fire support do China's amphibious brigades bring?",
         "options": [
-          "Their own amphibious 122mm howitzers and rocket launchers",
+          "Their own amphibious howitzers and rocket launchers",
           "Only naval gunfire",
           "None until the beach is secure",
           "Only aircraft"
         ],
         "answer": 0,
-        "why": "The beach assault is the most vulnerable phase."
+        "hint": "When is a landing force most vulnerable?",
+        "why": "The beach assault is the most dangerous phase, so the brigades carry their own artillery ashore."
       },
       {
         "type": "predict",
         "entryId": "chn-doc-system-destruction",
-        "q": "Why strike “systems” rather than troops?",
-        "a": "A modern force depends on command, sensors, fires and support linked together; breaking key nodes can paralyse it faster and more cheaply than destroying troops."
+        "q": "Why strike an enemy's systems rather than its troops?",
+        "options": [
+          "Breaking key links in command, sensors and fires can paralyse a force faster and more cheaply",
+          "Troops are too hard to find",
+          "Systems are easier to rebuild"
+        ],
+        "answer": 0,
+        "hint": "What does a modern force depend on to fight?",
+        "a": "A force depends on linked command, sensors, fires and support; break the links and it cannot fight.",
+        "why": "A force depends on linked command, sensors, fires and support; break the links and it cannot fight."
       }
     ],
     "addedIn": "2026.12"
@@ -8910,8 +9095,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Sensing and Precise Shells",
-    "objective": "After this lesson you can describe how PLA sensors and command networks feed artillery, and its guided shells.",
-    "intro": "From radar to the best weapon in seconds.",
+    "objective": "After this lesson you can explain how China links sensors to weapons, and how its guided shells trade range for punch.",
+    "intro": "China's command network pairs each target with the best weapon. Its guided shells trade range against the size of the charge.",
     "entryIds": [
       "chn-org-ssf-icp",
       "chn-eq-sensors",
@@ -8921,67 +9106,80 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "chn-org-ssf-icp",
-        "q": "What does the Integrated Command Platform do for artillery?",
+        "q": "What does China's integrated command network do for artillery?",
         "options": [
-          "Pairs each target with the best weapon across services",
+          "Pairs each target with the best weapon across the services",
           "Builds guns",
           "Trains crews",
           "Moves ammunition"
         ],
         "answer": 0,
-        "why": "It links observers, radars, drones and batteries."
+        "hint": "A target is found: who decides which weapon hits it?",
+        "why": "It links observers, radars, drones and batteries, and can give a target to a gun, a missile or an aircraft."
       },
       {
         "type": "choice",
         "entryId": "chn-eq-sensors",
-        "q": "How far does the SLC-2 detect artillery and rockets?",
+        "q": "Why does China send counter-battery radar data straight to the guns?",
         "options": [
-          "Beyond 50 km",
-          "About 10 km",
-          "About 500 km",
-          "It cannot"
+          "To strike enemy guns before they move",
+          "To save radio time for other users",
+          "To train the gun crews",
+          "To keep the radar hidden"
         ],
         "answer": 0,
-        "why": "It sends the firing point through the ICP."
+        "hint": "How long does an enemy gun stay after firing?",
+        "why": "Fast radar-to-gun data aims to catch enemy guns before they move."
       },
       {
         "type": "match",
         "entryId": "chn-eq-guided-shells",
-        "q": "Match each shell to its guidance.",
+        "q": "Match each need to the kind of guided shell that meets it.",
         "pairs": [
           [
-            "WS-35",
-            "BeiDou satellite and inertial"
+            "Reach a large fixed target up to about 100 km away",
+            "A light, satellite-guided, rocket-assisted shell"
           ],
           [
-            "GP155",
-            "Laser homing"
+            "Kill a moving vehicle with one shot",
+            "A laser-homing shell"
           ],
           [
-            "GP155B",
-            "Satellite, fire-and-forget"
+            "Hit a point with no one marking it",
+            "A satellite-guided, fire-and-forget shell"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each guidance method suits a different target: fixed or moving, marked or not."
       },
       {
         "type": "scenario",
         "entryId": "chn-eq-guided-shells",
-        "situation": "A target is a hardened bunker at 30 km, and a laser designator can see it.",
-        "q": "Which shell fits better than the WS-35?",
+        "situation": "The target is a hardened bunker 30 km away, and a laser designator can see it.",
+        "q": "Which shell fits better?",
         "options": [
-          "GP155, laser-guided with a heavier charge",
-          "WS-35, for its range",
-          "Unguided HE only",
+          "The laser-homing shell, with its heavier charge",
+          "The long-range satellite-guided shell, for its range",
+          "Unguided high explosive only",
           "None"
         ],
         "answer": 0,
-        "why": "The WS-35 has a small charge and a 40 m estimated CEP."
+        "hint": "Which shell carries more explosive, and can the target be marked?",
+        "why": "The long-range shell's charge is small and its accuracy is about 40 m (estimated); a marked bunker needs a heavier, laser-guided round."
       },
       {
         "type": "predict",
         "entryId": "chn-eq-guided-shells",
-        "q": "Why is the WS-35 so light?",
-        "a": "Much of its volume holds rocket fuel and guidance to reach 100 km, leaving a small explosive charge."
+        "q": "Why is China's 100 km guided shell so light in explosive?",
+        "options": [
+          "Much of its volume holds rocket fuel and guidance, leaving a small charge",
+          "It is made of light alloys",
+          "It is meant only for training"
+        ],
+        "answer": 0,
+        "hint": "What else must fit inside the shell to reach 100 km?",
+        "a": "Range costs payload: fuel and guidance take the space the explosive would use.",
+        "why": "Range costs payload: fuel and guidance take the space the explosive would use."
       }
     ],
     "addedIn": "2026.12"
@@ -8992,8 +9190,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Guns, Rockets and People",
-    "objective": "After this lesson you can compare the PLA’s main guns and rocket launcher and explain its concerns about commanders.",
-    "intro": "New hardware, and the PLA’s own doubts about using it.",
+    "objective": "After this lesson you can explain why China chose its truck gun and long-range launcher, and what limits its army most.",
+    "intro": "China has fielded new guns and long-range launchers quickly. Its own assessments say training its people is the harder task.",
     "entryIds": [
       "chn-eq-pcl181",
       "chn-eq-plz05",
@@ -9005,26 +9203,28 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "chn-eq-phl191",
-        "q": "Match each PHL-191 pod to its range.",
+        "q": "China's long-range launcher can carry different pods. Match each load to its reach.",
         "pairs": [
           [
-            "300mm Fire Dragon 140A",
+            "Ten large rockets",
             "About 150 km"
           ],
           [
-            "370mm Fire Dragon 220",
+            "Eight guided rockets",
             "About 350 km"
           ],
           [
-            "750mm Fire Dragon 480",
+            "Two tactical ballistic missiles",
             "About 500 km"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "The further the reach, the fewer and larger the munitions in each pod."
       },
       {
         "type": "choice",
         "entryId": "chn-eq-pcl181",
-        "q": "Why does the PCL-181 suit the Himalayan border?",
+        "q": "Why does China's truck-mounted howitzer suit its high mountain borders?",
         "options": [
           "At 25 tons it handles mountain roads and weak bridges",
           "It is tracked",
@@ -9032,7 +9232,8 @@ export const LESSONS = [
           "It needs no crew"
         ],
         "answer": 0,
-        "why": "Over 600 are in service."
+        "hint": "What do mountain roads and old bridges not allow?",
+        "why": "Light enough for roads and bridges where tracked guns struggle."
       },
       {
         "type": "choice",
@@ -9045,13 +9246,14 @@ export const LESSONS = [
           "Nothing"
         ],
         "answer": 0,
-        "why": "It fires the WS-35B to about 100 km."
+        "why": "It fires the WS-35B to about 100 km.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "chn-les-human",
         "situation": "A major must run infantry, armour, artillery and air defence in one battalion.",
-        "q": "Which concern does the CMC record?",
+        "q": "Which concern does China's top military leadership record?",
         "options": [
           "Some commanders cannot judge the situation or make decisions",
           "Too few vehicles",
@@ -9059,13 +9261,22 @@ export const LESSONS = [
           "No radios"
         ],
         "answer": 0,
-        "why": "These are the “Five Cannots”."
+        "hint": "Is the problem the equipment, or the people using it?",
+        "why": "Its own assessments say hardware has outrun the training of commanders."
       },
       {
         "type": "predict",
         "entryId": "chn-eq-phl191",
-        "q": "Why use the PHL-191 rather than Rocket Force missiles across the Taiwan Strait?",
-        "a": "It gives high-volume precision fire more cheaply than DF-11 and DF-15 missiles and without risking aircraft."
+        "q": "Why would China use its long-range launcher rather than ballistic missiles across the Taiwan Strait?",
+        "options": [
+          "It gives high-volume precision fire more cheaply, without risking aircraft",
+          "Missiles cannot reach that far",
+          "The launcher is harder to see"
+        ],
+        "answer": 0,
+        "hint": "Compare the cost of a rocket with a ballistic missile.",
+        "a": "From the coast it reaches across the Strait without spending costlier missiles or exposing aircraft.",
+        "why": "From the coast it reaches across the Strait without spending costlier missiles or exposing aircraft."
       }
     ],
     "addedIn": "2026.12"
@@ -12411,8 +12622,8 @@ export const LESSONS = [
     "order": 5,
     "addedIn": "2026.12",
     "title": "Drones, Longer Reach and Rocket Defence",
-    "objective": "After this lesson you can explain how South Korea is adding drones, a 60 km shell, a long-endurance sensor and rocket defence to its counter-fire system.",
-    "intro": "The Defense Drone Headquarters, the Poongsan extended-range shell, the KUS-FS drone, LAMD and why Seoul kept its drone command.",
+    "objective": "After this lesson you can explain how South Korea extends its reach and defends against rockets it cannot stop at the source.",
+    "intro": "South Korea is buying drones in mass, shells that reach further, its own long-endurance surveillance drone, and a rocket defence system.",
     "entryIds": [
       "kor-org-drone-hq",
       "kor-les-drones",
@@ -12433,7 +12644,8 @@ export const LESSONS = [
           "Handed drone policy to the US under Combined Forces Command"
         ],
         "answer": 2,
-        "why": "Korea JoongAng Daily reports the Ministry reversed the abolition plan because of drone lessons from Ukraine and the US–Iran war. The Defense Drone Headquarters replaced the command on 2 November 2026."
+        "why": "Korea JoongAng Daily reports the Ministry reversed the abolition plan because of drone lessons from Ukraine and the US–Iran war. The Defense Drone Headquarters replaced the command on 2 November 2026.",
+        "retired": true
       },
       {
         "type": "match",
@@ -12456,40 +12668,65 @@ export const LESSONS = [
             "Long-range loitering munition",
             "K-LUCAS"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "kor-eq-er-shell",
-        "situation": "A K9 battery must engage North Korean long-range guns while staying as far as possible from their replies.",
-        "q": "What does the Poongsan extended-range shell change?",
+        "situation": "A howitzer battery must engage enemy long-range guns while staying as far as possible from their reply.",
+        "q": "What does the new extended-range shell change?",
         "options": [
+          "It reaches about 60 km, over 30% further, by combining base bleed with a rocket motor",
           "It doubles the rate of fire",
-          "It reaches about 60 km, more than 30% further than existing shells, by combining base bleed with a rocket motor",
-          "It replaces the need for counter-battery radar",
-          "It lets the K9 fire 203mm ammunition"
+          "It replaces counter-battery radar",
+          "It lets the gun fire heavier shells"
         ],
-        "answer": 1,
-        "why": "DAPA gives about 60 km and a gain of over 30%, from base bleed (less drag) plus a rocket motor. Longer reach lets batteries fire from further back."
+        "answer": 0,
+        "hint": "Two ways to add range: less drag, and extra thrust.",
+        "why": "Longer reach lets batteries fire from further back, out of reach of most replies."
       },
       {
         "type": "choice",
         "entryId": "kor-eq-lamd",
-        "q": "Why does South Korea need LAMD as well as counter-battery fire?",
+        "q": "Why does South Korea need rocket defence as well as counter-battery fire?",
         "options": [
-          "Counter-battery fire cannot stop rockets already in flight toward Seoul",
-          "LAMD replaces the K9 fleet",
-          "LAMD is an offensive rocket launcher",
-          "Counter-battery fire is banned under the Armistice"
+          "Counter-battery fire cannot stop rockets already in flight",
+          "Rocket defence replaces its howitzers",
+          "Rocket defence is an attack weapon",
+          "It guides friendly shells"
         ],
         "answer": 0,
-        "why": "Counter-battery fire destroys launchers but not rounds already airborne. LAMD is the defensive half of the counter-fire fight; deployment was moved forward to 2029."
+        "hint": "What about the rockets fired before the launcher is hit?",
+        "why": "Counter-battery fire destroys launchers; rocket defence is the other half of the fight, against rounds already airborne."
       },
       {
         "type": "predict",
         "entryId": "kor-eq-muav",
-        "q": "KTSSM and Chunmoo can strike deep into North Korea. What does the KUS-FS drone add to that, and what limits remain?",
-        "a": "It gives South Korea its own long-endurance sensor (over 30 hours reported, flying at 10 to 12 km) to find and watch deep targets without relying on US assets. Service entry is due in 2027, and a sensor still needs fast links to the shooters to cue time-sensitive strikes."
+        "q": "What does a long-endurance surveillance drone add to South Korea's deep-strike missiles and rockets?",
+        "options": [
+          "Its own eye on deep targets for long periods, though it still needs fast links to the shooters",
+          "It strikes the targets itself",
+          "It replaces the missiles"
+        ],
+        "answer": 0,
+        "hint": "Before a deep strike, someone must find and watch the target.",
+        "a": "A national sensor can watch deep targets without relying on an ally's aircraft, but only fast links turn sight into strikes.",
+        "why": "A national sensor can watch deep targets without relying on an ally's aircraft, but only fast links turn sight into strikes."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-org-drone-hq",
+        "q": "Why does South Korea want every unit able to fly drones?",
+        "options": [
+          "Small loitering munitions then become a common fire asset, not a specialist one",
+          "To replace all artillery",
+          "To cut the size of the army",
+          "Drones need no training"
+        ],
+        "answer": 0,
+        "hint": "What changes when drones are everyone's weapon?",
+        "why": "Mass drone skills spread cheap precision strike across the whole force."
       }
     ]
   },
@@ -12500,8 +12737,8 @@ export const LESSONS = [
     "order": 6,
     "addedIn": "2026.12",
     "title": "Training Together and the Lessons of Yeonpyeong",
-    "objective": "After this lesson you can describe how ROK and US forces rehearse combined fires, what KCTC showed about scoring indirect fire, and what changed after Yeonpyeong.",
-    "intro": "The 2015 JAAT, Hoguk 2026, KCTC rotations, Yeonpyeong 2010 and the 2023 shell loan.",
+    "objective": "After this lesson you can explain how South Korea and its ally train air and artillery together, and what the 2010 shelling taught.",
+    "intro": "Air and artillery share the same sky over the peninsula, and the 2010 shelling of Yeonpyeong Island showed that small attacks need fast local replies.",
     "entryIds": [
       "kor-ttp-air-ground",
       "kor-trn-counterfire-ftx",
@@ -12513,61 +12750,73 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "kor-ttp-air-ground",
-        "situation": "Rockets, A-10s and Apache helicopters must strike the same target area in quick succession.",
-        "q": "How did the 2015 combined exercise keep them from endangering each other?",
+        "situation": "Rockets, attack jets and attack helicopters must strike the same target area in quick succession.",
+        "q": "How were they kept from endangering each other?",
         "options": [
-          "Each fired on a different day",
-          "Artillery and aircraft were separated horizontally, and fixed-wing and rotary-wing aircraft by altitude",
+          "Artillery and aircraft were kept apart sideways, and jets and helicopters by height",
+          "Each struck on a different day",
           "All aircraft flew above 10 km",
-          "The rockets were fired only after the aircraft had landed"
+          "Rockets fired only after the aircraft had landed"
         ],
-        "answer": 1,
-        "why": "The JAAT used horizontal separation between artillery and aircraft, and altitude separation between fixed-wing and rotary-wing aircraft."
+        "answer": 0,
+        "hint": "Think in two directions: across the ground and up in the air.",
+        "why": "Agreed separation rules let air and artillery strike in quick succession without fratricide."
       },
       {
         "type": "scenario",
         "entryId": "kor-trn-kctc",
-        "situation": "A US Stryker battalion fires 1,362 rounds of 120mm mortar during a KCTC rotation, but the ROK observer controllers score only six.",
+        "situation": "An allied battalion fires 1,362 mortar rounds during a rotation at South Korea's combat training centre, but only six are scored.",
         "q": "What caused this, and what is the training risk?",
         "options": [
+          "The training centre's laser kit could not register those mortars, so units may learn to ignore indirect fire",
           "The mortars were out of range",
-          "Korean MILES has no fittings for US mortars, and ROK controllers score only what MILES records; units may learn to discount indirect fire",
-          "US doctrine forbids mortars in exercises",
-          "The OPFOR was immune to mortar fire by rule"
+          "The enemy force was immune to mortars by rule",
+          "Most rounds were duds"
         ],
-        "answer": 1,
-        "why": "The US Army article says Korean MILES does not cover US 81mm and 120mm mortars, M2s or Javelin, and kills are only adjudicated when MILES records them. Training that cannot score indirect fire teaches units to ignore it."
+        "answer": 0,
+        "hint": "How are hits scored at the training centre?",
+        "why": "Training that cannot score indirect fire teaches units to discount it."
       },
       {
         "type": "order",
         "entryId": "kor-les-yeonpyeong",
-        "q": "Put these events in order.",
+        "q": "Put South Korea's response to the Yeonpyeong shelling in order.",
         "steps": [
-          "North Korea fires about 170 shells at Yeonpyeong Island (23 November 2010)",
-          "The Combined Counter-Provocation Plan is signed (22 March 2013)",
-          "Saab reports South Korea runs ARTHUR around the clock with a 90-second warning (2018)",
-          "KTSSM is deployed (2025)"
+          "North Korea shells Yeonpyeong Island",
+          "A combined plan for answering provocations is signed",
+          "Radars run around the clock to give residents a 90-second warning",
+          "A tunnel-busting missile enters service"
         ],
-        "why": "The shelling came first; the combined plan was signed in March 2013; Saab’s 2018 release describes the radar posture; KTSSM, developed after Yeonpyeong, deployed in 2025."
+        "why": "The attack came first; plans, sensors and new weapons followed.",
+        "reviewedP36": true
       },
       {
         "type": "choice",
         "entryId": "kor-trn-counterfire-ftx",
-        "q": "What did the Hoguk 2026 counter-fire exercise rehearse?",
+        "q": "Why is counter-fire rehearsed as one combined sequence, not unit by unit?",
         "options": [
-          "Air defence of Seoul only",
-          "Target acquisition, detection and strike with KTSSM, K9, Chunmoo and US ATACMS in one combined sequence",
-          "Amphibious landings",
-          "Nuclear release procedures"
+          "It is the first wartime task, and it only works as a linked system of sensors and weapons",
+          "Single units cannot fire live",
+          "It saves ammunition",
+          "Each unit is too small to fire alone"
         ],
-        "answer": 1,
-        "why": "Seoulz reports more than 4,100 troops of the Combined Ground Component Command trained on target acquisition, detection and strike with ROK and US systems together."
+        "answer": 0,
+        "hint": "What must happen between the radar and the missile, howitzer and launcher?",
+        "why": "Counter-fire is a system: finding, deciding and striking must be practised together."
       },
       {
         "type": "predict",
         "entryId": "kor-sus-shell-stocks",
-        "q": "South Korea lent 155mm shells to the US in 2023. What does that show about its stocks, and what is the risk?",
-        "a": "It shows South Korea held large peacetime stocks (the Hankyoreh estimated 300,000 to 500,000 shells lent). The risk is that lending draws down reserves; a 2024 RUSI study (reported) doubts high-intensity war could be sustained beyond a few weeks, so production, such as Poongsan’s new shell, matters."
+        "q": "South Korea lent 155mm shells to its ally in 2023. What does that show, and what is the risk?",
+        "options": [
+          "It held large peacetime stocks, but lending draws them down",
+          "It had too many shells to store",
+          "Its own guns could not fire them"
+        ],
+        "answer": 0,
+        "hint": "Stocks deter, but only while they are there.",
+        "a": "Large stocks are a deterrent; lending them shows how fast they can shrink, so production matters.",
+        "why": "Large stocks are a deterrent; lending them shows how fast they can shrink, so production matters."
       }
     ]
   },
@@ -12717,9 +12966,9 @@ export const LESSONS = [
     "level": 1,
     "order": 5,
     "addedIn": "2026.12",
-    "title": "Commanders Forward, Norms and Training",
-    "objective": "After this lesson you can explain where Russian artillery commanders sit, how fire norms set the weight of fire, and how Russia trains its gunners.",
-    "intro": "Collocated command posts, the four fire missions, schools and exercises.",
+    "title": "Commanders Forward and Fire Norms",
+    "objective": "After this lesson you can explain why Russian artillery commanders sit with the units they support, and why Russian fire plans use so much ammunition.",
+    "intro": "Russian artillery commanders work beside the manoeuvre commander, not with their guns. Their fire plans use set norms of rounds for each kind of mission.",
     "entryIds": [
       "rus-ttp-cop",
       "rus-ttp-fire-norms",
@@ -12730,45 +12979,56 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "rus-ttp-cop",
-        "situation": "A Russian motor rifle battalion attacks with an attached artillery battalion in support.",
+        "situation": "A Russian motor rifle battalion attacks with an artillery battalion in support.",
         "q": "Where is the artillery battalion commander most likely to be?",
         "options": [
+          "Beside the manoeuvre battalion's command post, with his own observation post",
           "With his guns at the firing position",
-          "Collocated with the manoeuvre battalion command post, with his own command-observation post",
           "At brigade headquarters only",
-          "With the logistics unit"
+          "With the supply unit"
         ],
-        "answer": 1,
-        "why": "Russian artillery commanders normally sit with the supported manoeuvre commander to pass calls for fire; battery commanders do the same with companies."
+        "answer": 0,
+        "hint": "Whose intent must the fire plan follow, minute by minute?",
+        "why": "Sitting with the manoeuvre commander lets fire plans follow the fight without relays."
       },
       {
         "type": "match",
         "entryId": "rus-ttp-fire-norms",
-        "q": "Match each Russian fire mission to its expected result for an unobserved group target.",
+        "q": "Match each Russian fire mission to the result it is planned to achieve.",
         "pairs": [
           [
-            "Annihilation",
-            "Expected 50 to 60% of the group target destroyed"
+            "Annihilate an unobserved group target",
+            "About half or more of it destroyed"
           ],
           [
-            "Neutralisation or suppression",
-            "Expected 30% destroyed; temporarily out of action"
+            "Suppress it",
+            "About 30% destroyed; out of action for a time"
           ],
           [
-            "Destruction",
-            "Target left unfit; restored only with significant time and resources"
+            "Destroy a structure",
+            "Left unfit until major repair"
           ],
           [
-            "Harassment",
-            "Limited tubes and rounds to wear the enemy down"
+            "Harass",
+            "A few guns and rounds to wear the enemy down"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each mission type has a planned level of damage, and a norm of rounds to reach it."
       },
       {
         "type": "predict",
         "entryId": "rus-ttp-fire-norms",
-        "q": "Why do Russian fire norms drive very high ammunition use?",
-        "a": "Because even a suppression mission is planned to destroy an expected 30% of a group target, a level many Western planners treat as destruction, so the norm of rounds for each mission is large."
+        "q": "Why do Russian fire norms use so much ammunition?",
+        "options": [
+          "Even suppression is planned to destroy about 30% of a group target, so each mission needs many rounds",
+          "Russian guns are inaccurate",
+          "The norms ignore the size of the target"
+        ],
+        "answer": 0,
+        "hint": "How much damage does a Russian suppression mission aim for?",
+        "a": "Norms make large fire plans quick and predictable, but a high planned damage level means heavy ammunition use.",
+        "why": "Norms make large fire plans quick and predictable, but a high planned damage level means heavy ammunition use."
       }
     ]
   },

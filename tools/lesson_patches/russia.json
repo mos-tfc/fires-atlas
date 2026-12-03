@@ -1,0 +1,658 @@
+{
+  "rus-1-1": {
+    "title": "How Russia Thinks About Fire",
+    "objective": "After this lesson you can explain how Russian doctrine links sensors and weapons, and why it shapes fire into set patterns.",
+    "intro": "Russian doctrine treats artillery as the main way to break an enemy before contact. It links sensors and weapons into systems and plans fire to shape how the enemy moves.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "rus-doc-rfc-rsc",
+        "q": "Match each aim to the linked system Russia uses for it.",
+        "pairs": [
+          [
+            "Destroy high-value targets near the front in near real time",
+            "Sensors linked to tactical artillery"
+          ],
+          [
+            "Strike enemy supply and command far behind the lines",
+            "Sensors linked to rockets, ballistic missiles and aircraft"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Both join sensors, command and weapons; one works at short range, the other at operational depth."
+      },
+      {
+        "type": "match",
+        "entryId": "rus-doc-fire-forms",
+        "q": "Match each aim to the pattern of fire that achieves it.",
+        "pairs": [
+          [
+            "Drive enemy forces towards a chosen kill zone",
+            "A moving barrage behind them"
+          ],
+          [
+            "Give friendly troops a safe route forward",
+            "Fire on both sides of the planned axis"
+          ],
+          [
+            "Finish off a trapped force",
+            "Barrage lines on its edges, closing towards the centre"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Each pattern shapes how the enemy moves; the aim is paralysis, not only destruction."
+      },
+      {
+        "type": "choice",
+        "entryId": "rus-doc-rfc-rsc",
+        "q": "Why does Russian doctrine give its brigades so much artillery?",
+        "options": [
+          "It sees artillery as the main way to weaken the enemy before direct contact",
+          "Its infantry cannot fight without it",
+          "Artillery is cheaper than tanks",
+          "Its rules require one gun per vehicle"
+        ],
+        "answer": 0,
+        "hint": "What does Russian thought call artillery?",
+        "why": "Artillery, “the God of War”, is meant to break the enemy before the troops meet."
+      },
+      {
+        "type": "scenario",
+        "entryId": "rus-org-vdv-nbc",
+        "situation": "A heavy thermobaric rocket launcher appears in a Russian order of battle, but not under the artillery.",
+        "q": "Why does it sit with the chemical protection troops?",
+        "options": [
+          "Because of what it does: overpressure and heat that destroy fortifications",
+          "Its range is too short for the artillery",
+          "Artillery crews are not trained to drive it",
+          "It is built on a tank chassis"
+        ],
+        "answer": 0,
+        "hint": "Think about how a thermobaric weapon causes damage.",
+        "why": "Russia groups thermobaric launchers with the troops that handle blast and heat effects, not with the guns."
+      },
+      {
+        "type": "predict",
+        "entryId": "rus-org-mrb",
+        "q": "Why did Russia restore divisions and corps above its brigades?",
+        "options": [
+          "Commanders had too many separate brigades to control",
+          "Brigades were too expensive",
+          "Divisions have more guns per soldier"
+        ],
+        "answer": 0,
+        "hint": "How many units can one headquarters handle on a fast-moving battlefield?",
+        "a": "Restoring higher formations reduces the span of control.",
+        "why": "Restoring higher formations reduces the span of control."
+      }
+    ]
+  },
+  "rus-1-2": {
+    "title": "Russian Guns",
+    "objective": "After this lesson you can explain what Russia's tracked, robotic and wheeled guns each trade for what they gain.",
+    "intro": "Russia fields armoured tracked guns, a gun with an unmanned turret, and a new wheeled gun. Each answers a different problem.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "rus-eq-malva",
+        "q": "Match each need to the gun design that meets it.",
+        "pairs": [
+          [
+            "Keep up with tank units under armour",
+            "A well-armoured tracked gun"
+          ],
+          [
+            "Fire faster while keeping the crew away from the gun",
+            "An unmanned turret, with the crew in the hull"
+          ],
+          [
+            "Long road marches and quick moves against drones",
+            "A wheeled gun"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Each design trades something: armour, cost, or speed on the road."
+      },
+      {
+        "type": "choice",
+        "entryId": "rus-eq-koalitsiya",
+        "q": "Why put the gun in an unmanned turret?",
+        "options": [
+          "Automation raises the rate of fire and keeps the crew away from the gun",
+          "It doubles the calibre",
+          "It removes the need for ammunition supply",
+          "It lets the gun fire only guided rounds"
+        ],
+        "answer": 0,
+        "hint": "Where do the crew sit, and what loads the gun?",
+        "why": "A robotic turret fires faster and protects the crew in an armoured capsule."
+      },
+      {
+        "type": "choice",
+        "entryId": "rus-eq-msta",
+        "q": "What is the Msta-S range with rocket-assisted rounds?",
+        "options": [
+          "36 km",
+          "24.7 km",
+          "70 km",
+          "15 km"
+        ],
+        "answer": 0,
+        "why": "24.7 km with standard high explosive.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "rus-eq-malva",
+        "situation": "A force must move guns long distances by road and fire and move quickly against drones.",
+        "q": "Which gun suits it, and what does it give up?",
+        "options": [
+          "The wheeled gun: it gives up armour",
+          "The unmanned-turret gun: it gives up rate of fire",
+          "The older tracked gun: it gives up range",
+          "The heavy mortar: it gives up calibre"
+        ],
+        "answer": 0,
+        "hint": "Which gun is built for roads and quick moves?",
+        "why": "Wheels give road speed and less maintenance, at the cost of protection."
+      },
+      {
+        "type": "predict",
+        "entryId": "rus-eq-tyulpan",
+        "q": "Why is Russia's heavy self-propelled mortar so vulnerable today?",
+        "options": [
+          "It moves away slowly, so counter-battery fire and drones find it first",
+          "Its bombs are too light",
+          "It cannot fire at high angle"
+        ],
+        "answer": 0,
+        "hint": "What must every gun do quickly after firing?",
+        "a": "Slow displacement leaves it exposed to drones and counter-battery fire.",
+        "why": "Slow displacement leaves it exposed to drones and counter-battery fire."
+      }
+    ]
+  },
+  "rus-1-3": {
+    "title": "Rockets and Missiles",
+    "objective": "After this lesson you can explain what Russia's rocket launchers and ballistic missiles each add, and why it uses them together.",
+    "intro": "Russia pairs rocket launchers that deliver mass with ballistic missiles that deliver precision, and fields thermobaric rockets against fortifications.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "rus-eq-iskander",
+        "q": "Why does each Russian army have its own ballistic missile brigade?",
+        "options": [
+          "It gives the army its own precision strike at operational depth",
+          "To defend against aircraft",
+          "To replace its guns",
+          "To clear minefields"
+        ],
+        "answer": 0,
+        "hint": "How far does a ballistic missile reach compared with a gun?",
+        "why": "The army does not have to wait for the air force to strike deep, precise targets."
+      },
+      {
+        "type": "match",
+        "entryId": "rus-eq-tornado-s",
+        "q": "Match each need to the launcher design that meets it.",
+        "pairs": [
+          [
+            "Keep the volume of an old launcher but cut the crew's exposure",
+            "Automated fire control: a full salvo in seconds, from the cab"
+          ],
+          [
+            "Heavy area fire and precision at long range",
+            "Large guided rockets reaching well beyond 70 km"
+          ],
+          [
+            "Destroy fortifications with blast and heat",
+            "Thermobaric rockets"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Each launcher answers a different need: speed, reach or effect against cover."
+      },
+      {
+        "type": "choice",
+        "entryId": "rus-eq-tornado-g",
+        "q": "Why does it matter that the crew fires a full salvo without leaving the cab?",
+        "options": [
+          "The crew is exposed for less time",
+          "It doubles the range",
+          "It removes the need to reload",
+          "It lets the launcher fire while moving"
+        ],
+        "answer": 0,
+        "hint": "What is dangerous about getting out after firing?",
+        "why": "Automated fire control keeps the volume of fire while cutting the crew's exposure."
+      },
+      {
+        "type": "scenario",
+        "entryId": "rus-eq-tos",
+        "situation": "The older tracked thermobaric launcher must engage dug-in infantry, but the enemy has anti-tank missiles and attack drones.",
+        "q": "Why is the newer wheeled thermobaric launcher better placed?",
+        "options": [
+          "Its longer range keeps it outside most line-of-sight missiles",
+          "It has thicker armour",
+          "It fires only guided rockets",
+          "It is crewed remotely"
+        ],
+        "answer": 0,
+        "hint": "How close to the front must the older launcher go?",
+        "why": "The older launcher reaches only about 6 km; the newer one's 20 km keeps it out of most anti-tank missile range."
+      },
+      {
+        "type": "predict",
+        "entryId": "rus-eq-iskander",
+        "q": "Why use ballistic missiles and long-range rockets together in one strike?",
+        "options": [
+          "Rockets bring mass, missiles bring precision; together they overwhelm and hit key points",
+          "Missiles guide the rockets in flight",
+          "Rockets clear airspace for the missiles"
+        ],
+        "answer": 0,
+        "hint": "What does each weapon do best?",
+        "a": "Combining mass and precision lets Russia strike hard at operational depth.",
+        "why": "Combining mass and precision lets Russia strike hard at operational depth."
+      }
+    ]
+  },
+  "rus-1-4": {
+    "title": "Precision: Mortars, Laser-Guided Shells and Drones",
+    "objective": "After this lesson you can explain how Russia makes artillery precise, and why its reconnaissance drones are hard to counter.",
+    "intro": "Most Russian fire is massed, but laser-guided shells and drones add precision. The drones are the artillery's eyes.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "rus-eq-krasnopol",
+        "q": "How does Russia's laser-guided shell find its target?",
+        "options": [
+          "It homes on a spot lit by a laser designator",
+          "It uses satellite navigation only",
+          "It uses its own radar",
+          "It follows a wire"
+        ],
+        "answer": 0,
+        "hint": "Something has to mark the target.",
+        "why": "A drone or observer lights the target, and the shell steers onto the spot."
+      },
+      {
+        "type": "choice",
+        "entryId": "rus-eq-mortars",
+        "q": "Why fit the battalion's 120mm mortar with a winch kit?",
+        "options": [
+          "The crew can bring the heavy mortar into action in under three minutes",
+          "To fire on the move",
+          "To double its range",
+          "To fire it remotely"
+        ],
+        "answer": 0,
+        "hint": "How heavy is the mortar, and how fast must it be ready?",
+        "why": "A winch gets a heavy mortar into action quickly, giving the battalion its own fast high-angle fire."
+      },
+      {
+        "type": "match",
+        "entryId": "rus-eq-orlan",
+        "q": "Russian reconnaissance drones often fly in groups. Match each need to the drone that meets it.",
+        "pairs": [
+          [
+            "Find targets by day and night",
+            "A drone with optical and thermal cameras"
+          ],
+          [
+            "Jam or intercept enemy signals",
+            "A drone carrying electronic warfare equipment"
+          ],
+          [
+            "Reach far beyond the ground station",
+            "A drone acting as a radio relay"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Working as a group, the drones find, listen and relay, extending range to hundreds of kilometres."
+      },
+      {
+        "type": "scenario",
+        "entryId": "rus-eq-krasnopol",
+        "situation": "GPS is heavily jammed, and a moving armoured vehicle must be hit with one round.",
+        "q": "Why might a laser-guided shell still work when a GPS-guided one would not?",
+        "options": [
+          "It is guided by laser, which GPS jamming does not affect",
+          "It is faster",
+          "It is larger",
+          "It needs no observer"
+        ],
+        "answer": 0,
+        "hint": "Which signal is being jammed?",
+        "why": "Laser guidance ignores GPS jamming, though it still needs a designator that can see the target."
+      },
+      {
+        "type": "predict",
+        "entryId": "rus-eq-orlan",
+        "q": "Why are Russia's reconnaissance drones hard to deal with economically?",
+        "options": [
+          "They fly above most short-range air defence and are too cheap to justify expensive missiles",
+          "They are invisible to radar",
+          "They never land"
+        ],
+        "answer": 0,
+        "hint": "Compare the price of the drone with the price of the missile.",
+        "a": "Cheap, high-flying drones turn air defence into a losing exchange.",
+        "why": "Cheap, high-flying drones turn air defence into a losing exchange."
+      }
+    ]
+  },
+  "rus-2-1": {
+    "title": "Drones and Sensors That Find Guns",
+    "objective": "After this lesson you can explain how Russia pairs reconnaissance and strike drones, and why it uses both radars and passive sensors.",
+    "intro": "Russia finds enemy guns with drones, radars and listening sensors, and strikes them with loitering munitions as well as artillery.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "rus-eq-lancet",
+        "q": "Put a loitering munition strike in order.",
+        "steps": [
+          "A loitering munition circles over the area",
+          "A reconnaissance drone finds a high-value target",
+          "The loitering munition receives the target data",
+          "It dives onto the target"
+        ],
+        "why": "Reconnaissance and strike drones work as a pair, so moving guns and radars can be hit without artillery."
+      },
+      {
+        "type": "choice",
+        "entryId": "rus-org-rubicon",
+        "q": "Why did Russia create a single centre for its drone units?",
+        "options": [
+          "To bring scattered drone efforts under one body and speed up innovation",
+          "To replace the artillery",
+          "To build drones for export",
+          "To train aircraft pilots"
+        ],
+        "answer": 0,
+        "hint": "What was the problem with many separate drone efforts?",
+        "why": "One body for research, buying and operations joins reconnaissance and strike at the front line."
+      },
+      {
+        "type": "match",
+        "entryId": "rus-eq-cb-radars",
+        "q": "Match each need to the sensor that meets it.",
+        "pairs": [
+          [
+            "Locate enemy guns from their shells in flight",
+            "An active counter-battery radar"
+          ],
+          [
+            "Watch for vehicles and infantry far out",
+            "A battlefield surveillance radar"
+          ],
+          [
+            "Locate guns without giving off any signal",
+            "Listening and thermal sensors"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Radars are fast but give themselves away; passive sensors are quieter."
+      },
+      {
+        "type": "scenario",
+        "entryId": "rus-eq-penicillin",
+        "situation": "The enemy uses anti-radiation missiles against radars.",
+        "q": "Why is a listening and thermal sensor harder to target?",
+        "options": [
+          "It sends out no signal",
+          "It is armoured",
+          "It moves constantly",
+          "It is very small"
+        ],
+        "answer": 0,
+        "hint": "What do anti-radiation missiles home on?",
+        "why": "It listens and looks rather than transmits, so there is nothing to home on."
+      },
+      {
+        "type": "predict",
+        "entryId": "rus-org-rubicon",
+        "q": "What did the drone centre's success cost it?",
+        "options": [
+          "Its command posts and stores became priority targets, and fast growth weakened its recruiting",
+          "It lost its funding",
+          "Its drones were withdrawn"
+        ],
+        "answer": 0,
+        "hint": "What does the enemy go after once a unit proves effective?",
+        "a": "Success drew enemy long-range strikes, and rapid growth diluted the quality of its recruits.",
+        "why": "Success drew enemy long-range strikes, and rapid growth diluted the quality of its recruits."
+      }
+    ]
+  },
+  "rus-2-2": {
+    "title": "Command and Fallback",
+    "objective": "After this lesson you can explain how Russian artillery keeps firing when digital systems and satellite navigation fail.",
+    "intro": "Russia's artillery command moves with the guns in armoured vehicles, and its crews still train on manual methods for when electronics fail.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "rus-eq-c2-legacy",
+        "q": "Match each vehicle to its role in the 1V12 complex.",
+        "pairs": [
+          [
+            "1V13",
+            "Battery fire control"
+          ],
+          [
+            "1V14",
+            "Battery command and observation"
+          ],
+          [
+            "1V16",
+            "Battalion fire direction"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "rus-ttp-manual-met",
+        "q": "When satellite navigation is jammed, how do Russian crews orient a battery?",
+        "options": [
+          "By hand, with an optical aiming circle and compass",
+          "By waiting for the signal to return",
+          "From the drone's position",
+          "From the counter-battery radar"
+        ],
+        "answer": 0,
+        "hint": "What worked before satellites?",
+        "why": "A simple optical instrument still orients the guns when the electronics cannot."
+      },
+      {
+        "type": "choice",
+        "entryId": "rus-eq-c2-legacy",
+        "q": "On what chassis is the 1V17 complex for wheeled units built?",
+        "options": [
+          "BTR-60PB",
+          "MT-LBu",
+          "T-90",
+          "BMP-3"
+        ],
+        "answer": 0,
+        "why": "Its twin engines are hard to maintain.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "rus-ttp-manual-met",
+        "situation": "Digital fire control fails during a mission.",
+        "q": "What keeps the battery firing?",
+        "options": [
+          "Orient by hand with the aiming circle, and use local weather data from the met vehicle",
+          "Wait for repairs",
+          "Fire only by observer correction",
+          "Move to another sector"
+        ],
+        "answer": 0,
+        "hint": "What fallback do the crews train for?",
+        "why": "Manual orientation and locally measured weather keep unguided fire accurate."
+      },
+      {
+        "type": "predict",
+        "entryId": "rus-ttp-manual-met",
+        "q": "Why keep an old optical aiming circle in an automated army?",
+        "options": [
+          "Digital systems and satellite navigation can be jammed or fail",
+          "It is more accurate than satellites",
+          "It is required for parades"
+        ],
+        "answer": 0,
+        "hint": "What happens to the guns if only the electronics can aim them?",
+        "a": "Firing must continue in a jammed environment, so the manual method stays.",
+        "why": "Firing must continue in a jammed environment, so the manual method stays."
+      }
+    ]
+  },
+  "rus-4-1": {
+    "title": "Barrels, Shells and Allies",
+    "objective": "After this lesson you can explain what limits Russia's mass fire, beyond the number of shells.",
+    "intro": "Russian doctrine demands huge volumes of fire. That depends on cheap shells, on barrels that wear out, and on allies.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "rus-sus-barrels",
+        "q": "Why does Russia import high-grade chromium for its guns?",
+        "options": [
+          "Its own ore is low grade, and chromium lining makes barrels last longer",
+          "It has no chromium at all",
+          "For shell casings",
+          "For radars"
+        ],
+        "answer": 0,
+        "hint": "What does a chromium lining do for a barrel?",
+        "why": "Chromium lining can triple barrel life, and home ore is low grade, so barrel output depends on imports."
+      },
+      {
+        "type": "choice",
+        "entryId": "rus-sus-ammunition",
+        "q": "How does Russia afford to fire so many shells?",
+        "options": [
+          "State subsidies keep each shell cheap to make",
+          "It fires only old stock",
+          "It uses smaller calibres",
+          "It fires only guided rounds"
+        ],
+        "answer": 0,
+        "hint": "Who pays part of the cost?",
+        "why": "Subsidies keep a 152mm shell under 100,000 roubles; reported imports from partners make up the shortfall."
+      },
+      {
+        "type": "match",
+        "entryId": "rus-org-csto",
+        "q": "Match each aim of Russia's exercises with its allies to what is practised.",
+        "pairs": [
+          [
+            "Allied units must fight under Russian command",
+            "Bringing them into Russian command and control"
+          ],
+          [
+            "Recent wars changed the threats",
+            "Drills against drone swarms, jamming and attacks on supply routes"
+          ],
+          [
+            "Deter outsiders",
+            "A public show of unity and strength"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "The exercises share Russia's war experience with allies and send a political signal."
+      },
+      {
+        "type": "scenario",
+        "entryId": "rus-sus-barrels",
+        "situation": "A battery has fired several thousand rounds per gun.",
+        "q": "What happens to its guns?",
+        "options": [
+          "Barrels wear out, accuracy falls and bursts become likely",
+          "Nothing until many more rounds",
+          "Only the range improves",
+          "The calibre changes"
+        ],
+        "answer": 0,
+        "hint": "Every round wears the barrel a little.",
+        "why": "Barrels last about 2,000 to 6,000 rounds; after that, accuracy and safety suffer."
+      },
+      {
+        "type": "predict",
+        "entryId": "rus-sus-barrels",
+        "q": "Why is Russia's “wall of fire” limited by more than shells?",
+        "options": [
+          "Barrels wear out, only a few plants can make them, and they depend on imported chromium",
+          "Gun crews refuse to fire more",
+          "Shells cannot be transported"
+        ],
+        "answer": 0,
+        "hint": "What part of the gun is used up as it fires?",
+        "a": "Barrel wear and barrel production limit mass fire as much as ammunition does.",
+        "why": "Barrel wear and barrel production limit mass fire as much as ammunition does."
+      }
+    ]
+  },
+  "rus-1-5": {
+    "title": "Commanders Forward and Fire Norms",
+    "objective": "After this lesson you can explain why Russian artillery commanders sit with the units they support, and why Russian fire plans use so much ammunition.",
+    "intro": "Russian artillery commanders work beside the manoeuvre commander, not with their guns. Their fire plans use set norms of rounds for each kind of mission.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "rus-ttp-cop",
+        "situation": "A Russian motor rifle battalion attacks with an artillery battalion in support.",
+        "q": "Where is the artillery battalion commander most likely to be?",
+        "options": [
+          "Beside the manoeuvre battalion's command post, with his own observation post",
+          "With his guns at the firing position",
+          "At brigade headquarters only",
+          "With the supply unit"
+        ],
+        "answer": 0,
+        "hint": "Whose intent must the fire plan follow, minute by minute?",
+        "why": "Sitting with the manoeuvre commander lets fire plans follow the fight without relays."
+      },
+      {
+        "type": "match",
+        "entryId": "rus-ttp-fire-norms",
+        "q": "Match each Russian fire mission to the result it is planned to achieve.",
+        "pairs": [
+          [
+            "Annihilate an unobserved group target",
+            "About half or more of it destroyed"
+          ],
+          [
+            "Suppress it",
+            "About 30% destroyed; out of action for a time"
+          ],
+          [
+            "Destroy a structure",
+            "Left unfit until major repair"
+          ],
+          [
+            "Harass",
+            "A few guns and rounds to wear the enemy down"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Each mission type has a planned level of damage, and a norm of rounds to reach it."
+      },
+      {
+        "type": "predict",
+        "entryId": "rus-ttp-fire-norms",
+        "q": "Why do Russian fire norms use so much ammunition?",
+        "options": [
+          "Even suppression is planned to destroy about 30% of a group target, so each mission needs many rounds",
+          "Russian guns are inaccurate",
+          "The norms ignore the size of the target"
+        ],
+        "answer": 0,
+        "hint": "How much damage does a Russian suppression mission aim for?",
+        "a": "Norms make large fire plans quick and predictable, but a high planned damage level means heavy ammunition use.",
+        "why": "Norms make large fire plans quick and predictable, but a high planned damage level means heavy ammunition use."
+      }
+    ]
+  }
+}
