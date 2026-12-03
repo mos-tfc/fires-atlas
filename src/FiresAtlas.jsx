@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo, useRef, createContext, useContext 
 import {
   Search, BookOpen, GraduationCap, MessageSquare, Settings, ChevronRight, ChevronLeft, ChevronDown,
   Bookmark, FileText, X, Send, CheckCircle2, Info, Lightbulb, Lock, Sun, Moon, RotateCcw, Star,
-  ArrowRight, ArrowUp, ArrowDown, Check, Play, Copy, Trash2,
+  ArrowRight, ArrowUp, ArrowDown, Check, Play, Copy, Trash2, Compass, SlidersHorizontal, Film, BookA, Columns2,
   Users, Crosshair, Rocket, Plane, Zap, Target, Calculator, Cpu, Shield, Truck, Flag, Share2, Mic, MicOff, Globe
 } from 'lucide-react';
 
@@ -631,6 +631,69 @@ function Pick({ label, value, options, onChange, wide }) {
   );
 }
 
+// Explore (was Library; owner, 3 Dec 2026): the tools come first, and the full entry list is one card among them.
+const EXPLORE_TOOLS = [
+  { tab: 'Compare', name: 'Compare', Icon: Columns2, text: 'Two armies side by side, topic by topic.' },
+  { tab: 'Map', name: 'Military Map', chip: 'Map', Icon: Share2, text: 'How the armies link, train together and compare.' },
+  { tab: 'Ranges', name: 'Ranges', Icon: Target, text: 'Guns, mortars and missiles compared as rings.' },
+  { tab: 'Kill Chain', name: 'Kill Chain', Icon: Zap, text: 'From finding a target to striking it, step by step.' },
+  { tab: 'Videos', name: 'Videos', Icon: Film, text: 'Short clips of the equipment in action.' },
+  { tab: 'Glossary', name: 'Glossary', Icon: BookA, text: 'Terms from A to Z, matched to each army.' },
+  { tab: 'Entries', name: 'All Entries', chip: 'Entries', Icon: BookOpen, text: '' }
+];
+
+function ExploreHome() {
+  const { t, lib, setLib } = useApp();
+  return (
+    <div className="space-y-4">
+      <div>
+        <h1 className="text-2xl font-bold">Explore</h1>
+        <p className={`mt-1 ${t.muted}`}>Visual tools across every army, and the full library of entries.</p>
+      </div>
+      <div className="grid grid-cols-2 gap-2 sm:gap-3">
+        {EXPLORE_TOOLS.map((x) => (
+          <button key={x.tab} type="button" onClick={() => setLib({ ...lib, tab: x.tab })}
+            className={`flex flex-col text-left rounded-xl border p-3 sm:p-4 min-w-0 ${t.card} ${x.tab === 'Entries' ? 'col-span-2' : ''}`}>
+            <div className="flex items-start gap-1.5 sm:gap-2">
+              {React.createElement(x.Icon, { size: 18, className: `shrink-0 mt-0.5 sm:mt-1 ${t.link}` })}
+              <div className="font-bold text-sm sm:text-lg leading-snug">{x.name}</div>
+            </div>
+            <div className={`mt-1 text-xs sm:text-sm ${t.muted}`}>{x.tab === 'Entries' ? 'Search all ' + APP_DATA.length + ' entries by word, topic, army, force or echelon.' : x.text}</div>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+// With no search or filter, the entry list shows its topics (folded) rather than every entry at once.
+function EntryTopicGroups() {
+  const { t, lib, setLib } = useApp();
+  const row = (key, label, icon, n, filters) => (
+    <button key={key} type="button" onClick={() => setLib({ ...lib, filters: { ...lib.filters, ...filters } })}
+      className={`w-full flex items-center gap-2 text-left min-h-[48px] px-3 rounded-lg border ${t.card}`}>
+      {icon}
+      <span className="flex-1 font-semibold leading-snug min-w-0 truncate">{label}</span>
+      <span className={`text-sm ${t.muted}`}>{n}</span>
+      <ChevronRight size={16} className={t.faint} />
+    </button>
+  );
+  const topics = ALL_TOPICS.filter((tp) => !tp.country).map((tp) => [tp, APP_DATA.filter((e) => e.topic === tp.key).length]).filter(([, n]) => n);
+  const armies = ALL_COUNTRIES.map((c) => [c, APP_DATA.filter((e) => e.country === c).length]).filter(([, n]) => n);
+  return (
+    <div className="space-y-4">
+      <div>
+        <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>By topic</div>
+        <div className="grid sm:grid-cols-2 gap-2">{topics.map(([tp, n]) => row(tp.key, tp.name, <TopicIcon topic={tp} size={16} />, n, { topic: tp.key }))}</div>
+      </div>
+      <div>
+        <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>By army</div>
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">{armies.map(([c, n]) => row(c, c, <CountryFlag country={c} size={14} />, n, { country: c }))}</div>
+      </div>
+    </div>
+  );
+}
+
 function Library() {
   const { t, lib, setLib, state } = useApp();
   const f = lib.filters;
@@ -650,11 +713,15 @@ function Library() {
   // Coverage moved to More; send anyone who last left the Library on it back to Entries.
   useEffect(() => { if (lib.tab === 'Coverage') setLib({ ...lib, tab: 'Entries' }); }, [lib.tab]);
 
+  const [showFilters, setShowFilters] = useState(false);
+  const nFilters = Object.values(f).filter(Boolean).length;
+  if (lib.tab === 'Home') return <ExploreHome />;
   return (
     <div className="space-y-4">
       <div className="flex gap-2 overflow-x-auto pb-1">
-        {['Entries', 'Compare', 'Map', 'Ranges', 'Videos', 'Kill Chain', 'Glossary'].map((tab) => (
-          <Chip key={tab} on={lib.tab === tab} onClick={() => setLib({ ...lib, tab })}>{tab}</Chip>
+        <Chip onClick={() => setLib({ ...lib, tab: 'Home' })}><span className="inline-flex items-center gap-1"><ChevronLeft size={14} />Explore</span></Chip>
+        {EXPLORE_TOOLS.map((x) => (
+          <Chip key={x.tab} on={lib.tab === x.tab} onClick={() => setLib({ ...lib, tab: x.tab })}>{x.chip || x.name}</Chip>
         ))}
       </div>
 
@@ -666,20 +733,23 @@ function Library() {
               placeholder="Search titles and text"
               className={`w-full min-h-[44px] rounded-lg border pl-10 pr-3 text-base ${t.input}`} />
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Chip on={showFilters || nFilters > 0} onClick={() => setShowFilters(!showFilters)}><span className="inline-flex items-center gap-1"><SlidersHorizontal size={14} />Filters{nFilters ? ' (' + nFilters + ')' : ''}</span></Chip>
+            <Chip on={!!f.changed} onClick={() => setF('changed', f.changed ? null : true)}>New or updated</Chip>
+          </div>
+          {showFilters && <div className="flex flex-wrap gap-2">
             {ENTRY_TOPICS.length > 1 && <Pick label="Topic" value={f.topic} onChange={(v) => setF('topic', v)} options={ENTRY_TOPICS.map((x) => ({ value: x.key, label: x.name }))} />}
             {ALL_COUNTRIES.length > 1 && <Pick label="Country" value={f.country} onChange={(v) => setF('country', v)} options={ALL_COUNTRIES} />}
             <Pick label="Section" value={f.section} onChange={(v) => setF('section', v)} options={SECTIONS} />
             <Pick label="Force" value={f.force} onChange={(v) => setF('force', v)} options={FORCE_PICK} />
             <Pick label="Echelon" value={f.echelon} onChange={(v) => setF('echelon', v)} options={ALL_ECHELONS} />
             <Pick label="Confidence" value={f.conf} onChange={(v) => setF('conf', v)} options={CONFIDENCES} />
-            <Chip on={!!f.changed} onClick={() => setF('changed', f.changed ? null : true)}>New or updated</Chip>
-          </div>
+          </div>}
           <div className={`flex items-center justify-between text-sm ${t.muted}`}>
-            <span>{list.length} of {APP_DATA.length} entries</span>
+            <span>{anyFilter ? list.length + ' of ' + APP_DATA.length + ' entries' : APP_DATA.length + ' entries. Search, filter or open a topic.'}</span>
             {anyFilter && <button type="button" className={`font-semibold ${t.link}`} onClick={() => setLib({ ...lib, query: '', filters: {} })}>Clear filters</button>}
           </div>
-          {list.length === 0 ? <Empty>No entry matches. Clear a filter or try another word.</Empty>
+          {!anyFilter ? <EntryTopicGroups /> : list.length === 0 ? <Empty>No entry matches. Clear a filter or try another word.</Empty>
             : ALL_TOPICS.map((tp) => {
               const inTopic = list.filter((e) => e.topic === tp.key);
               if (!inTopic.length) return null;
@@ -1258,7 +1328,7 @@ function MilitaryMap() {
             {partners.map((p) => <Chip key={p.c} on={false} onClick={() => setB(p.c)}>{p.c} · {p.n}</Chip>)}
             {partners.length === 0 && <span className={`text-sm ${t.muted}`}>No links to other armies{topic ? ' in this topic' : ''}.</span>}
           </div>
-          <Btn kind="ghost" onClick={() => { setLib({ ...lib, tab: 'Entries', query: '', filters: topic ? { country: a, topic } : { country: a } }); }}>Show {a} entries in the Library</Btn>
+          <Btn kind="ghost" onClick={() => { setLib({ ...lib, tab: 'Entries', query: '', filters: topic ? { country: a, topic } : { country: a } }); }}>Show {a} entries in Explore</Btn>
         </div>
       )}
       {!exMode && a && b && (
@@ -1522,7 +1592,7 @@ function HomeView() {
         <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>Explore</div>
         <div className="grid grid-cols-2 gap-2 sm:gap-3">
           {[
-            { icon: Lightbulb, name: 'Developments', text: 'Artillery news, with Key Insights each month.', open: () => go('developments') },
+            { icon: Lightbulb, name: 'News', text: 'Artillery news, with Key Insights each month.', open: () => openWorld(go, 'News') },
             { icon: Target, name: 'Ranges', text: 'Guns, mortars and missiles compared as rings.', open: () => explore('Ranges') },
             { icon: Share2, name: 'Military Map', text: 'How the armies in this app link and compare.', open: () => explore('Map') },
             { icon: Zap, name: 'Kill Chain', text: 'Watch armies go from finding a target to striking it.', open: () => explore('Kill Chain') }
@@ -1551,7 +1621,7 @@ function HomeView() {
         ) : (
           <>
             <div className="text-xl font-bold">Core course complete</div>
-            <div className={`mt-1 ${t.muted}`}>Go deeper with other armies and recent conflicts in World, keep it fresh in Review, or browse the Library.</div>
+            <div className={`mt-1 ${t.muted}`}>Go deeper with other armies and recent conflicts in World, keep it fresh in Review, or browse Explore.</div>
           </>
         )}
       </Card>
@@ -1630,6 +1700,9 @@ function WorldPointer() {
   );
 }
 
+// Developments now lives in World as News (owner, 3 Dec 2026); older links land there too.
+const openWorld = (go, sec, mem) => { Object.assign(VIEW_MEMORY, { 'world.sec': sec }, mem || {}); go('world'); };
+
 function WorldView() {
   const { t, state, go, lib, setLib } = useApp();
   const [sec, setSec] = useRemembered('world.sec', 'Armies');
@@ -1642,10 +1715,10 @@ function WorldView() {
     <div className="space-y-5">
       <div>
         <h1 className="text-2xl font-bold">World</h1>
-        <p className={`mt-1 ${t.muted}`}>Other armies and recent conflicts, for depth when you want it. The core course is in Learn.</p>
+        <p className={`mt-1 ${t.muted}`}>Other armies, recent conflicts and the latest news, for depth when you want it. The core course is in Learn.</p>
       </div>
       <div className="flex gap-2" role="group" aria-label="Show">
-        {['Armies', 'Conflicts'].map((x) => <Chip key={x} on={sec === x} onClick={() => setSec(x)}>{x}</Chip>)}
+        {['Armies', 'Conflicts', 'News'].map((x) => <Chip key={x} on={sec === x} onClick={() => setSec(x)}>{x}</Chip>)}
       </div>
       {sec === 'Armies' && REGIONS.map((r) => {
         const list = r.armies.filter((c) => ALL_COUNTRIES.includes(c));
@@ -1671,7 +1744,8 @@ function WorldView() {
           </div>
         );
       })}
-      {sec === 'Armies' && <p className={`text-sm ${t.muted}`}>The United States opens in the Library: the core course in Learn is built on its doctrine.</p>}
+      {sec === 'Armies' && <p className={`text-sm ${t.muted}`}>The United States opens its entries in Explore: the core course in Learn is built on its doctrine.</p>}
+      {sec === 'News' && <DevelopmentsView embedded />}
       {sec === 'Conflicts' && (
         <div className="space-y-3">
           <p className={`text-sm ${t.muted}`}>What recent fighting has taught about fires, drawn from entries across the armies in this app.</p>
@@ -1743,7 +1817,8 @@ function ArmyShortcuts({ country }) {
     { label: 'Entries (' + APP_DATA.filter((e) => e.country === country).length + ')', open: () => tool('Entries') },
     chain && { label: 'Kill Chain', open: () => tool('Kill Chain', { 'chain.key': chain.key, 'chain.step': 0 }) },
     kinds.length && { label: 'Ranges', open: () => tool('Ranges', { 'ranges.kind': kinds[0], 'ranges.left': country, 'ranges.sel': null }) },
-    clips && { label: 'Videos', open: () => tool('Videos', { 'videos.country': country, 'videos.kind': null, 'videos.q': '' }) }
+    clips && { label: 'Videos', open: () => tool('Videos', { 'videos.country': country, 'videos.kind': null, 'videos.q': '' }) },
+    DEVELOPMENTS.items.some((i) => i.country === country) && { label: 'News', open: () => openWorld(go, 'News', { 'dev.view3': 'News', 'dev.country': country, 'dev.year': null, 'dev.month': null, 'dev.topic': null, 'dev.conf': null }) }
   ].filter(Boolean);
   return (
     <div className="mt-3 flex flex-wrap items-center gap-2" role="group" aria-label={'Explore ' + country}>
@@ -1767,7 +1842,7 @@ function TopicView({ topicKey }) {
         {topic.country && EXERCISES.some((x) => x.armies.includes(topic.country)) && <TrainsWith country={topic.country} />}
         {topic.country && <ArmyShortcuts country={topic.country} />}
       </div>
-      {list.length === 0 && <Empty>Lessons for this topic have not been added yet. Its entries are in the Library.</Empty>}
+      {list.length === 0 && <Empty>Lessons for this topic have not been added yet. Its entries are in Explore.</Empty>}
       {LEVELS.map((lv) => {
         const inLevel = list.filter((l) => l.level === lv.level);
         if (inLevel.length === 0) return null;
@@ -2388,7 +2463,7 @@ function NewsView() {
       <UpdateDue />
       {unread && (
         <Card>
-          <div className="font-bold">New and Updated labels are showing in the Library</div>
+          <div className="font-bold">New and Updated labels are showing in Explore</div>
           <p className={`mt-1 text-sm ${t.muted}`}>They stay until you mark this release as read.</p>
           <div className="flex flex-wrap gap-2 mt-3">
             <Btn onClick={() => update({ seenVersion: CONTENT.version })}><Check size={18} /> Mark as read</Btn>
@@ -2914,7 +2989,7 @@ function DevelopmentCard({ item, startOpen, onClose }) {
                 </li>
               ))}
             </ul>
-            <RelatedLinks ids={item.relatedIds} label="Background in the Library" own={item.country} />
+            <RelatedLinks ids={item.relatedIds} label="Background in Explore" own={item.country} />
           </div>
         </div>
       )}
@@ -3105,6 +3180,7 @@ function ContextCard({ card, id, n, title, minutes, hook, children }) {
 }
 
 function ContextView() {
+  const { setLib } = useApp();
   const { t, go } = useApp();
   const [open, setOpen] = useRemembered('context.open', CONTEXT.cards[0].id);
   // Show each term by the name the card asks for (often the plain words), with the abbreviation in brackets when the entry is filed under one.
@@ -3159,7 +3235,7 @@ function ContextView() {
         <dl className="space-y-2">
           {terms.map((g) => <div key={g.shown}><dt className="font-bold">{g.shown}</dt><dd className={`text-sm ${t.muted}`}>{g.plain}</dd></div>)}
         </dl>
-        <Btn kind="ghost" onClick={() => go('library')}>Open the full Glossary in the Library</Btn>
+        <Btn kind="ghost" onClick={() => { setLib((l) => ({ ...l, tab: 'Glossary' })); go('library'); }}>Open the full Glossary in Explore</Btn>
       </ContextCard>
       <ContextCard card={card} id="ctx-sources" n={CONTEXT.cards.length + 2} title="About Our Sources">
         <p className="text-sm">Every fact here comes from a public source we checked. These are the organisations behind them:</p>
@@ -3172,14 +3248,14 @@ function ContextView() {
       </ContextCard>
       <div className={`p-4 rounded-xl border ${t.info}`}>
         <div className="font-bold">Where next?</div>
-        <div className="mt-1 text-sm">The Learn page has lessons on how real armies organise and use their artillery. Equipment names, Ranges and the Kill Chain view are in the Library.</div>
+        <div className="mt-1 text-sm">The Learn page has lessons on how real armies organise and use their artillery. Equipment names, Ranges and the Kill Chain view are in Explore.</div>
         <div className="mt-2 flex flex-wrap gap-2"><Btn onClick={() => go('home')}>Go to Learn</Btn></div>
       </div>
     </div>
   );
 }
 
-function DevelopmentsView() {
+function DevelopmentsView({ embedded }) {
   const { t } = useApp();
   const [country, setCountry] = useRemembered('dev.country', null);
   const [topic, setTopic] = useRemembered('dev.topic', null);
@@ -3187,7 +3263,7 @@ function DevelopmentsView() {
   const [year, setYear] = useRemembered('dev.year', null);
   const [month, setMonth] = useRemembered('dev.month', null);
   const hasInsights = asList(DEVELOPMENTS.insights).length > 0;
-  const [view, setView] = useRemembered('dev.view2', 'News');
+  const [view, setView] = useRemembered('dev.view3', 'Key Insights');
   const panel = hasInsights ? view : 'News';
   const items = DEVELOPMENTS.items.slice().sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   // Dates are YYYY-MM-DD, YYYY-MM or YYYY. Items with only a year sit under "Month not stated".
@@ -3205,13 +3281,15 @@ function DevelopmentsView() {
   const filtered = year || month || country || topic || conf;
   return (
     <div className="space-y-4">
+      {embedded ? <p className={`text-sm ${t.muted}`}>{'Open-source artillery news, with Key Insights each month. Updated ' + DEVELOPMENTS.updated + '.'}</p> : (
       <div>
         <h1 className="text-2xl font-bold">Developments</h1>
         <p className={`mt-1 ${t.muted}`}>{'Open-source artillery news. Updated ' + DEVELOPMENTS.updated + '.'}</p>
       </div>
+      )}
       {hasInsights && (
         <div className="flex gap-2">
-          {['News', 'Key Insights'].map((x) => <Chip key={x} on={panel === x} onClick={() => setView(x)}>{x}</Chip>)}
+          {['Key Insights', 'News'].map((x) => <Chip key={x} on={panel === x} onClick={() => setView(x)}>{x}</Chip>)}
         </div>
       )}
       {panel === 'Key Insights' ? <InsightsPanel /> : (<>
@@ -3248,7 +3326,7 @@ function SavedView() {
       {ids.length === 0 ? (
         <Empty>
           Nothing here yet. Open an entry and press Save or Add note.
-          <div className="mt-3"><Btn kind="ghost" onClick={() => go('library')}>Open the Library</Btn></div>
+          <div className="mt-3"><Btn kind="ghost" onClick={() => go('library')}>Open Explore</Btn></div>
         </Empty>
       ) : <div className="grid grid-cols-2 gap-2 sm:gap-3">{ids.map((id) => <EntryTile key={id} entry={ENTRY_BY_ID[id]} />)}</div>}
     </div>
@@ -3479,13 +3557,13 @@ function WelcomeView({ first }) {
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
     ['Learn', 'The core course: short lessons on the principles, what, how and why. Questions test ideas, not names, with a hint and a second try.'],
-    ['World', 'Other armies grouped by region, each with its own lessons, and recent conflicts with what they taught. Go deeper when you are ready.'],
-    ['Library', 'Every entry, searchable by country, force, echelon and type, with related entries grouped by army, side-by-side Compare and an A to Z Glossary.'],
+    ['World', 'Other armies grouped by region, each with its own lessons; recent conflicts and what they taught; and the latest news with monthly Key Insights.'],
+    ['Explore', 'The visual tools (Compare, Military Map, Ranges, Kill Chain, Videos, Glossary) and every entry, searchable by word, topic, army, force and echelon.'],
     ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, the figures each army publishes for it, the armies that use it and where it was designed.'],
     ['Videos', 'Short clips of the equipment in action, filtered by country and weapon type, and in each equipment card.'],
     ['Ranges and Military Map', 'Weapon ranges as rings, and how the armies link and compare.'],
     ['Kill Chain', 'Watch armies go from finding a target to striking it, step by step, with sourced timings.'],
-    ['Developments', 'Recent artillery news, with what happened, what it means and what to watch next.'],
+    ['News', 'Recent artillery news in World, with what happened, what it means and what to watch next.'],
     ['Ask', 'A question in plain words, answered from the entries with links to them.']
   ];
   return (
@@ -3689,7 +3767,6 @@ function MoreView() {
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
           <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<BookOpen size={20} />} label="Coverage" hint="How many entries each army has in each topic" onClick={() => go('coverage')} />
-          <NavRow icon={<Lightbulb size={20} />} label="Developments" hint={'Artillery news and what it means. Updated ' + DEVELOPMENTS.updated} onClick={() => go('developments')} />
           <NavRow icon={<Star size={20} />} label="What's new" hint={'Content version ' + CONTENT.version + ', released ' + CONTENT.released} onClick={() => go('news')} />
           <NavRow icon={<MessageSquare size={20} />} label="Feedback" hint="Report an error or suggest an improvement" onClick={() => go('feedback')} />
           <NavRow icon={<Send size={20} />} label="Ask the reference" hint="Questions answered from the entries in this app" onClick={() => go('ask')} />
@@ -3968,12 +4045,12 @@ function AskView() {
 const TABS = [
   { view: 'home', label: 'Learn', Icon: GraduationCap },
   { view: 'world', label: 'World', Icon: Globe },
-  { view: 'library', label: 'Library', Icon: BookOpen },
+  { view: 'library', label: 'Explore', Icon: Compass },
   { view: 'review', label: 'Review', Icon: RotateCcw },
   { view: 'more', label: 'More', Icon: Settings }
 ];
 // The tab that stays lit while a deeper page is open.
-const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'more', more: 'more', world: 'world', conflict: 'world', news: 'more', developments: 'more', dev: 'more', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'more' };
+const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'more', more: 'more', world: 'world', conflict: 'world', news: 'more', developments: 'world', dev: 'world', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'more' };
 
 // Counts the visit once per page load, whichever page the reader lands on (not only the welcome page):
 // unique visitors once per browser, ever; visits once per browser per day (Singapore date).
@@ -3994,7 +4071,7 @@ export default function App() {
   useEffect(countVisit, []);
   const [state, update, storageOk] = useStore();
   const [stack, setStack] = useState([{ view: 'home', param: null }]);
-  const [lib, setLib] = useState({ tab: 'Entries', query: '', filters: {} });
+  const [lib, setLib] = useState({ tab: 'Home', query: '', filters: {} });
   const [chat, setChat] = useState([]);
   // While a text box has focus the phone keyboard is open: hide the bottom tab bar so it cannot sit over the box.
   const [typing, setTyping] = useState(false);
@@ -4018,7 +4095,7 @@ export default function App() {
 
   const go = (view, param) => setStack((s) => s.concat([{ view, param: param === undefined ? null : param }]));
   const back = () => setStack((s) => (s.length > 1 ? s.slice(0, -1) : s));
-  const tab = (view) => setStack([{ view, param: null }]);
+  const tab = (view) => { if (view === 'library') setLib((l) => ({ ...l, tab: 'Home' })); setStack([{ view, param: null }]); };
 
   const due = dueReviews(state).length;
   const unread = isNewer(CONTENT.version, state.seenVersion);
