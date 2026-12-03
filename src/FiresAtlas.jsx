@@ -2128,7 +2128,7 @@ function CaseStudy({ cf }) {
                             </li>
                           ))}
                         </ol>
-                        <p className={`mt-2 text-xs ${t.faint}`}>Every quote was checked word for word against its page. A label marks a source that speaks for one side: a party to the conflict, an advocacy group, a blog or opinion site, state media or a user-uploaded copy. Read it as that side's account and weigh it against the other sources.</p>
+                        <p className={`mt-2 text-xs ${t.faint}`}>Every quote was checked word for word against its page. A label marks a source that speaks for one side. Read it as that side's account and weigh it against the other sources.</p>
                       </>
                     )}
                   </div>
