@@ -718,7 +718,7 @@ function Library() {
   if (lib.tab === 'Home') return <ExploreHome />;
   return (
     <div className="space-y-4">
-      <div className="flex gap-2 overflow-x-auto pb-1">
+      <div className="flex flex-wrap gap-2">
         <Chip onClick={() => setLib({ ...lib, tab: 'Home' })}><span className="inline-flex items-center gap-1"><ChevronLeft size={14} />Explore</span></Chip>
         {EXPLORE_TOOLS.map((x) => (
           <Chip key={x.tab} on={lib.tab === x.tab} onClick={() => setLib({ ...lib, tab: x.tab })}>{x.chip || x.name}</Chip>
@@ -1592,7 +1592,7 @@ function HomeView() {
         <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>Explore</div>
         <div className="grid grid-cols-2 gap-2 sm:gap-3">
           {[
-            { icon: Lightbulb, name: 'News', text: 'Artillery news, with Key Insights each month.', open: () => openWorld(go, 'News') },
+            { icon: Lightbulb, name: 'Developments', text: 'Artillery news, with Key Insights each month.', open: () => openWorld(go, 'Developments') },
             { icon: Target, name: 'Ranges', text: 'Guns, mortars and missiles compared as rings.', open: () => explore('Ranges') },
             { icon: Share2, name: 'Military Map', text: 'How the armies in this app link and compare.', open: () => explore('Map') },
             { icon: Zap, name: 'Kill Chain', text: 'Watch armies go from finding a target to striking it.', open: () => explore('Kill Chain') }
@@ -1701,11 +1701,13 @@ function WorldPointer() {
 }
 
 // Developments now lives in World as News (owner, 3 Dec 2026); older links land there too.
+const WORLD_SECTIONS = ['Armies', 'Conflicts', 'Developments', 'Key Insights'];
 const openWorld = (go, sec, mem) => { Object.assign(VIEW_MEMORY, { 'world.sec': sec }, mem || {}); go('world'); };
 
 function WorldView() {
   const { t, state, go, lib, setLib } = useApp();
-  const [sec, setSec] = useRemembered('world.sec', 'Armies');
+  const [secRaw, setSec] = useRemembered('world.sec', 'Armies');
+  const sec = WORLD_SECTIONS.includes(secRaw) ? secRaw : 'Armies';
   const openArmy = (c) => {
     const tp = ARMY_TOPIC(c);
     if (tp) go('topic', tp.key);
@@ -1715,10 +1717,10 @@ function WorldView() {
     <div className="space-y-5">
       <div>
         <h1 className="text-2xl font-bold">World</h1>
-        <p className={`mt-1 ${t.muted}`}>Other armies, recent conflicts and the latest news, for depth when you want it. The core course is in Learn.</p>
+        <p className={`mt-1 ${t.muted}`}>Other armies, recent conflicts, the latest developments and what they mean, for depth when you want it. The core course is in Learn.</p>
       </div>
       <div className="flex gap-2" role="group" aria-label="Show">
-        {['Armies', 'Conflicts', 'News'].map((x) => <Chip key={x} on={sec === x} onClick={() => setSec(x)}>{x}</Chip>)}
+        {WORLD_SECTIONS.map((x) => <Chip key={x} on={sec === x} onClick={() => setSec(x)}>{x}</Chip>)}
       </div>
       {sec === 'Armies' && REGIONS.map((r) => {
         const list = r.armies.filter((c) => ALL_COUNTRIES.includes(c));
@@ -1745,7 +1747,8 @@ function WorldView() {
         );
       })}
       {sec === 'Armies' && <p className={`text-sm ${t.muted}`}>The United States opens its entries in Explore: the core course in Learn is built on its doctrine.</p>}
-      {sec === 'News' && <DevelopmentsView embedded />}
+      {sec === 'Developments' && <DevelopmentsView embedded="News" />}
+      {sec === 'Key Insights' && <DevelopmentsView embedded="Key Insights" />}
       {sec === 'Conflicts' && (
         <div className="space-y-3">
           <p className={`text-sm ${t.muted}`}>What recent fighting has taught about fires, drawn from entries across the armies in this app.</p>
@@ -1818,7 +1821,7 @@ function ArmyShortcuts({ country }) {
     chain && { label: 'Kill Chain', open: () => tool('Kill Chain', { 'chain.key': chain.key, 'chain.step': 0 }) },
     kinds.length && { label: 'Ranges', open: () => tool('Ranges', { 'ranges.kind': kinds[0], 'ranges.left': country, 'ranges.sel': null }) },
     clips && { label: 'Videos', open: () => tool('Videos', { 'videos.country': country, 'videos.kind': null, 'videos.q': '' }) },
-    DEVELOPMENTS.items.some((i) => i.country === country) && { label: 'News', open: () => openWorld(go, 'News', { 'dev.view3': 'News', 'dev.country': country, 'dev.year': null, 'dev.month': null, 'dev.topic': null, 'dev.conf': null }) }
+    DEVELOPMENTS.items.some((i) => i.country === country) && { label: 'Developments', open: () => openWorld(go, 'Developments', { 'dev.country': country, 'dev.year': null, 'dev.month': null, 'dev.topic': null, 'dev.conf': null }) }
   ].filter(Boolean);
   return (
     <div className="mt-3 flex flex-wrap items-center gap-2" role="group" aria-label={'Explore ' + country}>
@@ -3264,7 +3267,7 @@ function DevelopmentsView({ embedded }) {
   const [month, setMonth] = useRemembered('dev.month', null);
   const hasInsights = asList(DEVELOPMENTS.insights).length > 0;
   const [view, setView] = useRemembered('dev.view3', 'Key Insights');
-  const panel = hasInsights ? view : 'News';
+  const panel = embedded ? (embedded === 'Key Insights' && hasInsights ? 'Key Insights' : 'News') : hasInsights ? view : 'News';
   const items = DEVELOPMENTS.items.slice().sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   // Dates are YYYY-MM-DD, YYYY-MM or YYYY. Items with only a year sit under "Month not stated".
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -3281,13 +3284,13 @@ function DevelopmentsView({ embedded }) {
   const filtered = year || month || country || topic || conf;
   return (
     <div className="space-y-4">
-      {embedded ? <p className={`text-sm ${t.muted}`}>{'Open-source artillery news, with Key Insights each month. Updated ' + DEVELOPMENTS.updated + '.'}</p> : (
+      {embedded ? <p className={`text-sm ${t.muted}`}>{panel === 'Key Insights' ? 'What each month\'s developments mean for fires, in a few short points. Updated ' + DEVELOPMENTS.updated + '.' : 'Open-source artillery news: what happened, what it means and what to watch next. Updated ' + DEVELOPMENTS.updated + '.'}</p> : (
       <div>
         <h1 className="text-2xl font-bold">Developments</h1>
         <p className={`mt-1 ${t.muted}`}>{'Open-source artillery news. Updated ' + DEVELOPMENTS.updated + '.'}</p>
       </div>
       )}
-      {hasInsights && (
+      {hasInsights && !embedded && (
         <div className="flex gap-2">
           {['Key Insights', 'News'].map((x) => <Chip key={x} on={panel === x} onClick={() => setView(x)}>{x}</Chip>)}
         </div>
@@ -3557,13 +3560,13 @@ function WelcomeView({ first }) {
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
     ['Learn', 'The core course: short lessons on the principles, what, how and why. Questions test ideas, not names, with a hint and a second try.'],
-    ['World', 'Other armies grouped by region, each with its own lessons; recent conflicts and what they taught; and the latest news with monthly Key Insights.'],
+    ['World', 'Other armies grouped by region, each with its own lessons; recent conflicts and what they taught; Developments; and Key Insights.'],
     ['Explore', 'The visual tools (Compare, Military Map, Ranges, Kill Chain, Videos, Glossary) and every entry, searchable by word, topic, army, force and echelon.'],
     ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, the figures each army publishes for it, the armies that use it and where it was designed.'],
     ['Videos', 'Short clips of the equipment in action, filtered by country and weapon type, and in each equipment card.'],
     ['Ranges and Military Map', 'Weapon ranges as rings, and how the armies link and compare.'],
     ['Kill Chain', 'Watch armies go from finding a target to striking it, step by step, with sourced timings.'],
-    ['News', 'Recent artillery news in World, with what happened, what it means and what to watch next.'],
+    ['Developments and Key Insights', 'In World: recent artillery news (what happened, what it means, what to watch next) and each month\'s Key Insights.'],
     ['Ask', 'A question in plain words, answered from the entries with links to them.']
   ];
   return (
