@@ -1603,12 +1603,22 @@ const shuffle = (arr) => {
   return a;
 };
 
+// Multiple choice (also scenario and 'why' questions). A wrong first pick greys out, shows a hint and allows one more try.
+// onResult(correct, retried): right on the second try counts as correct but comes back in Review.
+const DEFAULT_HINT = 'Not quite. Think about what this is for, and what problem it solves. Then try again.';
 function ChoiceEx({ ex, onResult }) {
   const { t } = useApp();
   const order = useMemo(() => shuffle(range(asList(ex.options).length)), [ex]);
   const [pick, setPick] = useState(null);
+  const [wrong, setWrong] = useState([]);
   const [done, setDone] = useState(false);
-  const check = () => { setDone(true); onResult(pick === ex.answer); };
+  const [showEntry, setShowEntry] = useState(false);
+  const entry = ENTRY_BY_ID[ex.entryId];
+  const check = () => {
+    if (pick === ex.answer) { setDone(true); onResult(true, wrong.length > 0); return; }
+    if (wrong.length === 0) { setWrong([pick]); setPick(null); return; }
+    setWrong(wrong.concat([pick])); setDone(true); onResult(false, true);
+  };
   return (
     <div className="space-y-3">
       {ex.situation && (
@@ -1617,16 +1627,29 @@ function ChoiceEx({ ex, onResult }) {
       <div className="text-lg font-semibold leading-snug"><TermText text={ex.q} /></div>
       <div className="space-y-2">
         {order.map((i) => {
-          const tone = done ? (i === ex.answer ? t.good : i === pick ? t.bad : t.card) : (i === pick ? t.info : t.card);
+          const out = wrong.includes(i);
+          const tone = done ? (i === ex.answer ? t.good : out ? t.bad : t.card) : out ? t.bad : (i === pick ? t.info : t.card);
           return (
-            <button key={i} type="button" disabled={done} onClick={() => setPick(i)}
-              className={`w-full text-left min-h-[48px] px-4 py-3 rounded-lg border text-base leading-snug ${tone}`}>
+            <button key={i} type="button" disabled={done || out} onClick={() => setPick(i)} aria-pressed={i === pick}
+              className={`w-full text-left min-h-[48px] px-4 py-3 rounded-lg border text-base leading-snug ${tone} ${out && !done ? 'opacity-60 line-through' : ''}`}>
               {ex.options[i]}
             </button>
           );
         })}
       </div>
-      {!done && <Btn disabled={pick === null} onClick={check}>Check answer</Btn>}
+      {!done && wrong.length > 0 && (
+        <div className={`p-3 rounded-lg border text-base leading-relaxed ${t.warn}`} role="status">
+          <div className="font-bold">Not quite. Have another go.</div>
+          <div className="mt-1">{ex.hint ? 'Hint: ' + ex.hint : DEFAULT_HINT}</div>
+          {entry && (
+            <button type="button" className={`mt-2 text-sm font-semibold inline-flex items-center gap-1 ${t.link}`} onClick={() => setShowEntry(!showEntry)}>
+              <BookOpen size={16} /> {showEntry ? 'Hide the entry' : 'Read the entry first'}
+            </button>
+          )}
+          {showEntry && entry && <div className="mt-3"><EntryCard entry={entry} startOpen /></div>}
+        </div>
+      )}
+      {!done && <Btn disabled={pick === null} onClick={check}>{wrong.length ? 'Try again' : 'Check answer'}</Btn>}
     </div>
   );
 }
@@ -1734,7 +1757,8 @@ function PredictEx({ ex, onResult }) {
   );
 }
 
-const EXERCISE_TYPES = { choice: ChoiceEx, scenario: ChoiceEx, order: OrderEx, match: MatchEx, predict: PredictEx };
+const PredictOrChoice = (props) => (asList(props.ex.options).length ? <ChoiceEx {...props} /> : <PredictEx {...props} />);
+const EXERCISE_TYPES = { choice: ChoiceEx, scenario: ChoiceEx, order: OrderEx, match: MatchEx, predict: PredictOrChoice };
 
 // One exercise with its feedback. onResult(true | false) is called once.
 function Exercise({ ex, onResult }) {
@@ -1743,7 +1767,9 @@ function Exercise({ ex, onResult }) {
   const [showEntry, setShowEntry] = useState(false);
   const entry = ENTRY_BY_ID[ex.entryId];
   const Body = EXERCISE_TYPES[ex.type];
-  const report = (ok) => { setResult(ok); onResult(ok); };
+  const [retried, setRetried] = useState(false);
+  const report = (ok, again) => { setResult(ok); setRetried(!!again); onResult(ok, !!again); };
+  const why = ex.why || (asList(ex.options).length ? ex.a : '');
 
   if (!Body) {
     return (
@@ -1758,8 +1784,10 @@ function Exercise({ ex, onResult }) {
       <Body ex={ex} onResult={report} />
       {result !== null && (
         <div className={`p-3 rounded-lg border text-base leading-relaxed ${result ? t.good : t.bad}`}>
-          <div className="font-bold">{result ? 'Correct.' : ex.type === 'predict' ? 'Noted. It will come back in Review.' : 'Not quite. It will come back in Review.'}</div>
-          {ex.why && <div className="mt-1">{ex.why}</div>}
+          <div className="font-bold">{result ? (retried ? 'Correct. This one will come back in Review so it sticks.' : 'Correct.')
+            : ex.type === 'predict' && !asList(ex.options).length ? 'Noted. It will come back in Review.'
+            : retried ? 'The right answer is shown in green. It will come back in Review.' : 'Not quite. It will come back in Review.'}</div>
+          {why && <div className="mt-1"><span className="font-semibold">Why: </span>{why}</div>}
         </div>
       )}
       {result !== null && entry && (
@@ -1854,7 +1882,7 @@ function LessonView({ lessonId }) {
       const prev = s.progress[lessonId] || {};
       const review = { ...s.review };
       exercises.forEach((x, i) => {
-        if (!results[i]) review[lessonId + '#' + i] = { due: Date.now() + REVIEW_STEPS[0] * DAY, step: 0 };
+        if (results[i] !== true) review[lessonId + '#' + i] = { due: Date.now() + REVIEW_STEPS[0] * DAY, step: 0 };
       });
       return {
         last: null,
@@ -1947,7 +1975,7 @@ function LessonView({ lessonId }) {
       <div className="space-y-4">
         <div className={`text-sm font-bold uppercase tracking-widest ${t.muted}`}>Question {exIndex + 1} of {exercises.length}</div>
         <Exercise key={exIndex} ex={exercises[exIndex]}
-          onResult={(ok) => { setResults((r) => ({ ...r, [exIndex]: ok })); setAnswered(true); }} />
+          onResult={(ok, again) => { setResults((r) => ({ ...r, [exIndex]: ok ? (again ? 'retry' : true) : false })); setAnswered(true); }} />
         {answered && (
           <Btn className="w-full sm:w-auto" onClick={advance}>
             {exIndex + 1 === exercises.length ? 'See the result' : 'Next question'} <ArrowRight size={18} />
@@ -2031,7 +2059,7 @@ function ReviewView() {
       </div>
       <ProgressBar value={pos / queue.length} />
       <div className={`text-sm ${t.muted}`}>From: {item.lesson.title}</div>
-      <Exercise key={item.key + ':' + pos} ex={item.ex} onResult={(ok) => record(item.key, ok)} />
+      <Exercise key={item.key + ':' + pos} ex={item.ex} onResult={(ok, again) => record(item.key, ok && !again)} />
       {answered && (
         <Btn className="w-full sm:w-auto" onClick={() => { setPos(pos + 1); setAnswered(false); }}>
           {pos + 1 === queue.length ? 'Finish' : 'Next question'} <ArrowRight size={18} />

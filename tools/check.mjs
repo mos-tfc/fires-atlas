@@ -205,6 +205,19 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
       if (l.level <= 2 && Object.entries(ARMY_WORDS).some(([army, re]) => army !== own && re.test(q))) r.compare++;
     });
   }
+  // 'Why' questions are multiple choice with three options (one right, two plausible), and every multiple-choice question has a hint.
+  const todo = {};
+  for (const l of D.LESSONS) (l.exercises || []).forEach((e, i) => {
+    const where = l.id + '#' + i;
+    if (Array.isArray(e.options)) {
+      if (new Set(e.options).size !== e.options.length) fail(`${where}: two options are the same`);
+      if (e.type === 'predict' && (e.options.length !== 3 || !(e.why || e.a))) fail(`${where}: a 'why' question needs exactly 3 options and an explanation`);
+    }
+    const r = (todo[l.topic] = todo[l.topic] || { typed: 0, nohint: 0 });
+    if (e.type === 'predict' && !Array.isArray(e.options)) r.typed++;
+    if (['choice', 'scenario', 'predict'].includes(e.type) && !e.hint) r.nohint++;
+  });
+  for (const [k, r] of Object.entries(todo)) if (r.typed || r.nohint) warn(`Lessons ${k}: ${r.typed} 'why' questions still typed, ${r.nohint} multiple-choice questions without a hint (LESSON_STANDARD)`);
   for (const [k, r] of Object.entries(byTopic)) if (r.trivia || r.long || r.compare)
     warn(`Lessons ${k}: ${r.trivia} with trivia codes, ${r.long} over 30 words, ${r.compare} naming another army at Level 1-2 (LESSON_STANDARD, L37)`);
 }

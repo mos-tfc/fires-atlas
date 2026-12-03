@@ -24,6 +24,17 @@ The reader is someone who wants to understand artillery and fire support as a sy
 - **No trivia.** Leave out specialty codes (13F, 0861), unit counts, course lengths, programme names, document numbers and years. Those stay in the entries. A number may be the answer only when the number is the point, for example "strikes now land within minutes instead of twenty".
 - **Ask what it is for and why it is built that way, not what it is called.** Do: "Why does the observer travel with the infantry?" Don't: "Who commands a US Army company FIST?"
 
+## 2a. How answering works (owner, 3 Dec 2026)
+
+- **"Why" questions are multiple choice with three options:** one right answer and two plausible wrong ones (`options`, `answer: 0`, `why`). Keep the model answer in `a` as well. Nobody types an answer.
+- **Wrong options must not be easy.** Use common misconceptions, half-truths, or something true in a different situation. Never use a joke option or one that is obviously off topic ("repair the radios"). Every wrong option must be clearly wrong according to the entry text.
+- **Every multiple-choice question has a `hint`.** It nudges the learner towards the reasoning without giving the answer away, for example: "Think about where the team works: with the infantry, not with the guns." Do not repeat words from the right option.
+- **What the learner sees:**
+  - A wrong first pick greys out, the hint appears, and the learner tries again, with a link to read the entry.
+  - Right on the second try counts towards the pass mark but comes back in Review.
+  - Wrong twice: the right answer is shown.
+  - In every case the `why` explains the right answer, so write `why` to teach the principle, not to repeat the option.
+
 ## 3. Levels: what each may ask
 
 | Level | Name | Ask about | Comparing armies |

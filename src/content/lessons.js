@@ -21,12 +21,13 @@ export const LESSONS = [
         "q": "What is the main job of a company fire support team?",
         "options": [
           "To find targets and ask for artillery, mortar and air fire for the company commander",
-          "To fire the company's own artillery guns",
-          "To repair the company's radios and vehicles",
-          "To plan the brigade's supply convoys"
+          "To command the artillery battery that fires for the company",
+          "To clear every air strike in the brigade's area",
+          "To fire the battalion's mortars on the company's behalf"
         ],
         "answer": 0,
-        "why": "The team is the company commander's link to fire support: it finds targets and asks for fire. The guns themselves are further back."
+        "why": "The team is the company commander's link to fire support: it finds targets and asks for fire. The guns themselves are further back.",
+        "hint": "Think about where the team works: with the infantry, not with the guns."
       },
       {
         "type": "match",
@@ -51,7 +52,15 @@ export const LESSONS = [
         "type": "predict",
         "entryId": "usa-org-jfo-tacp",
         "q": "Why does the US Army not train every company observer to clear aircraft to attack?",
-        "a": "Staying qualified means working with real aircraft often, which the Army cannot provide for every company. So the observer passes the target to a controller who may clear the attack. It works, but it adds one step."
+        "a": "Staying qualified means working with real aircraft often, which the Army cannot provide for every company. So the observer passes the target to a controller who may clear the attack. It works, but it adds one step.",
+        "options": [
+          "Staying qualified needs frequent practice with real aircraft, which the Army cannot provide for every company",
+          "Army observers lack the radios needed to talk to aircraft",
+          "Aircraft only support units at brigade level and above"
+        ],
+        "answer": 0,
+        "why": "Staying qualified means working with real aircraft often, which the Army cannot provide for every company. So the observer passes the target to a controller who may clear the attack. It works, but it adds one step.",
+        "hint": "Clearing an aircraft is a skill that must be kept fresh. What would that take for every company?"
       },
       {
         "type": "scenario",
@@ -60,12 +69,13 @@ export const LESSONS = [
         "q": "What lets it get the strike without asking battalion?",
         "options": [
           "A controller who may clear aircraft travels inside the company's own fire support team",
-          "The battalion sends a liaison officer by vehicle",
-          "The company's laser rangefinder clears the aircraft automatically",
+          "The battalion's air controller clears it later by satellite phone",
+          "The company's laser rangefinder links straight to the aircraft",
           "Ships fire instead, so no aircraft is needed"
         ],
         "answer": 0,
-        "why": "In the US Marine Corps, the company team includes a controller who may clear aircraft, so the company can act on its own."
+        "why": "In the US Marine Corps, the company team includes a controller who may clear aircraft, so the company can act on its own.",
+        "hint": "The company cannot reach battalion. Who inside the company could give the clearance?"
       },
       {
         "type": "choice",
@@ -73,12 +83,13 @@ export const LESSONS = [
         "q": "A laser rangefinder lets an observer hit a target with the first round. What is its drawback?",
         "options": [
           "It is heavy to carry on foot, about 16 to 18 kg",
-          "It cannot measure distance",
-          "It only works inside a vehicle",
-          "It needs three people to operate"
+          "It must be fixed to a vehicle to work",
+          "It only works in daylight",
+          "It needs a team of three to operate"
         ],
         "answer": 0,
-        "why": "First-round accuracy saves time and ammunition, but the weight slows soldiers who move on foot."
+        "why": "First-round accuracy saves time and ammunition, but the weight slows soldiers who move on foot.",
+        "hint": "Think about soldiers who must carry it all day."
       }
     ]
   },
@@ -123,18 +134,27 @@ export const LESSONS = [
         "q": "In a US brigade, the commander of the supporting artillery battalion also leads fire planning. Why give one person both jobs?",
         "options": [
           "So fire plans match where the guns are and how much ammunition they have",
-          "To save one officer's post",
-          "Because the artillery commander outranks the brigade commander",
-          "So fire no longer needs to be checked for safety"
+          "So the brigade needs one fewer staff officer",
+          "So the artillery can set its own priorities, apart from the brigade's",
+          "So fire requests can skip the safety checks"
         ],
         "answer": 0,
-        "why": "The same person plans the fire and commands the guns, so the plan fits where the batteries are and what ammunition they hold."
+        "why": "The same person plans the fire and commands the guns, so the plan fits where the batteries are and what ammunition they hold.",
+        "hint": "What does the commander of the artillery battalion already know that a fire planner needs?"
       },
       {
         "type": "predict",
         "entryId": "usa-org-bn-cell",
         "q": "Why does a US battalion get its own fire support officer, of the same rank as its company commanders?",
-        "a": "The battalion is the lowest level with its own mortars and a full staff. Equal rank gives the officer the authority to speak up when checking whether fire is safe."
+        "a": "The battalion is the lowest level with its own mortars and a full staff. Equal rank gives the officer the authority to speak up when checking whether fire is safe.",
+        "options": [
+          "It is the lowest level with its own mortars and a full staff, and equal rank gives authority during safety checks",
+          "Battalions fire the brigade's artillery themselves",
+          "Company commanders may not ask for fire, so the officer asks for them"
+        ],
+        "answer": 0,
+        "why": "The battalion is the lowest level with its own mortars and a full staff. Equal rank gives the officer the authority to speak up when checking whether fire is safe.",
+        "hint": "Think about what a battalion has that a company does not, and why rank matters when arguing about safety."
       },
       {
         "type": "choice",
@@ -142,12 +162,13 @@ export const LESSONS = [
         "q": "Why is the US Army moving long-range counter-battery fire from brigade up to division?",
         "options": [
           "One brigade's single artillery battalion cannot win that fight against a strong enemy",
-          "Divisions are closer to the enemy than brigades",
-          "Brigades no longer have radios",
-          "Long-range fire is no longer needed"
+          "Divisions sit closer to the front line than brigades",
+          "Brigades have stopped using artillery",
+          "Counter-battery fire is now done only by aircraft"
         ],
         "answer": 0,
-        "why": "Counter-battery fire against a strong enemy needs more guns and sensors than one brigade holds, so the division takes it on."
+        "why": "Counter-battery fire against a strong enemy needs more guns and sensors than one brigade holds, so the division takes it on.",
+        "hint": "Counter-battery fire means finding and hitting the enemy's guns. How many guns and sensors does that take against a strong enemy?"
       },
       {
         "type": "scenario",
@@ -156,12 +177,13 @@ export const LESSONS = [
         "q": "Why must its fires cell work closely with both?",
         "options": [
           "Missiles, air defence and guns use the same airspace and serve one plan, so they must be planned together",
-          "They share the same supply trucks",
-          "The missile battery replaces the need for a fires cell",
-          "The air defence battalion chooses all the targets"
+          "The missile battery takes over the fires cell's job",
+          "The air defence battalion chooses the artillery's targets",
+          "Each unit may plan alone as long as it reports afterwards"
         ],
         "answer": 0,
-        "why": "In this regiment the fires cell coordinates closely with the anti-ship missile battery and the air defence battalion, so strikes and air defence fit one plan."
+        "why": "In this regiment the fires cell coordinates closely with the anti-ship missile battery and the air defence battalion, so strikes and air defence fit one plan.",
+        "hint": "What could go wrong if each of these units planned on its own?"
       }
     ]
   },
@@ -198,18 +220,27 @@ export const LESSONS = [
         "q": "Why does the US Army build a special observer vehicle with a tall sensor mast?",
         "options": [
           "So the team can find targets and measure their location while protected by armour",
-          "To carry extra ammunition for the guns",
-          "To jam enemy radios",
-          "To launch drones"
+          "So the vehicle can carry the battery's spare ammunition",
+          "So the team can jam enemy radios near the front",
+          "So the vehicle can relay radio messages for the whole brigade"
         ],
         "answer": 0,
-        "why": "The mast carries day and night cameras, a laser rangefinder and navigation equipment, so the team can work from under armour."
+        "why": "The mast carries day and night cameras, a laser rangefinder and navigation equipment, so the team can work from under armour.",
+        "hint": "Look at what the mast carries."
       },
       {
         "type": "predict",
         "entryId": "usa-eq-bfist",
         "q": "Why put a fire support team in an armoured vehicle, and what does it cost?",
-        "a": "Observers on foot cannot survive shell splinters or keep up with tanks and armoured vehicles. The cost is that the tall sensor mast stands out, so the enemy aims anti-tank weapons at it."
+        "a": "Observers on foot cannot survive shell splinters or keep up with tanks and armoured vehicles. The cost is that the tall sensor mast stands out, so the enemy aims anti-tank weapons at it.",
+        "options": [
+          "Armour protects the team and keeps up with tanks, but the tall mast stands out to the enemy",
+          "Armour lets the team fire its own artillery, but it uses more fuel",
+          "Armour hides the team from enemy radar, but it is slower than soldiers on foot"
+        ],
+        "answer": 0,
+        "why": "Observers on foot cannot survive shell splinters or keep up with tanks and armoured vehicles. The cost is that the tall sensor mast stands out, so the enemy aims anti-tank weapons at it.",
+        "hint": "Two parts: what armour gives the team, and what a tall mast does on a battlefield."
       },
       {
         "type": "match",
@@ -237,11 +268,12 @@ export const LESSONS = [
         "options": [
           "It cuts the time from minutes to seconds and stops mistakes from reading out map grids",
           "It removes the need to check that fire is safe",
-          "Observers no longer need radios",
-          "It replaces the team that aims the guns"
+          "It lets observers work without any radio",
+          "It means the guns no longer need a team to work out their aim"
         ],
         "answer": 0,
-        "why": "Speed, and no errors from reading coordinates aloud, are the two reasons the entry gives."
+        "why": "Speed, and no errors from reading coordinates aloud, are the two reasons the entry gives.",
+        "hint": "Imagine reading a long map grid aloud over a noisy radio, then someone writing it down."
       }
     ]
   },
@@ -284,7 +316,15 @@ export const LESSONS = [
         "type": "predict",
         "entryId": "usa-org-corps-fab",
         "q": "Why are long-range rockets held at corps level instead of being shared out to divisions?",
-        "a": "Held centrally, they can be switched to wherever the main effort is across a very wide front, without driving launchers across dangerous ground."
+        "a": "Held centrally, they can be switched to wherever the main effort is across a very wide front, without driving launchers across dangerous ground.",
+        "options": [
+          "Held centrally, they can be switched to the main effort across a wide front without moving launchers",
+          "Divisions are not allowed to fire rockets",
+          "Rocket launchers are too heavy for divisions to move"
+        ],
+        "answer": 0,
+        "why": "Held centrally, they can be switched to wherever the main effort is across a very wide front, without driving launchers across dangerous ground.",
+        "hint": "Think about a front hundreds of kilometres wide, and where the commander wants the most fire."
       },
       {
         "type": "choice",
@@ -292,12 +332,13 @@ export const LESSONS = [
         "q": "What kind of targets do the longest-range US missile units aim at?",
         "options": [
           "Enemy command and control centres deep behind the front",
-          "Enemy infantry in the next trench",
-          "Friendly supply depots",
-          "Aircraft already in flight"
+          "Enemy infantry in the next trench line",
+          "Enemy aircraft already in flight",
+          "Enemy minefields in front of friendly troops"
         ],
         "answer": 0,
-        "why": "The task force uses long-range missiles to strike command and control centres deep in enemy territory."
+        "why": "The task force uses long-range missiles to strike command and control centres deep in enemy territory.",
+        "hint": "Long range is for targets that closer guns cannot reach and that matter most to the enemy."
       },
       {
         "type": "scenario",
@@ -308,10 +349,11 @@ export const LESSONS = [
           "Up to corps, whose rocket brigade can reach it",
           "Down to a company fire support team",
           "Into the air plan for three days' time",
-          "Straight to the theatre headquarters"
+          "Straight to the theatre headquarters, skipping corps"
         ],
         "answer": 0,
-        "why": "When a target is beyond the division's guns, the request goes up to the corps rocket brigade, which can reach it."
+        "why": "When a target is beyond the division's guns, the request goes up to the corps rocket brigade, which can reach it.",
+        "hint": "Which level owns weapons with more range than the division's guns?"
       }
     ]
   },
@@ -341,10 +383,11 @@ export const LESSONS = [
           "Inside the air force's operations centre, day and night",
           "In the army division's headquarters",
           "With the army's rocket brigade",
-          "At each air base in turn"
+          "At one air base, visiting the others when needed"
         ],
         "answer": 0,
-        "why": "Sitting inside the air operations centre around the clock lets the team argue for army targets at every stage of the air planning cycle."
+        "why": "Sitting inside the air operations centre around the clock lets the team argue for army targets at every stage of the air planning cycle.",
+        "hint": "Arguments are won in the room where the decisions are made."
       },
       {
         "type": "match",
@@ -369,7 +412,15 @@ export const LESSONS = [
         "type": "predict",
         "entryId": "joint-org-gld",
         "q": "Computers already send pilots the target coordinates. Why still brief them in person?",
-        "a": "Coordinates do not tell a pilot what is happening on the ground. An in-person brief gives the picture, which helps prevent hitting friendly troops and keeps everyone on one plan."
+        "a": "Coordinates do not tell a pilot what is happening on the ground. An in-person brief gives the picture, which helps prevent hitting friendly troops and keeps everyone on one plan.",
+        "options": [
+          "Coordinates do not show what is happening on the ground; a brief gives the picture and helps prevent friendly fire",
+          "Pilots cannot read digital coordinates in the cockpit",
+          "Briefs are only needed because computers are often hacked"
+        ],
+        "answer": 0,
+        "why": "Coordinates do not tell a pilot what is happening on the ground. An in-person brief gives the picture, which helps prevent hitting friendly troops and keeps everyone on one plan.",
+        "hint": "What does a set of numbers not tell you about a battle?"
       },
       {
         "type": "choice",
@@ -379,10 +430,11 @@ export const LESSONS = [
           "A person checks and approves it",
           "Nothing: it goes straight to the guns",
           "It waits for the next day's air plan",
-          "A corps commander signs every target"
+          "A second computer checks it, with no person involved"
         ],
         "answer": 0,
-        "why": "The system does the matching, but a human validates each target before it goes to the fire control network."
+        "why": "The system does the matching, but a human validates each target before it goes to the fire control network.",
+        "hint": "A computer can be fast and still wrong. Who must be accountable for a strike?"
       },
       {
         "type": "scenario",
@@ -391,12 +443,13 @@ export const LESSONS = [
         "q": "How can a commander look for them without flying crewed aircraft over those defences?",
         "options": [
           "Use a high-flying surveillance jet that looks in from a distance",
-          "Fly slow aircraft low over the area",
-          "Move a ground radar to the front line",
-          "Send a liaison team to brief pilots"
+          "Fly slow propeller aircraft low over the area",
+          "Move a ground radar right up to the front line",
+          "Wait for the launchers to fire, then look for them"
         ],
         "answer": 0,
-        "why": "A jet flying high and far away can watch deep areas while staying out of reach of the air defences."
+        "why": "A jet flying high and far away can watch deep areas while staying out of reach of the air defences.",
+        "hint": "How can a sensor stay out of reach of the air defences and still see?"
       }
     ]
   },
@@ -431,7 +484,15 @@ export const LESSONS = [
         "type": "predict",
         "entryId": "usa-ttp-cff",
         "q": "Why do observers try to hit the target with the first rounds, instead of firing test rounds to adjust?",
-        "a": "Test rounds warn the enemy to take cover or move, often within a minute, and they let enemy radars find the guns."
+        "a": "Test rounds warn the enemy to take cover or move, often within a minute, and they let enemy radars find the guns.",
+        "options": [
+          "Test rounds warn the enemy to take cover or move, and let enemy radars find the guns",
+          "Test rounds are banned by the laws of war",
+          "Modern guns cannot fire single test rounds"
+        ],
+        "answer": 0,
+        "why": "Test rounds warn the enemy to take cover or move, often within a minute, and they let enemy radars find the guns.",
+        "hint": "What does the enemy do when the first shell lands nearby?"
       },
       {
         "type": "choice",
@@ -439,12 +500,13 @@ export const LESSONS = [
         "q": "Fire from a ship needs extra care. Why?",
         "options": [
           "The ship moves and its guns fire on a flat path, so safe firing lanes must be set",
-          "Ships may only fire at night",
-          "Ships use different maps from the army",
-          "Ships must wait for the air plan"
+          "Ships may only fire when friendly aircraft are on the ground",
+          "Ships cannot use army map grids",
+          "Ships must wait for the next air tasking order"
         ],
         "answer": 0,
-        "why": "A moving ship and a flat trajectory mean the request must include safe lanes for the rounds to pass through."
+        "why": "A moving ship and a flat trajectory mean the request must include safe lanes for the rounds to pass through.",
+        "hint": "Think about a gun that keeps moving, and a shell flying low and flat."
       },
       {
         "type": "scenario",
@@ -453,12 +515,13 @@ export const LESSONS = [
         "q": "How does the drone help?",
         "options": [
           "Its video lets the team fix the target's location and send a digital request for fire",
-          "It carries the request to the guns by flying there",
+          "It carries the request to the guns",
           "It removes the need to check that fire is safe",
-          "It jams the enemy's radios"
+          "It marks the target, so no location is needed"
         ],
         "answer": 0,
-        "why": "The drone's video shows what is behind the ridge, so no observer has to climb an exposed hilltop."
+        "why": "The drone's video shows what is behind the ridge, so no observer has to climb an exposed hilltop.",
+        "hint": "What can the drone see that the observer cannot?"
       },
       {
         "type": "choice",
@@ -467,11 +530,12 @@ export const LESSONS = [
         "options": [
           "Targets can be found at the lowest level and passed to the company fire support team",
           "Every squad can now fire artillery itself",
-          "Squads no longer need radios",
+          "Squads no longer need to report to their company",
           "The company no longer needs a fire support team"
         ],
         "answer": 0,
-        "why": "Each squad's drone operator feeds target information to the company fire support team."
+        "why": "Each squad's drone operator feeds target information to the company fire support team.",
+        "hint": "Where on the battlefield are targets usually seen first?"
       }
     ]
   },
@@ -501,13 +565,22 @@ export const LESSONS = [
           "Free Fire Area"
         ],
         "answer": 0,
-        "why": "A No-Fire Area forbids fire into it. The other three free up fire."
+        "why": "A No-Fire Area forbids fire into it. The other three free up fire.",
+        "hint": "Read each name: which one limits fire, rather than freeing it?"
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-clearance",
         "q": "How does a well-placed Coordinated Fire Line speed up fire?",
-        "a": "Beyond the line, for example past a ridge or river, the guns may fire at once, without waiting to check with each friendly company by radio."
+        "a": "Beyond the line, for example past a ridge or river, the guns may fire at once, without waiting to check with each friendly company by radio.",
+        "options": [
+          "Beyond it, the guns may fire at once without checking with each friendly company",
+          "It moves the guns closer to the enemy",
+          "It tells aircraft where to drop their bombs"
+        ],
+        "answer": 0,
+        "why": "Beyond the line, for example past a ridge or river, the guns may fire at once, without waiting to check with each friendly company by radio.",
+        "hint": "What normally slows fire down when friendly troops are nearby?"
       },
       {
         "type": "scenario",
@@ -518,10 +591,11 @@ export const LESSONS = [
           "By direction, or by short time windows for each",
           "By stopping all artillery until the aircraft leave",
           "By drawing a new safety line for the whole corps",
-          "By asking the air control centre to aim the guns"
+          "By having the aircraft fly above the shells"
         ],
         "answer": 0,
-        "why": "For example, the guns fire north of the target while aircraft attack from the south, or each gets a short window of time."
+        "why": "For example, the guns fire north of the target while aircraft attack from the south, or each gets a short window of time.",
+        "hint": "How could two users share one target without meeting in the sky?"
       },
       {
         "type": "choice",
@@ -529,18 +603,27 @@ export const LESSONS = [
         "q": "Why does a US brigade put its fires team and its aviation team together to manage airspace?",
         "options": [
           "Shells, helicopters and drones use the same sky, so one plan must cover them all",
-          "So they can share vehicles",
-          "Because the aviation team aims the guns",
-          "Because the fires team flies the helicopters"
+          "So the aviation team can aim the guns",
+          "So helicopters can carry the artillery's observers",
+          "So the fires team can fly the brigade's drones"
         ],
         "answer": 0,
-        "why": "Together they manage the areas and heights each user may fly or fire through, using the same digital systems."
+        "why": "Together they manage the areas and heights each user may fly or fire through, using the same digital systems.",
+        "hint": "Who else flies or fires through the brigade's sky?"
       },
       {
         "type": "predict",
         "entryId": "usmc-ttp-airspace",
         "q": "Why use fixed rules, such as set heights and lanes, to keep shells and aircraft apart?",
-        "a": "Shells can climb above 30,000 feet. Fixed rules keep working even when the enemy jams the radios."
+        "a": "Shells can climb above 30,000 feet. Fixed rules keep working even when the enemy jams the radios.",
+        "options": [
+          "Shells climb very high, and fixed rules keep working even when the enemy jams the radios",
+          "Fixed rules let aircraft and shells use the same height safely",
+          "Aircraft are not allowed to talk to the artillery"
+        ],
+        "answer": 0,
+        "why": "Shells can climb above 30,000 feet. Fixed rules keep working even when the enemy jams the radios.",
+        "hint": "What happens to live coordination when the radios stop working?"
       }
     ]
   },
@@ -585,18 +668,27 @@ export const LESSONS = [
         "q": "How can a fires team avoid being found through its radio signals?",
         "options": [
           "Send short coded bursts through aerials pointed away from the enemy, from small dispersed teams",
-          "Talk for longer and more loudly",
-          "Work from larger command tents",
-          "Keep every radar switched on to hide the radios"
+          "Talk for longer so each message is clear the first time",
+          "Work from one large, well-defended command post",
+          "Keep the radars switched on to hide the radios"
         ],
         "answer": 0,
-        "why": "Short bursts, pointed aerials and small dispersed teams leave little signal for the enemy to find."
+        "why": "Short bursts, pointed aerials and small dispersed teams leave little signal for the enemy to find.",
+        "hint": "Every radio signal is a clue to where you are. How do you leave fewer clues?"
       },
       {
         "type": "predict",
         "entryId": "usmc-ttp-ew",
         "q": "Why is staying radio-quiet treated as a matter of life or death?",
-        "a": "A capable enemy detects strong radio signals and quickly strikes them with long-range rockets or loitering munitions."
+        "a": "A capable enemy detects strong radio signals and quickly strikes them with long-range rockets or loitering munitions.",
+        "options": [
+          "A capable enemy detects strong radio signals and quickly strikes them",
+          "Coded messages can always be read by the enemy",
+          "Radios attract lightning in the field"
+        ],
+        "answer": 0,
+        "why": "A capable enemy detects strong radio signals and quickly strikes them with long-range rockets or loitering munitions.",
+        "hint": "What does a capable enemy do once it finds a signal?"
       },
       {
         "type": "order",
@@ -647,18 +739,27 @@ export const LESSONS = [
         "q": "What does an air tasking order do?",
         "options": [
           "Tells each aircraft which target to strike and when",
-          "Sets the pay of air crews",
-          "Orders new aircraft from industry",
-          "Gives the weather forecast"
+          "Lists the targets the army's guns may fire at",
+          "Sets the routes for supply flights only",
+          "Gives each pilot's training plan"
         ],
         "answer": 0,
-        "why": "The air tasking order is the detailed daily plan that says which aircraft strike which targets."
+        "why": "The air tasking order is the detailed daily plan that says which aircraft strike which targets.",
+        "hint": "Think of it as an order for the air force: what would it list?"
       },
       {
         "type": "predict",
         "entryId": "joint-ttp-atc",
         "q": "Why is the air tasking order planned about 72 hours ahead?",
-        "a": "Aircraft need time for maintenance, loading weapons and planning safe routes. Planning ahead makes a campaign with many aircraft predictable."
+        "a": "Aircraft need time for maintenance, loading weapons and planning safe routes. Planning ahead makes a campaign with many aircraft predictable.",
+        "options": [
+          "Aircraft need time for maintenance, loading weapons and planning routes, and planning ahead keeps a large campaign predictable",
+          "Pilots must rest for three days between missions",
+          "Targets do not move, so there is no need to hurry"
+        ],
+        "answer": 0,
+        "why": "Aircraft need time for maintenance, loading weapons and planning safe routes. Planning ahead makes a campaign with many aircraft predictable.",
+        "hint": "Think about everything that must happen before an aircraft can take off with the right weapons."
       },
       {
         "type": "scenario",
@@ -667,12 +768,13 @@ export const LESSONS = [
         "q": "What happens?",
         "options": [
           "The steps are compressed and the fastest shooter is cleared to fire",
-          "The target waits for the next air tasking order",
+          "The target is added to the next air tasking order",
           "The strike waits for the next planning meeting",
-          "A short-range gun tries to reach it"
+          "A short-range gun is moved forward to reach it"
         ],
         "answer": 0,
-        "why": "For targets that will not wait, the cycle is compressed so the fastest available shooter can strike."
+        "why": "For targets that will not wait, the cycle is compressed so the fastest available shooter can strike.",
+        "hint": "The target will not wait three days."
       }
     ]
   },
@@ -716,7 +818,15 @@ export const LESSONS = [
         "type": "predict",
         "entryId": "usmc-trn-0861",
         "q": "Why does every US Marine artillery officer and air controller train as an infantry officer first?",
-        "a": "They learn to think like the infantry they support, so the fire support team fits inside a rifle company."
+        "a": "They learn to think like the infantry they support, so the fire support team fits inside a rifle company.",
+        "options": [
+          "They learn to think like the infantry they support, so the team fits inside a rifle company",
+          "It lets them replace infantry officers who are wounded",
+          "It is the only way they can learn map reading"
+        ],
+        "answer": 0,
+        "why": "They learn to think like the infantry they support, so the fire support team fits inside a rifle company.",
+        "hint": "Who do these officers work alongside every day?"
       },
       {
         "type": "choice",
@@ -724,12 +834,13 @@ export const LESSONS = [
         "q": "Why are US artillery officers trained both to aim the guns and to work as observers?",
         "options": [
           "So observers understand what the guns can and cannot do",
-          "So they can replace the air force controllers",
           "So they can clear aircraft to attack",
-          "So they can command a mortar platoon"
+          "So they can command a mortar platoon",
+          "So they can repair the guns in the field"
         ],
         "answer": 0,
-        "why": "An officer who has worked on the guns knows what the battery can do when asking it for fire."
+        "why": "An officer who has worked on the guns knows what the battery can do when asking it for fire.",
+        "hint": "An observer asks the guns for fire. What should the observer know about them?"
       },
       {
         "type": "scenario",
@@ -738,12 +849,13 @@ export const LESSONS = [
         "q": "What lets the pilot rely on that observer?",
         "options": [
           "The observer has passed a joint course with a shared standard and stays current",
-          "The observer has authority to order the pilot to fire",
-          "The observer commands the air force team",
-          "Observers never need refresher training"
+          "The observer outranks the pilot",
+          "The observer's laser is accurate enough on its own",
+          "Pilots trust any soldier with a radio"
         ],
         "answer": 0,
-        "why": "A joint standard, checked by the services together, lets pilots and controllers trust any qualified observer's data."
+        "why": "A joint standard, checked by the services together, lets pilots and controllers trust any qualified observer's data.",
+        "hint": "What would make you trust a measurement from someone you have never met?"
       },
       {
         "type": "choice",
@@ -751,12 +863,13 @@ export const LESSONS = [
         "q": "Why is the US Army testing one shared data network for fires?",
         "options": [
           "So target data no longer sits in separate systems that slow down strikes",
-          "To replace the guns",
+          "To replace the guns with missiles",
           "To train observers faster",
-          "To cut the number of radios"
+          "To reduce the number of soldiers in fires cells"
         ],
         "answer": 0,
-        "why": "Separate systems that could not share data delayed strikes on fleeting targets; one data layer removes that delay."
+        "why": "Separate systems that could not share data delayed strikes on fleeting targets; one data layer removes that delay.",
+        "hint": "What slowed strikes down when target data lived in different systems?"
       },
       {
         "type": "scenario",
@@ -765,12 +878,13 @@ export const LESSONS = [
         "q": "What does Australia gain from one school for all artillery trades?",
         "options": [
           "One standard for gunnery, communications and safety across a small army",
-          "Cheaper ammunition",
-          "No need for observers",
-          "Faster promotion for officers"
+          "Cheaper ammunition for training",
+          "No need for separate observer courses",
+          "Officers and soldiers never have to train together"
         ],
         "answer": 0,
-        "why": "With every trade trained in one place, gunnery, communications and range safety stay to one standard across the whole army."
+        "why": "With every trade trained in one place, gunnery, communications and range safety stay to one standard across the whole army.",
+        "hint": "What does training every trade in one place make easier to keep the same?"
       }
     ]
   },
@@ -802,7 +916,8 @@ export const LESSONS = [
           "In 30 minutes, down from an hour"
         ],
         "answer": 0,
-        "why": "Drone feeds linked straight to tablets cut the time from seeing a target to hitting it to a few minutes."
+        "why": "Drone feeds linked straight to tablets cut the time from seeing a target to hitting it to a few minutes.",
+        "hint": "The entry describes a large drop in the time from seeing a target to striking it."
       },
       {
         "type": "order",
@@ -820,7 +935,15 @@ export const LESSONS = [
         "type": "predict",
         "entryId": "les-ukraine-ew",
         "q": "Why did fires teams break large command posts into small, buried, spread-out ones?",
-        "a": "Enemy electronic warfare found command posts by their radio signals, then aimed rockets and loitering munitions at them."
+        "a": "Enemy electronic warfare found command posts by their radio signals, then aimed rockets and loitering munitions at them.",
+        "options": [
+          "Enemy electronic warfare found command posts by their radio signals, then aimed rockets and loitering munitions at them",
+          "Small posts need fewer soldiers, so more could fight at the front",
+          "Buried posts are warmer and easier to supply in winter"
+        ],
+        "answer": 0,
+        "why": "Enemy electronic warfare found command posts by their radio signals, then aimed rockets and loitering munitions at them.",
+        "hint": "How did the enemy find the large command posts in the first place?"
       },
       {
         "type": "scenario",
@@ -829,12 +952,13 @@ export const LESSONS = [
         "q": "What did that force gunners to do?",
         "options": [
           "Rely on shells guided without GPS, or on ordinary unguided fire",
-          "Stop firing altogether",
-          "Switch to constant voice radio",
+          "Stop firing until the jamming ends",
+          "Fire more GPS-guided shells to make up for the misses",
           "Move their radars closer to the front"
         ],
         "answer": 0,
-        "why": "When GPS is jammed, guided shells that depend on it lose accuracy, so gunners fall back on other guidance or unguided fire."
+        "why": "When GPS is jammed, guided shells that depend on it lose accuracy, so gunners fall back on other guidance or unguided fire.",
+        "hint": "If GPS is jammed, what kinds of fire still work?"
       },
       {
         "type": "choice",
@@ -847,7 +971,8 @@ export const LESSONS = [
           "Centralise, harden, radiate, wait"
         ],
         "answer": 0,
-        "why": "In Ukraine, large command posts with strong radio signals were found and destroyed quickly."
+        "why": "In Ukraine, large command posts with strong radio signals were found and destroyed quickly.",
+        "hint": "Large command posts with strong radio signals were found and hit quickly. What should they do instead?"
       },
       {
         "type": "scenario",
@@ -856,12 +981,13 @@ export const LESSONS = [
         "q": "Why does Ukraine's approach make sense in its war?",
         "options": [
           "Drones watch the front all the time, so a forward observer adds little and is easily found",
-          "Ukraine has no artillery officers",
+          "Ukraine has no trained observers",
           "Command posts are never attacked",
-          "Forward observers are not allowed by law"
+          "Observers cannot use radios in Ukraine"
         ],
         "answer": 0,
-        "why": "With drones overhead all the time, the command post sees more than a forward observer could, and the observer would be exposed."
+        "why": "With drones overhead all the time, the command post sees more than a forward observer could, and the observer would be exposed.",
+        "hint": "What do the drones already provide that a forward observer used to provide?"
       }
     ]
   },
@@ -888,17 +1014,26 @@ export const LESSONS = [
         "options": [
           "Camouflage and earth cover will not save it once the enemy controls the air above",
           "Camouflage alone keeps it safe",
-          "Ships are the main threat",
-          "Only hypersonic missiles could find it"
+          "More earth cover makes it safe",
+          "Moving the guns once a week is enough"
         ],
         "answer": 0,
-        "why": "Drones watched the battlefield constantly and guided artillery onto trenches and guns, so staying still and dug in was no longer enough."
+        "why": "Drones watched the battlefield constantly and guided artillery onto trenches and guns, so staying still and dug in was no longer enough.",
+        "hint": "Can anything stay hidden from an enemy who watches all day?"
       },
       {
         "type": "predict",
         "entryId": "les-nk-2020",
         "q": "Why do observation posts that stay in one place fail when the enemy has drones overhead all the time?",
-        "a": "The drones find them and guide fire onto them. Earth cover does not help once the enemy can watch from above all day."
+        "a": "The drones find them and guide fire onto them. Earth cover does not help once the enemy can watch from above all day.",
+        "options": [
+          "The drones find them and guide fire onto them, and earth cover does not help against watching from above",
+          "Observation posts are too far from the enemy to see anything",
+          "Drones jam the posts' radios so they cannot report"
+        ],
+        "answer": 0,
+        "why": "The drones find them and guide fire onto them. Earth cover does not help once the enemy can watch from above all day.",
+        "hint": "What can a drone do with a post it has found?"
       },
       {
         "type": "scenario",
@@ -912,13 +1047,22 @@ export const LESSONS = [
           "Fire waits for the next air tasking order"
         ],
         "answer": 0,
-        "why": "Lines on a map cannot separate troops in neighbouring buildings or underground, so control moves down to company and battalion."
+        "why": "Lines on a map cannot separate troops in neighbouring buildings or underground, so control moves down to company and battalion.",
+        "hint": "Who is close enough to know which building holds friendly troops?"
       },
       {
         "type": "predict",
         "entryId": "joint-les-indopac",
         "q": "Why put anti-ship missiles on land instead of on more ships?",
-        "a": "Mobile launchers spread across islands are much harder to find than large ships, and they make an enemy navy's operations very costly."
+        "a": "Mobile launchers spread across islands are much harder to find than large ships, and they make an enemy navy's operations very costly.",
+        "options": [
+          "Mobile launchers spread across islands are much harder to find than large ships, and make an enemy navy's operations costly",
+          "Missiles on land always fly further than missiles on ships",
+          "Ships are not allowed to carry anti-ship missiles"
+        ],
+        "answer": 0,
+        "why": "Mobile launchers spread across islands are much harder to find than large ships, and they make an enemy navy's operations very costly.",
+        "hint": "Which is easier to find: a large ship at sea, or a truck among islands?"
       }
     ]
   },
