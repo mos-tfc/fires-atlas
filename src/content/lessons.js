@@ -4131,9 +4131,9 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "addedIn": "2026.12",
-    "title": "Who Fights the Counter-Fire Battle",
-    "objective": "After this lesson you can say which echelon does which kind of counter-fire, and name the headquarters that controls it.",
-    "intro": "Counter-fire is the fight against enemy guns, rockets and mortars. It has two kinds and a named headquarters.",
+    "title": "Two Kinds of Counter-Fire",
+    "objective": "After this lesson you can explain the two ways of fighting enemy artillery, and why the quick fight is run close to the front rather than from the top.",
+    "intro": "Counter-fire is the fight against enemy guns, rockets and mortars. Some of it strikes them before they fire; some strikes them just after. The US Army is the worked example.",
     "entryIds": [
       "joint-ttp-cf-two-kinds",
       "usa-org-cf-echelons",
@@ -4144,48 +4144,52 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "joint-ttp-cf-two-kinds",
-        "q": "Match each kind of counter-fire to its description.",
+        "q": "Match each situation to the counter-fire that answers it.",
         "pairs": [
           [
-            "Proactive",
-            "Deep targeting to break up the enemy fires complex before it strikes"
+            "The enemy is gathering guns and rocket launchers to attack later",
+            "Find and strike them deep, before they can fire"
           ],
           [
-            "Reactive",
-            "Immediate strike on enemy weapons just after they fire"
+            "An enemy gun has just fired at friendly troops",
+            "Strike it at once, from the radar's fix, before it moves"
           ],
           [
-            "Decide, Detect, Deliver, Assess",
-            "The deliberate targeting method used for proactive counter-fire"
+            "Enemy guns sit far beyond the reach of radars and cannon",
+            "Aircraft and long-range missiles, directed from the highest level"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Proactive counter-fire breaks up the enemy's artillery before it strikes; reactive counter-fire punishes it in the minutes after it fires."
       },
       {
         "type": "choice",
         "entryId": "usa-org-cf-echelons",
-        "q": "In an Army division, which headquarters acts as the Counter-Fire Headquarters or designates it?",
+        "q": "What is counter-fire ultimately for?",
         "options": [
-          "The Division Artillery",
-          "The corps main headquarters",
-          "The brigade fires cell",
-          "The Battlefield Coordination Detachment"
+          "Giving friendly ground forces the freedom to move and fight",
+          "Destroying as many enemy guns as possible, as an end in itself",
+          "Protecting the artillery's own positions",
+          "Proving the accuracy of friendly radars"
         ],
         "answer": 0,
-        "why": "The Division Artillery is the Force Field Artillery Headquarters and acts as, or designates, the Counter-Fire Headquarters."
+        "hint": "Who suffers most when enemy guns are left alone?",
+        "why": "Counter-fire is part of combined arms: silencing enemy guns lets friendly troops manoeuvre."
       },
       {
         "type": "scenario",
         "entryId": "usa-org-cf-echelons",
-        "situation": "A planner proposes that the corps should control all reactive counter-fire.",
+        "situation": "A planner proposes that the highest headquarters, the corps, should run all quick, reactive counter-fire.",
         "q": "Why was this rejected?",
         "options": [
-          "Radars cannot cover the corps deep area well, location error grows with distance, and clearing airspace beyond the coordination line is too slow",
-          "The corps has no artillery",
-          "Divisions have more aircraft",
-          "Doctrine forbids corps from firing"
+          "Radars cannot cover so deep an area well, location errors grow with distance, and clearing airspace that far back is too slow",
+          "The corps has no artillery it could use",
+          "Only the division is allowed to use aircraft",
+          "Corps headquarters sit too close to the front to survive"
         ],
         "answer": 0,
-        "why": "Reactive execution is delegated to the division to keep it responsive."
+        "hint": "Think about distance: from the radar to the target, and from the decision to the guns.",
+        "why": "The quick fight is won by whoever is close enough to see clearly and decide at once, so the division runs it."
       },
       {
         "type": "choice",
@@ -4198,13 +4202,22 @@ export const LESSONS = [
           "The Recon and Strike Company"
         ],
         "answer": 0,
-        "why": "It tracks friendly radar status and pairs incoming target data with firing units."
+        "why": "It tracks friendly radar status and pairs incoming target data with firing units.",
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "usa-org-cf-210-fab",
-        "q": "Why does the brigade in Korea hold pre-cleared airspace and predefined target lists?",
-        "a": "Seoul is close to the Demilitarized Zone and North Korean artillery is massed along it. A deliberate planning cycle would take too long, so the brigade must be able to fire at once."
+        "q": "Massed enemy guns sit within range of a capital city. Why does the defending artillery keep airspace cleared and target lists ready in advance?",
+        "options": [
+          "A normal planning cycle would take too long once the enemy opens fire",
+          "Firing only at listed targets saves ammunition",
+          "Cleared airspace lets friendly aircraft do the job instead"
+        ],
+        "answer": 0,
+        "hint": "How much time is there between the enemy guns firing and the city being hit?",
+        "a": "When the threat is close and massed, decisions are made beforehand so the guns can fire the moment the enemy does.",
+        "why": "When the threat is close and massed, decisions are made beforehand so the guns can fire the moment the enemy does."
       }
     ]
   },
@@ -4215,8 +4228,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "The Reactive Drill",
-    "objective": "After this lesson you can put the reactive drill in order and explain why it is pre-authorised.",
-    "intro": "From radar detection to rounds fired, with as few human steps as possible.",
+    "objective": "After this lesson you can put the steps of a quick counter-fire strike in order, and explain why they are approved in advance.",
+    "intro": "An enemy gun fires and then moves. The aim is to get rounds back onto it before it has gone, with as few human pauses as possible. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-cf-reactive-drill",
       "usa-ttp-cf-weapon-choice",
@@ -4226,62 +4239,73 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "usa-ttp-cf-reactive-drill",
-        "q": "Put the reactive counter-fire drill in order.",
+        "q": "Put the quick counter-fire drill in order.",
         "steps": [
-          "Radar detects the round and computes origin and impact",
-          "Data passes through AFATDS to the Counter-Fire Headquarters",
-          "The points are checked against the radar zones",
-          "The Counter-Fire Headquarters clears and approves",
-          "The battalion FDC pairs the target with a ready unit",
-          "The firing unit lays and fires"
+          "A radar spots the enemy round in flight and works out where it came from",
+          "The data goes automatically to the headquarters running counter-fire",
+          "The system checks whether the origin or impact falls in a planned zone",
+          "The headquarters confirms the airspace is clear and no friendly troops are near, then approves",
+          "The target is given to a firing unit kept ready for it",
+          "The firing unit aims and fires"
         ],
-        "why": "Detection, acquisition, zone check, clearance, pairing, execution."
+        "why": "Each step is automatic or approved in advance, so the whole drill fits inside the few minutes before the enemy moves."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-cf-reactive-drill",
-        "q": "How is airspace usually cleared for a reactive mission?",
+        "q": "Why is airspace usually cleared before a quick counter-fire mission, not during it?",
         "options": [
-          "It is pre-cleared through standing Airspace Coordination Areas",
-          "By a request to the corps commander for each mission",
-          "By voice call to each aircraft",
-          "It is not considered"
+          "Clearing it mission by mission would take longer than the enemy gun stays in place",
+          "Aircraft are not allowed to fly while counter-fire is under way",
+          "Radars cannot track rounds while aircraft are flying",
+          "Counter-fire rounds fly too low to affect aircraft"
         ],
         "answer": 0,
-        "why": "Pre-authorisation removes the pause for clearance."
+        "hint": "Count the minutes the enemy gun stays after it fires.",
+        "why": "Any human delay pushes the strike past the window in which the enemy is still there; approving in advance removes that delay."
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-cf-weapon-choice",
-        "situation": "The radar acquires an enemy multiple rocket launcher at long range.",
-        "q": "Which weapon is preferred?",
+        "situation": "A radar finds an enemy multiple rocket launcher firing from far behind the enemy lines.",
+        "q": "Which weapon suits this target better, and why?",
         "options": [
-          "MLRS or HIMARS firing guided rockets",
-          "155mm towed howitzers",
-          "81mm mortars",
-          "A loitering munition from a rifle platoon"
+          "Guided rockets: they have the range and precision, and keep friendly guns out of enemy reach",
+          "Short-range cannon: cheaper rounds and a high rate of fire",
+          "Mortars: they can fire quickly from close behind the front",
+          "Any weapon that happens to be free"
         ],
         "answer": 0,
-        "why": "Rockets are preferred against heavier, long-range threats. Cannon is preferred against lighter, less mobile targets such as heavy mortars or towed guns."
+        "hint": "How far away is the target, and what would have to move forward to reach it?",
+        "why": "Cannon suit nearer, lighter targets; against long-range launchers, rockets strike from relative safety."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-cf-allocation",
-        "q": "How do commanders make sure counter-fire is resourced?",
+        "q": "Counter-fire and close support compete for the same guns. Why set aside some guns and ammunition for counter-fire in advance?",
         "options": [
-          "A share of guns or launchers is placed in direct support of the Counter-Fire Headquarters, with ammunition set aside",
-          "All guns are held for counter-fire",
-          "Counter-fire uses whatever is free at the time",
-          "Close support is cancelled"
+          "Otherwise nothing is free to fire when the radar finds an enemy gun",
+          "Close support always matters less than counter-fire",
+          "Counter-fire needs special guns that cannot support the infantry",
+          "Counter-fire uses a different calibre of ammunition"
         ],
         "answer": 0,
-        "why": "Counter-fire competes with close support, so the share is fixed through Essential Fire Support Tasks."
+        "hint": "What happens if every gun is busy at the moment the radar reports?",
+        "why": "A dedicated share guarantees that a unit and its rounds are ready the moment a target appears."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-cf-reactive-drill",
-        "q": "What happens to the mission if each step needs a human decision?",
-        "a": "The timeline runs beyond the time the enemy stays in place. Modern artillery displaces almost at once, so the rounds arrive on empty ground."
+        "q": "What happens to a counter-fire mission if every step waits for a human decision?",
+        "options": [
+          "The rounds land after the enemy has moved, on empty ground",
+          "The rounds are more accurate because people checked each step",
+          "The enemy is pinned in place while the decisions are made"
+        ],
+        "answer": 0,
+        "hint": "How long does an enemy gun stay after firing?",
+        "a": "Modern artillery moves almost at once after firing, so a slow chain of decisions delivers rounds to an empty position.",
+        "why": "Modern artillery moves almost at once after firing, so a slow chain of decisions delivers rounds to an empty position."
       }
     ]
   },
@@ -4292,8 +4316,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Fire, Move, Hide",
-    "objective": "After this lesson you can describe the survivability cycle of a firing unit and the price of dispersion.",
-    "intro": "A gun that fires is found. This lesson covers how units move to stay alive, and what it costs. The observers entry is analysis only.",
+    "objective": "After this lesson you can explain how a firing unit stays alive by moving, and what spreading out costs it.",
+    "intro": "A gun that fires can be found within minutes. Units survive by hiding, firing briefly and moving on, and by spreading out. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-surv-displace",
       "usa-ttp-surv-dispersion",
@@ -4304,62 +4328,73 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "usa-ttp-surv-displace",
-        "q": "Put the survivability cycle in order.",
+        "q": "Put the survival cycle of a firing gun in order.",
         "steps": [
-          "Hide under camouflage",
-          "Receive the mission",
-          "Move to a pre-surveyed firing point",
-          "Halt, lay and fire",
-          "Take the weapon out of action",
+          "Wait in a hidden position under camouflage",
+          "Receive the fire mission",
+          "Move to a firing point surveyed in advance",
+          "Halt, aim and fire",
+          "Pack up the gun",
           "Move to a new hide or firing point"
         ],
-        "why": "Hide, order, occupy, execute, displace, relocate."
+        "why": "The gun spends as little time as possible where it can be seen: it fires and is gone before return fire arrives."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-surv-displace",
-        "q": "What is the out-of-action standard for an emergency mission?",
+        "q": "How long does a gun stay at its firing point?",
         "options": [
-          "75 seconds",
-          "3 minutes",
-          "10 minutes",
-          "30 seconds"
+          "Only for the firing itself, often one to two minutes",
+          "Until it has finished several fire missions",
+          "Until enemy return fire starts to land",
+          "As long as it stays under its camouflage net"
         ],
         "answer": 0,
-        "why": "The enemy kill chain can be as short as three minutes."
+        "hint": "The enemy can strike back in about three minutes.",
+        "why": "Return fire can arrive within about three minutes, so a gun that lingers is treated as a gun destroyed."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-surv-displace",
-        "q": "Which system takes longest to displace?",
+        "q": "Why is a towed gun more at risk than a self-propelled one?",
         "options": [
-          "The towed M777A2",
-          "The M109A7",
-          "HIMARS",
-          "The M270 MLRS"
+          "It takes much longer to pack up and drive away after firing",
+          "It has a much shorter range",
+          "It cannot fire as accurately",
+          "It cannot be camouflaged"
         ],
         "answer": 0,
-        "why": "Towed guns often need more than two to three minutes. Self-propelled howitzers and launchers displace in seconds."
+        "hint": "Think about what has to happen before each one can leave.",
+        "why": "A self-propelled gun moves off in seconds; a towed gun must be hitched up first, which can take minutes it may not have."
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-surv-tradeoff",
-        "situation": "An infantry assault wants continuous suppression. The battery would have to stay in one position to give it.",
-        "q": "What does current Army guidance put first?",
+        "situation": "Infantry attacking a position want nonstop suppression. To give it, the battery would have to stay in one place.",
+        "q": "What should the battery put first, and why?",
         "options": [
-          "Displacement and survival of the battery, even if a fire mission window is missed",
-          "Continuous fire from one position",
-          "Withdrawing the battery from the fight",
-          "Waiting for air defence before firing"
+          "Moving to survive, even if a mission is missed: a destroyed battery helps no one for the rest of the campaign",
+          "Staying to fire: the assault matters more than the guns",
+          "Pulling out of the fight until air defence arrives",
+          "Firing nonstop from under camouflage nets"
         ],
         "answer": 0,
-        "why": "A battery destroyed after ten minutes is lost for the rest of the campaign."
+        "hint": "Ten minutes of help now, or support for the whole campaign?",
+        "why": "A battery that stays to suppress will almost certainly be found and destroyed; surviving keeps it available for every fight to come."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-surv-dispersion",
-        "q": "Why disperse guns into single-gun sections?",
-        "a": "One area strike or one loitering munition then damages far less. Each gun hides and moves on its own within the position area."
+        "q": "Why spread guns out into single-gun sections?",
+        "options": [
+          "One strike or one loitering munition then hits only one gun",
+          "Single guns can fire faster than a battery",
+          "It makes command and resupply easier"
+        ],
+        "answer": 0,
+        "hint": "What does one strike hit if the guns stand together?",
+        "a": "Spreading out limits what any one strike can destroy. The price is harder command, security and resupply.",
+        "why": "Spreading out limits what any one strike can destroy. The price is harder command, security and resupply."
       }
     ]
   },
@@ -4370,8 +4405,8 @@ export const LESSONS = [
     "order": 3,
     "addedIn": "2026.12",
     "title": "Hide and Protect",
-    "objective": "After this lesson you can explain how a firing unit hides from sensors and protects itself when it must halt.",
-    "intro": "Camouflage, emission control and digging. The two air defence entries are reported, not confirmed.",
+    "objective": "After this lesson you can explain how a firing unit hides from modern sensors, and why it still digs in when it stops.",
+    "intro": "Drones and radars look for heat, radio signals and shapes, not just what the eye can see. Units hide all of these, and dig in when they must stop. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-surv-concealment",
       "usa-ttp-surv-hardening",
@@ -4382,29 +4417,30 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-ttp-surv-concealment",
-        "q": "Which bands does the ULCANS net manage?",
+        "q": "Why must a modern camouflage net do more than hide a gun from the eye?",
         "options": [
-          "Visual, near-infrared, thermal and broadband radar",
-          "Visual only",
-          "Acoustic and seismic",
-          "Radio only"
+          "Enemy drones and sensors also look with thermal cameras and radar",
+          "The net must also stop shell fragments",
+          "The net must also block the unit's radio signals",
+          "Most searching is done at night, when the eye is useless anyway"
         ],
         "answer": 0,
-        "why": "It replaced nets that mainly defeated the eye."
+        "hint": "What else besides ordinary cameras do enemy drones carry?",
+        "why": "Hiding from sight is no longer enough; modern nets also break up heat and radar signatures."
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-surv-concealment",
-        "situation": "A howitzer is hidden in a tree line. Its barrel is hot and a generator is running.",
+        "situation": "A howitzer is hidden in a tree line. Its barrel is hot from firing and a generator is running.",
         "q": "What still gives it away?",
         "options": [
-          "Its heat signature, seen by a thermal imager on a drone",
-          "Nothing; trees are enough",
-          "Its survey data",
-          "Its ammunition type"
+          "Its heat: a hot barrel and running generator show on a drone's thermal camera",
+          "Nothing: the trees hide it completely",
+          "Its radio, even though it is switched off"
         ],
         "answer": 0,
-        "why": "Hiding from sight is no longer enough."
+        "hint": "What would a camera that sees heat pick up?",
+        "why": "A recently fired barrel, an engine or a generator glows on a thermal imager, even under trees."
       },
       {
         "type": "match",
@@ -4412,37 +4448,47 @@ export const LESSONS = [
         "q": "Match each measure to what it defeats.",
         "pairs": [
           [
-            "Multispectral net",
+            "A net that hides heat and radar returns",
             "Thermal and radar observation"
           ],
           [
-            "Emission control",
-            "Location by radio direction finding"
+            "Switching off radios and radars when not needed",
+            "Being located from radio transmissions"
           ],
           [
             "Decoys and dummy positions",
             "Enemy precision munitions, wasted on false targets"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-surv-hardening",
-        "q": "How is ammunition held when a unit halts?",
+        "q": "Why is ammunition spread across several small dug-in stores, not one dump?",
         "options": [
-          "In several shallow, hardened caches",
-          "In one central dump",
-          "On the trucks in a single line",
-          "Beside the command post"
+          "One strike cannot destroy all of it",
+          "Small stores are quicker to restock",
+          "It keeps the ammunition cooler",
+          "Large stores are not allowed near the guns"
         ],
         "answer": 0,
-        "why": "Hardening is the last line of defence when the unit cannot move."
+        "hint": "What happens to a single dump if one round lands on it?",
+        "why": "Splitting and protecting the stores means a single hit costs part of the ammunition, not all of it."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-surv-hardening",
-        "q": "Why can a unit not rely on movement alone?",
-        "a": "Fuel, maintenance cycles and crew fatigue limit constant movement. Units must halt, and then need dug protection."
+        "q": "Why can a firing unit not rely on moving alone to survive?",
+        "options": [
+          "Fuel, maintenance and crew fatigue force it to stop, and then it needs dug protection",
+          "Moving guns cannot fire",
+          "Moving gives off more heat, so drones find it more easily"
+        ],
+        "answer": 0,
+        "hint": "What do vehicles and crews need every so often?",
+        "a": "Constant movement cannot be kept up. When the unit stops, dug positions are the last protection, so the crew survives even if a vehicle is hit.",
+        "why": "Constant movement cannot be kept up. When the unit stops, dug positions are the last protection, so the crew survives even if a vehicle is hit."
       }
     ]
   },
@@ -4452,60 +4498,72 @@ export const LESSONS = [
     "level": 3,
     "order": 1,
     "addedIn": "2026.12",
-    "title": "The Equipment",
-    "objective": "After this lesson you can explain why the long-range cannon was cancelled and what the new area munition is for.",
-    "intro": "Equipment choices follow the displacement problem. The rocket entry is reported, not confirmed.",
+    "title": "Choosing Equipment for Counter-Fire",
+    "objective": "After this lesson you can explain why range from a gun has limits, and what a munition needs to hit artillery that moves.",
+    "intro": "Enemy guns fire and move, often from far away. That shapes which weapons and rounds an army buys. The US Army is the worked example.",
     "entryIds": [
       "usa-eq-erca",
       "usa-eq-cdaem",
-      "usa-eq-cf-rockets"
+      "usa-eq-cf-rockets",
+      "usa-ttp-cf-weapon-choice"
     ],
     "exercises": [
       {
         "type": "choice",
         "entryId": "usa-eq-erca",
-        "q": "Why was the M1299 programme cancelled?",
+        "q": "A gun designed to fire 155mm shells to 70–100 km was cancelled. Why?",
         "options": [
-          "Excessive barrel wear",
+          "The pressure needed for that range wore out the barrel after few rounds",
           "It was too heavy to deploy",
-          "Its radar failed",
-          "The chassis was unavailable"
+          "Its shells could not be guided",
+          "Its vehicle was too slow"
         ],
         "answer": 0,
-        "why": "The pressures needed for 100 km degraded the 58-calibre barrel after a low number of rounds."
+        "hint": "What does very high firing pressure do to the inside of a barrel?",
+        "why": "Range from a gun comes from pressure, and pressure wears the barrel; past a point the gun cannot sustain it."
       },
       {
         "type": "choice",
-        "entryId": "usa-eq-cdaem",
-        "q": "What is C-DAEM designed to replace?",
+        "entryId": "usa-ttp-cf-weapon-choice",
+        "q": "Why are older cluster shells being replaced by a new area munition?",
         "options": [
-          "DPICM cluster munitions",
-          "Guided rockets",
-          "The M777A2",
-          "Camouflage nets"
+          "Cluster shells leave unexploded bomblets behind",
+          "Cluster shells have too short a range",
+          "Cluster shells cannot damage vehicles",
+          "Cluster shells are too expensive to make"
         ],
         "answer": 0,
-        "why": "DPICM leaves unexploded ordnance."
+        "hint": "What is left lying on the ground after the fight?",
+        "why": "The older shells scatter bomblets, some of which do not explode and stay dangerous long after."
       },
       {
         "type": "scenario",
         "entryId": "usa-eq-cdaem",
-        "situation": "An enemy howitzer fires and moves several hundred metres before friendly rounds arrive.",
-        "q": "Why does C-DAEM suit this target?",
+        "situation": "An enemy howitzer fires and moves several hundred metres before the friendly rounds arrive.",
+        "q": "Why does a round with seekers and area effects suit this target?",
         "options": [
-          "Its seekers and area effects can find the gun after it has moved",
-          "It flies faster than other rounds",
-          "It needs GPS to hit the grid exactly",
-          "It jams the enemy radar"
+          "It can find the gun after it has moved",
+          "It flies faster, so it arrives before the gun moves",
+          "It aims more precisely at the radar's original fix",
+          "It jams the enemy's radar on arrival"
         ],
         "answer": 0,
-        "why": "A high-explosive round aimed at the radar grid would probably miss."
+        "hint": "Where is the enemy gun when the round arrives?",
+        "why": "A round aimed at the radar's fix lands where the gun was; a seeker can find where it is now."
       },
       {
         "type": "predict",
         "entryId": "usa-eq-erca",
-        "q": "After the cancellation, what does the Army rely on more for long-range counter-fire?",
-        "a": "MLRS and HIMARS. It is also looking at off-the-shelf Next Generation Howitzer options."
+        "q": "With the long-range gun cancelled, what does the Army lean on more for long-range counter-fire?",
+        "options": [
+          "Rocket launchers firing guided rockets",
+          "More aircraft strikes",
+          "More short-range guns, placed further forward"
+        ],
+        "answer": 0,
+        "hint": "Which system already reaches the furthest?",
+        "a": "Guided rockets already outrange enemy cannon, so they take on more of the long-range counter-fire.",
+        "why": "Guided rockets already outrange enemy cannon, so they take on more of the long-range counter-fire."
       }
     ]
   },
@@ -4515,9 +4573,9 @@ export const LESSONS = [
     "level": 3,
     "order": 2,
     "addedIn": "2026.12",
-    "title": "Training for It",
-    "objective": "After this lesson you can describe how survivability is trained and what the trainers criticise.",
-    "intro": "Crews certify through tables. Staffs are tested at the training centres.",
+    "title": "Training for Survival",
+    "objective": "After this lesson you can explain how crews and staffs are trained to fight enemy artillery and survive it, and where training falls short.",
+    "intro": "Firing accurately and surviving the reply have to be trained together. Trainers at the army's training centres report where units still struggle. The US Army is the worked example.",
     "entryIds": [
       "usa-trn-surv-tables",
       "usa-trn-cf-staff",
@@ -4527,25 +4585,22 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-trn-surv-tables",
-        "q": "Match each group of Artillery Tables to its level.",
+        "q": "Match each problem to the training that fixes it.",
         "pairs": [
           [
-            "Table I",
-            "Individual skills"
+            "Habits formed on static firing ranges",
+            "Make survival moves part of live firing until they are routine"
           ],
           [
-            "Tables II–VI",
-            "Section and crew"
+            "Digital navigation jammed on a night move",
+            "Practise map reading and navigating by hand"
           ],
           [
-            "Tables VII–XII",
-            "Platoon"
-          ],
-          [
-            "Tables XIII–XV",
-            "Battery"
+            "Firing well, but only as single crews",
+            "Train whole batteries to mass fire while spread out"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -4558,40 +4613,51 @@ export const LESSONS = [
           "It is not trained"
         ],
         "answer": 0,
-        "why": "The tables build the habit of moving after firing."
+        "why": "The tables build the habit of moving after firing.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-cf-critiques",
-        "situation": "On a survivability move at night, the digital navigation system is jammed. The section gets lost.",
-        "q": "Which published criticism does this illustrate?",
+        "situation": "On a night survival move, the digital navigation system is jammed and the section gets lost.",
+        "q": "What lesson does this teach?",
         "options": [
-          "Over-reliance on digital navigation at the cost of map reading",
-          "Poor ammunition handling",
-          "Too much manual gunnery",
-          "Too little camouflage"
+          "Crews must still navigate by map when digital systems fail",
+          "Night moves should be avoided",
+          "Survival moves should be cut back to reduce risk",
+          "Only the battery commander needs to navigate"
         ],
         "answer": 0,
-        "why": "Table I keeps map reading and manual land navigation for this reason."
+        "hint": "What did the section depend on, and what happened when it failed?",
+        "why": "Over-reliance on digital navigation leaves units lost when it is jammed; basic map skills are the backup."
       },
       {
         "type": "choice",
         "entryId": "usa-trn-cf-staff",
-        "q": "What do many units lack when they arrive at a training centre?",
+        "q": "Why do many units struggle with counter-fire at the training centres?",
         "options": [
-          "Deliberate home-station staff training",
-          "Radars",
-          "Ammunition",
-          "Observers"
+          "They arrive without deliberate staff training at home",
+          "They have too few radars",
+          "They are not given enough ammunition",
+          "Their observers are poorly trained"
         ],
         "answer": 0,
-        "why": "They then fail to synchronise airspace, clear fires quickly, manage radar zones and protect the command post."
+        "hint": "Is the gap in the equipment, or in how the command post works together?",
+        "why": "Clearing fires, managing airspace and radar zones are staff skills; they must be practised before the exercise, not learned during it."
       },
       {
         "type": "predict",
         "entryId": "usa-trn-cf-critiques",
-        "q": "What is the “generation gap” the trainers describe?",
-        "a": "Field-grade officers formed in static counterinsurgency, with assured air supremacy and secure bases, find the tempo, contested airspace and electronic warfare of large-scale combat hard to adapt to."
+        "q": "Why do some senior officers find large-scale combat hard to adapt to?",
+        "options": [
+          "They learned in counterinsurgency, with safe bases and control of the air",
+          "Their equipment is older than their soldiers'",
+          "They have too little experience of digital systems"
+        ],
+        "answer": 0,
+        "hint": "What kind of war did they spend their early careers in?",
+        "a": "Officers formed where air cover and secure bases were assured find fast, contested, jammed warfare a different world.",
+        "why": "Officers formed where air cover and secure bases were assured find fast, contested, jammed warfare a different world."
       }
     ]
   },
@@ -4602,8 +4668,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "What Recent Wars Changed",
-    "objective": "After this lesson you can explain the three-minute window and what it means for older procedures.",
-    "intro": "Ukraine and Nagorno-Karabakh set the timings. The custody and brigade-strike entries are reported, not confirmed.",
+    "objective": "After this lesson you can explain why recent wars shrank the time artillery has to fire and move, and how armies have adapted.",
+    "intro": "In Ukraine and Nagorno-Karabakh, cheap drones and fast radars found guns within minutes. Older, slower procedures no longer catch an enemy that moves. The US Army's conclusions are the worked example.",
     "entryIds": [
       "les-cf-three-minute",
       "les-cf-custody",
@@ -4613,54 +4679,78 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "les-cf-three-minute",
-        "q": "How quickly must artillery displace to survive, on recent observations?",
+        "q": "On recent evidence, how quickly must artillery move after firing to survive?",
         "options": [
           "In under two minutes",
           "Within ten minutes",
           "Within half an hour",
-          "It need not move if camouflaged"
+          "It need not move if well camouflaged"
         ],
         "answer": 0,
-        "why": "Drones, loitering munitions and fast radars have shortened the window."
+        "hint": "Cheap drones and fast radars watch the gun fire.",
+        "why": "Drones, loitering munitions and fast radars have shrunk the window; a gun still there after a couple of minutes is likely to be hit."
       },
       {
         "type": "scenario",
         "entryId": "les-cf-three-minute",
-        "situation": "An enemy battery uses a pre-surveyed point, fires a short volley and moves at once. The friendly headquarters clears airspace manually for each mission.",
+        "situation": "An enemy battery fires a short volley from a point surveyed in advance and moves at once. The friendly headquarters clears the airspace by hand for each mission.",
         "q": "What is the likely result?",
         "options": [
           "The rounds arrive after the enemy has gone",
           "The enemy is destroyed in place",
-          "The radar cannot detect the volley",
-          "The mission is passed to corps"
+          "The radar cannot detect such a short volley",
+          "The mission is handed to a higher headquarters"
         ],
         "answer": 0,
-        "why": "The historic sequence is not fast enough."
+        "hint": "Compare how long the enemy stays with how long the clearance takes.",
+        "why": "A short volley and an instant move beat any procedure that pauses for manual steps."
       },
       {
         "type": "match",
         "entryId": "les-cf-three-minute",
-        "q": "Match each item to its part in shortening the window.",
+        "q": "Both sides have adapted. Match each adaptation to what it achieves.",
         "pairs": [
           [
-            "Orlan-10",
-            "Cheap small reconnaissance drone"
+            "Cheap decoys",
+            "Waste the enemy's precision munitions"
           ],
           [
-            "Lancet",
-            "Loitering munition"
+            "Spreading out as far as possible",
+            "One strike hits only one gun"
           ],
           [
-            "Counter-battery radar",
-            "Locates the gun from the round in flight"
+            "Keeping radio and radar use low",
+            "Harder to locate electronically"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
         "entryId": "les-cf-three-minute",
-        "q": "Name three ways both sides have adapted.",
-        "a": "Cheap decoys, maximum dispersion, and keeping electronic signature low."
+        "q": "What did the US conclude about its older procedures?",
+        "options": [
+          "Without change, slow command post steps would bring heavy artillery losses",
+          "Artillery is no longer useful and should give way to drones",
+          "Longer-range guns alone would solve the problem"
+        ],
+        "answer": 0,
+        "hint": "Which part of the old drill took the most time?",
+        "a": "Speed now decides survival; slow manual clearance and processing must be cut, not just the guns improved.",
+        "why": "Speed now decides survival; slow manual clearance and processing must be cut, not just the guns improved."
+      },
+      {
+        "type": "choice",
+        "entryId": "les-cf-custody",
+        "q": "Reported: some units now hold fire unless a drone or observer can still see the enemy gun. Why?",
+        "options": [
+          "Firing at an empty position wastes scarce precision rounds and exposes the firing unit for nothing",
+          "Rules forbid firing without a drone overhead",
+          "The radar's location is always wrong"
+        ],
+        "answer": 0,
+        "hint": "If no one can see the target, what might the rounds hit?",
+        "why": "Reported change: the measure moves from rounds fired to targets destroyed, so fire waits until someone can confirm the gun is still there."
       }
     ]
   },
