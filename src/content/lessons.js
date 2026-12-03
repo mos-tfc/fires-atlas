@@ -8000,7 +8000,7 @@ export const LESSONS = [
           "Gave their artillery to corps"
         ],
         "answer": 0,
-        "why": "Compare the US, which is moving artillery out of brigades."
+        "why": "Giving each brigade its own artillery lets it fight on its own."
       },
       {
         "type": "scenario",

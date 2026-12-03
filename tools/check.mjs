@@ -199,6 +199,8 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   }
   // P5: country descriptions stay one short sentence, like China's.
   for (const tp of D.TOPICS) if (tp.country && String(tp.description || '').length > 260) fail(`Topic ${tp.key}: description is ${tp.description.length} characters; keep it to one sentence of about 250 (P5)`);
+  // P40: no 'Compare …' lines in entries; comparison lives in Related and the Compare page.
+  for (const e of D.APP_DATA) for (const [k, v] of Object.entries(e)) if (Array.isArray(v)) for (const x of v) if (typeof x === 'string' && /^Compare\b/.test(x)) fail(`Entry ${e.id}.${k}: remove the "Compare …" line (P40)`);
   // P38: an army's own figures for a shared system cite that army's own entry.
   const byId = new Map(D.APP_DATA.map((e) => [e.id, e]));
   for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) for (const [army, set] of Object.entries(sp.byArmy || {})) {

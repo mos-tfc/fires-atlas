@@ -33,3 +33,4 @@ From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
 - **P24** The monthly update runs at the end of the month (around the 28th). That month's Key Insights card is analysis only, with no recommendations to any army, and goes live only after the owner approves it.
 - **P25** Developments puts the News tab first and Key Insights second, as one flat list, newest first, with filters. News about an army without a module goes under Others.
 - **P26** Sensitive items are left out of research-based facts (such as Did You Know); only acceptable ones are used.
+- **P40** No "Compare …" lines in Library entries: an entry explains its own army. Comparison lives in the Related block (grouped by army) and the Compare page. check.mjs fails on any entry line starting "Compare".

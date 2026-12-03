@@ -23,3 +23,4 @@ From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
 - **P21** Open sources only. Singapore content comes from public open sources (MINDEF and SAF releases, Parliament records, government sites, established press), never internal material, and with no speculation.
 - **P22** Official sources first, searched in the army's own language first. When an official source is found, rewrite the claim from it and drop "(reported)".
 - **P23** Every fact in a research report carries a word-for-word quote, and reports are checked with `tools/quote_check.py`.
+- **P40** No "Compare …" lines in Library entries: an entry explains its own army. Comparison lives in the Related block (grouped by army) and the Compare page. check.mjs fails on any entry line starting "Compare".
