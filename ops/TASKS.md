@@ -60,6 +60,8 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-12-03 · ops/OWNER_PREFERENCES.md created: 34 owner preferences, each with its owning agent; every agent brief lists the ones it owns; check.mjs enforces P3, P5, P27 (fail) and P6 (warn) · Done
 ### Engineer
 - 2026-12-02 · tools/check.mjs now fails when public/app.js is out of date (L33) · Done
+### Commander (research)
+- 2026-12-03 · Research started on Antigravity (owner order): level-up Ukraine, China, Japan, Thailand to ~32 entries (prompts/levelup-*.md, thin areas first, plus changes since 1 Dec) and conflict case studies (prompts/conflicts-1.md: Russia–Ukraine, Thai–Cambodian, Sindoor, Gaza, NEW Israel–Hezbollah; conflicts-2.md: Nagorno-Karabakh, Iraq/Afghanistan, Yeonpyeong, Kargil, NEW Israel–Iran). Next: quote check, Sentry, load via Recce/Cartographer (new conflicts), preview · Running
 ### Herald
 - 2026-12-03 · What's New dated (P44, owner order): 2026.12 split into 11 dated updates (19 Nov to 3 Dec) from the git history, each with a note; all 588 change rows dated; page shows one dropdown per date with its version, then topics. Branch news-dropdown, preview first · Waiting on owner (push to live)
 - 2026-12-03 · OPEN (standing, P44): add a dated `updates` row and dated `changes` rows in the same push as every live change; check.mjs warns when a live day has no row · Open
