@@ -1963,7 +1963,8 @@ function WorldView() {
           <p className={`text-sm ${t.muted}`}>What recent fighting has taught about fires, drawn from entries across the armies in this app.</p>
           {LIVE_CONFLICTS.map((cf) => {
             const es = conflictEntries(cf);
-            const armies = uniq(es.map((e) => e.country)).sort(byCountry);
+            // General lessons (US-filed, force Multiple) are not a US army's own: no flag for them.
+            const armies = uniq(es.filter((e) => !(e.country === 'United States' && e.force === 'Multiple')).map((e) => e.country)).sort(byCountry);
             return (
               <button key={cf.id} type="button" onClick={() => go('conflict', cf.id)} className={`w-full text-left rounded-xl border p-3 sm:p-4 ${t.card}`}>
                 <div className="font-bold text-base sm:text-lg leading-snug">{cf.name}</div>
@@ -1975,6 +1976,54 @@ function WorldView() {
           })}
         </div>
       )}
+    </div>
+  );
+}
+
+// A conflict's case study: one dropdown per part, every line with numbered source links.
+const STUDY_PARTS = [['timeline', 'Timeline'], ['forces', 'Forces and Systems'], ['how', 'How Fires Were Used'], ['lessons', 'Lessons Published'], ['harm', 'Civilian Harm and the Law of Armed Conflict']];
+function CaseStudy({ cf }) {
+  const { t } = useApp();
+  const [open, setOpen] = useRemembered('conflict.open.' + cf.id, []);
+  const study = cf.study || {};
+  const parts = STUDY_PARTS.filter(([k]) => asList(study[k]).length);
+  if (!parts.length) return null;
+  const flip = (k) => setOpen(open.includes(k) ? open.filter((x) => x !== k) : open.concat(k));
+  return (
+    <div className="space-y-2">
+      <h2 className="text-lg font-bold">Case Study</h2>
+      {parts.map(([k, label]) => {
+        const isOpen = open.includes(k);
+        const rows = asList(study[k]);
+        let lastGroup = null;
+        return (
+          <div key={k} className={`rounded-xl border ${t.card}`}>
+            <button type="button" onClick={() => flip(k)} aria-expanded={isOpen} className="w-full text-left px-4 py-3 flex items-center gap-2">
+              <span className="min-w-0 flex-1 font-semibold">{label}</span>
+              <span className={`text-xs ${t.muted}`}>{rows.length}</span>
+              <ChevronDown size={18} aria-hidden="true" className={`shrink-0 transition-transform ${t.faint} ${isOpen ? 'rotate-180' : ''}`} />
+            </button>
+            {isOpen && (
+              <ul className="px-4 pb-4 space-y-2.5">
+                {rows.map((r, i) => {
+                  const head = r.g && r.g !== lastGroup ? r.g : null; lastGroup = r.g || lastGroup;
+                  return (
+                    <li key={i} className="text-sm sm:text-base leading-relaxed max-w-[70ch]">
+                      {head && <div className="font-semibold mt-1">{head}</div>}
+                      <span>{r.t}</span>
+                      {asList(r.s).map((src, j) => (
+                        <a key={j} href={src.url} target="_blank" rel="noreferrer" title={src.title + (src.publisher ? ', ' + src.publisher : '') + ', ' + src.year}
+                          className={`ml-1 align-super text-xs font-semibold ${t.link}`}>[{j + 1}]</a>
+                      ))}
+                    </li>
+                  );
+                })}
+                <li className={`text-xs ${t.faint}`}>Numbers link to the sources; each was checked against the page word for word. Claims by one side are marked as such.</li>
+              </ul>
+            )}
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -1991,6 +2040,8 @@ function ConflictView({ id }) {
         <h1 className="text-2xl font-bold">{cf.name}</h1>
         <p className={`mt-1 ${t.muted}`}>{cf.blurb}</p>
       </div>
+      <CaseStudy cf={cf} />
+      {es.length > 0 && <h2 className="text-lg font-bold">Entries ({es.length})</h2>}
       <div className="grid grid-cols-2 gap-2 sm:gap-3">
         {es.map((e) => <EntryTile key={e.id} entry={e} />)}
       </div>
@@ -3893,7 +3944,7 @@ function WelcomeView({ first }) {
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
     ['Learn', 'The core course: short lessons on the principles, what, how and why. Questions test ideas, not names, with a hint and a second try.'],
-    ['World', 'A globe you can spin: tap a region or an army. Each army has its own lessons; plus recent conflicts and what they taught, Developments and Key Insights.'],
+    ['World', 'A globe you can spin: tap a region or an army. Each army has its own lessons; plus ten recent conflicts as case studies (timeline, how fires were used, lessons published), Developments and Key Insights.'],
     ['Explore', 'The visual tools (Videos, Ranges, Kill Chain, Compare, Military Map, Glossary, Coverage) and every entry, searchable by word, topic, army, force and echelon.'],
     ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, the figures each army publishes for it, the armies that use it and where it was designed.'],
     ['Videos', 'Short clips of the equipment in action, filtered by country and weapon type, and in each equipment card.'],
