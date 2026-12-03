@@ -32,21 +32,22 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-org-jfo-tacp",
-        "q": "In the US Army, two different people handle air strikes for a company. Match each to what they may do.",
+        "q": "Match each problem with air strikes to how it is solved.",
         "pairs": [
           [
-            "Joint fires observer (an Army artilleryman)",
-            "Gives the target's location and marks it with a laser"
+            "Clearing an aircraft to attack needs frequent practice with real aircraft",
+            "Specialist controllers do it, not every observer"
           ],
           [
-            "Joint terminal attack controller (an Air Force specialist)",
-            "Clears the aircraft to attack"
+            "The controller may not be with the company",
+            "The observer passes the target's location and laser mark to the controller"
           ],
           [
-            "Company fire support team",
-            "Finds targets and asks for artillery and mortar fire"
+            "A company may be cut off from its battalion",
+            "It carries its own controller, as the US Marines do"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
@@ -112,21 +113,22 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usmc-org-fscc",
-        "q": "Each level has its own fire support team. Match each to its main job.",
+        "q": "Match each problem to how fire support is organised to solve it.",
         "pairs": [
           [
-            "Company fire support team",
-            "Finds targets and asks for fire"
+            "A company needs fire quickly",
+            "Its own team finds targets and asks for fire"
           ],
           [
-            "Battalion fires cell",
-            "Merges the battalion's requests and checks they are safe"
+            "Requests from several companies may clash or be unsafe",
+            "The battalion's fires team merges them and checks them"
           ],
           [
-            "Brigade fires cell",
-            "Plans fire for the whole brigade with the commander of its artillery"
+            "The brigade's fire plan must fit where the guns are",
+            "The commander of the guns also leads fire planning"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -295,22 +297,23 @@ export const LESSONS = [
     "exercises": [
       {
         "type": "match",
-        "entryId": "usa-org-tfc",
-        "q": "Match each US headquarters to what it does.",
+        "entryId": "usa-org-corps-fab",
+        "q": "Match each problem to how long-range fire is handled.",
         "pairs": [
           [
-            "Field artillery brigade",
-            "Fires the corps's long-range rockets"
+            "A target is beyond the division's own guns",
+            "Ask corps, whose rockets can reach it"
           ],
           [
-            "Theatre fires command",
-            "Plans fire support for a whole theatre of war"
+            "The main effort shifts across a wide front",
+            "Rockets held centrally switch to it without moving"
           ],
           [
-            "Multi-domain task force",
-            "Combines long-range missiles with cyber, electronic warfare and space effects"
+            "Enemy command centres sit deep behind the front",
+            "Long-range missiles strike them"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
@@ -392,21 +395,23 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "joint-org-gld",
-        "q": "Match each liaison team to its job.",
+        "q": "Match each problem to how liaison solves it.",
         "pairs": [
           [
-            "Army team in the air operations centre",
-            "Argues for army targets in the air plan"
+            "Army targets must get into the air force's plan",
+            "An army team argues for them inside the air operations centre"
           ],
           [
-            "Army team at an air force wing",
-            "Briefs pilots on the ground situation"
+            "Pilots need to understand the ground situation",
+            "A team briefs them in person at their base"
           ],
           [
-            "Navy and Marine teams in the air operations centre",
-            "Speak for ships and amphibious forces"
+            "Ships and amphibious forces need a voice in the air plan",
+            "Navy and Marine teams sit in the air operations centre too"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "predict",
@@ -557,16 +562,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-ttp-clearance",
-        "q": "Some map measures restrict fire to protect people or places. Which of these does that?",
+        "q": "A hospital lies near an area where the artillery may need to fire. Which measure protects it?",
         "options": [
-          "No-Fire Area",
-          "Coordinated Fire Line",
-          "Fire Support Coordination Line",
-          "Free Fire Area"
+          "Declare a no-fire area around it",
+          "Draw a coordinated fire line beyond it",
+          "Declare a free fire area around it",
+          "Move the guns closer to it"
         ],
         "answer": 0,
-        "why": "A No-Fire Area forbids fire into it. The other three free up fire.",
-        "hint": "Read each name: which one limits fire, rather than freeing it?"
+        "hint": "You want to forbid fire into one place. Which measure does that?",
+        "why": "A no-fire area forbids fire into it. The other measures free up fire rather than restrict it."
       },
       {
         "type": "predict",
@@ -646,21 +651,22 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-ttp-radar",
-        "q": "Match each item to its purpose.",
+        "q": "Match each situation to what the radar should be told to do.",
         "pairs": [
           [
-            "Critical Friendly Zone",
-            "Protects key friendly troops and command posts first"
+            "Key command posts must be protected first",
+            "Give attacks on them the highest priority"
           ],
           [
-            "Call for Fire Zone",
-            "Covers places where enemy guns are expected"
+            "Enemy guns are expected in one area",
+            "Fire back at once on any firing point found there"
           ],
           [
-            "Weapon-locating radar",
-            "Spots incoming shells and works out where they were fired from"
+            "The radar detects incoming shells",
+            "Work out where they were fired from"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -731,7 +737,8 @@ export const LESSONS = [
           "Plan the strikes",
           "Check the results"
         ],
-        "why": "Each step depends on the one before: no ranking without an aim, no plan without a decision."
+        "why": "Each step depends on the one before: no ranking without an aim, no plan without a decision.",
+        "retired": true
       },
       {
         "type": "choice",
@@ -812,7 +819,8 @@ export const LESSONS = [
             "Observers pass a joint course and stay current",
             "Pilots can trust their target locations"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "predict",
@@ -1098,41 +1106,38 @@ export const LESSONS = [
       },
       {
         "type": "match",
-        "entryId": "usa-org-ta-mos",
-        "q": "Match each role in US counter-battery work to its job.",
+        "entryId": "usa-org-tps",
+        "q": "Match each problem to how it is solved.",
         "pairs": [
           [
-            "Radar operator",
-            "Runs and maintains the weapon-locating radars"
+            "Too many radar reports for the guns to act on",
+            "A processing team passes on only checked targets"
           ],
           [
-            "Targeting officer (a warrant officer)",
-            "Leads the radar platoon and plans targeting"
+            "Several radars must watch one area without gaps",
+            "Each gets an order fixing its site and sector"
           ],
           [
-            "Fire support team",
-            "Finds targets by eye and laser with the infantry"
-          ],
-          [
-            "Fire control specialist",
-            "Checks sensor targets and works out the firing data"
+            "Radars spread across brigades lost skill at large-scale fires",
+            "They were brought back under division control"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
         "entryId": "usa-org-tps",
-        "situation": "A division's radars report many enemy firing points in one hour. Someone must check them against the commander's priorities and pass on only real targets.",
-        "q": "Which team does this?",
+        "situation": "A division's radars report many enemy firing points in one hour.",
+        "q": "Why should someone check radar reports before passing them to the guns?",
         "options": [
-          "A target processing section in the artillery headquarters",
-          "Each radar crew on its own",
-          "The company fire support team",
-          "The air force liaison team"
+          "So fire is spent only on real targets that matter to the commander",
+          "So the radar can rest between reports",
+          "Because radars never make mistakes",
+          "To slow the guns down on purpose"
         ],
         "answer": 0,
-        "hint": "The radars find points. Who decides which ones matter?",
-        "why": "The target processing section is the clearing house: it keeps the target files, sets radar zones and passes on only checked targets."
+        "hint": "Radars report every firing point they see. Do all of them matter?",
+        "why": "A processing team checks each report against the commander's priorities and passes on only vetted targets, so fire is not wasted."
       },
       {
         "type": "choice",
@@ -1146,7 +1151,8 @@ export const LESSONS = [
         ],
         "answer": 0,
         "hint": "Several radars, one area to watch. What could go wrong without a plan?",
-        "why": "These orders coordinate where each radar sits and which sector it searches, so coverage stays continuous."
+        "why": "These orders coordinate where each radar sits and which sector it searches, so coverage stays continuous.",
+        "retired": true
       },
       {
         "type": "predict",
@@ -1178,22 +1184,23 @@ export const LESSONS = [
       "usmc-org-gator-split",
       "usmc-org-anglico",
       "usmc-org-ta-mos",
-      "usmc-org-mlr"
+      "usmc-org-mlr",
+      "usmc-eq-gator"
     ],
     "exercises": [
       {
         "type": "choice",
         "entryId": "usmc-org-tap",
-        "q": "Where does the US Marine Corps keep its radar operators?",
+        "q": "The US Marine Corps keeps its radar crews together in one platoon. What does that make easier?",
         "options": [
-          "Together in one platoon at the artillery regiment",
-          "Spread across every artillery battalion",
-          "With the aircraft squadrons",
-          "Inside each rifle company"
+          "Sending out a detachment sized for each task",
+          "Keeping a radar with every battalion at all times",
+          "Avoiding any travel for the crews",
+          "Training each crew separately"
         ],
         "answer": 0,
-        "hint": "Are they kept centrally, or spread out?",
-        "why": "The Marine Corps keeps radar and sensor crews together in the regiment's target acquisition platoon."
+        "hint": "Central crews can be sent where they are needed.",
+        "why": "The regiment's platoon sends tailored detachments to battalions and task forces as each needs them."
       },
       {
         "type": "scenario",
@@ -1212,45 +1219,44 @@ export const LESSONS = [
       },
       {
         "type": "match",
-        "entryId": "usmc-org-gator-split",
-        "q": "One Marine radar type serves two users. Match each item to its place.",
+        "entryId": "usmc-eq-gator",
+        "q": "One radar design serves both air defence and counter-battery fire. Match each point to what it means.",
         "pairs": [
           [
-            "Air version (Block 1)",
-            "Air control squadrons: air defence and air surveillance"
+            "One design replaces several older radars",
+            "Fewer different radars to field and train on"
           ],
           [
-            "Ground version (Block 2)",
-            "Artillery regiments: finding enemy guns for counterfire"
+            "The counter-battery version is slow to pack up and set up",
+            "A problem for crews who must move often"
           ],
           [
-            "Where radar target reports end",
-            "The fires coordination centre at battalion or regiment"
+            "The same design also watches for aircraft",
+            "Air defence and artillery share one radar family"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "match",
         "entryId": "usmc-org-ta-mos",
-        "q": "Match each Marine job to what it does.",
+        "q": "Match each radar task to why it matters.",
         "pairs": [
           [
-            "Radar operator",
-            "Runs the radar, plans its position and does quick surveys"
+            "Surveying the radar onto the same grid as the guns",
+            "Its locations match the guns' map"
           ],
           [
-            "Sensor support Marine",
-            "Works out weather corrections and surveys a common grid"
+            "Working out weather corrections",
+            "Rounds land where they are aimed"
           ],
           [
-            "Target acquisition officer",
-            "Plans and supervises the regiment's sensors"
-          ],
-          [
-            "Fire support Marine",
-            "Observes forward and calls for fire"
+            "Planning the radar's position",
+            "It sees incoming rounds without being exposed"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
@@ -1415,45 +1421,43 @@ export const LESSONS = [
         ],
         "answer": 0,
         "hint": "Multi-domain means more than one kind of effect.",
-        "why": "They combine long-range fires battalions with cyber and surveillance personnel to strike deep targets."
+        "why": "They combine long-range fires battalions with cyber and surveillance personnel to strike deep targets.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "joint-org-ta-external",
         "situation": "A division must clear a joint strike quickly. Fires, airspace, intelligence and the air force all have a say.",
-        "q": "Where are they brought together?",
+        "q": "Why put fires, airspace, intelligence and air force staff together in one cell at division?",
         "options": [
-          "A joint air-ground cell at division headquarters",
-          "The air force's operations centre",
-          "A forward air controller team",
-          "The radar platoon"
+          "So a joint strike can be cleared quickly in one place",
+          "To save space in the headquarters",
+          "So each can block the others",
+          "Because the air force commands the division"
         ],
         "answer": 0,
-        "hint": "Look for the one place where all four sit together at division.",
-        "why": "The division's joint air-ground integration cell puts fires, airspace, intelligence and the air force in one place to clear joint fires."
+        "hint": "How many separate places would a strike need clearing in otherwise?",
+        "why": "Putting them in one place lets the division clear joint fires quickly and combine air and ground target reports."
       },
       {
         "type": "match",
         "entryId": "joint-org-ta-external",
-        "q": "Match each team to where it works.",
+        "q": "Match each problem to how it is solved.",
         "pairs": [
           [
-            "Joint air-ground cell",
-            "Division headquarters"
+            "Radars only see rounds in flight",
+            "Outside sensors fill in deep targets"
           ],
           [
-            "Air force tactical air control party",
-            "With fighting units below division"
+            "Fewer air force controllers are forward",
+            "Army observers and clearance at division fill the gap"
           ],
           [
-            "Army liaison team",
-            "Inside the air force's operations centre"
-          ],
-          [
-            "Ground liaison teams",
-            "At flying and surveillance wings"
+            "Air and ground target reports arrive separately",
+            "A joint cell at division combines them"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       }
     ]
   },
@@ -1489,7 +1493,8 @@ export const LESSONS = [
             "Sense and warn",
             "Warns friendly troops that rounds are coming in"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "order",
@@ -1503,7 +1508,8 @@ export const LESSONS = [
           "The operator works out the firing point and sends it to the fires cell",
           "The radar stops transmitting"
         ],
-        "why": "The radar transmits only when ordered, and stops as soon as the target data has gone to the fires cell."
+        "why": "The radar transmits only when ordered, and stops as soon as the target data has gone to the fires cell.",
+        "retired": true
       },
       {
         "type": "predict",
@@ -1568,29 +1574,26 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-ttp-radar-zones",
-        "q": "Match each radar zone to its purpose.",
+        "q": "Match each situation to what the radar should be told to do.",
         "pairs": [
           [
-            "Critical Friendly Zone",
-            "Friendly area that gets top-priority protection"
+            "Your own guns keep showing up as targets",
+            "Ignore that area"
           ],
           [
-            "Call for Fire Zone",
-            "Enemy area where any firing point is hit at once"
+            "You want to learn the enemy's habits without firing",
+            "Watch and record only"
           ],
           [
-            "Artillery target intelligence zone",
-            "Enemy area watched to learn, not to fire"
+            "A friendly area must be protected first",
+            "Give attacks on it top priority"
           ],
           [
-            "Censor zone",
-            "Area the radar must not report from"
-          ],
-          [
-            "Search boundary",
-            "Splits which radar searches where"
+            "Two radars cover the same ground",
+            "Split who searches where"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
@@ -1684,7 +1687,8 @@ export const LESSONS = [
             "Weekly digital readiness tracking",
             "Shows how fast each team really works"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -1713,7 +1717,8 @@ export const LESSONS = [
         ],
         "answer": 0,
         "hint": "How often must these skills be practised?",
-        "why": "Marine radar skills must be practised every three months before a unit readiness check."
+        "why": "Marine radar skills must be practised every three months before a unit readiness check.",
+        "retired": true
       },
       {
         "type": "predict",
@@ -1862,7 +1867,8 @@ export const LESSONS = [
         ],
         "answer": 0,
         "hint": "A shot makes a sound. What could listen for it?",
-        "why": "Acoustic shooter locators such as Boomerang were introduced in Iraq and Afghanistan."
+        "why": "Acoustic shooter locators such as Boomerang were introduced in Iraq and Afghanistan.",
+        "retired": true
       },
       {
         "type": "scenario",
@@ -1931,7 +1937,8 @@ export const LESSONS = [
             "Training",
             "Gunnery practised under electronic jamming"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
@@ -2010,26 +2017,24 @@ export const LESSONS = [
       },
       {
         "type": "match",
-        "entryId": "usa-org-c2-specialties",
-        "q": "Match each US role to its part in digital fires.",
+        "entryId": "joint-org-c2-two-chains",
+        "q": "Match each part of a fire mission to who does it.",
         "pairs": [
           [
-            "Forward observer",
-            "Starts the digital call for fire from an observation post"
+            "Asking for fire and clearing it",
+            "The side that sits with the commander being supported"
           ],
           [
-            "Fire control specialist",
-            "Runs the fire control computers"
+            "Choosing the guns and working out the aim",
+            "The artillery's own side"
           ],
           [
-            "Targeting officer (a warrant officer)",
-            "Ties intelligence and manoeuvre to fires"
-          ],
-          [
-            "Fire support officer",
-            "Advises the commander and clears fires"
+            "Passing the mission between the two",
+            "Computers, as data, without voice"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "choice",
@@ -2048,17 +2053,17 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "usmc-org-c2-agencies",
-        "situation": "A US Marine battalion needs air support now. The request leaves the ground fire support teams.",
-        "q": "Which agency handles it on the aviation side?",
+        "situation": "A US Marine battalion needs an air strike now, while its artillery is also firing.",
+        "q": "What must happen so the air strike and the artillery do not clash?",
         "options": [
-          "The Marines' direct air support centre",
-          "The radar target processing section",
-          "The army's liaison team at the air force",
-          "The division's joint air-ground cell"
+          "The air support centre coordinates it directly with the ground fire support team",
+          "The artillery stops for the rest of the day",
+          "The pilot decides alone",
+          "The battalion waits for the next day's air plan"
         ],
         "answer": 0,
-        "hint": "Which agency sits on the aviation side of the Marine system?",
-        "why": "The direct air support centre coordinates immediate air support and works directly with ground fire support."
+        "hint": "Two kinds of fire, one piece of sky: who must talk to whom?",
+        "why": "The Marines' air support centre coordinates immediate air support directly with ground fire support, so strikes and shells fit one plan."
       },
       {
         "type": "predict",
@@ -2108,7 +2113,8 @@ export const LESSONS = [
             "Rockets and shells crossing air force airspace",
             "Runs quick clearance drills"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
@@ -2128,16 +2134,16 @@ export const LESSONS = [
         "type": "scenario",
         "entryId": "usa-org-bcd-airspace",
         "situation": "A rocket mission will fly through airspace controlled by the air force.",
-        "q": "Who runs the quick clearance drill inside the air force's operations centre?",
+        "q": "What must happen before the rockets fly?",
         "options": [
-          "The army's liaison team there",
-          "The brigade fires cell",
-          "The Marines' air support centre",
-          "The radar platoon"
+          "They are cleared against the aircraft using that airspace",
+          "Nothing: rockets always fly above aircraft",
+          "The air force fires them instead",
+          "The pilots are told afterwards"
         ],
         "answer": 0,
-        "hint": "Which army team actually sits inside that centre?",
-        "why": "The army's liaison team runs immediate clearance drills when army rockets or guided shells cross the air component's airspace."
+        "hint": "Who else is using that sky?",
+        "why": "Rocket and guided-shell paths cross air force airspace, so they are cleared against the aircraft there first."
       },
       {
         "type": "predict",
@@ -2165,7 +2171,8 @@ export const LESSONS = [
         ],
         "answer": 0,
         "hint": "Who else is in that sky?",
-        "why": "Army rocket and guided-shell paths cross the air component's airspace, so clearance drills are run there."
+        "why": "Army rocket and guided-shell paths cross the air component's airspace, so clearance drills are run there.",
+        "retired": true
       }
     ]
   },
@@ -2231,21 +2238,23 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usmc-eq-cac2s",
-        "q": "Match each network to who mainly uses it.",
+        "q": "Match each problem to its fix.",
         "pairs": [
           [
-            "Ground variable-message network",
-            "Army and Marine fire control on tactical radios"
+            "Ground and air networks use different message formats",
+            "A translator system joins them"
           ],
           [
-            "Link 16",
-            "Aircraft and ships"
+            "Old fire control code is hard to update",
+            "Break it into smaller parts"
           ],
           [
-            "Translator at the air support centre",
-            "Joins the ground and air networks"
+            "Overlays are re-typed into the target lists",
+            "A tool loads them straight in"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "choice",
@@ -2295,7 +2304,8 @@ export const LESSONS = [
             "Observer app on a tablet or phone",
             "Sends the digital call for fire"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -2314,17 +2324,17 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "joint-eq-observer-apps",
-        "situation": "A US Marine observer needs to send a request for naval gunfire as data straight into the fire control computer.",
-        "q": "Which device does this?",
+        "situation": "A US Marine observer needs fire from a ship on a target ashore.",
+        "q": "Why send a request for naval gunfire as data instead of by voice?",
         "options": [
-          "The Marines' target hand-off tablet",
-          "The older terminal that it replaced",
-          "A vehicle computer",
-          "The air support centre's translator"
+          "It goes straight into the fire control computer without being read out and re-typed",
+          "Ships cannot hear voice radio",
+          "Data is slower but always safer",
+          "Voice is not allowed at sea"
         ],
         "answer": 0,
-        "hint": "Which device is built for the observer on foot?",
-        "why": "The Marines' Target Handoff System sends calls for air, artillery and naval gunfire straight into the fire control computer."
+        "hint": "Every time a message is read out and typed again, what can go wrong?",
+        "why": "The observer's tablet sends the request straight into the fire control computer, so nothing is read out or re-typed."
       },
       {
         "type": "predict",
@@ -2352,7 +2362,8 @@ export const LESSONS = [
         ],
         "answer": 0,
         "hint": "Measuring, or guessing?",
-        "why": "The target locator measures the target's location, which the observer's app then sends into the fire control computer."
+        "why": "The target locator measures the target's location, which the observer's app then sends into the fire control computer.",
+        "retired": true
       }
     ]
   },
@@ -2465,25 +2476,22 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "joint-eq-vmf",
-        "q": "Match each message format to its form and use.",
+        "q": "Match each kind of network to the message style it needs.",
         "pairs": [
           [
-            "Variable Message Format",
-            "Compact binary messages on ground radios"
+            "Narrow combat radio",
+            "Tiny, compact messages"
           ],
           [
-            "Link 16",
-            "Short fixed words, used by aircraft and ships"
+            "Fast network for phones and tablets",
+            "Detailed messages"
           ],
           [
-            "Cursor on Target",
-            "Detailed messages for phones and tablets on IP networks"
-          ],
-          [
-            "Formatted text messages",
-            "Air tasking and airspace orders"
+            "Daily air and airspace orders",
+            "Formatted text"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -2502,21 +2510,23 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "joint-eq-link16-jreap",
-        "q": "Link 16 normally works only within radio line of sight. Match each way of carrying it further to its route.",
+        "q": "Match each problem to its fix.",
         "pairs": [
           [
-            "JREAP-A",
-            "Over satellite"
+            "Aircraft data links reach only within line of sight",
+            "Carry them further over satellite or networks"
           ],
           [
-            "JREAP-B",
-            "Point to point"
+            "Narrow radios carry little data",
+            "Send compact binary messages"
           ],
           [
-            "JREAP-C",
-            "Over internet-style networks"
+            "Translating between formats",
+            "Expect some detail to be lost"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "scenario",
@@ -2588,7 +2598,8 @@ export const LESSONS = [
           "Stop transmitting for a while",
           "Move"
         ],
-        "why": "Crews try the least disruptive measure first and move only as a last step."
+        "why": "Crews try the least disruptive measure first and move only as a last step.",
+        "retired": true
       },
       {
         "type": "choice",
@@ -2709,26 +2720,28 @@ export const LESSONS = [
       },
       {
         "type": "match",
-        "entryId": "joint-eq-jadocs-tais",
-        "q": "Match each US system to its job.",
+        "entryId": "joint-eq-asca",
+        "q": "Match each problem between services or allies to what it causes.",
         "pairs": [
           [
-            "JADOCS",
-            "Joint targeting between the services"
+            "Systems sit at different security levels",
+            "Missions are re-typed by hand between screens"
           ],
           [
-            "TAIS",
-            "Army airspace planning"
+            "Allies use older software versions",
+            "Everyone drops to the oldest version"
           ],
           [
-            "CPCE",
-            "Many feeds on one command post map"
+            "An air tasking system is stuck on a 2004 standard",
+            "Airspace is hard to synchronise automatically"
           ],
           [
-            "TBMCS",
-            "Air force air tasking"
+            "Allied unit codes are entered wrongly",
+            "Missions go to the wrong place until fixed"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       }
     ]
   },
@@ -2762,7 +2775,8 @@ export const LESSONS = [
         ],
         "answer": 0,
         "hint": "The entry says what is verified: how units measure themselves.",
-        "why": "Open official sources hold no service-wide standard; what is verified is how units measure their own delay."
+        "why": "Open official sources hold no service-wide standard; what is verified is how units measure their own delay.",
+        "retired": true
       },
       {
         "type": "scenario",
@@ -2824,7 +2838,8 @@ export const LESSONS = [
             "Direct path",
             "Observer, battery, guns"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
@@ -2862,16 +2877,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-eq-titan-production",
-        "q": "What do the US Army's new TITAN ground stations do?",
+        "q": "Why combine data from space and ground sensors in one ground station?",
         "options": [
-          "Fuse data from space and ground sensors to find targets",
-          "Fire long-range missiles",
-          "Train new observers",
-          "Jam enemy radios"
+          "To find targets faster by joining what many sensors see",
+          "To fire missiles from space",
+          "To train new observers",
+          "To jam enemy radios"
         ],
         "answer": 0,
-        "hint": "Think sensors, not weapons.",
-        "why": "In a 2026 trial, TITAN fused space and ground sensors and passed the targeting on through linked software."
+        "hint": "One sensor sees part of the picture. What do many together give?",
+        "why": "Fusing space and ground sensors in one station speeds up finding targets and passing them on."
       },
       {
         "type": "scenario",
@@ -2914,7 +2929,8 @@ export const LESSONS = [
         ],
         "answer": 0,
         "hint": "Three of these are about passing data between systems.",
-        "why": "The three named are the link between security levels, the allied software versions and the old air tasking system."
+        "why": "The three named are the link between security levels, the allied software versions and the old air tasking system.",
+        "retired": true
       }
     ]
   },
@@ -2989,7 +3005,8 @@ export const LESSONS = [
         ],
         "answer": 0,
         "hint": "Habits from the years of fighting insurgents.",
-        "why": "Rotating units fall back on large tented command posts and undisciplined emissions, which invite enemy electronic warfare and fire."
+        "why": "Rotating units fall back on large tented command posts and undisciplined emissions, which invite enemy electronic warfare and fire.",
+        "retired": true
       },
       {
         "type": "scenario",
@@ -6533,22 +6550,32 @@ export const LESSONS = [
           "Deliver",
           "Assess"
         ],
-        "why": "If the effect is not achieved, the target goes back to Decide."
+        "why": "If the effect is not achieved, the target goes back to Decide.",
+        "retired": true
       },
       {
         "type": "match",
-        "entryId": "usa-ttp-tgt-decide",
-        "q": "Match each targeting meeting to its role.",
+        "entryId": "usa-ttp-tgt-d3a",
+        "q": "Match each targeting step to what it produces.",
         "pairs": [
           [
-            "Targeting working group",
-            "Builds the plan for fires across the staff"
+            "Decide",
+            "Priorities: what to strike, and in what order"
           ],
           [
-            "Targeting coordination board",
-            "The commander approves the plan"
+            "Detect",
+            "Located targets that meet the standard"
+          ],
+          [
+            "Deliver",
+            "The strike itself"
+          ],
+          [
+            "Assess",
+            "A judgement: did it work, and should we strike again?"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
@@ -6619,21 +6646,22 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "joint-ttp-tgt-f3ead",
-        "q": "Match each targeting method to its main use.",
+        "q": "Match each kind of target to the approach that suits it.",
         "pairs": [
           [
-            "Decide, detect, deliver, assess",
-            "Planned targeting in conventional war"
+            "A target in a planned conventional battle",
+            "A deliberate cycle planned in advance"
           ],
           [
-            "Find, fix, finish, exploit, analyse, disseminate",
-            "Targeting a network, where captured material matters most"
+            "A network of people",
+            "Exploit what each raid captures to find the next target"
           ],
           [
-            "Find, fix, track, target, engage, assess",
-            "Fleeting targets found too late for the planned cycle"
+            "A target found too late for the plan",
+            "A fast lane to find, track and strike it"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",

@@ -224,7 +224,7 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const l of D.LESSONS) {
     const tp = D.TOPICS.find((x) => x.key === l.topic);
     const own = topicArmy(tp);
-    (l.exercises || []).forEach((e) => {
+    (l.exercises || []).filter((e) => !e.retired).forEach((e) => {
       const q = [e.situation || '', e.q || ''].join(' ');
       const r = (byTopic[l.topic] = byTopic[l.topic] || { trivia: 0, long: 0, compare: 0 });
       if (TRIVIA.test(q)) r.trivia++;
@@ -234,8 +234,12 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   }
   // 'Why' questions are multiple choice with three options (one right, two plausible), and every multiple-choice question has a hint.
   const todo = {};
+  const { flags: nameFlags } = await import('./name_recall.mjs');
+  const names = {};
   for (const l of D.LESSONS) (l.exercises || []).forEach((e, i) => {
+    if (e.retired) return;
     const where = l.id + '#' + i;
+    if (!e.reviewed && nameFlags(e).length) names[l.topic] = (names[l.topic] || 0) + 1;
     if (Array.isArray(e.options)) {
       if (new Set(e.options).size !== e.options.length) fail(`${where}: two options are the same`);
       if (e.type === 'predict' && (e.options.length !== 3 || !(e.why || e.a))) fail(`${where}: a 'why' question needs exactly 3 options and an explanation`);
@@ -244,6 +248,9 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
     if (e.type === 'predict' && !Array.isArray(e.options)) r.typed++;
     if (['choice', 'scenario', 'predict'].includes(e.type) && !e.hint) r.nohint++;
   });
+  for (const [k, n] of Object.entries(names)) warn(`Lessons ${k}: ${n} questions may test a name rather than an idea; rewrite, retire, or mark reviewed (P35, tools/name_recall.mjs)`);
+  // Fewer, better questions are fine (owner, 3 Dec 2026); a lesson still needs at least one, and usually two or three.
+  for (const l of D.LESSONS) { const live = (l.exercises || []).filter((e) => !e.retired).length; if (!live) fail(`${l.id}: no live questions (P35)`); else if (live < 2) warn(`${l.id}: only one live question (P35)`); }
   for (const [k, r] of Object.entries(todo)) if (r.typed || r.nohint) warn(`Lessons ${k}: ${r.typed} 'why' questions still typed, ${r.nohint} multiple-choice questions without a hint (LESSON_STANDARD)`);
   for (const [k, r] of Object.entries(byTopic)) if (r.trivia || r.long || r.compare)
     warn(`Lessons ${k}: ${r.trivia} with trivia codes, ${r.long} over 30 words, ${r.compare} naming another army at Level 1-2 (LESSON_STANDARD, L37)`);

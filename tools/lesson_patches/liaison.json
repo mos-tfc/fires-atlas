@@ -20,21 +20,22 @@
       {
         "type": "match",
         "entryId": "usa-org-jfo-tacp",
-        "q": "In the US Army, two different people handle air strikes for a company. Match each to what they may do.",
+        "q": "Match each problem with air strikes to how it is solved.",
         "pairs": [
           [
-            "Joint fires observer (an Army artilleryman)",
-            "Gives the target's location and marks it with a laser"
+            "Clearing an aircraft to attack needs frequent practice with real aircraft",
+            "Specialist controllers do it, not every observer"
           ],
           [
-            "Joint terminal attack controller (an Air Force specialist)",
-            "Clears the aircraft to attack"
+            "The controller may not be with the company",
+            "The observer passes the target's location and laser mark to the controller"
           ],
           [
-            "Company fire support team",
-            "Finds targets and asks for artillery and mortar fire"
+            "A company may be cut off from its battalion",
+            "It carries its own controller, as the US Marines do"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
@@ -89,21 +90,22 @@
       {
         "type": "match",
         "entryId": "usmc-org-fscc",
-        "q": "Each level has its own fire support team. Match each to its main job.",
+        "q": "Match each problem to how fire support is organised to solve it.",
         "pairs": [
           [
-            "Company fire support team",
-            "Finds targets and asks for fire"
+            "A company needs fire quickly",
+            "Its own team finds targets and asks for fire"
           ],
           [
-            "Battalion fires cell",
-            "Merges the battalion's requests and checks they are safe"
+            "Requests from several companies may clash or be unsafe",
+            "The battalion's fires team merges them and checks them"
           ],
           [
-            "Brigade fires cell",
-            "Plans fire for the whole brigade with the commander of its artillery"
+            "The brigade's fire plan must fit where the guns are",
+            "The commander of the guns also leads fire planning"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -250,22 +252,23 @@
     "exercises": [
       {
         "type": "match",
-        "entryId": "usa-org-tfc",
-        "q": "Match each US headquarters to what it does.",
+        "entryId": "usa-org-corps-fab",
+        "q": "Match each problem to how long-range fire is handled.",
         "pairs": [
           [
-            "Field artillery brigade",
-            "Fires the corps's long-range rockets"
+            "A target is beyond the division's own guns",
+            "Ask corps, whose rockets can reach it"
           ],
           [
-            "Theatre fires command",
-            "Plans fire support for a whole theatre of war"
+            "The main effort shifts across a wide front",
+            "Rockets held centrally switch to it without moving"
           ],
           [
-            "Multi-domain task force",
-            "Combines long-range missiles with cyber, electronic warfare and space effects"
+            "Enemy command centres sit deep behind the front",
+            "Long-range missiles strike them"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
@@ -335,21 +338,23 @@
       {
         "type": "match",
         "entryId": "joint-org-gld",
-        "q": "Match each liaison team to its job.",
+        "q": "Match each problem to how liaison solves it.",
         "pairs": [
           [
-            "Army team in the air operations centre",
-            "Argues for army targets in the air plan"
+            "Army targets must get into the air force's plan",
+            "An army team argues for them inside the air operations centre"
           ],
           [
-            "Army team at an air force wing",
-            "Briefs pilots on the ground situation"
+            "Pilots need to understand the ground situation",
+            "A team briefs them in person at their base"
           ],
           [
-            "Navy and Marine teams in the air operations centre",
-            "Speak for ships and amphibious forces"
+            "Ships and amphibious forces need a voice in the air plan",
+            "Navy and Marine teams sit in the air operations centre too"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "predict",
@@ -477,16 +482,16 @@
       {
         "type": "choice",
         "entryId": "usa-ttp-clearance",
-        "q": "Some map measures restrict fire to protect people or places. Which of these does that?",
+        "q": "A hospital lies near an area where the artillery may need to fire. Which measure protects it?",
         "options": [
-          "No-Fire Area",
-          "Coordinated Fire Line",
-          "Fire Support Coordination Line",
-          "Free Fire Area"
+          "Declare a no-fire area around it",
+          "Draw a coordinated fire line beyond it",
+          "Declare a free fire area around it",
+          "Move the guns closer to it"
         ],
         "answer": 0,
-        "why": "A No-Fire Area forbids fire into it. The other three free up fire.",
-        "hint": "Read each name: which one limits fire, rather than freeing it?"
+        "hint": "You want to forbid fire into one place. Which measure does that?",
+        "why": "A no-fire area forbids fire into it. The other measures free up fire rather than restrict it."
       },
       {
         "type": "predict",
@@ -555,21 +560,22 @@
       {
         "type": "match",
         "entryId": "usa-ttp-radar",
-        "q": "Match each item to its purpose.",
+        "q": "Match each situation to what the radar should be told to do.",
         "pairs": [
           [
-            "Critical Friendly Zone",
-            "Protects key friendly troops and command posts first"
+            "Key command posts must be protected first",
+            "Give attacks on them the highest priority"
           ],
           [
-            "Call for Fire Zone",
-            "Covers places where enemy guns are expected"
+            "Enemy guns are expected in one area",
+            "Fire back at once on any firing point found there"
           ],
           [
-            "Weapon-locating radar",
-            "Spots incoming shells and works out where they were fired from"
+            "The radar detects incoming shells",
+            "Work out where they were fired from"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -630,7 +636,8 @@
           "Plan the strikes",
           "Check the results"
         ],
-        "why": "Each step depends on the one before: no ranking without an aim, no plan without a decision."
+        "why": "Each step depends on the one before: no ranking without an aim, no plan without a decision.",
+        "retired": true
       },
       {
         "type": "choice",
@@ -699,7 +706,8 @@
             "Observers pass a joint course and stay current",
             "Pilots can trust their target locations"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "predict",

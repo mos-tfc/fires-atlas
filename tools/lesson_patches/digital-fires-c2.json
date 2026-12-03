@@ -19,26 +19,24 @@
       },
       {
         "type": "match",
-        "entryId": "usa-org-c2-specialties",
-        "q": "Match each US role to its part in digital fires.",
+        "entryId": "joint-org-c2-two-chains",
+        "q": "Match each part of a fire mission to who does it.",
         "pairs": [
           [
-            "Forward observer",
-            "Starts the digital call for fire from an observation post"
+            "Asking for fire and clearing it",
+            "The side that sits with the commander being supported"
           ],
           [
-            "Fire control specialist",
-            "Runs the fire control computers"
+            "Choosing the guns and working out the aim",
+            "The artillery's own side"
           ],
           [
-            "Targeting officer (a warrant officer)",
-            "Ties intelligence and manoeuvre to fires"
-          ],
-          [
-            "Fire support officer",
-            "Advises the commander and clears fires"
+            "Passing the mission between the two",
+            "Computers, as data, without voice"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "choice",
@@ -57,17 +55,17 @@
       {
         "type": "scenario",
         "entryId": "usmc-org-c2-agencies",
-        "situation": "A US Marine battalion needs air support now. The request leaves the ground fire support teams.",
-        "q": "Which agency handles it on the aviation side?",
+        "situation": "A US Marine battalion needs an air strike now, while its artillery is also firing.",
+        "q": "What must happen so the air strike and the artillery do not clash?",
         "options": [
-          "The Marines' direct air support centre",
-          "The radar target processing section",
-          "The army's liaison team at the air force",
-          "The division's joint air-ground cell"
+          "The air support centre coordinates it directly with the ground fire support team",
+          "The artillery stops for the rest of the day",
+          "The pilot decides alone",
+          "The battalion waits for the next day's air plan"
         ],
         "answer": 0,
-        "hint": "Which agency sits on the aviation side of the Marine system?",
-        "why": "The direct air support centre coordinates immediate air support and works directly with ground fire support."
+        "hint": "Two kinds of fire, one piece of sky: who must talk to whom?",
+        "why": "The Marines' air support centre coordinates immediate air support directly with ground fire support, so strikes and shells fit one plan."
       },
       {
         "type": "predict",
@@ -107,7 +105,8 @@
             "Rockets and shells crossing air force airspace",
             "Runs quick clearance drills"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
@@ -127,16 +126,16 @@
         "type": "scenario",
         "entryId": "usa-org-bcd-airspace",
         "situation": "A rocket mission will fly through airspace controlled by the air force.",
-        "q": "Who runs the quick clearance drill inside the air force's operations centre?",
+        "q": "What must happen before the rockets fly?",
         "options": [
-          "The army's liaison team there",
-          "The brigade fires cell",
-          "The Marines' air support centre",
-          "The radar platoon"
+          "They are cleared against the aircraft using that airspace",
+          "Nothing: rockets always fly above aircraft",
+          "The air force fires them instead",
+          "The pilots are told afterwards"
         ],
         "answer": 0,
-        "hint": "Which army team actually sits inside that centre?",
-        "why": "The army's liaison team runs immediate clearance drills when army rockets or guided shells cross the air component's airspace."
+        "hint": "Who else is using that sky?",
+        "why": "Rocket and guided-shell paths cross air force airspace, so they are cleared against the aircraft there first."
       },
       {
         "type": "predict",
@@ -164,7 +163,8 @@
         ],
         "answer": 0,
         "hint": "Who else is in that sky?",
-        "why": "Army rocket and guided-shell paths cross the air component's airspace, so clearance drills are run there."
+        "why": "Army rocket and guided-shell paths cross the air component's airspace, so clearance drills are run there.",
+        "retired": true
       }
     ]
   },
@@ -219,21 +219,23 @@
       {
         "type": "match",
         "entryId": "usmc-eq-cac2s",
-        "q": "Match each network to who mainly uses it.",
+        "q": "Match each problem to its fix.",
         "pairs": [
           [
-            "Ground variable-message network",
-            "Army and Marine fire control on tactical radios"
+            "Ground and air networks use different message formats",
+            "A translator system joins them"
           ],
           [
-            "Link 16",
-            "Aircraft and ships"
+            "Old fire control code is hard to update",
+            "Break it into smaller parts"
           ],
           [
-            "Translator at the air support centre",
-            "Joins the ground and air networks"
+            "Overlays are re-typed into the target lists",
+            "A tool loads them straight in"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "choice",
@@ -273,7 +275,8 @@
             "Observer app on a tablet or phone",
             "Sends the digital call for fire"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -292,17 +295,17 @@
       {
         "type": "scenario",
         "entryId": "joint-eq-observer-apps",
-        "situation": "A US Marine observer needs to send a request for naval gunfire as data straight into the fire control computer.",
-        "q": "Which device does this?",
+        "situation": "A US Marine observer needs fire from a ship on a target ashore.",
+        "q": "Why send a request for naval gunfire as data instead of by voice?",
         "options": [
-          "The Marines' target hand-off tablet",
-          "The older terminal that it replaced",
-          "A vehicle computer",
-          "The air support centre's translator"
+          "It goes straight into the fire control computer without being read out and re-typed",
+          "Ships cannot hear voice radio",
+          "Data is slower but always safer",
+          "Voice is not allowed at sea"
         ],
         "answer": 0,
-        "hint": "Which device is built for the observer on foot?",
-        "why": "The Marines' Target Handoff System sends calls for air, artillery and naval gunfire straight into the fire control computer."
+        "hint": "Every time a message is read out and typed again, what can go wrong?",
+        "why": "The observer's tablet sends the request straight into the fire control computer, so nothing is read out or re-typed."
       },
       {
         "type": "predict",
@@ -330,7 +333,8 @@
         ],
         "answer": 0,
         "hint": "Measuring, or guessing?",
-        "why": "The target locator measures the target's location, which the observer's app then sends into the fire control computer."
+        "why": "The target locator measures the target's location, which the observer's app then sends into the fire control computer.",
+        "retired": true
       }
     ]
   },
@@ -419,25 +423,22 @@
       {
         "type": "match",
         "entryId": "joint-eq-vmf",
-        "q": "Match each message format to its form and use.",
+        "q": "Match each kind of network to the message style it needs.",
         "pairs": [
           [
-            "Variable Message Format",
-            "Compact binary messages on ground radios"
+            "Narrow combat radio",
+            "Tiny, compact messages"
           ],
           [
-            "Link 16",
-            "Short fixed words, used by aircraft and ships"
+            "Fast network for phones and tablets",
+            "Detailed messages"
           ],
           [
-            "Cursor on Target",
-            "Detailed messages for phones and tablets on IP networks"
-          ],
-          [
-            "Formatted text messages",
-            "Air tasking and airspace orders"
+            "Daily air and airspace orders",
+            "Formatted text"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -456,21 +457,23 @@
       {
         "type": "match",
         "entryId": "joint-eq-link16-jreap",
-        "q": "Link 16 normally works only within radio line of sight. Match each way of carrying it further to its route.",
+        "q": "Match each problem to its fix.",
         "pairs": [
           [
-            "JREAP-A",
-            "Over satellite"
+            "Aircraft data links reach only within line of sight",
+            "Carry them further over satellite or networks"
           ],
           [
-            "JREAP-B",
-            "Point to point"
+            "Narrow radios carry little data",
+            "Send compact binary messages"
           ],
           [
-            "JREAP-C",
-            "Over internet-style networks"
+            "Translating between formats",
+            "Expect some detail to be lost"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "scenario",
@@ -530,7 +533,8 @@
           "Stop transmitting for a while",
           "Move"
         ],
-        "why": "Crews try the least disruptive measure first and move only as a last step."
+        "why": "Crews try the least disruptive measure first and move only as a last step.",
+        "retired": true
       },
       {
         "type": "choice",
@@ -640,26 +644,28 @@
       },
       {
         "type": "match",
-        "entryId": "joint-eq-jadocs-tais",
-        "q": "Match each US system to its job.",
+        "entryId": "joint-eq-asca",
+        "q": "Match each problem between services or allies to what it causes.",
         "pairs": [
           [
-            "JADOCS",
-            "Joint targeting between the services"
+            "Systems sit at different security levels",
+            "Missions are re-typed by hand between screens"
           ],
           [
-            "TAIS",
-            "Army airspace planning"
+            "Allies use older software versions",
+            "Everyone drops to the oldest version"
           ],
           [
-            "CPCE",
-            "Many feeds on one command post map"
+            "An air tasking system is stuck on a 2004 standard",
+            "Airspace is hard to synchronise automatically"
           ],
           [
-            "TBMCS",
-            "Air force air tasking"
+            "Allied unit codes are entered wrongly",
+            "Missions go to the wrong place until fixed"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       }
     ]
   },
@@ -679,7 +685,8 @@
         ],
         "answer": 0,
         "hint": "The entry says what is verified: how units measure themselves.",
-        "why": "Open official sources hold no service-wide standard; what is verified is how units measure their own delay."
+        "why": "Open official sources hold no service-wide standard; what is verified is how units measure their own delay.",
+        "retired": true
       },
       {
         "type": "scenario",
@@ -741,7 +748,8 @@
             "Direct path",
             "Observer, battery, guns"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
@@ -767,16 +775,16 @@
       {
         "type": "choice",
         "entryId": "usa-eq-titan-production",
-        "q": "What do the US Army's new TITAN ground stations do?",
+        "q": "Why combine data from space and ground sensors in one ground station?",
         "options": [
-          "Fuse data from space and ground sensors to find targets",
-          "Fire long-range missiles",
-          "Train new observers",
-          "Jam enemy radios"
+          "To find targets faster by joining what many sensors see",
+          "To fire missiles from space",
+          "To train new observers",
+          "To jam enemy radios"
         ],
         "answer": 0,
-        "hint": "Think sensors, not weapons.",
-        "why": "In a 2026 trial, TITAN fused space and ground sensors and passed the targeting on through linked software."
+        "hint": "One sensor sees part of the picture. What do many together give?",
+        "why": "Fusing space and ground sensors in one station speeds up finding targets and passing them on."
       },
       {
         "type": "scenario",
@@ -819,7 +827,8 @@
         ],
         "answer": 0,
         "hint": "Three of these are about passing data between systems.",
-        "why": "The three named are the link between security levels, the allied software versions and the old air tasking system."
+        "why": "The three named are the link between security levels, the allied software versions and the old air tasking system.",
+        "retired": true
       }
     ]
   },
@@ -882,7 +891,8 @@
         ],
         "answer": 0,
         "hint": "Habits from the years of fighting insurgents.",
-        "why": "Rotating units fall back on large tented command posts and undisciplined emissions, which invite enemy electronic warfare and fire."
+        "why": "Rotating units fall back on large tented command posts and undisciplined emissions, which invite enemy electronic warfare and fire.",
+        "retired": true
       },
       {
         "type": "scenario",
@@ -930,22 +940,32 @@
           "Deliver",
           "Assess"
         ],
-        "why": "If the effect is not achieved, the target goes back to Decide."
+        "why": "If the effect is not achieved, the target goes back to Decide.",
+        "retired": true
       },
       {
         "type": "match",
-        "entryId": "usa-ttp-tgt-decide",
-        "q": "Match each targeting meeting to its role.",
+        "entryId": "usa-ttp-tgt-d3a",
+        "q": "Match each targeting step to what it produces.",
         "pairs": [
           [
-            "Targeting working group",
-            "Builds the plan for fires across the staff"
+            "Decide",
+            "Priorities: what to strike, and in what order"
           ],
           [
-            "Targeting coordination board",
-            "The commander approves the plan"
+            "Detect",
+            "Located targets that meet the standard"
+          ],
+          [
+            "Deliver",
+            "The strike itself"
+          ],
+          [
+            "Assess",
+            "A judgement: did it work, and should we strike again?"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
@@ -1005,21 +1025,22 @@
       {
         "type": "match",
         "entryId": "joint-ttp-tgt-f3ead",
-        "q": "Match each targeting method to its main use.",
+        "q": "Match each kind of target to the approach that suits it.",
         "pairs": [
           [
-            "Decide, detect, deliver, assess",
-            "Planned targeting in conventional war"
+            "A target in a planned conventional battle",
+            "A deliberate cycle planned in advance"
           ],
           [
-            "Find, fix, finish, exploit, analyse, disseminate",
-            "Targeting a network, where captured material matters most"
+            "A network of people",
+            "Exploit what each raid captures to find the next target"
           ],
           [
-            "Find, fix, track, target, engage, assess",
-            "Fleeting targets found too late for the planned cycle"
+            "A target found too late for the plan",
+            "A fast lane to find, track and strike it"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",

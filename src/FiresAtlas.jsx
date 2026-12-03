@@ -50,6 +50,8 @@ const REVIEW_STEPS = [1, 3, 7]; // days until a missed exercise comes back
 const STALE_AFTER_DAYS = 35; // a copy older than this tells the learner to open the current link
 
 const asList = (v) => (Array.isArray(v) ? v : v ? [v] : []);
+// Questions marked retired stay in the data (saved progress is keyed by their slot) but are never shown or scored.
+const liveExercises = (l) => asList(l && l.exercises).map((ex, i) => ({ ex, i })).filter((x) => !x.ex.retired);
 const uniq = (arr) => Array.from(new Set(arr));
 const escapeRegExp = (str) => str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -64,7 +66,7 @@ const wordCount = (x) => String(x || '').split(/\s+/).filter(Boolean).length;
 const lessonMinutes = (l) => {
   let words = wordCount(l.intro) + wordCount(l.objective);
   for (const id of l.entryIds || []) { const e = ENTRY_BY_ID[id]; if (e) words += wordCount([e.title, ...asList(e.what), ...asList(e.how), ...asList(e.why)].join(' ')); }
-  return Math.max(1, Math.round(words / 180 + (l.exercises || []).length * 0.75));
+  return Math.max(1, Math.round(words / 180 + liveExercises(l).length * 0.75));
 };
 
 // Filters are built from the data, so a new country, force, echelon or topic needs no code change.
@@ -1620,7 +1622,7 @@ function TopicView({ topicKey }) {
                     </span>
                     <span className="block font-bold text-sm sm:text-base leading-snug">{l.title}</span>
                     <span className={`mt-auto pt-2 block text-xs sm:text-sm ${t.muted}`}>
-                      ~{lessonMinutes(l)} min · {l.exercises.length} questions
+                      ~{lessonMinutes(l)} min · {liveExercises(l).length} questions
                       {s.best !== null ? ` · best ${Math.round(s.best * 100)}%` : ''}
                     </span>
                     {s.changed && <span className="block mt-1"><Tag tone="info"><Star size={12} /> Changed since you passed</Tag></span>}
@@ -1915,7 +1917,8 @@ function LessonView({ lessonId }) {
   }
 
   const entries = lesson.entryIds.map((id) => ENTRY_BY_ID[id]).filter(Boolean);
-  const exercises = asList(lesson.exercises);
+  const live = liveExercises(lesson);
+  const exercises = live.map((x) => x.ex);
   const total = 1 + entries.length + exercises.length; // intro, entries, exercises; the summary follows
   const at = Math.min(step, total);
   const exIndex = at - 1 - entries.length;
@@ -1928,7 +1931,7 @@ function LessonView({ lessonId }) {
       const prev = s.progress[lessonId] || {};
       const review = { ...s.review };
       exercises.forEach((x, i) => {
-        if (results[i] !== true) review[lessonId + '#' + i] = { due: Date.now() + REVIEW_STEPS[0] * DAY, step: 0 };
+        if (results[i] !== true) review[lessonId + '#' + live[i].i] = { due: Date.now() + REVIEW_STEPS[0] * DAY, step: 0 };
       });
       return {
         last: null,
@@ -2049,7 +2052,7 @@ function reviewItem(key) {
   const cut = key.lastIndexOf('#');
   const lesson = LESSON_BY_ID[key.slice(0, cut)];
   const ex = lesson ? asList(lesson.exercises)[Number(key.slice(cut + 1))] : null;
-  return ex ? { key, lesson, ex } : null;
+  return ex && !ex.retired ? { key, lesson, ex } : null;
 }
 
 function ReviewView() {
