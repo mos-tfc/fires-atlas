@@ -538,14 +538,6 @@ function EntryCard({ entry, startOpen, query, onClose }) {
             {lesson && (
               <div>Taught in: <button type="button" className={`font-semibold ${t.link}`} onClick={() => go('lesson', lesson.id)}>{lesson.title}</button></div>
             )}
-            {asList(entry.relatedIds).length > 0 && (
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                <span>Related:</span>
-                {entry.relatedIds.map((rid) => (ENTRY_BY_ID[rid] ? (
-                  <button key={rid} type="button" className={`text-left underline underline-offset-2 ${t.link}`} onClick={() => go('entry', rid)}>{ENTRY_BY_ID[rid].title}</button>
-                ) : <span key={rid} className={t.faint}>Not yet added</span>))}
-              </div>
-            )}
             <div>
               <button type="button" className="font-semibold inline-flex items-center gap-1" onClick={() => setShowSources(!showSources)}>
                 Sources ({asList(entry.sources).length}) · as of {entry.asOf} <ChevronDown size={14} className={showSources ? 'rotate-180' : ''} />
@@ -561,12 +553,41 @@ function EntryCard({ entry, startOpen, query, onClose }) {
                 </ul>
               )}
             </div>
+            <RelatedLinks ids={entry.relatedIds} label="Related:" own={entry.country} />
           </div>
         </div>
       )}
       {onClose && <CardCloseFoot onClose={onClose} />}
     </Card>
     </TermScope>
+  );
+}
+
+// Related entries grouped by army, each group under its flag and name, so readers can tell which army a link is about.
+// The card's own army comes first; the rest follow the usual country order.
+function RelatedLinks({ ids, label, own }) {
+  const { t, go } = useApp();
+  const found = asList(ids).map((rid) => ENTRY_BY_ID[rid]).filter(Boolean);
+  if (!found.length) return null;
+  const groups = {};
+  found.forEach((e) => { (groups[e.country || 'Others'] = groups[e.country || 'Others'] || []).push(e); });
+  const order = Object.keys(groups).sort((a, b) => (b === own) - (a === own) || byCountry(a, b));
+  return (
+    <div>
+      <div>{label}</div>
+      <div className="mt-1.5 space-y-2">
+        {order.map((c) => (
+          <div key={c}>
+            <div className={`flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest ${t.country}`}><CountryFlag country={c} size={11} />{c}</div>
+            <div className="mt-0.5 flex flex-col items-start gap-1">
+              {groups[c].map((e) => (
+                <button key={e.id} type="button" className={`text-left underline underline-offset-2 ${t.link}`} onClick={() => go('entry', e.id)}>{e.title}</button>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -2714,14 +2735,6 @@ function DevelopmentCard({ item, startOpen, onClose }) {
             </div>
           )}
           <div className={`pt-3 border-t text-sm space-y-2 ${t.border} ${t.muted}`}>
-            {asList(item.relatedIds).length > 0 && (
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                <span>Background in the Library:</span>
-                {item.relatedIds.filter((rid) => ENTRY_BY_ID[rid]).map((rid) => (
-                  <button key={rid} type="button" className={`text-left underline underline-offset-2 ${t.link}`} onClick={() => go('entry', rid)}>{ENTRY_BY_ID[rid].title}</button>
-                ))}
-              </div>
-            )}
             <ul className="space-y-1">
               {asList(item.sources).map((src, i) => (
                 <li key={i}>
@@ -2730,6 +2743,7 @@ function DevelopmentCard({ item, startOpen, onClose }) {
                 </li>
               ))}
             </ul>
+            <RelatedLinks ids={item.relatedIds} label="Background in the Library:" own={item.country} />
           </div>
         </div>
       )}
