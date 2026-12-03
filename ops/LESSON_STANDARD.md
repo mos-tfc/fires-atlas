@@ -64,6 +64,7 @@ At most one guided comparison per lesson. It goes last, and it points to the oth
 ## 4. Country modules (Part 5)
 
 - **Stay about that army (owner, 3 Dec 2026, P36).** Do not name another country in the question, the options or the `why`, unless it is part of that army's own story (for example, where it trains overseas). This replaces the earlier allowance for guided comparisons in country modules.
+- **Adversaries and allies may be named when the relationship is true and publicly known** (owner, 3 Dec 2026), such as North Korea's deterrence aimed at US and South Korean forces. Mark such questions `"reviewedP36": true`.
 - **Wrong options must never make false claims about real armies or their relationships.** Not: "Targets are passed to US forces for validation". Write wrong options about the method, not about other nations.
 
 - Use the same levels and rules. Level 1 questions ask why this army organises or equips itself as it does, in principle terms, not facts from its press releases ("Why does Singapore put artillery and air strikes in one forward team?").
