@@ -3047,8 +3047,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "The Fire Direction Centre",
-    "objective": "After this lesson you can tell tactical from technical fire direction and say who provides the FDC with weather and survey data.",
-    "intro": "The FDC turns a target into aiming data. This lesson covers who is in it, how control can move to the gun, and who feeds it data.",
+    "objective": "After this lesson you can explain what a fire direction centre does, why aiming is split into two jobs, and why weather and survey data come from one source.",
+    "intro": "Artillery usually cannot see its target. A small team, the fire direction centre, turns a target's location into aiming data for each gun. The US Army is the worked example.",
     "entryIds": [
       "usa-org-fdc",
       "usa-org-fdc-autonomous",
@@ -3058,67 +3058,79 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-org-fdc",
-        "q": "Match each FDC to its main task.",
+        "q": "Aiming is split into two jobs. Match each part of the work to where it is done.",
         "pairs": [
           [
-            "Battalion FDC",
-            "Tactical fire direction: validate, clear, route to a firing unit"
+            "Deciding which unit fires, and checking the target and airspace",
+            "Higher up, at battalion"
           ],
           [
-            "Battery FDC",
-            "Technical fire direction: gun-specific firing data"
+            "Working out the exact aim for each gun",
+            "At the battery"
           ],
           [
-            "Gun line",
-            "Receives fire commands"
+            "Firing",
+            "At the guns, on the data they receive"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
         "entryId": "usa-org-fdc",
-        "q": "Which three items make up the firing data the battery FDC sends to the guns?",
+        "q": "What does aiming data tell a gun?",
         "options": [
-          "Deflection, quadrant elevation and fuze time",
-          "Grid, altitude and target description",
-          "Wind speed, air temperature and air density",
-          "Charge, lot number and barrel wear"
+          "Which direction to point, how high to raise the barrel, and when the fuze should burst",
+          "Where the enemy is and what it is",
+          "The weather at the target",
+          "Which ammunition lot to load"
         ],
         "answer": 0,
-        "why": "Technical fire direction produces deflection, quadrant elevation and fuze time, sent to the gun line as fire commands."
+        "hint": "A gun needs to know where to point, how far up, and when the round should go off.",
+        "why": "Fire direction gives each gun a direction, a barrel elevation and a fuze time."
       },
       {
         "type": "scenario",
         "entryId": "usa-org-fdc-autonomous",
-        "situation": "A battery disperses its guns miles apart to survive counter-fire. Each gun has a Digital Fire Control System.",
-        "q": "What does the battery FDC send to a gun?",
+        "situation": "A battery spreads its guns kilometres apart to survive counter-fire. Each gun has its own fire control computer and navigation.",
+        "q": "What does the fire direction centre send each gun?",
         "options": [
-          "A tactical fire direction message; the gun computes its own firing data",
-          "Data for the base piece with geometric corrections",
-          "A met message only",
-          "Nothing; the observer talks to the gun directly"
+          "The target and the order to fire; the gun works out its own aim",
+          "Aim worked out for the centre gun, adjusted for the others",
+          "Weather data only",
+          "Nothing: the observer talks to the gun directly"
         ],
         "answer": 0,
-        "why": "In autonomous operations the FDC passes a tactical message to a specific gun, and the onboard computer works out the technical data from the gun’s own location and orientation."
+        "hint": "If the gun knows exactly where it is, who can work out its aim?",
+        "why": "When guns are dispersed, each gun's computer works out its own aim from its own position and direction."
       },
       {
         "type": "choice",
         "entryId": "usa-org-met-survey-support",
-        "q": "Why are met and survey support centralised at division level?",
+        "q": "Why do weather and survey data come from one central source for a whole division?",
         "options": [
-          "So every battery uses a common grid and a common atmospheric baseline, and fires can be massed",
-          "Because batteries have no radios for weather data",
-          "To reduce the number of 13J specialists",
-          "Because weather has little effect on unguided fire"
+          "So every battery uses the same grid and the same weather, and their rounds can land together",
+          "Because batteries have no radios",
+          "To save staff",
+          "Because weather hardly affects unguided fire"
         ],
         "answer": 0,
-        "why": "With conflicting local data, rounds from dispersed battalions would fly different trajectories and could not be massed on one target."
+        "hint": "What happens if two battalions aim with different weather readings?",
+        "why": "With conflicting local data, rounds from different battalions fly different paths and cannot be massed on one target."
       },
       {
         "type": "predict",
         "entryId": "usa-org-fdc-autonomous",
-        "q": "What does a battery give up when its guns operate autonomously?",
-        "a": "It relies more heavily on digital communications, and the Section Chief carries a heavier burden: verifying data the FDO used to handle."
+        "q": "What does a battery give up when its guns aim themselves?",
+        "options": [
+          "It relies more on digital links, and each gun's crew chief has more checking to do",
+          "Its guns become less accurate",
+          "Nothing: it is better in every way"
+        ],
+        "answer": 0,
+        "hint": "Spread-out guns are safer. What new burdens appear?",
+        "a": "It depends more on digital communications, and the gun's crew chief must now check data the fire direction officer used to check.",
+        "why": "It depends more on digital communications, and the gun's crew chief must now check data the fire direction officer used to check."
       }
     ]
   },
@@ -3129,8 +3141,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "What Accurate Fire Needs",
-    "objective": "After this lesson you can follow a mission through the battery FDC and name the checks that stop an unsafe round.",
-    "intro": "Accurate first-round fire depends on meeting set requirements and on a fixed sequence of checks. This lesson covers both.",
+    "objective": "After this lesson you can explain what must be known for the first rounds to hit, what happens when it is not, and the checks that stop an unsafe round.",
+    "intro": "To hit with the first rounds, without firing test shots, gunners must know five things well: where the target is, where the guns are, how the weapon and ammunition behave, what the weather is doing, and how to compute. A fixed set of checks then stops an unsafe round leaving the guns.",
     "entryIds": [
       "usa-ttp-five-requirements",
       "usa-ttp-fdc-mission",
@@ -3140,14 +3152,14 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "usa-ttp-fdc-mission",
-        "q": "Put the battery FDC steps in order.",
+        "q": "Put the steps for turning a target into a safe fire command in order.",
         "steps": [
-          "Fire order: FDO decides munition, fuze and method of fire",
-          "Computation: digital solution, and a separate backup solution",
-          "Safety check against the Safety T",
-          "Verification: FDO compares primary and backup data, then issues the fire command"
+          "Decide which ammunition, fuze and method to use",
+          "Work out the data twice, separately",
+          "Check it against the safety limits",
+          "Compare the two results, then send the command"
         ],
-        "why": "Fire order, computation, safety check, verification. The fire command goes to the gun line only after the FDO’s comparison."
+        "why": "Safety and accuracy come before speed: nothing reaches the guns until both results agree and the limits have been checked."
       },
       {
         "type": "choice",
@@ -3160,21 +3172,23 @@ export const LESSONS = [
           "±30 mils in deflection and ±3 metres in range"
         ],
         "answer": 0,
-        "why": "Within ±3 mils deflection and ±30 metres range, the FDO issues the fire command."
+        "why": "Within ±3 mils deflection and ±30 metres range, the FDO issues the fire command.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-five-requirements",
-        "situation": "A battery cannot meet the requirements for accurate predicted fire. It fires single rounds and the observer sends corrections.",
-        "q": "What is the cost of this?",
+        "situation": "A battery cannot meet the requirements for accurate fire, so it fires single rounds and the observer sends corrections.",
+        "q": "What does this cost?",
         "options": [
-          "Surprise is lost, the enemy takes cover, ammunition is wasted and the firing position is exposed to radar",
-          "Only a small delay, with no other effect",
-          "The met message must be discarded",
+          "The enemy is warned and takes cover, ammunition is wasted, and enemy radar can find the guns",
+          "Only a short delay",
+          "The weather data must be thrown away",
           "The battery must switch to rockets"
         ],
         "answer": 0,
-        "why": "Adjusting fire gives up surprise, lets the enemy take cover, wastes ammunition and exposes the firing unit to counter-battery radar."
+        "hint": "What does the enemy do after the first shell lands nearby?",
+        "why": "Adjusting fire gives up surprise, lets the enemy take cover, wastes ammunition and exposes the guns to counter-battery radar."
       },
       {
         "type": "match",
@@ -3193,13 +3207,22 @@ export const LESSONS = [
             "Safety diagram",
             "Built from range control limits when no Safety T is issued"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-fdc-mission",
-        "q": "Why does the FDC compute every mission twice, independently?",
-        "a": "So that a software fault, a data entry error or corrupted met data does not reach the guns. The FDO compares the two results and is the final human check."
+        "q": "Why is every fire mission worked out twice, independently?",
+        "options": [
+          "So a software fault, a typing error or bad weather data does not reach the guns",
+          "Because computers may not fire on their own by law",
+          "To train new operators"
+        ],
+        "answer": 0,
+        "hint": "What could go wrong with only one calculation?",
+        "a": "So that a software fault, a data entry error or corrupted weather data does not reach the guns. The fire direction officer compares the two results as the final human check.",
+        "why": "So that a software fault, a data entry error or corrupted weather data does not reach the guns. The fire direction officer compares the two results as the final human check."
       }
     ]
   },
@@ -3210,8 +3233,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Position, Weather and Muzzle Velocity",
-    "objective": "After this lesson you can explain how a battery fixes its direction, why met data goes stale, and how barrel wear is corrected.",
-    "intro": "Three inputs drive accuracy: where the gun is and points, what the air does, and how fast the round leaves the tube.",
+    "objective": "After this lesson you can explain why guns must know where they are and which way they point, why weather data goes stale, and how barrel wear is corrected.",
+    "intro": "Three inputs drive accuracy: where the gun is and which way it points, what the air will do to the round, and how fast the round leaves the barrel. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-survey-lay",
       "usa-ttp-met",
@@ -3228,53 +3251,65 @@ export const LESSONS = [
           "Gunner sights back on the Aiming Circle",
           "Transfer the gun’s reference to a collimator"
         ],
-        "why": "The Aiming Circle is oriented first. Operator and gunner then sight on each other, and the reference is transferred to a collimator."
+        "why": "The Aiming Circle is oriented first. Operator and gunner then sight on each other, and the reference is transferred to a collimator.",
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-met",
-        "q": "How often is met data updated?",
+        "q": "Why is the weather data used for aiming updated every few hours?",
         "options": [
-          "Every 2 to 4 hours, or more often when the weather changes rapidly",
-          "Once a day",
-          "Before each round",
-          "Only when the battery moves"
+          "Wind and air density change, and old data makes rounds miss",
+          "Rules require one update a day",
+          "The radios lose the data",
+          "It only matters for rockets"
         ],
         "answer": 0,
-        "why": "Stale met data introduces severe range errors, so it is refreshed every 2 to 4 hours or sooner."
+        "hint": "Does the weather stay the same all day?",
+        "why": "Old weather data causes large range errors, so it is refreshed every 2 to 4 hours, or sooner when the weather changes fast."
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-mv",
         "situation": "Gun 1 has a badly worn barrel. Gun 2 has a new one. Both must hit the same target.",
-        "q": "How does the FDC handle this?",
+        "q": "How is this handled?",
         "options": [
-          "It applies a separate muzzle velocity correction for each gun",
-          "It takes Gun 1 out of the mission",
-          "It orders both guns to fire maximum charge",
-          "It uses one average correction for the battery"
+          "A separate muzzle-speed correction is applied to each gun",
+          "Gun 1 is left out of the mission",
+          "Both guns fire with the most powerful charge",
+          "One average correction is used for the battery"
         ],
         "answer": 0,
-        "why": "From the Equivalent Full Charge count and velocimeter readings, the FDC applies a correction per gun."
+        "hint": "Do the two barrels throw the round at the same speed?",
+        "why": "From each barrel's firing history and speed measurements, a correction is applied per gun, so both can hit the same target."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-mv",
-        "q": "What happens to a round fired from a worn barrel with no correction?",
+        "q": "What happens to a round fired from a worn barrel if nothing is corrected?",
         "options": [
           "It falls short",
           "It lands long",
           "It drifts left",
-          "It is unaffected"
+          "Nothing changes"
         ],
         "answer": 0,
-        "why": "Gas escapes around the driving band, muzzle velocity drops, and the round falls short."
+        "hint": "In a worn barrel, gas escapes around the shell. Does it leave faster or slower?",
+        "why": "Gas escapes around the shell, the round leaves more slowly, and it falls short."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-survey-lay",
-        "q": "Why must every gun in the battery be laid parallel?",
-        "a": "So that an ordered deflection turns every gun to the same angle. Without it the rounds spread unpredictably and do not mass."
+        "q": "Why must every gun in a battery be pointed exactly parallel?",
+        "options": [
+          "So an ordered direction turns every gun to the same angle and the rounds land together",
+          "So the guns look tidy in position",
+          "So each gun can choose its own target"
+        ],
+        "answer": 0,
+        "hint": "If the guns are not parallel, where do their rounds land?",
+        "a": "So that an ordered direction turns every gun to the same angle. Without it the rounds spread unpredictably and do not mass.",
+        "why": "So that an ordered direction turns every gun to the same angle. Without it the rounds spread unpredictably and do not mass."
       }
     ]
   },
@@ -3285,8 +3320,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Special Missions and Manual Methods",
-    "objective": "After this lesson you can say what registration is for, why three mission types need special procedures, and how a battery fires without computers.",
-    "intro": "Not every mission is standard, and not every day has working computers.",
+    "objective": "After this lesson you can explain what registration is for, why some missions need special care, and how a battery fires when its computers fail.",
+    "intro": "Not every mission is standard, and not every day has working computers. This lesson covers correcting fire when data is poor, special cases, and working out the aim by hand.",
     "entryIds": [
       "usa-ttp-registration-massing",
       "usa-ttp-special-missions",
@@ -3296,47 +3331,50 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-ttp-registration-massing",
-        "q": "What problem does registration solve?",
+        "q": "Weather or survey data is poor. What do a few registration rounds achieve?",
         "options": [
-          "Degraded met or survey data: it re-establishes a baseline for accurate fire",
-          "A shortage of ammunition",
-          "Jamming of the radio net",
-          "A worn-out aiming circle"
+          "They give corrections that restore accurate fire",
+          "They save ammunition",
+          "They jam enemy radios",
+          "They replace the aiming instruments"
         ],
         "answer": 0,
-        "why": "Registration supplies corrections when all five requirements cannot be met."
+        "hint": "If you cannot trust your data, how do you find out how far off you are?",
+        "why": "Registration re-establishes a baseline for accurate fire when not all the requirements can be met."
       },
       {
         "type": "match",
         "entryId": "usa-ttp-special-missions",
-        "q": "Match each special case to the problem it addresses or creates.",
+        "q": "Match each special case to the problem it solves or creates.",
         "pairs": [
           [
-            "High-angle fire",
-            "Terrain masking in cities and mountains"
+            "Firing at a steep, high angle",
+            "Reaching over tall buildings and mountains"
           ],
           [
-            "Danger close",
-            "Fratricide in close combat"
+            "Danger-close procedures",
+            "Avoiding hitting friendly troops nearby"
           ],
           [
-            "Guided munitions",
-            "Crypto-key logistics that slow the firing process"
+            "Guided shells",
+            "Precision, but extra handling of codes slows the process"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-manual-gunnery",
-        "situation": "Electronic warfare takes down the battery’s AFATDS. A fire mission arrives.",
-        "q": "How does the FDC produce firing data?",
+        "situation": "Electronic warfare knocks out the battery's fire control computer. A fire mission arrives.",
+        "q": "How is the aiming data worked out?",
         "options": [
-          "With charts, a range-deflection protractor and a Graphical or Tabular Firing Table",
-          "It waits for the network to return",
-          "It asks the observer to compute the data",
-          "It fires the last mission’s data again"
+          "By hand, with charts, firing tables and a protractor",
+          "By waiting for the network to come back",
+          "By asking the observer to work it out",
+          "By re-firing the last mission's data"
         ],
         "answer": 0,
+        "hint": "What did gunners use before computers?",
         "why": "Manual gunnery keeps the battery firing. It is slower and more open to arithmetic error."
       },
       {
@@ -3350,13 +3388,22 @@ export const LESSONS = [
           "Radar zones"
         ],
         "answer": 0,
-        "why": "The curve caused by the projectile’s spin and the met corrections are both applied manually."
+        "why": "The curve caused by the projectile’s spin and the met corrections are both applied manually.",
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-manual-gunnery",
-        "q": "What are the two weaknesses of manual gunnery?",
-        "a": "It is significantly slower than AFATDS, and it is highly vulnerable to arithmetic error under stress."
+        "q": "What are the two weaknesses of working out the aim by hand?",
+        "options": [
+          "It is much slower, and easy to get wrong under stress",
+          "It is always less accurate than a computer",
+          "It needs more soldiers than a battery has"
+        ],
+        "answer": 0,
+        "hint": "Think about speed, and about mistakes.",
+        "a": "It is much slower than the computer, and highly vulnerable to arithmetic error under stress.",
+        "why": "It is much slower than the computer, and highly vulnerable to arithmetic error under stress."
       }
     ]
   },
@@ -3367,8 +3414,8 @@ export const LESSONS = [
     "order": 3,
     "addedIn": "2026.12",
     "title": "The Mathematics and the Instruments",
-    "objective": "After this lesson you can explain why NATO shares one ballistic engine and how fire direction differs for cannons, rockets and mortars.",
-    "intro": "The same physics sits under every system. This lesson covers the shared software and the devices that feed it.",
+    "objective": "After this lesson you can explain why allies share one ballistic calculation, and why guns, rockets and mortars work out their aim in different places.",
+    "intro": "The same physics sits under every system. NATO countries share one ballistic calculation, and different weapons work out their aim in different places.",
     "entryIds": [
       "joint-eq-nabk",
       "usa-eq-ballistic-compare",
@@ -3378,24 +3425,25 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "joint-eq-nabk",
-        "q": "Why does NATO share the NABK?",
+        "q": "Why do NATO countries share the same ballistic calculation software?",
         "options": [
-          "So different national systems compute the same ballistic arc for the same target",
-          "To reduce the cost of ammunition",
-          "To replace the forward observer",
+          "So different national systems work out the same path for the same target",
+          "To make ammunition cheaper",
+          "To replace observers",
           "To encrypt fire missions"
         ],
         "answer": 0,
-        "why": "Before NABK, different models gave different impacts for the same coordinates."
+        "hint": "Before sharing, what happened when two countries fired at the same coordinates?",
+        "why": "Before the shared software, different national models gave different impacts for the same target coordinates."
       },
       {
         "type": "match",
         "entryId": "usa-eq-ballistic-compare",
-        "q": "Match each weapon type to where its technical solution is computed.",
+        "q": "Match each weapon to where its aim is usually worked out.",
         "pairs": [
           [
-            "Cannon",
-            "Battery FDC, in AFATDS"
+            "Gun",
+            "At the battery's fire direction centre"
           ],
           [
             "Rocket or missile",
@@ -3403,52 +3451,63 @@ export const LESSONS = [
           ],
           [
             "Mortar",
-            "LHMBC, MFCS or manual methods"
+            "With simpler methods, sometimes by hand"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "match",
         "entryId": "usa-eq-survey-met-devices",
-        "q": "Match each device to what it provides.",
+        "q": "Match each input to the kind of equipment that measures it.",
         "pairs": [
           [
-            "M2A2 Aiming Circle",
-            "Direction, by reciprocal laying"
+            "Where the gun is",
+            "Satellite and inertial navigation"
           ],
           [
-            "M90 velocimeter",
-            "Muzzle velocity"
+            "Which way the gun points",
+            "An optical aiming instrument"
           ],
           [
-            "Weather balloon and profiler",
-            "Met messages"
+            "How fast the round leaves the barrel",
+            "A small radar over the barrel"
           ],
           [
-            "GPS and Inertial Navigation System",
-            "The gun’s own location"
+            "What the air is doing",
+            "Weather balloons and profilers"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
         "entryId": "usa-eq-ballistic-compare",
-        "situation": "A mortar section fires at short range without a met message.",
-        "q": "Why is this often acceptable for mortars but not for cannons?",
+        "situation": "A mortar section fires at short range without any weather data.",
+        "q": "Why is that often acceptable for mortars but not for guns?",
         "options": [
-          "Mortars have lower velocities and shorter ranges, so they use simpler mathematics",
+          "Mortar rounds fly slower and shorter, so simpler calculations are enough",
           "Mortar rounds are guided",
-          "Mortars use a six-degree-of-freedom model",
-          "Cannons never use met data either"
+          "Mortars use more complex maths",
+          "Guns never use weather data either"
         ],
         "answer": 0,
-        "why": "Cannons need full met data across the atmospheric bands. Mortars often fire without it because ranges are short."
+        "hint": "Over a short, slow flight, how much can the wind move a round?",
+        "why": "Guns need full weather data through every layer of air; mortars often fire without it because their ranges are short."
       },
       {
         "type": "predict",
         "entryId": "joint-eq-nabk",
         "q": "A US observer calls for fire from a German battery. What two things make that work?",
-        "a": "The shared NABK mathematics, so both systems compute the same arc, and the ASCA interface, which links the national systems."
+        "options": [
+          "Shared ballistic maths, and a link between the two countries' fire control systems",
+          "Using the same model of gun",
+          "Speaking the same language on the radio"
+        ],
+        "answer": 0,
+        "hint": "Two things: the same calculation, and a connection.",
+        "a": "The shared ballistic maths, so both systems compute the same path, and an interface that links the national systems.",
+        "why": "The shared ballistic maths, so both systems compute the same path, and an interface that links the national systems."
       }
     ]
   },
@@ -3459,8 +3518,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Training the Fire Direction Centre",
-    "objective": "After this lesson you can describe how officers and units are certified to fire and why manual gunnery stays in the syllabus.",
-    "intro": "The training is built around one risk: a wrong number reaching a gun.",
+    "objective": "After this lesson you can explain how fire direction crews are certified, and why working by hand stays in their training.",
+    "intro": "Training in fire direction is built around one risk: a wrong number reaching a gun.",
     "entryIds": [
       "usa-trn-fdc-enlisted",
       "usa-trn-fabolc",
@@ -3479,7 +3538,8 @@ export const LESSONS = [
           "Pass Artillery Table XVIII"
         ],
         "answer": 0,
-        "why": "The course runs 18 weeks and 4 days at Fort Sill. Both the exam and the 80% average are required."
+        "why": "The course runs 18 weeks and 4 days at Fort Sill. Both the exam and the 80% average are required.",
+        "retired": true
       },
       {
         "type": "match",
@@ -3498,40 +3558,65 @@ export const LESSONS = [
             "Table XVIII",
             "Battalion"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-artillery-tables",
-        "situation": "An FDC is about to be certified for live fire.",
+        "situation": "A fire direction team is about to be cleared to fire live rounds.",
         "q": "What must it show first?",
         "options": [
-          "That it can establish communications, process met data, compute accurately and pass independent safety checks",
-          "That it can fire faster than any other FDC",
+          "That it can communicate, use weather data, compute accurately and pass independent safety checks",
+          "That it fires faster than any other team",
           "That all its operators are officers",
           "That it no longer needs manual charts"
         ],
         "answer": 0,
-        "why": "Certification prevents complacency and fratricide. It also includes switching to manual backup charts."
+        "hint": "What must be proven before real rounds are fired?",
+        "why": "Certification prevents complacency and friendly fire, and includes switching to manual backup charts."
       },
       {
         "type": "choice",
         "entryId": "usa-trn-fdc-enlisted",
-        "q": "Why does the enlisted pipeline teach both digital and manual methods?",
+        "q": "Why are fire control operators taught both computer and hand methods?",
         "options": [
-          "So operators can run the software and still understand the mathematics if it crashes",
-          "Because AFATDS is being withdrawn",
-          "Because manual methods are faster",
-          "To qualify operators as observers"
+          "So they can run the software and still understand the maths if it crashes",
+          "Because the computers are being withdrawn",
+          "Because hand methods are faster",
+          "So they can also work as observers"
         ],
         "answer": 0,
-        "why": "The pipeline aims at baseline competence in both."
+        "hint": "What if the computer crashes in the middle of a fight?",
+        "why": "Operators must manage the software normally, and understand the underlying maths if the system fails."
       },
       {
         "type": "predict",
         "entryId": "usa-trn-fabolc",
-        "q": "Why does the officer course put so much weight on manual gunnery?",
-        "a": "The FDO holds final legal and safety responsibility for every round. Manual gunnery lets the officer picture the trajectory and catch gross errors from operators or software."
+        "q": "Why do officers train so hard at working out the aim by hand?",
+        "options": [
+          "The officer answers for every round, and hand methods help spot gross errors from people or software",
+          "Hand methods are faster than computers",
+          "Computers may not be used in battle"
+        ],
+        "answer": 0,
+        "hint": "Who is accountable if a round goes wrong?",
+        "a": "The fire direction officer holds final responsibility for every round. Working by hand lets the officer picture the trajectory and catch gross errors before a round is cleared.",
+        "why": "The fire direction officer holds final responsibility for every round. Working by hand lets the officer picture the trajectory and catch gross errors before a round is cleared."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-trn-manual-skill-debate",
+        "q": "Critics say crews now rely too much on computers in training. What is the risk?",
+        "options": [
+          "If jamming or an attack cuts the network, crews cannot keep firing by hand",
+          "Computers make rounds less accurate",
+          "Training takes too long",
+          "Paper charts cost too much"
+        ],
+        "answer": 0,
+        "hint": "What happens when the network goes down?",
+        "why": "Reported: units are left vulnerable if enemy electronic warfare cuts the network or destroys command posts."
       }
     ]
   },
@@ -3542,8 +3627,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "What the Field Shows",
-    "objective": "After this lesson you can describe how jamming, drones and network problems are changing fire direction.",
-    "intro": "Recent war and training rotations both expose the same weak points. Several entries here are reported or analysis, not confirmed.",
+    "objective": "After this lesson you can explain how jamming, drones and network problems are changing fire direction.",
+    "intro": "Recent wars and training rotations expose the same weak points. Several entries here are reported or analysis, not confirmed.",
     "entryIds": [
       "les-tfd-gps-jamming",
       "les-tfd-software-at-gun",
@@ -3555,62 +3640,89 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "les-tfd-fdc-survive",
-        "q": "What is replacing the large static tent command post?",
+        "q": "What is replacing the large, fixed tent command post?",
         "options": [
-          "FDCs in highly mobile vehicles with strict emissions control",
-          "Larger tents with more antennas",
-          "FDCs moved back to division",
-          "Unprotected open-air sites"
+          "Fire direction teams in mobile vehicles that keep their emissions low",
+          "Larger tents with more aerials",
+          "Fire direction moved back to division",
+          "Open sites with no protection"
         ],
         "answer": 0,
-        "why": "Programmes such as CPI2 put FDCs in mobile vehicles. Units minimise emissions, use directional antennas and displace rapidly."
+        "hint": "What survives against drones and signal detection?",
+        "why": "Fire direction teams move into mobile vehicles, cut their emissions, use directional aerials and move quickly."
       },
       {
         "type": "scenario",
         "entryId": "les-tfd-ctc",
-        "situation": "At a training rotation, AFATDS will not connect across the Integrated Tactical Network.",
-        "q": "What do observers commonly find is the cause?",
+        "situation": "At a training rotation, the fire control computer will not connect to the network.",
+        "q": "What do trainers usually find is the cause?",
         "options": [
-          "IP or gateway configuration errors",
-          "A fault in the ballistic engine",
+          "Network address or gateway set-up errors",
+          "A fault in the ballistic maths",
           "Worn barrels",
-          "A missing Safety T"
+          "A missing safety diagram"
         ],
         "answer": 0,
-        "why": "FDCs struggle with digital network configuration, and spend more time troubleshooting than doing fire direction."
+        "hint": "Is it the gunnery, or the networking?",
+        "why": "Teams struggle with network configuration and spend more time fixing communications than doing fire direction."
       },
       {
         "type": "choice",
         "entryId": "les-tfd-ctc",
-        "q": "Which two routine tasks do FDCs often fail to do, degrading unguided accuracy?",
+        "q": "Which two routine tasks do teams often skip, making unguided fire less accurate?",
         "options": [
-          "Track ammunition lots and update met data",
-          "Lay the guns and issue fire orders",
-          "Clear airspace and validate targets",
-          "Encrypt radios and move the command post"
+          "Tracking ammunition lots and updating weather data",
+          "Pointing the guns and issuing fire orders",
+          "Clearing airspace and checking targets",
+          "Encrypting radios and moving the command post"
         ],
         "answer": 0,
-        "why": "Both failures feed errors straight into the firing solution."
+        "hint": "Think about ammunition, and about the weather.",
+        "why": "Both failures feed errors straight into the aiming data."
       },
       {
         "type": "scenario",
         "entryId": "les-tfd-fdc-survive",
-        "situation": "An FDC stays in one place and transmits continuously.",
-        "q": "What is the expected result against a peer enemy?",
+        "situation": "A fire direction team stays in one place and transmits all the time.",
+        "q": "What is likely to happen against a capable enemy?",
         "options": [
-          "It is detected by signals intelligence and attacked within minutes",
+          "It is found by its signals and attacked within minutes",
           "It gains accuracy from a stable position",
           "It is safe as long as it is camouflaged",
           "It can only be found by radar"
         ],
         "answer": 0,
-        "why": "Static FDCs are detected by signals intelligence and destroyed by counter-battery fire or drones within minutes."
+        "hint": "What does a signal that never stops tell the enemy?",
+        "why": "Fixed, constantly transmitting teams are found by signals intelligence and hit by counter-battery fire or drones within minutes."
       },
       {
         "type": "predict",
         "entryId": "les-tfd-ctc",
-        "q": "What happens when the digital network fails and manual skills are weak?",
-        "a": "The fires process comes to a halt. FDC personnel have spent their time on communications, not on basic gunnery."
+        "q": "What happens when the network fails and hand skills are weak?",
+        "options": [
+          "Firing grinds to a halt, because crews cannot fall back on hand methods",
+          "Rounds become more accurate",
+          "Nothing changes"
+        ],
+        "answer": 0,
+        "hint": "What is left when the computers stop?",
+        "a": "The fires process comes to a halt: the team has spent its time on communications, not on basic gunnery.",
+        "why": "The fires process comes to a halt: the team has spent its time on communications, not on basic gunnery."
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-tfd-gps-jamming",
+        "situation": "Guided comparison. GPS-guided shells correct their own flight using satellites. In Ukraine, Russian jamming sharply cut their accuracy.",
+        "q": "What did that push gunners back to?",
+        "options": [
+          "Unguided massed fire, which again depends on accurate weather, survey and barrel data",
+          "Firing only at night",
+          "Stopping artillery fire",
+          "Using only mortars"
+        ],
+        "answer": 0,
+        "hint": "If the shell cannot correct itself, what must be right before it is fired?",
+        "why": "Reported: jamming forced a return to unguided massed fire, which puts a premium on the five requirements for accurate fire."
       }
     ]
   },
@@ -5964,8 +6076,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Who Sustains the Guns",
-    "objective": "After this lesson you can name the units that supply and maintain an artillery battalion and who controls its ammunition.",
-    "intro": "From battery sections to the brigade support battalion.",
+    "objective": "After this lesson you can explain how supply and repair are layered behind the guns, who decides which battery gets ammunition first, and why fuel and medical care must be close.",
+    "intro": "Guns are useless without ammunition, fuel, repairs and medical care. Support is layered: some sits with each battery, more with the battalion, and the most further back at brigade. The US Army is the worked example.",
     "entryIds": [
       "usa-org-sus-echelons",
       "usa-org-sus-amm-roles",
@@ -5976,68 +6088,80 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-org-sus-echelons",
-        "q": "Match each unit to its role.",
+        "q": "Support is layered behind the guns. Match each layer to what it handles.",
         "pairs": [
           [
-            "Forward Support Company",
-            "Distribution and field maintenance for the battalion"
+            "Within the battery",
+            "Immediate supply and small repairs"
           ],
           [
-            "BSB Distribution Company",
-            "Runs the Ammunition Transfer and Holding Point"
+            "The battalion's attached support company",
+            "Delivering ammunition and fuel, and field repairs"
           ],
           [
-            "Battery sections",
-            "Immediate supply and maintenance needs"
+            "The brigade's support battalion, further back",
+            "Holding ammunition stocks and major throughput"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
         "entryId": "usa-org-sus-amm-roles",
-        "q": "What sets the priority of ammunition among batteries?",
+        "q": "When ammunition is short, what decides which battery gets it first?",
         "options": [
-          "The commander’s priority of fires",
-          "The S4’s truck schedule",
-          "The order batteries ask",
-          "The BSB commander"
+          "The commander's priority of fires",
+          "The order in which batteries ask",
+          "The truck drivers' schedule",
+          "Whichever battery is closest"
         ],
         "answer": 0,
-        "why": "Priority of fires translates directly into priority of ammunition."
+        "hint": "Who decides which fight matters most?",
+        "why": "The commander's priority of fires becomes the priority of ammunition among the batteries."
       },
       {
         "type": "scenario",
         "entryId": "usa-org-sus-maint-levels",
-        "situation": "A howitzer needs a barrel change, which requires special lifting and calibration tools. Its fire control module has also failed, and the battery is in a contested area.",
+        "situation": "A gun needs a barrel change, which needs special lifting and calibration tools. Its fire control unit has also failed, and the battery is under threat.",
         "q": "How should the two repairs be handled?",
         "options": [
-          "Swap the module forward at field level; send the barrel change back to a sustainment-level facility",
-          "Send both back to sustainment, because the battery has no mechanics",
+          "Swap the fire control unit forward; send the barrel change back to a rear workshop",
+          "Send both back to the rear",
           "Repair both at the battery with improvised tools",
-          "Wait for a four-level maintenance team to arrive"
+          "Wait for a specialist team to come forward"
         ],
         "answer": 0,
-        "why": "Forward mechanics swap modules rather than attempt complex repair in contested areas. Major work such as a barrel change goes to sustainment level. The Army now uses two levels, not the older four."
+        "hint": "Which job is a quick swap, and which needs a workshop?",
+        "why": "Forward mechanics swap whole components rather than attempt complex repairs under threat; major work goes back to the rear."
       },
       {
         "type": "scenario",
         "entryId": "usa-org-sus-med-fuel",
-        "situation": "A battery is hit by counter-battery fire.",
-        "q": "Where is Role 1 care and where is Role 2?",
+        "situation": "A battery is hit by enemy counter-battery fire and has wounded.",
+        "q": "Where should medical care be placed?",
         "options": [
-          "Role 1 in the FSC near the gun line; Role 2 in the BSB further back",
-          "Both at the gun line",
-          "Both at the BSB",
-          "Role 1 at division; Role 2 at the battery"
+          "Basic care close to the guns, and surgical care further back",
+          "All care right at the gun line",
+          "All care far in the rear",
+          "Medical care only after the battle"
         ],
         "answer": 0,
-        "why": "Close enough to treat quickly, far enough not to be hit in the same barrage."
+        "hint": "Close enough to treat quickly, but would you put the surgeons in the same place the enemy is shelling?",
+        "why": "Basic care sits close enough to treat quickly; surgical care sits further back, so it is not hit in the same barrage."
       },
       {
         "type": "predict",
         "entryId": "usa-org-sus-med-fuel",
-        "q": "Why does running out of fuel endanger a howitzer battery?",
-        "a": "Without fuel it cannot make a survivability move, so it stays in place under counter-battery fire."
+        "q": "Why does running out of fuel endanger a gun battery?",
+        "options": [
+          "Without fuel it cannot move away after firing, so it stays under counter-battery fire",
+          "Guns need fuel to fire",
+          "Fuel keeps the ammunition cool"
+        ],
+        "answer": 0,
+        "hint": "What does a battery do after it fires, to survive?",
+        "a": "Without fuel it cannot make a survivability move, so it stays in place while the enemy fires back.",
+        "why": "Without fuel it cannot make a survivability move, so it stays in place while the enemy fires back."
       }
     ]
   },
@@ -6048,8 +6172,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Factory to Gun",
-    "objective": "After this lesson you can trace ammunition from the factory to the gun and explain configured loads and supply rates.",
-    "intro": "Seven steps, two rates and one flatrack.",
+    "objective": "After this lesson you can trace ammunition from the factory to the gun, and explain packed loads and the gap between what is needed and what can be supplied.",
+    "intro": "A shell travels a long way from the factory to the gun. Planners also face a constant gap between how much ammunition a mission needs and how much can actually be delivered. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-sus-chain",
       "joint-ttp-sus-rsr-csr",
@@ -6060,63 +6184,74 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "usa-ttp-sus-chain",
-        "q": "Put the ammunition chain in order.",
+        "q": "Put the journey of ammunition from factory to gun in order.",
         "steps": [
-          "National base builds Strategic Configured Loads",
-          "Theatre depot or prepositioned stocks",
-          "Ammunition Supply Point builds Mission Configured Loads",
-          "Brigade ATHP holds it briefly",
-          "Forward Support Company delivers to the batteries"
+          "Made in a national factory and packed in large loads",
+          "Shipped to a depot in the theatre of war",
+          "Broken down into loads for each mission",
+          "Held briefly near the brigade",
+          "Delivered to the batteries"
         ],
-        "why": "At the gun line, carriers such as the FAASV feed the howitzers."
+        "why": "Each stop breaks big loads into smaller ones closer to the guns, and limits how long explosives sit near the front."
       },
       {
         "type": "match",
         "entryId": "joint-ttp-sus-rsr-csr",
-        "q": "Match each rate to its meaning.",
+        "q": "Planners use two ammunition rates. Match each to what it means.",
         "pairs": [
           [
-            "Required Supply Rate",
-            "What the mission needs, without limits"
+            "The rate the mission needs",
+            "How much the plan would fire, with no limits"
           ],
           [
-            "Controlled Supply Rate",
-            "What supply can support and is authorised"
+            "The rate that can be supplied",
+            "How much the supply chain can deliver and is allowed"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-sus-rsr-csr",
-        "situation": "The RSR for an attack is well above what supply can deliver.",
-        "q": "What does the CSR force the commander to do?",
+        "situation": "An attack needs far more ammunition than the supply chain can deliver.",
+        "q": "What does the commander have to do?",
         "options": [
-          "Prioritise targets and manage the basic load",
-          "Fire the RSR anyway",
+          "Rank the targets and protect the ammunition each unit carries",
+          "Fire as planned anyway",
           "Cancel the attack",
-          "Draw from another theatre"
+          "Take ammunition from another war zone"
         ],
         "answer": 0,
-        "why": "The CSR stops units exhausting theatre reserves early."
+        "hint": "If you cannot have everything, what must you decide?",
+        "why": "The supply limit stops units using up reserves early and forces commanders to prioritise targets."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-sus-loads",
-        "q": "What does a configured load save the gun crews?",
+        "q": "Ammunition is packed in the rear on racks with the right mix of shells, fuzes and charges. What does that save the gun crews?",
         "options": [
-          "Sorting and matching fuzes and charges to shells under fire",
-          "Firing calculations",
+          "Sorting and matching parts under fire",
+          "Doing the firing calculations",
           "Fuel",
           "Barrel wear"
         ],
         "answer": 0,
-        "why": "A flatrack arrives as a complete, usable package."
+        "hint": "Picture tired crews at night with a pile of loose parts.",
+        "why": "Each rack arrives as a complete, usable package instead of loose parts to sort under fire."
       },
       {
         "type": "predict",
         "entryId": "usa-eq-atlas",
-        "q": "Why is the ATLAS II kept to secured nodes?",
-        "a": "It is unarmoured. It works at the ASP and ATHP, loading flatracks and containers."
+        "q": "Why are the big ammunition forklifts kept at secure depots, not at the gun line?",
+        "options": [
+          "They are unarmoured, so they work only where it is safe",
+          "They are too slow to drive forward",
+          "Gun crews are not allowed to use them"
+        ],
+        "answer": 0,
+        "hint": "How well protected is a forklift?",
+        "a": "The forklift is unarmoured, so it works at secured supply points, loading racks and containers.",
+        "why": "The forklift is unarmoured, so it works at secured supply points, loading racks and containers."
       }
     ]
   },
@@ -6127,8 +6262,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Reloading the Guns",
-    "objective": "After this lesson you can compare field resupply methods and the handling of rocket and cannon ammunition.",
-    "intro": "How the last mile is covered. The entry on dispersed caches includes the Marine resupply drone.",
+    "objective": "After this lesson you can weigh different ways of resupplying guns, explain why rockets and shells are reloaded differently, and why trucks fill up on weight first.",
+    "intro": "The last few kilometres to the guns are the most dangerous. This lesson compares ways of resupplying, and why rockets and shells are handled differently.",
     "entryIds": [
       "usa-ttp-sus-resupply",
       "joint-ttp-sus-rocket-cannon",
@@ -6140,31 +6275,33 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "usa-ttp-sus-resupply",
-        "situation": "The counter-battery threat is high and the fire plan is not urgent.",
-        "q": "Which method protects the supply trucks?",
+        "situation": "The enemy is good at hitting gun positions, and the next fire plan is not urgent.",
+        "q": "Which way of resupplying protects the trucks?",
         "options": [
-          "A FARP-style reload point away from the guns",
-          "Tailgate delivery at each gun",
-          "A daylight convoy to the gun line",
-          "Leave the trucks parked at the battery"
+          "Pull the guns back to a hidden reload point",
+          "Drive the truck to each gun in turn",
+          "Send a daylight convoy to the gun line",
+          "Leave the trucks parked with the battery"
         ],
         "answer": 0,
-        "why": "It protects the trucks but takes tubes out of the fight for a time."
+        "hint": "Where are the supply trucks safest?",
+        "why": "A hidden reload point protects the trucks but takes guns out of the fight for a time; dropping at each gun is faster but exposes the trucks."
       },
       {
         "type": "match",
         "entryId": "joint-ttp-sus-rocket-cannon",
-        "q": "Match each system to how it is reloaded.",
+        "q": "Match each weapon to how it is reloaded.",
         "pairs": [
           [
-            "155mm howitzer",
-            "Projectiles, fuzes and charges handled separately"
+            "Gun",
+            "Shells, fuzes and charges handled separately"
           ],
           [
-            "HIMARS / MLRS",
-            "Whole pod lifted in by the launcher’s crane"
+            "Rocket launcher",
+            "A whole pre-packed pod lifted in by the launcher's own crane"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -6177,26 +6314,36 @@ export const LESSONS = [
           "60"
         ],
         "answer": 0,
-        "why": "It passes them to the howitzer by conveyor."
+        "why": "It passes them to the howitzer by conveyor.",
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "usa-eq-sus-trucks",
         "q": "What usually limits an ammunition truck first?",
         "options": [
-          "Weight: it weighs out before it cubes out",
+          "Weight: it reaches its weight limit before it is full",
           "Space",
           "Fuel",
-          "Crew"
+          "The number of crew"
         ],
         "answer": 0,
-        "why": "Ammunition is dense."
+        "hint": "Ammunition is very dense.",
+        "why": "A truck usually reaches its weight limit before it fills its space, because ammunition is dense."
       },
       {
         "type": "predict",
         "entryId": "joint-ttp-sus-dispersal",
         "q": "Why replace convoys with drone deliveries where possible?",
-        "a": "Convoys draw drone-directed artillery. Unmanned delivery exposes fewer people, avoids roadside bombs and allows continuous small loads without a big signature."
+        "options": [
+          "Convoys attract drone-guided strikes; drones expose fewer people and avoid roadside bombs",
+          "Drones carry more than trucks",
+          "Convoys are not allowed near the front"
+        ],
+        "answer": 0,
+        "hint": "What does a long line of trucks look like to an enemy drone?",
+        "a": "Convoys attract drone-directed artillery. Unmanned delivery exposes fewer people, avoids roadside bombs and allows small, continuous loads without a large signature.",
+        "why": "Convoys attract drone-directed artillery. Unmanned delivery exposes fewer people, avoids roadside bombs and allows small, continuous loads without a large signature."
       }
     ]
   },
@@ -6207,8 +6354,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Keeping Guns in Action",
-    "objective": "After this lesson you can explain barrel life, common failures, parts commonality and recovery.",
-    "intro": "Wear, breakdowns and recovery. The entry on remote maintenance is analysis, not confirmed.",
+    "objective": "After this lesson you can explain how barrel wear is tracked, why guns break down, why shared parts help, and why a broken-down gun must be recovered fast.",
+    "intro": "Firing wears guns out. This lesson covers barrel life, common breakdowns, shared spare parts and getting a disabled gun out of danger. The entry on remote maintenance is analysis, not confirmed.",
     "entryIds": [
       "usa-ttp-sus-efc",
       "usa-ttp-sus-availability",
@@ -6228,21 +6375,23 @@ export const LESSONS = [
           "Fort Gregg-Adams"
         ],
         "answer": 0,
-        "why": "It is the only government facility that makes them."
+        "why": "It is the only government facility that makes them.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-sus-efc",
-        "situation": "A barrel’s log shows it near its EFC limit and borescoping shows a widened bore.",
+        "situation": "A barrel's firing log shows it near its limit, and an inspection shows the bore has widened.",
         "q": "What happens?",
         "options": [
-          "It is condemned and replaced by sustainment units",
-          "The crew keeps firing at reduced charge",
-          "The FDC adds a correction and carries on",
-          "It is sent to the battery for repair"
+          "It is condemned and replaced",
+          "The crew keeps firing with smaller charges",
+          "A correction is added and firing carries on",
+          "The battery repairs it in the field"
         ],
         "answer": 0,
-        "why": "A worn barrel shoots short and may fail."
+        "hint": "What can a worn barrel do to the shot, and to the crew?",
+        "why": "A worn barrel shoots short and can fail dangerously, so it is replaced."
       },
       {
         "type": "match",
@@ -6257,26 +6406,36 @@ export const LESSONS = [
             "M1089 wrecker",
             "M777, M119 and wheeled trucks"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-sus-parts",
-        "q": "Where did the M109A7 get its engine, transmission and tracks?",
+        "q": "A new US howitzer was built with the same engine, gearbox and tracks as an infantry vehicle in the same brigade. Why?",
         "options": [
-          "From the Bradley",
-          "From the Abrams",
-          "From the HEMTT",
-          "New designs"
+          "Fewer different parts to carry, and mechanics already know them",
+          "It made the gun faster",
+          "The old engines were banned",
+          "It let the gun fire further"
         ],
         "answer": 0,
-        "why": "Commonality cuts the parts the BSB must carry."
+        "hint": "What does the supply unit have to carry for many different vehicles?",
+        "why": "Shared parts mean a smaller load for the support battalion, simpler supply, and mechanics who already know the drivetrain."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-sus-availability",
-        "q": "Why do howitzers develop hydraulic and sensor faults?",
-        "a": "Firing shocks the system, shaking sensors and loosening seals. Crew PMCS and FSC mechanics keep them working."
+        "q": "Why do guns develop hydraulic and sensor faults?",
+        "options": [
+          "Firing shocks the system, shaking sensors and loosening seals",
+          "They are built from weak materials",
+          "Crews are not allowed to service them"
+        ],
+        "answer": 0,
+        "hint": "What happens to a machine that is jolted hard every time it fires?",
+        "a": "Firing shocks the system, shaking sensors and loosening seals. Daily crew checks and field mechanics keep them working.",
+        "why": "Firing shocks the system, shaking sensors and loosening seals. Daily crew checks and field mechanics keep them working."
       }
     ]
   },
@@ -6287,8 +6446,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Marines, Stocks and Data",
-    "objective": "After this lesson you can describe Marine distributed sustainment, prepositioned stocks and the ammunition software.",
-    "intro": "Islands, depots and three systems that do not talk.",
+    "objective": "After this lesson you can explain why forces spread small supply caches, why stocks are stored overseas, and what happens when supply records do not match.",
+    "intro": "Islands, overseas depots and computer records that do not agree. This lesson covers three ways supply can be made to survive, or fail.",
     "entryIds": [
       "usmc-org-sus-distributed",
       "usa-org-sus-aps",
@@ -6299,15 +6458,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usmc-org-sus-distributed",
-        "q": "Which unit sustains a Marine Littoral Regiment’s dispersed forces?",
+        "q": "US Marine units spread across islands keep many small supply caches instead of one big dump. Why?",
         "options": [
-          "Combat Logistics Battalion",
-          "Forward Support Company",
-          "Brigade Support Battalion",
-          "Theater Sustainment Command"
+          "A big dump is an easy target for long-range strikes; small caches are harder to find",
+          "Small caches are cheaper to build",
+          "Islands have no room for dumps",
+          "Big dumps break the law"
         ],
         "answer": 0,
-        "why": "It keeps small caches across island outposts."
+        "hint": "What does a long-range missile look for?",
+        "why": "Large central dumps are vulnerable to precision strikes; small, mobile caches let forces stay without presenting a big target."
       },
       {
         "type": "choice",
@@ -6320,46 +6480,57 @@ export const LESSONS = [
           "APS-1"
         ],
         "answer": 0,
-        "why": "APS-3 is afloat."
+        "why": "APS-3 is afloat.",
+        "retired": true
       },
       {
         "type": "match",
         "entryId": "usa-eq-sus-systems",
-        "q": "Match each system to its job.",
+        "q": "Supply records are kept in three separate computer systems that often do not agree. Match each problem to its effect.",
         "pairs": [
           [
-            "TAMIS",
-            "Authorisations and forecasts"
+            "One system closes a record while another still holds it",
+            "Items show as missing when they are not"
           ],
           [
-            "SAAS-MOD",
-            "Inventory at the ASP and ATHP"
+            "The links fail under jamming",
+            "Staff fall back on spreadsheets"
           ],
           [
-            "GCSS-Army",
-            "Property and maintenance"
+            "Records cannot be trusted",
+            "Units run out of ammunition at the worst moment"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
         "entryId": "les-sus-ctc",
-        "situation": "Jamming cuts the S4’s link to the ammunition systems during a rotation.",
-        "q": "What does the training centre trend show happens?",
+        "situation": "Jamming cuts the logistics staff's link to the ammunition systems during an exercise.",
+        "q": "What do the training centres find usually happens?",
         "options": [
-          "Staffs fall back on spreadsheets, lose accountability and batteries run dry",
-          "The systems resynchronise on their own",
+          "Staff fall back on spreadsheets, lose track of stocks, and batteries run dry",
+          "The systems resynchronise by themselves",
           "Nothing changes",
-          "Higher headquarters takes over all accounting"
+          "Higher headquarters takes over all the accounting"
         ],
         "answer": 0,
-        "why": "Staffs untrained in degraded work cannot sustain the force."
+        "hint": "How well have staff practised working without the systems?",
+        "why": "Staff untrained in manual work lose accountability, and units run out at critical moments."
       },
       {
         "type": "predict",
         "entryId": "usa-org-sus-aps",
-        "q": "Why hold equipment sets overseas?",
-        "a": "Flying armour and ammunition from the US is too slow. Only people need to fly, cutting response from weeks to days."
+        "q": "Why store whole sets of equipment and ammunition overseas in advance?",
+        "options": [
+          "Flying heavy armour and ammunition across the world is too slow; only the soldiers need to fly",
+          "It is cheaper to buy equipment abroad",
+          "Allies require it"
+        ],
+        "answer": 0,
+        "hint": "How long would it take to ship a brigade's tanks and shells from home?",
+        "a": "Flying armour and thousands of tons of ammunition from home is too slow. Only the people fly, which cuts response from weeks to days.",
+        "why": "Flying armour and thousands of tons of ammunition from home is too slow. Only the people fly, which cuts response from weeks to days."
       }
     ]
   },
@@ -6370,8 +6541,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Factories and Lessons",
-    "objective": "After this lesson you can describe US production rates, their bottlenecks and the effect of Ukraine on stocks.",
-    "intro": "The industrial base behind the guns. The Ukraine entry is reported, not confirmed.",
+    "objective": "After this lesson you can explain why ammunition production cannot grow quickly, and what supplying Ukraine revealed.",
+    "intro": "Behind the guns stands a factory base. This lesson covers why it struggles to grow fast. The Ukraine entry is reported, not confirmed.",
     "entryIds": [
       "joint-eq-sus-production",
       "joint-eq-sus-bottlenecks",
@@ -6390,26 +6561,28 @@ export const LESSONS = [
           "250,000"
         ],
         "answer": 0,
-        "why": "It was originally due by October 2025 and was delayed by metal parts."
+        "why": "It was originally due by October 2025 and was delayed by metal parts.",
+        "retired": true
       },
       {
         "type": "match",
         "entryId": "joint-eq-sus-bottlenecks",
-        "q": "Match each bottleneck to its cause.",
+        "q": "Match each production bottleneck to its cause.",
         "pairs": [
           [
-            "Metal parts",
-            "New projectile lines delayed"
+            "Shell bodies",
+            "New production lines were delayed"
           ],
           [
-            "Energetics",
-            "TNT and nitrocellulose on fragile foreign supply"
+            "Explosives",
+            "Key chemicals depend on fragile foreign supply"
           ],
           [
-            "Barrels",
-            "One government facility"
+            "Gun barrels",
+            "Only one government factory makes them"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -6422,27 +6595,52 @@ export const LESSONS = [
           "About $1 billion"
         ],
         "answer": 0,
-        "why": "Transfers to Ukraine created a shortfall."
+        "why": "Transfers to Ukraine created a shortfall.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "joint-eq-sus-bottlenecks",
-        "situation": "Money for production arrives this year.",
-        "q": "Why do shells not follow at once?",
+        "situation": "Money for more shell production arrives this year.",
+        "q": "Why do the shells not follow at once?",
         "options": [
-          "Heavy lines, chemical supply and skilled machinists take years",
-          "Contracts forbid it",
-          "Barrels are needed first",
-          "Shells must be tested for a decade"
+          "Heavy production lines, chemical supply and skilled machinists take years to build up",
+          "Contracts forbid faster production",
+          "Barrels must be made first",
+          "Every shell must be tested for years"
         ],
         "answer": 0,
-        "why": "The base was left brittle by decades of consolidation."
+        "hint": "Can money alone build a factory and train its workers overnight?",
+        "why": "Decades of consolidation left the base brittle; restarting heavy lines, securing chemicals and training machinists takes years."
       },
       {
         "type": "predict",
         "entryId": "les-sus-stocks",
-        "q": "What did the transfers to Ukraine expose?",
-        "a": "An industrial base built for peacetime efficiency rather than wartime surge, and short-term risk to US readiness."
+        "q": "What did sending large amounts of ammunition to Ukraine expose?",
+        "options": [
+          "A factory base built for peacetime efficiency, not for a wartime surge",
+          "That the shells were faulty",
+          "That allies had too much ammunition"
+        ],
+        "answer": 0,
+        "hint": "Was the industry designed for a long, large war?",
+        "a": "It exposed an industrial base built for peacetime efficiency rather than wartime surge, and short-term risk to US readiness.",
+        "why": "It exposed an industrial base built for peacetime efficiency rather than wartime surge, and short-term risk to US readiness."
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-sus-ukraine",
+        "situation": "Guided comparison. US doctrine moves ammunition through a chain of depots and convoys. In Ukraine, reports say fixed depots were destroyed by long-range missiles and convoys were hunted by drones.",
+        "q": "What lesson does this hold for any army's supply chain?",
+        "options": [
+          "Any concentrated supply point will be targeted, so stocks must be spread out and moved often",
+          "Depots are only at risk from aircraft",
+          "Convoys are safe at night",
+          "Supply chains no longer matter"
+        ],
+        "answer": 0,
+        "hint": "What do long-range missiles and drones look for?",
+        "why": "Reported: any concentrated logistic node will be targeted, which is why forces are shifting to small, dispersed and moving stocks."
       }
     ]
   },
@@ -6453,8 +6651,8 @@ export const LESSONS = [
     "order": 3,
     "addedIn": "2026.12",
     "title": "Training the Tail",
-    "objective": "After this lesson you can describe how sustainment soldiers are trained and how training centres test logistics.",
-    "intro": "The entry on gunnery certification critiques is analysis, not confirmed.",
+    "objective": "After this lesson you can explain why supply must be trained under real conditions, and what goes wrong when it is not.",
+    "intro": "Supply soldiers are trained and tested too. This lesson covers why training must use real weight and real distances. The critique entry is analysis, not confirmed.",
     "entryIds": [
       "usa-trn-sus-schools",
       "usa-trn-sus-ctc",
@@ -6474,7 +6672,8 @@ export const LESSONS = [
             "91F Small Arms/Artillery Repairer",
             "16 weeks, Ordnance School"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
@@ -6487,40 +6686,65 @@ export const LESSONS = [
           "Fort Irwin, California"
         ],
         "answer": 0,
-        "why": "It was formerly Fort Lee."
+        "why": "It was formerly Fort Lee.",
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "usa-trn-sus-ctc",
-        "q": "How is the weight of ammunition simulated at training centres?",
+        "q": "At training centres, ammunition is often represented by heavy blocks or blank rounds of the same weight. Why?",
         "options": [
-          "Heavy placards, concrete blocks or blanks matching the basic load",
-          "Only in software",
-          "It is not simulated",
-          "By loading empty pallets"
+          "So supply units must move real weight and feel the real strain",
+          "To save money on targets",
+          "Because live ammunition is banned",
+          "To train gun crews to fire"
         ],
         "answer": 0,
-        "why": "Logisticians must move real weight."
+        "hint": "What does weight do to trucks, routes and timings?",
+        "why": "Logisticians must move real weight so that gaps in readiness, routes and timings show up in training."
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-sus-ctc",
-        "situation": "A brigade proposes to simulate its resupply as digital “admin moves”.",
+        "situation": "A brigade proposes to treat its resupply in training as simple computer 'admin moves'.",
         "q": "What is the risk?",
         "options": [
-          "Commanders get a false sense of tempo",
+          "Commanders get a false idea of how fast supply can really move",
           "Units use too much fuel",
-          "The radar fails",
-          "Crews lose gunnery skill"
+          "The radars fail",
+          "Gun crews lose their skills"
         ],
         "answer": 0,
-        "why": "Real weight exposes gaps in readiness, routes and timing."
+        "hint": "Does a computer entry show how long a heavy convoy really takes?",
+        "why": "Real weight over real ground exposes problems that admin moves hide."
       },
       {
         "type": "predict",
         "entryId": "usa-trn-sus-ctc",
-        "q": "What does making the BSB and FSC run real ATHP and recovery missions expose?",
-        "a": "Shortfalls in fleet readiness, route planning and time-distance calculations."
+        "q": "What does making support units run real supply and recovery missions in training expose?",
+        "options": [
+          "Weak vehicle readiness, poor route planning and wrong time and distance estimates",
+          "That the guns are inaccurate",
+          "That soldiers need more rest"
+        ],
+        "answer": 0,
+        "hint": "What would a real convoy reveal that a spreadsheet would not?",
+        "a": "Shortfalls in fleet readiness, route planning and time-distance calculations.",
+        "why": "Shortfalls in fleet readiness, route planning and time-distance calculations."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-trn-sus-critique",
+        "q": "Some units place ammunition at firing points before an evaluation, instead of making their supply teams deliver it. What does that hide?",
+        "options": [
+          "Whether the supply chain can keep the guns firing under pressure",
+          "Whether the guns are accurate",
+          "Whether the crews are fit",
+          "Whether the radios work"
+        ],
+        "answer": 0,
+        "hint": "What part of the system is never tested if the ammunition is already there?",
+        "why": "Analysis: pressure for high scores leads units to remove variables, so firing is proficient while supply stays untested."
       }
     ]
   },
@@ -10578,8 +10802,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "Organisation and the Sense-Strike Network",
-    "objective": "After this lesson you can describe how Singapore organises its artillery and how it links sensors, intelligence and shooters.",
-    "intro": "Singapore Artillery, HQ Sense and Strike, STORM teams and the digital network that joins them.",
+    "objective": "After this lesson you can explain how Singapore organises its artillery, and why it links sensors, intelligence and shooters in one network.",
+    "intro": "Singapore Artillery, the headquarters that joins finding and striking targets, the forward STORM teams, and the digital network that links them.",
     "entryIds": [
       "sgp-org-overview",
       "sgp-org-storm",
@@ -10591,100 +10815,110 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "sgp-org-overview",
-        "q": "Match each organisation to its role.",
+        "q": "Match each of Singapore's constraints to how its artillery answers it.",
         "pairs": [
           [
-            "HQ Singapore Artillery (HQ SA)",
-            "Doctrine, training and force generation under the Chief Artillery Officer"
+            "A small population and limited manpower",
+            "Networked sensors and automated weapons"
           ],
           [
-            "HQ 6 Div / HQ SS",
-            "Army-level target acquisition, intelligence and precision strike"
+            "No large live-firing areas at home",
+            "Major live firing overseas"
           ],
           [
-            "FATA units",
-            "Weapon locating radars and the Field Artillery Meteorological System"
-          ],
-          [
-            "Artillery Institute",
-            "Vocational and specialist gunnery training at Khatib Camp"
+            "Artillery and air strikes must be joined up forward",
+            "One forward team plans both"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
         "entryId": "sgp-org-overview",
-        "situation": "An analyst asks why Singapore's fire support doctrine relies on networked sensors, automated weapons and joint air-land liaison teams.",
-        "q": "Which constraints does the report give?",
+        "situation": "Singapore's fire support relies on networked sensors, automated weapons and joint liaison teams.",
+        "q": "Which constraints shape this?",
         "options": [
-          "A small national population and limited domestic manoeuvre space",
-          "Two theatres separated by sea",
-          "A shortage of foreign equipment suppliers",
-          "A ban on reserve soldiers serving in artillery units"
+          "A small population and little room to train at home",
+          "Long land borders to defend",
+          "Too few equipment suppliers",
+          "A rule against reservists serving in the artillery"
         ],
         "answer": 0,
-        "why": "Singapore also lacks large domestic impact areas, so major live firing takes place in Australia, New Zealand and the United States. Reserve NSmen battalions serve alongside active battalions."
+        "hint": "Think about people and space.",
+        "why": "The entry gives a small population and little room to train at home as the reasons for networking and automation."
       },
       {
         "type": "choice",
         "entryId": "sgp-org-storm",
-        "q": "How does a Singapore STORM team compare with forward observation in the US and Malaysia?",
+        "q": "What is special about a Singapore STORM team?",
         "options": [
-          "One team plans and directs both land artillery and air strikes, like a US FiST paired with a USAF TACP; Malaysia uses officer-led Forward Observation Officers, with JTAC capacity mainly in specialised units (Reported)",
-          "STORM teams direct only air strikes; artillery uses separate observers",
-          "STORM teams sit only at division headquarters and never deploy forward",
-          "Singapore has no forward observers and fires only on radar data"
+          "One forward team plans and directs both artillery and air strikes",
+          "It directs air strikes only, while artillery uses separate observers",
+          "It stays at division headquarters and never goes forward",
+          "It fires its own guns"
         ],
         "answer": 0,
-        "why": "Combining air and land fire direction in one forward team speeds engagement and reduces fratricide risk. STORM teams train with US FiSTs on Exercise Tiger Balm, most recently concluded on 16 May 2026."
+        "hint": "Its name is Strike Observer Mission: which strikes does it observe?",
+        "why": "Joining air and land fire direction in one forward team speeds engagement and reduces the risk of hitting friendly forces."
       },
       {
         "type": "scenario",
         "entryId": "sgp-org-storm",
-        "situation": "An armoured formation finds a high-value target. Artillery is ready to fire and RSAF aircraft are operating in the same airspace.",
-        "q": "What does the embedded STORM team do?",
+        "situation": "An armoured formation finds a high-value target. Artillery is ready to fire, and air force aircraft are flying in the same airspace.",
+        "q": "What does the STORM team with the formation do?",
         "options": [
-          "Fix precise target coordinates, deconflict ground fires with the RSAF aircraft, and send a digital call for fire",
-          "Pass a voice report to division and wait for orders",
-          "Hold all fires until the aircraft leave the area",
-          "Direct the aircraft only and leave artillery to its own observers"
+          "Fix the target's exact location, keep the artillery clear of the aircraft, and send a digital call for fire",
+          "Send a voice report to division and wait",
+          "Hold all fire until the aircraft leave",
+          "Direct the aircraft only and leave the artillery to others"
         ],
         "answer": 0,
-        "why": "STORM teams deploy with infantry, guards or armour, coordinate airspace with RSAF assets and transmit digital calls for fire to artillery command posts or joint strike headquarters."
+        "hint": "Both kinds of fire, one forward team: what must it do to use both safely?",
+        "why": "STORM teams fix precise coordinates, deconflict ground fires with the air force, and send digital calls for fire."
       },
       {
         "type": "scenario",
         "entryId": "sgp-org-hqss",
-        "situation": "A UAV, a weapon locating radar and a reconnaissance unit all report targets at once. Mortars, artillery and joint air assets are available.",
-        "q": "What does HQ 6 Div / HQ SS do?",
+        "situation": "A drone, a weapon-locating radar and a reconnaissance unit all report targets at the same time. Mortars, artillery and air support are available.",
+        "q": "What does Singapore's sense-and-strike headquarters do?",
         "options": [
-          "Fuse the target data and assign each target to the most suitable shooter",
-          "Pass every target to HIMARS by default",
-          "Leave each sensor to task its own shooter",
-          "Forward all targets to the RSAF for air strikes"
+          "Combine the target reports and give each target to the most suitable weapon",
+          "Send every target to the rocket launchers",
+          "Let each sensor task its own weapon",
+          "Pass every target to the air force"
         ],
         "answer": 0,
-        "why": "Combining sensing and striking under one headquarters compresses the cycle from detection to engagement. The report compares it to a US DIVARTY combined with elements of an MDTF intelligence and fires cell."
+        "hint": "One headquarters sees all the sensors and all the weapons. What can it do that each sensor cannot?",
+        "why": "Putting sensing and striking under one headquarters shortens the time from detection to engagement."
       },
       {
         "type": "scenario",
         "entryId": "sgp-ttp-ops-int",
-        "situation": "Enemy jamming degrades the network. A sensor reports a possible high-value target, and precision munitions are limited.",
-        "q": "How does Singapore check the target before precision munitions are used?",
+        "situation": "Enemy jamming is degrading the network. A sensor reports a possible high-value target, and precision munitions are limited.",
+        "q": "How is the target checked before precision munitions are used?",
         "options": [
-          "DIS analysts embedded in the sense-strike ecosystem validate it from multi-source intelligence and feed the assessment into CCIS",
-          "The nearest launcher fires on first detection",
-          "Targets are passed to US forces for validation",
-          "Precision fire is suspended until jamming stops"
+          "Intelligence analysts inside the strike system check it against several sources first",
+          "The nearest launcher fires as soon as it is detected",
+          "Precision fire stops until the jamming ends",
+          "The first sensor's report is accepted without checking"
         ],
         "answer": 0,
-        "why": "Ops-Int integration aims to spend precision munitions only on verified, high-priority targets, even under jamming. DIS is a separate fourth service; in the US, intelligence and cyber sit across several services and combatant commands."
+        "hint": "With few precision rounds, what must be true before one is used?",
+        "why": "Analysts check high-value targets in real time from several sources, so precision rounds go only to verified, high-priority targets."
       },
       {
         "type": "predict",
         "entryId": "sgp-eq-ccis-bms",
-        "q": "Malaysia runs separate fire control systems (AS4000, FieldGuard, Expal Talos) with no confirmed digital links between them. Singapore links DIS analysts, RSAF UAVs and Army radars to HIMARS, howitzers and mortar carriers through CCIS and BMS, with automated modules recommending shooters. Why does this suit a small conscript force, and what does it depend on?",
-        "a": "Digital fusion removes voice-radio transcription errors and shortens the sensor-to-shooter timeline, and automated shooter recommendation helps fewer operators handle more sensors and weapons. The report compares it to US AFATDS and JADC2, but in a smaller, unified joint architecture. It depends on the network: DSTA and RSAF's RAiD unit support in-theatre software changes, and DIS supports resilience against electronic warfare."
+        "q": "Singapore links analysts, drones and radars to its weapons through one digital network that recommends a weapon. Why does this suit a small conscript force?",
+        "options": [
+          "Fewer people can handle more sensors and weapons, with fewer errors and faster strikes",
+          "It removes the need for soldiers altogether",
+          "It lets each weapon choose its own targets"
+        ],
+        "answer": 0,
+        "hint": "What is scarce in a small conscript force?",
+        "a": "Digital fusion removes voice-radio errors and shortens the time from sensor to shooter, and the automated aids help fewer operators handle more sensors and weapons. It depends on the network staying up.",
+        "why": "Digital fusion removes voice-radio errors and shortens the time from sensor to shooter, and the automated aids help fewer operators handle more sensors and weapons. It depends on the network staying up."
       }
     ],
     "addedIn": "2026.12"
@@ -10695,8 +10929,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Automated Guns, Mortars and Shoot-and-Scoot",
-    "objective": "After this lesson you can compare Singapore's 155mm guns and 120mm mortars and explain why it is moving to automated wheeled platforms.",
-    "intro": "From the Primus and Pegasus to the Truck Mounted Gun, automated mortars and 155mm ammunition.",
+    "objective": "After this lesson you can explain why Singapore is moving to automated guns and mortars, and how they help a small force survive.",
+    "intro": "From the tracked Primus and the helicopter-portable Pegasus to the new Truck Mounted Gun and automated mortars.",
     "entryIds": [
       "sgp-eq-tmg",
       "sgp-eq-ssph",
@@ -10709,96 +10943,110 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "sgp-eq-tmg",
-        "situation": "Singapore must replace both the tracked SSPH Primus and the towed FH-2000 while drawing on a limited pool of conscripts.",
-        "q": "What does the Truck Mounted Gun offer?",
+        "situation": "Singapore must replace both a tracked gun and a towed gun, with a limited pool of conscripts.",
+        "q": "What does the new Truck Mounted Gun offer?",
         "options": [
-          "Reported: automatic selection and loading of projectile, propellant and fuze and automatic laying, so a smaller crew, and one fleet in place of two",
-          "A tracked armoured chassis to keep pace with armour",
-          "A lighter 39-calibre barrel for helicopter lift",
-          "Manual loading by a larger crew for a higher rate of fire"
+          "Automated loading and laying, so a smaller crew can fire it, and one fleet in place of two",
+          "A tracked armoured chassis to keep up with tanks",
+          "A lighter barrel so a helicopter can lift it",
+          "Manual loading by a larger crew for a faster rate of fire"
         ],
         "answer": 0,
-        "why": "MINDEF unveiled the TMG in October 2026. Reported: defence press note its resemblance to Elbit's SIGMA 155mm/52; MINDEF has not named the maker."
+        "hint": "Which resource is scarce: people, or guns?",
+        "why": "Reported: it loads projectile, propellant and fuze and lays the gun automatically, so a smaller crew fires it; one gun replaces two older fleets."
       },
       {
         "type": "choice",
         "entryId": "sgp-eq-tmg",
-        "q": "How does Singapore's 155mm modernisation compare with the US and Malaysia?",
+        "q": "Why is Singapore replacing two different 155mm guns with one automated wheeled gun?",
         "options": [
-          "Singapore has begun fielding a fully automated wheeled 155mm/52 gun; the US still relies on the tracked M109A7 and towed M777A2 while evaluating wheeled guns; Malaysia contracted 18 wheeled CAESAR Mk I in June 2026",
-          "All three armies have standardised on tracked 155mm guns",
-          "Singapore is keeping the FH-2000 as its main gun",
-          "The US fielded wheeled automated guns before Singapore"
+          "Automation cuts crew size, and one fleet is simpler to supply",
+          "Wheeled guns always fire further than tracked guns",
+          "Tracked guns are no longer made anywhere",
+          "It allows cheaper ammunition"
         ],
         "answer": 0,
-        "why": "Singapore stresses automation to cut crew size. Reported: Malaysia stresses a gun light enough for C-130 and A400M airlift between its two theatres."
+        "hint": "Two fleets or one: which is easier to supply and crew?",
+        "why": "Full automation cuts crew size for a conscript force and speeds response; one gun replacing two fleets simplifies supply."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-ssph",
-        "situation": "In the 1990s Singapore needed protected 155mm fire that could keep pace with armour over regional terrain and bridges.",
-        "q": "Why did it develop the SSPH Primus locally?",
+        "situation": "In the 1990s, Singapore needed protected 155mm guns that could keep up with its armour over regional roads and bridges.",
+        "q": "Why did it develop the SSPH Primus at home?",
         "options": [
-          "Existing foreign tracked howitzers were too heavy or wide for regional terrain and bridges",
-          "No foreign maker offered a 155mm gun",
+          "Existing tracked howitzers were too heavy or wide for regional roads and bridges",
+          "No 155mm guns were for sale at all",
           "It wanted a wheeled gun for road speed",
-          "It needed a gun light enough to sling under a helicopter"
+          "It needed a gun light enough to lift under a helicopter"
         ],
         "answer": 0,
-        "why": "Primus, commissioned in 2003, is a tracked gun with a four-person crew, designed for regional roads and bridges. It is lighter than the US M109A7 and has a smaller crew."
+        "hint": "Think about the roads and bridges the gun had to cross.",
+        "why": "Foreign tracked howitzers of the time were too heavy or wide for regional roads and bridges, so Primus was designed for them."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-slwh",
-        "situation": "A heli-borne force must put 155mm guns on a position with no heavy prime movers, then shift them a short distance after landing.",
+        "situation": "A force landed by helicopter must put 155mm guns on a position with no heavy tractors, then move them a short way after landing.",
         "q": "Which gun fits, and why?",
         "options": [
-          "SLWH Pegasus: 5.4 tonnes, underslung by heavy-lift helicopters or carried by C-130, with an auxiliary engine for self-propulsion",
-          "SSPH Primus, a tracked self-propelled gun",
+          "The Pegasus: light enough to lift under a helicopter, with its own small engine to move itself",
+          "The tracked Primus",
           "The Truck Mounted Gun",
-          "The BELREX PCSV (Mortar)"
+          "The vehicle-mounted mortar"
         ],
         "answer": 0,
-        "why": "Pegasus fills a role like the US M777A2 but adds an onboard auxiliary engine. The FH-2000 also has an auxiliary engine but is a heavier 52-calibre towed gun."
+        "hint": "Which gun can a helicopter carry, and move itself without a tractor?",
+        "why": "Pegasus can be carried under heavy-lift helicopters or in a C-130, and its own engine moves it into and out of position."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-belrex-mortar",
-        "situation": "A motorised battalion's towed 120mm mortars are slow into action, need large crews and leave crews exposed to counter-fire.",
-        "q": "What does the BELREX PCSV (Mortar) change?",
+        "situation": "A battalion's towed 120mm mortars are slow into action, need large crews and leave the crews exposed.",
+        "q": "What does the vehicle-mounted automated mortar change?",
         "options": [
-          "It deploys 80% faster, fires 67% faster, needs 50% fewer crew and protects crews against small arms and mine blasts",
-          "It adds range by replacing the mortar with a 155mm gun",
-          "It removes fire control so crews lay by hand",
+          "It comes into action faster, fires faster, needs fewer crew, and protects them",
+          "It replaces the mortar with a 155mm gun for more range",
+          "It removes the fire control so crews lay it by hand",
           "It must be towed by a separate truck"
         ],
         "answer": 0,
-        "why": "The 120mm Advanced Mortar System has automated fire control. The report compares it to the US Stryker M1129 with more loading and laying automation. Armoured formations use SRAMS on the tracked Bronco."
+        "hint": "Compare a towed mortar with an automated one on a protected vehicle.",
+        "why": "It deploys 80% faster, fires 67% faster, halves the crew and protects them from small arms and mines."
       },
       {
         "type": "match",
         "entryId": "sgp-eq-ammo",
-        "q": "Match each item to its role in Singapore's 155mm ammunition.",
+        "q": "Match each kind of 155mm round to what it gives Singapore's guns.",
         "pairs": [
           [
-            "M107 HE from a 39-calibre gun",
-            "Out to 19 km"
+            "Standard high-explosive shell",
+            "The basic round, with shorter reach"
           ],
           [
-            "ERFB BB from a 39-calibre gun",
-            "Out to 30 km"
+            "Base-bleed shell",
+            "Reaches further from the same gun"
           ],
           [
-            "NATO type-classified rounds",
-            "Interoperability with allies on overseas exercises"
+            "NATO-standard ammunition",
+            "Can be shared with partners on overseas exercises"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
         "entryId": "sgp-ttp-shoot-scoot",
-        "q": "Modern weapon locating radars can pinpoint a battery within seconds. Singapore pairs automation with rapid movement on HIMARS, TMG, Primus and BELREX mortars. Why does this suit a force with limited manpower, and what does a wheeled platform give up?",
-        "a": "Automated fire control and loading cut time into action (under 20 seconds for HIMARS; BELREX 80% faster than towed mortars), so a small crew fires a short burst and leaves before counter-fire arrives. The report treats mobility as the primary defence. It pairs movement with armour only on Primus and BELREX, so the wheeled TMG relies on speed of movement to survive."
+        "q": "Modern radars can find a firing battery within seconds. Why does Singapore pair automation with moving quickly?",
+        "options": [
+          "Automated weapons fire a quick burst and leave before return fire arrives, so a small crew survives",
+          "Moving makes the guns more accurate",
+          "Automation means the guns never need to move"
+        ],
+        "answer": 0,
+        "hint": "How long can a battery stay where it fired?",
+        "a": "Automated fire control and loading cut the time into action, so a small crew fires a short burst and moves before counter-fire arrives. Moving is the main defence.",
+        "why": "Automated fire control and loading cut the time into action, so a small crew fires a short burst and moves before counter-fire arrives. Moving is the main defence."
       }
     ],
     "addedIn": "2026.12"
@@ -10809,8 +11057,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Rockets, Precision Strike and Drones",
-    "objective": "After this lesson you can explain how Singapore uses guided rockets, a new precision launcher and small drones, and compare its approach with its neighbours.",
-    "intro": "HIMARS and GMLRS, the Precision Land Shooter, loitering munitions and the DROID unit.",
+    "objective": "After this lesson you can explain how Singapore uses guided rockets and small drones, and why precision suits a small, built-up country.",
+    "intro": "HIMARS and its guided rockets, the new Precision Land Shooter, and the DROID unit that brings in small drones.",
     "entryIds": [
       "sgp-eq-himars",
       "sgp-eq-gmlrs",
@@ -10824,53 +11072,56 @@ export const LESSONS = [
         "entryId": "sgp-eq-himars",
         "q": "Put a Singapore HIMARS fire mission in order.",
         "steps": [
-          "Receives digital target coordinates through the BMS",
-          "Prepares to fire in less than 20 seconds",
-          "Launches a full pod of six rockets within 45 seconds",
-          "Relocates at road speeds up to 94 km/h to evade counter-battery fire"
+          "Receive the target's coordinates digitally",
+          "Get ready to fire within seconds",
+          "Fire the rockets",
+          "Drive away quickly to avoid return fire"
         ],
-        "why": "HIMARS is the Army's primary long-range precision surface-to-surface system, striking targets reported at up to 70 km away with M31 rockets."
+        "why": "The launcher fires and moves on before enemy counter-battery fire can arrive."
       },
       {
         "type": "choice",
         "entryId": "sgp-eq-himars",
-        "q": "How does Singapore's HIMARS fleet compare with the US Army's?",
+        "q": "Why does a HIMARS launcher drive off quickly after firing?",
         "options": [
-          "Same M142 launcher and M31 unitary rockets; open sources do not confirm Singaporean ATACMS or PrSM",
-          "Singapore fires only unguided rockets from its HIMARS",
-          "Singapore has confirmed PrSM in service",
-          "Singapore uses a locally built launcher"
+          "To avoid the enemy's return fire",
+          "To reload at a depot after every rocket",
+          "Because it cannot fire twice from one place",
+          "To let the launcher cool down"
         ],
         "answer": 0,
-        "why": "HIMARS lets the Army strike deep targets in all weather without relying only on airpower."
+        "hint": "Once it has fired, the enemy knows roughly where it is.",
+        "why": "It moves off at up to 94 km/h to avoid counter-battery fire."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-gmlrs",
-        "situation": "A hostile command post sits among buildings in a built-up area. Malaysia's unguided ASTROS II rockets would saturate an area to hit such a target.",
-        "q": "What does Singapore's M31 rocket offer instead?",
+        "situation": "A hostile command post sits among buildings in a built-up area.",
+        "q": "Why does a guided rocket with a single warhead suit this target?",
         "options": [
-          "A single HE warhead with GPS-aided inertial guidance, for a point target with reduced collateral damage",
-          "Submunitions that cover a wide area",
-          "Longer range than any rocket in the region",
-          "Unguided fire at lower cost per rocket"
+          "It hits one point, with less damage to the buildings around it",
+          "It spreads small bomblets over a wide area",
+          "It is cheaper than any shell",
+          "It needs no target location"
         ],
         "answer": 0,
-        "why": "The report states unguided area rockets would cause unacceptable collateral damage in built-up or sensitive areas. Singapore uses the same M31 family as the US Army."
+        "hint": "In a built-up area, what must be avoided around the target?",
+        "why": "A single precise warhead lets the Army strike in built-up or sensitive areas where area weapons would cause too much damage."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-pls",
-        "situation": "In urbanised terrain a point target must be hit quickly with low collateral damage, and tube artillery responds too slowly.",
-        "q": "Which system did Singapore unveil for this role in October 2026?",
+        "situation": "In a built-up area, a point target must be hit quickly, with little damage around it, and tube artillery would respond too slowly.",
+        "q": "Why does Singapore want a precision strike system for this?",
         "options": [
-          "The Precision Land Shooter, a truck-mounted precision strike system with shorter response times than tube artillery",
-          "The SLWH Pegasus",
-          "The BELREX PCSV (Mortar)",
-          "The SAFARI radar"
+          "Urban targets need quick, precise strikes with little damage around them",
+          "Built-up areas have no room for any artillery",
+          "Tube artillery cannot fire near cities at all",
+          "To replace its rocket launchers"
         ],
         "answer": 0,
-        "why": "Reported: the PLS carries nine launch canisters in a three-by-three layout on an unarmoured SAF utility truck. MINDEF has not disclosed the maker or munition. It operates alongside the TMG within 6th Division's sense-strike ecosystem."
+        "hint": "What do urban targets demand that ordinary shells cannot give quickly?",
+        "why": "Urban terrain needs low-collateral weapons that hit point targets quickly, which is the role MINDEF gives the Precision Land Shooter."
       },
       {
         "type": "scenario",
@@ -10884,27 +11135,37 @@ export const LESSONS = [
           "Singapore has rejected loitering munitions"
         ],
         "answer": 0,
-        "why": "No loitering munition in Army service is officially confirmed, and analysts disagree on what the PLS fires. The US, by contrast, publicly details its Switchblade and LASSO programmes."
+        "why": "No loitering munition in Army service is officially confirmed, and analysts disagree on what the PLS fires. The US, by contrast, publicly details its Switchblade and LASSO programmes.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "sgp-org-droid",
-        "situation": "Small commercial drones evolve faster than normal procurement and tactics cycles.",
+        "situation": "Small commercial drones change faster than normal buying and training cycles.",
         "q": "How has the SAF responded?",
         "options": [
-          "The DROID unit under the UWTC rapidly tests and fields small UAS and synchronises them with manned aircraft and land shooters, as on Exercise Forging Sabre",
+          "A dedicated unit tests and fields small drones quickly and joins them up with aircraft and ground weapons",
           "Each battalion buys and develops its own drones",
-          "It waits for allied forces to field drones first",
-          "It relies only on the Heron 1"
+          "It buys only large drones",
+          "It relies on one long-range drone alone"
         ],
         "answer": 0,
-        "why": "A dedicated unit shortens procurement and tactics development. The report compares it to US rapid-fielding initiatives, but organised centrally within the SAF's joint strike ecosystem."
+        "hint": "How do you keep up with technology that changes every few months?",
+        "why": "A dedicated unit shortens buying and tactics cycles, and links drones with manned aircraft and land shooters in strike exercises."
       },
       {
         "type": "predict",
         "entryId": "sgp-eq-himars",
-        "q": "Indonesia is adding guided rockets and a ballistic missile. Malaysia keeps unguided ASTROS II saturation rockets. Singapore relies on guided M31 rockets and the new Precision Land Shooter. Why does precision suit Singapore's small, urbanised territory, and what limits its reach?",
-        "a": "Built-up areas call for low-collateral point strikes, and guided rockets can neutralise a deep target with few rounds and fire without relying only on airpower. HIMARS fires six rockets and moves at up to 94 km/h, which limits exposure. Its reach is 70 km in MINDEF's figure, and open sources do not confirm ATACMS or PrSM, so Singapore has no confirmed longer-range missile of the kind Indonesia is adding."
+        "q": "Why do precise weapons suit Singapore's small, built-up territory?",
+        "options": [
+          "Built-up areas call for strikes on single points with little damage around them, using few rounds",
+          "Precise rockets are always cheaper than shells",
+          "Singapore has no room for guns"
+        ],
+        "answer": 0,
+        "hint": "In a crowded area, what matters more: volume of fire, or hitting exactly the right place?",
+        "a": "Built-up areas call for low-collateral point strikes, and guided rockets can hit a deep target with few rounds.",
+        "why": "Built-up areas call for low-collateral point strikes, and guided rockets can hit a deep target with few rounds."
       }
     ],
     "addedIn": "2026.12"
@@ -10915,8 +11176,8 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "title": "Finding Targets and Technical Gunnery",
-    "objective": "After this lesson you can trace how Singapore locates hostile fire, finds targets with drones and prepares accurate firing data.",
-    "intro": "Weapon locating radars, drones, meteorology and the lessons of Afghanistan.",
+    "objective": "After this lesson you can explain how Singapore finds hostile fire and targets, and prepares accurate firing data.",
+    "intro": "Weapon-locating radars, drones, weather and survey data, and what Singapore learned running radars under fire in Afghanistan.",
     "entryIds": [
       "sgp-les-counterfire",
       "sgp-eq-tpq53",
@@ -10928,43 +11189,46 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "sgp-les-counterfire",
-        "situation": "From 2007 to 2013 Singapore Artillery deployed 492 personnel and weapon locating radars to Afghanistan, where insurgent rockets and mortars came from any direction.",
-        "q": "What did the radar teams do for coalition bases?",
+        "situation": "From 2007 to 2013, Singapore Artillery deployed weapon-locating radar teams to Afghanistan, where rockets and mortars came from any direction.",
+        "q": "What did the radar teams do for the bases they protected?",
         "options": [
-          "Warned of incoming rockets and mortars and calculated their firing points",
-          "Fired counter-battery missions with Singapore guns",
-          "Ran air strikes against insurgent positions",
+          "Warned of incoming rockets and mortars and worked out where they were fired from",
+          "Fired back with Singapore guns",
+          "Directed air strikes",
           "Guarded convoys between bases"
         ],
         "answer": 0,
-        "why": "They ran weapon-locating radars under real fire, warning bases and giving firing points for the coalition response."
+        "hint": "What does a weapon-locating radar do when a rocket is fired?",
+        "why": "They ran the radars under real fire, warning bases and calculating firing points for the response."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-tpq53",
-        "situation": "A TPQ-53 is in staring mode covering a fixed sector. Mortar rounds begin to arrive from the flank.",
+        "situation": "A radar is watching one fixed sector. Mortar rounds start arriving from the side.",
         "q": "What should the operators do?",
         "options": [
-          "Switch to 360-degree rotating mode to cover fire from any direction",
-          "Stay in staring mode, as it is the only mode that locates mortars",
+          "Switch to watching all the way round, to cover fire from any direction",
+          "Keep watching the fixed sector",
           "Shut the radar down and rely on observers",
-          "Move the radar to a new fixed sector and wait"
+          "Move to a new fixed sector and wait"
         ],
         "answer": 0,
-        "why": "Staring mode reaches 60 km over a fixed sector. The radar tracks projectiles to compute firing positions and impact points, then sends coordinates digitally for counter-fire. It needs about 30% less manpower than earlier radars."
+        "hint": "Which mode sees fire coming from the side?",
+        "why": "Watching a fixed sector reaches furthest, out to 60 km; rotating all the way round covers fire from any direction."
       },
       {
         "type": "choice",
         "entryId": "sgp-eq-safari-arthur",
-        "q": "How does Singapore's weapon locating radar fleet compare with the US and Malaysia?",
+        "q": "Why does Singapore keep a mix of tracked and wheeled weapon-locating radars?",
         "options": [
-          "Singapore fields a mix of US (TPQ-36/37/53), Swedish (ARTHUR) and Israeli-derived (SAFARI) radars; the US relies mainly on TPQ-50 and TPQ-53; Malaysia holds its whole ARTHUR fleet in one regiment, 61 RAD",
-          "All three armies use only US radars",
-          "Singapore relies on ARTHUR alone",
-          "Singapore has retired all US radars"
+          "To keep counter-fire cover for armoured, motorised and static forces alike",
+          "Because one radar can never see shells on its own",
+          "To confuse enemy intelligence",
+          "Because older radars cannot be retired"
         ],
         "answer": 0,
-        "why": "The report gives the reason for Singapore's mix: tracked and wheeled radars give continuous counter-fire cover across armoured, motorised and static defensive deployments."
+        "hint": "Different forces move in different ways. Which radar can keep up with each?",
+        "why": "A mix of tracked and wheeled radars keeps counter-fire coverage for armoured, motorised and static forces."
       },
       {
         "type": "match",
@@ -10987,39 +11251,49 @@ export const LESSONS = [
             "Bronco All-Terrain Tracked Carrier",
             "Reported: tracked chassis for SAFARI"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-uav",
-        "situation": "A battalion commander needs eyes beyond line of sight now. The RSAF Heron 1 is tasked elsewhere.",
+        "situation": "A battalion commander needs to see beyond the next hill now. The air force's larger drone is busy elsewhere.",
         "q": "What can the battalion use?",
         "options": [
-          "The VELOCE 15 mini-UAV, set up in under 10 minutes from confined spaces, streaming live video to a Mobile Video Receiver",
-          "A TPQ-53 radar",
-          "The Precision Land Shooter",
-          "Nothing until the Heron 1 is free"
+          "Its own small drone, set up in minutes, sending live video",
+          "A weapon-locating radar",
+          "The precision strike launcher",
+          "Nothing until the larger drone is free"
         ],
         "answer": 0,
-        "why": "Organic drones spare commanders a wait for theatre assets. The Heron 1 feeds targets into CCIS for artillery and air strikes. The report compares the V15 with the US RQ-11 Raven or RQ-20 Puma and the Heron 1 with the MQ-1C Gray Eagle."
+        "hint": "What does the battalion carry for itself?",
+        "why": "Its own small drones give commanders eyes beyond line of sight without waiting for air force assets."
       },
       {
         "type": "order",
         "entryId": "sgp-ttp-fams",
         "q": "Put Singapore's preparation for accurate unguided fire in order.",
         "steps": [
-          "Recce and Survey troops reconnoitre deployment grounds and establish survey control",
-          "FAMS measures wind, temperature and pressure",
-          "FAMS distributes meteorological data to firing batteries",
-          "Gun command posts apply the corrections to improve first-round accuracy"
+          "Recce and survey troops find safe gun positions and fix their location",
+          "The weather system measures wind, temperature and pressure",
+          "The weather data is sent to the batteries",
+          "The gun command posts apply the corrections"
         ],
-        "why": "Accurate survey and weather data support first-round-for-effect fire, saving ammunition and time on target. FAMS does the job of the US Profiler / Meteorological Measuring Set."
+        "why": "Accurate position and weather data let unguided rounds hit with the first shots, saving ammunition and time."
       },
       {
         "type": "predict",
         "entryId": "sgp-eq-tpq53",
-        "q": "Malaysia's whole ARTHUR fleet sits in one regiment, stretched across two theatres. Singapore's TPQ-53 covers 360 degrees out to 60 km, sends coordinates digitally for counter-fire and needs about 30% less manpower than earlier radars. Why does this radar suit Singapore's manpower limits, and what does it add to counter-fire?",
-        "a": "Automation lets fewer soldiers run each radar, which matters in a conscript force. Rotating 360-degree cover protects against fire from any direction. Digital transmission of enemy firing positions to friendly artillery speeds counter-fire, in the same system the US Army uses as its main medium-range counter-fire radar."
+        "q": "Why does a weapon-locating radar that needs fewer people suit Singapore?",
+        "options": [
+          "A conscript force has limited manpower, so fewer soldiers can run each radar",
+          "Fewer people make the radar more accurate",
+          "The radar needs no training"
+        ],
+        "answer": 0,
+        "hint": "What is in short supply in a small conscript army?",
+        "a": "Automation lets fewer soldiers run each radar, which matters in a conscript force; all-round cover and digital links also speed counter-fire.",
+        "why": "Automation lets fewer soldiers run each radar, which matters in a conscript force; all-round cover and digital links also speed counter-fire."
       }
     ],
     "addedIn": "2026.12"
@@ -11030,8 +11304,8 @@ export const LESSONS = [
     "level": 1,
     "order": 5,
     "title": "Safety, Sustainment and Overseas Training",
-    "objective": "After this lesson you can explain how Singapore keeps automated guns safe, sustains its artillery and trains it at full range overseas.",
-    "intro": "Gun safety after 2019, ammunition and field support, overseas live firing and simulation.",
+    "objective": "After this lesson you can explain how Singapore keeps automated guns safe, how it supports its artillery, and why it trains overseas.",
+    "intro": "Gun safety after the 2019 accident, ammunition and field support, live firing overseas, and simulation at home.",
     "entryIds": [
       "sgp-ttp-fire-control",
       "sgp-sus-ammo",
@@ -11042,43 +11316,46 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "sgp-ttp-fire-control",
-        "situation": "A maintenance technician is inside an SSPH Primus turret while the crew prepare to lower the barrel.",
-        "q": "What do the post-2019 SOPs require?",
+        "situation": "A maintenance technician is inside a gun turret while the crew prepare to lower the barrel.",
+        "q": "What do the safety rules require?",
         "options": [
-          "The technician stays in a demarcated safe area, and the Gun Commander warns \"clear away\" and \"standby\" before any barrel movement",
-          "Technicians are exempt from crew drills",
+          "The technician stays in a marked safe area, and the gun commander calls warnings before any barrel movement",
+          "Technicians are exempt from the crew's drills",
           "The barrel may move once the crew can see the technician",
-          "Barrel movement is controlled only by the driver"
+          "Only the driver controls barrel movement"
         ],
         "answer": 0,
-        "why": "The SAF tightened barrel-movement SOPs and Training Safety Regulations after a Committee of Inquiry into a fatal 2019 Primus accident in New Zealand. Automated turrets carry pinch and recoil hazards during firing and maintenance."
+        "hint": "Who must be protected, and how will they know the barrel is about to move?",
+        "why": "After a fatal 2019 accident, the SAF marked safe areas in the turret and made warnings compulsory before any barrel movement, for crews and technicians alike."
       },
       {
         "type": "choice",
         "entryId": "sgp-ttp-fire-control",
-        "q": "How do Singapore's turret safety drills compare with the US Army's?",
+        "q": "Why do automated gun turrets need strict drills before the barrel moves?",
         "options": [
-          "Both enforce turret-clearance drills; Singapore's 2019 COI led to formal, publicly documented turret zones for crews and technicians",
-          "The US has no turret safety drills",
-          "Singapore applies its drills to crews only",
-          "Singapore stopped live firing in New Zealand after 2019"
+          "Moving barrels and recoil can crush people inside the turret",
+          "The drills make the gun fire faster",
+          "The drills are only paperwork",
+          "Automation removes all risk"
         ],
         "answer": 0,
-        "why": "Compliance reviews are part of quarterly Army Safety Seminars. Exercise Thunder Warrior continues annually at Waiouru, New Zealand, including 2025 and 2026."
+        "hint": "Heavy machinery moving by itself, with people nearby...",
+        "why": "Highly automated turrets bring pinch and recoil hazards in firing and maintenance, so crews need strict discipline."
       },
       {
         "type": "scenario",
         "entryId": "sgp-sus-ammo",
-        "situation": "An artillery battalion deploys to Shoalwater Bay for Exercise Wallaby 2026. It needs port handling, transport and vehicle maintenance, as well as ammunition.",
-        "q": "How is it sustained?",
+        "situation": "An artillery battalion deploys overseas for a major exercise. It needs port handling, transport and repairs, as well as ammunition.",
+        "q": "How is it supported?",
         "options": [
-          "A Forward Support Group under Combat Service Support Command runs field logistics and maintenance; SAF Ammunition Command manages ammunition storage, safety and distribution centrally",
-          "The battalion carries all its own supplies with no support unit",
-          "Australian forces provide all logistics",
-          "Each battery manages its own ammunition stockpile"
+          "A forward support group runs transport, supply and repair, while one central command manages ammunition",
+          "The battalion carries everything itself, with no support unit",
+          "Each gun crew arranges its own supplies",
+          "Each battery keeps its own ammunition stock"
         ],
         "answer": 0,
-        "why": "Automated hydraulic and electronic guns need specialist maintenance, carried out by Army technicians in forward maintenance bays. The report compares the FSG to a US Brigade Support Battalion, adapted for overseas training."
+        "hint": "Who handles the heavy, specialist work so the gunners can fire?",
+        "why": "Ammunition is managed centrally, and forward support groups run field transport, supply and repair on big deployments."
       },
       {
         "type": "match",
@@ -11101,41 +11378,52 @@ export const LESSONS = [
             "Fort Sill and NTC",
             "Where the US Army does most division-level live firing at home"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "sgp-trn-overseas",
-        "situation": "Malaysia rehearses long-range rocket fire over sea impact zones off Tanjung Hantu, Perak. Singapore has no domestic long-range impact areas.",
-        "q": "How does Singapore train at full range?",
+        "situation": "Singapore has no long-range live-firing areas at home.",
+        "q": "How does it train at full range?",
         "options": [
-          "It projects entire artillery units by sea and air to Australia, New Zealand and the United States",
-          "It fires at reduced charges on home ranges only",
-          "It fires over sea zones off its own coast",
+          "It sends whole artillery units overseas to fire at full range",
+          "It fires reduced charges on home ranges only",
+          "It fires out over the sea off its own coast",
           "It relies on simulation alone"
         ],
         "answer": 0,
-        "why": "Realistic long-range live firing and large-scale manoeuvre cannot be replicated on Singapore's small island territory."
+        "hint": "Where can a long-range gun fire safely if not at home?",
+        "why": "Full-range live fire and large-scale manoeuvre cannot be done on a small island, so whole units train overseas."
       },
       {
         "type": "scenario",
         "entryId": "sgp-trn-ai",
-        "situation": "Conscripts serve a two-year National Service cycle, and ammunition and domestic land are limited.",
-        "q": "How does the Artillery Institute get more training repetitions?",
+        "situation": "National Service lasts two years, and ammunition and training land are limited.",
+        "q": "How does the Artillery Institute give gunners more practice?",
         "options": [
-          "SAF-wide plans for simulators to replace a further 20% of live training, combined virtual exercises, and battlefield effects simulators such as at SAFTI City",
-          "A longer, four-year training course",
+          "More simulators and combined virtual exercises, so less live firing is needed",
+          "A longer, four-year course",
           "More live firing on home ranges",
-          "Training all gunners at Fort Sill"
+          "Sending every gunner abroad for training"
         ],
         "answer": 0,
-        "why": "The Institute at Khatib Camp trains NSFs and regulars in Field Artillery, FATA and Liaison. The report compares it to the US Field Artillery School, tailored to a shorter conscript pipeline."
+        "hint": "How can you practise more without more shells or land?",
+        "why": "Simulation gives more repetitions within a two-year national service and saves ammunition and land."
       },
       {
         "type": "predict",
         "entryId": "sgp-trn-overseas",
-        "q": "Singapore fires its artillery at full range only overseas, through Thunder Warrior, Forging Sabre and Wallaby. What does this approach give a small state, and what does it cost compared with the US Army?",
-        "a": "It gives ranges large enough for full-range 155mm and HIMARS fire and for joint sense-strike chains with UAVs, fighters and DIS, across an area more than 20 times Singapore's size, alongside partner forces. The cost is moving entire artillery units by sea and air each cycle, whereas US units fire at home installations such as Fort Sill and NTC."
+        "q": "What does training overseas give Singapore's artillery, and what does it cost?",
+        "options": [
+          "Ranges big enough for full-range fire and joint drills, at the cost of moving whole units abroad",
+          "Cheaper ammunition, at no extra cost",
+          "Training without needing any partners"
+        ],
+        "answer": 0,
+        "hint": "Think about space gained, and the effort of getting there.",
+        "a": "It gives ranges far larger than Singapore itself, for full-range live fire and joint sense-and-strike drills; the cost is moving whole units by sea and air each time.",
+        "why": "It gives ranges far larger than Singapore itself, for full-range live fire and joint sense-and-strike drills; the cost is moving whole units by sea and air each time."
       }
     ],
     "addedIn": "2026.12"
@@ -12121,16 +12409,17 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "ukr-ttp-met",
-        "situation": "A Ukrainian brigade fires both NATO-pattern howitzers and Soviet-pattern guns from the same met data.",
-        "q": "What problem must its met team solve?",
+        "situation": "Guided comparison. A Ukrainian brigade fires both NATO-pattern howitzers and Soviet-pattern guns, using the same weather measurements.",
+        "q": "What problem must its weather team solve?",
         "options": [
-          "None: all guns use the same met message",
-          "NATO fire control uses METCM messages and Soviet-pattern systems use Meteo-11, built on a different standard atmosphere, so messages must be converted",
-          "Soviet guns do not need weather data",
-          "Met data only matters for rockets"
+          "The two kinds of guns expect weather messages in different formats, so the data must be converted",
+          "None: all guns use the same message",
+          "Soviet-pattern guns need no weather data",
+          "Weather data only matters for rockets"
         ],
-        "answer": 1,
-        "why": "The two families of fire control expect different met formats based on different standard atmospheres; converting between them is a known requirement."
+        "answer": 0,
+        "hint": "Two families of fire control, built to different standards...",
+        "why": "NATO and Soviet-pattern fire control expect different weather message formats, based on different standard atmospheres, so messages must be converted."
       },
       {
         "type": "match",
@@ -12153,7 +12442,8 @@ export const LESSONS = [
             "Indonesia",
             "An AV-MET weather vehicle in each ASTROS II battery"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
@@ -12161,32 +12451,42 @@ export const LESSONS = [
         "situation": "Russian jamming blocks GPS across a Ukrainian sector.",
         "q": "What keeps Ukrainian guns accurate, according to the entry?",
         "options": [
+          "Inertial navigation that keeps working when GPS is jammed",
           "Waiting for GPS to return",
-          "Inertial navigation with anti-jamming components in fire control such as KRIP-A",
           "Firing only at night",
           "Doubling the number of rounds"
         ],
-        "answer": 1,
-        "why": "Inertial navigation keeps working without satellites; KRIP-A combines it with automated laying and digital fire control."
+        "answer": 0,
+        "hint": "Is there a way to know your position without satellites?",
+        "why": "Inertial navigation keeps working without satellites; Ukraine's fire control combines it with automated laying."
       },
       {
         "type": "choice",
         "entryId": "kor-eq-positioning",
-        "q": "Why do South Korea and India both care about building inertial navigators at home?",
+        "q": "South Korea now builds its guns' inertial navigators at home under licence, and India plans to. Why does this matter to both?",
         "options": [
-          "They are cheaper than GPS receivers",
-          "A gun's ability to fix its own position is critical, and local production protects supply",
-          "Inertial navigation replaces all fire control",
-          "Foreign systems cannot be fitted to K9s"
+          "A gun that can fix its own position is critical, and home production protects supply",
+          "Inertial navigators are cheaper than GPS",
+          "They replace all other fire control",
+          "Foreign navigators cannot be fitted to guns"
         ],
-        "answer": 1,
-        "why": "Korea's K9 uses TALIN, now built by Navcours under transferred technology; Tata Power SED is to produce TALIN in India."
+        "answer": 0,
+        "hint": "What happens to supply if a foreign maker stops delivering in a war?",
+        "why": "A gun that knows where it is and which way it points can fire seconds after stopping, and home production protects supply."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-five-requirements",
-        "q": "Drones and precision rounds are spreading. Will weather data and position data matter less in future, or more?",
-        "a": "Both still matter. Precision rounds correct their own flight, but most rounds and rockets are unguided and drift with the weather; and jamming makes self-contained positioning (inertial navigation, survey fallbacks) more important, not less."
+        "q": "Drones and guided rounds are spreading. Will weather and position data matter less in future, or more?",
+        "options": [
+          "Both still matter: most rounds are unguided and drift with the weather, and jamming makes self-contained positioning more important",
+          "They will stop mattering once all rounds are guided",
+          "Only weather will still matter"
+        ],
+        "answer": 0,
+        "hint": "Are most rounds guided? Can satellites be jammed?",
+        "a": "Both still matter. Most rounds and rockets are unguided and drift with the weather, and jamming makes self-contained positioning more important, not less.",
+        "why": "Both still matter. Most rounds and rockets are unguided and drift with the weather, and jamming makes self-contained positioning more important, not less."
       }
     ]
   },

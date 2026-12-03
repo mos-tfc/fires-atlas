@@ -1,0 +1,569 @@
+{
+  "sgp-1-1": {
+    "objective": "After this lesson you can explain how Singapore organises its artillery, and why it links sensors, intelligence and shooters in one network.",
+    "intro": "Singapore Artillery, the headquarters that joins finding and striking targets, the forward STORM teams, and the digital network that links them.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "sgp-org-overview",
+        "q": "Match each of Singapore's constraints to how its artillery answers it.",
+        "pairs": [
+          [
+            "A small population and limited manpower",
+            "Networked sensors and automated weapons"
+          ],
+          [
+            "No large live-firing areas at home",
+            "Major live firing overseas"
+          ],
+          [
+            "Artillery and air strikes must be joined up forward",
+            "One forward team plans both"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-org-overview",
+        "situation": "Singapore's fire support relies on networked sensors, automated weapons and joint liaison teams.",
+        "q": "Which constraints shape this?",
+        "options": [
+          "A small population and little room to train at home",
+          "Long land borders to defend",
+          "Too few equipment suppliers",
+          "A rule against reservists serving in the artillery"
+        ],
+        "answer": 0,
+        "hint": "Think about people and space.",
+        "why": "The entry gives a small population and little room to train at home as the reasons for networking and automation."
+      },
+      {
+        "type": "choice",
+        "entryId": "sgp-org-storm",
+        "q": "What is special about a Singapore STORM team?",
+        "options": [
+          "One forward team plans and directs both artillery and air strikes",
+          "It directs air strikes only, while artillery uses separate observers",
+          "It stays at division headquarters and never goes forward",
+          "It fires its own guns"
+        ],
+        "answer": 0,
+        "hint": "Its name is Strike Observer Mission: which strikes does it observe?",
+        "why": "Joining air and land fire direction in one forward team speeds engagement and reduces the risk of hitting friendly forces."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-org-storm",
+        "situation": "An armoured formation finds a high-value target. Artillery is ready to fire, and air force aircraft are flying in the same airspace.",
+        "q": "What does the STORM team with the formation do?",
+        "options": [
+          "Fix the target's exact location, keep the artillery clear of the aircraft, and send a digital call for fire",
+          "Send a voice report to division and wait",
+          "Hold all fire until the aircraft leave",
+          "Direct the aircraft only and leave the artillery to others"
+        ],
+        "answer": 0,
+        "hint": "Both kinds of fire, one forward team: what must it do to use both safely?",
+        "why": "STORM teams fix precise coordinates, deconflict ground fires with the air force, and send digital calls for fire."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-org-hqss",
+        "situation": "A drone, a weapon-locating radar and a reconnaissance unit all report targets at the same time. Mortars, artillery and air support are available.",
+        "q": "What does Singapore's sense-and-strike headquarters do?",
+        "options": [
+          "Combine the target reports and give each target to the most suitable weapon",
+          "Send every target to the rocket launchers",
+          "Let each sensor task its own weapon",
+          "Pass every target to the air force"
+        ],
+        "answer": 0,
+        "hint": "One headquarters sees all the sensors and all the weapons. What can it do that each sensor cannot?",
+        "why": "Putting sensing and striking under one headquarters shortens the time from detection to engagement."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-ttp-ops-int",
+        "situation": "Enemy jamming is degrading the network. A sensor reports a possible high-value target, and precision munitions are limited.",
+        "q": "How is the target checked before precision munitions are used?",
+        "options": [
+          "Intelligence analysts inside the strike system check it against several sources first",
+          "The nearest launcher fires as soon as it is detected",
+          "Precision fire stops until the jamming ends",
+          "The first sensor's report is accepted without checking"
+        ],
+        "answer": 0,
+        "hint": "With few precision rounds, what must be true before one is used?",
+        "why": "Analysts check high-value targets in real time from several sources, so precision rounds go only to verified, high-priority targets."
+      },
+      {
+        "type": "predict",
+        "entryId": "sgp-eq-ccis-bms",
+        "q": "Singapore links analysts, drones and radars to its weapons through one digital network that recommends a weapon. Why does this suit a small conscript force?",
+        "options": [
+          "Fewer people can handle more sensors and weapons, with fewer errors and faster strikes",
+          "It removes the need for soldiers altogether",
+          "It lets each weapon choose its own targets"
+        ],
+        "answer": 0,
+        "hint": "What is scarce in a small conscript force?",
+        "a": "Digital fusion removes voice-radio errors and shortens the time from sensor to shooter, and the automated aids help fewer operators handle more sensors and weapons. It depends on the network staying up.",
+        "why": "Digital fusion removes voice-radio errors and shortens the time from sensor to shooter, and the automated aids help fewer operators handle more sensors and weapons. It depends on the network staying up."
+      }
+    ]
+  },
+  "sgp-1-2": {
+    "objective": "After this lesson you can explain why Singapore is moving to automated guns and mortars, and how they help a small force survive.",
+    "intro": "From the tracked Primus and the helicopter-portable Pegasus to the new Truck Mounted Gun and automated mortars.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "sgp-eq-tmg",
+        "situation": "Singapore must replace both a tracked gun and a towed gun, with a limited pool of conscripts.",
+        "q": "What does the new Truck Mounted Gun offer?",
+        "options": [
+          "Automated loading and laying, so a smaller crew can fire it, and one fleet in place of two",
+          "A tracked armoured chassis to keep up with tanks",
+          "A lighter barrel so a helicopter can lift it",
+          "Manual loading by a larger crew for a faster rate of fire"
+        ],
+        "answer": 0,
+        "hint": "Which resource is scarce: people, or guns?",
+        "why": "Reported: it loads projectile, propellant and fuze and lays the gun automatically, so a smaller crew fires it; one gun replaces two older fleets."
+      },
+      {
+        "type": "choice",
+        "entryId": "sgp-eq-tmg",
+        "q": "Why is Singapore replacing two different 155mm guns with one automated wheeled gun?",
+        "options": [
+          "Automation cuts crew size, and one fleet is simpler to supply",
+          "Wheeled guns always fire further than tracked guns",
+          "Tracked guns are no longer made anywhere",
+          "It allows cheaper ammunition"
+        ],
+        "answer": 0,
+        "hint": "Two fleets or one: which is easier to supply and crew?",
+        "why": "Full automation cuts crew size for a conscript force and speeds response; one gun replacing two fleets simplifies supply."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-eq-ssph",
+        "situation": "In the 1990s, Singapore needed protected 155mm guns that could keep up with its armour over regional roads and bridges.",
+        "q": "Why did it develop the SSPH Primus at home?",
+        "options": [
+          "Existing tracked howitzers were too heavy or wide for regional roads and bridges",
+          "No 155mm guns were for sale at all",
+          "It wanted a wheeled gun for road speed",
+          "It needed a gun light enough to lift under a helicopter"
+        ],
+        "answer": 0,
+        "hint": "Think about the roads and bridges the gun had to cross.",
+        "why": "Foreign tracked howitzers of the time were too heavy or wide for regional roads and bridges, so Primus was designed for them."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-eq-slwh",
+        "situation": "A force landed by helicopter must put 155mm guns on a position with no heavy tractors, then move them a short way after landing.",
+        "q": "Which gun fits, and why?",
+        "options": [
+          "The Pegasus: light enough to lift under a helicopter, with its own small engine to move itself",
+          "The tracked Primus",
+          "The Truck Mounted Gun",
+          "The vehicle-mounted mortar"
+        ],
+        "answer": 0,
+        "hint": "Which gun can a helicopter carry, and move itself without a tractor?",
+        "why": "Pegasus can be carried under heavy-lift helicopters or in a C-130, and its own engine moves it into and out of position."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-eq-belrex-mortar",
+        "situation": "A battalion's towed 120mm mortars are slow into action, need large crews and leave the crews exposed.",
+        "q": "What does the vehicle-mounted automated mortar change?",
+        "options": [
+          "It comes into action faster, fires faster, needs fewer crew, and protects them",
+          "It replaces the mortar with a 155mm gun for more range",
+          "It removes the fire control so crews lay it by hand",
+          "It must be towed by a separate truck"
+        ],
+        "answer": 0,
+        "hint": "Compare a towed mortar with an automated one on a protected vehicle.",
+        "why": "It deploys 80% faster, fires 67% faster, halves the crew and protects them from small arms and mines."
+      },
+      {
+        "type": "match",
+        "entryId": "sgp-eq-ammo",
+        "q": "Match each kind of 155mm round to what it gives Singapore's guns.",
+        "pairs": [
+          [
+            "Standard high-explosive shell",
+            "The basic round, with shorter reach"
+          ],
+          [
+            "Base-bleed shell",
+            "Reaches further from the same gun"
+          ],
+          [
+            "NATO-standard ammunition",
+            "Can be shared with partners on overseas exercises"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "predict",
+        "entryId": "sgp-ttp-shoot-scoot",
+        "q": "Modern radars can find a firing battery within seconds. Why does Singapore pair automation with moving quickly?",
+        "options": [
+          "Automated weapons fire a quick burst and leave before return fire arrives, so a small crew survives",
+          "Moving makes the guns more accurate",
+          "Automation means the guns never need to move"
+        ],
+        "answer": 0,
+        "hint": "How long can a battery stay where it fired?",
+        "a": "Automated fire control and loading cut the time into action, so a small crew fires a short burst and moves before counter-fire arrives. Moving is the main defence.",
+        "why": "Automated fire control and loading cut the time into action, so a small crew fires a short burst and moves before counter-fire arrives. Moving is the main defence."
+      }
+    ]
+  },
+  "sgp-1-3": {
+    "objective": "After this lesson you can explain how Singapore uses guided rockets and small drones, and why precision suits a small, built-up country.",
+    "intro": "HIMARS and its guided rockets, the new Precision Land Shooter, and the DROID unit that brings in small drones.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "sgp-eq-himars",
+        "q": "Put a Singapore HIMARS fire mission in order.",
+        "steps": [
+          "Receive the target's coordinates digitally",
+          "Get ready to fire within seconds",
+          "Fire the rockets",
+          "Drive away quickly to avoid return fire"
+        ],
+        "why": "The launcher fires and moves on before enemy counter-battery fire can arrive."
+      },
+      {
+        "type": "choice",
+        "entryId": "sgp-eq-himars",
+        "q": "Why does a HIMARS launcher drive off quickly after firing?",
+        "options": [
+          "To avoid the enemy's return fire",
+          "To reload at a depot after every rocket",
+          "Because it cannot fire twice from one place",
+          "To let the launcher cool down"
+        ],
+        "answer": 0,
+        "hint": "Once it has fired, the enemy knows roughly where it is.",
+        "why": "It moves off at up to 94 km/h to avoid counter-battery fire."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-eq-gmlrs",
+        "situation": "A hostile command post sits among buildings in a built-up area.",
+        "q": "Why does a guided rocket with a single warhead suit this target?",
+        "options": [
+          "It hits one point, with less damage to the buildings around it",
+          "It spreads small bomblets over a wide area",
+          "It is cheaper than any shell",
+          "It needs no target location"
+        ],
+        "answer": 0,
+        "hint": "In a built-up area, what must be avoided around the target?",
+        "why": "A single precise warhead lets the Army strike in built-up or sensitive areas where area weapons would cause too much damage."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-eq-pls",
+        "situation": "In a built-up area, a point target must be hit quickly, with little damage around it, and tube artillery would respond too slowly.",
+        "q": "Why does Singapore want a precision strike system for this?",
+        "options": [
+          "Urban targets need quick, precise strikes with little damage around them",
+          "Built-up areas have no room for any artillery",
+          "Tube artillery cannot fire near cities at all",
+          "To replace its rocket launchers"
+        ],
+        "answer": 0,
+        "hint": "What do urban targets demand that ordinary shells cannot give quickly?",
+        "why": "Urban terrain needs low-collateral weapons that hit point targets quickly, which is the role MINDEF gives the Precision Land Shooter."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-eq-lm",
+        "situation": "An analyst is asked whether Singapore has an in-service loitering munition.",
+        "q": "What do open sources show?",
+        "options": [
+          "Not found: MINDEF has not confirmed a named in-service type; Reported: Asian Military Review called the PLS a loitering munition system, while Janes assessed it as a Spike NLOS launcher",
+          "MINDEF has confirmed Switchblade 600 in service",
+          "The PLS is officially confirmed as a loitering munition launcher",
+          "Singapore has rejected loitering munitions"
+        ],
+        "answer": 0,
+        "why": "No loitering munition in Army service is officially confirmed, and analysts disagree on what the PLS fires. The US, by contrast, publicly details its Switchblade and LASSO programmes.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-org-droid",
+        "situation": "Small commercial drones change faster than normal buying and training cycles.",
+        "q": "How has the SAF responded?",
+        "options": [
+          "A dedicated unit tests and fields small drones quickly and joins them up with aircraft and ground weapons",
+          "Each battalion buys and develops its own drones",
+          "It buys only large drones",
+          "It relies on one long-range drone alone"
+        ],
+        "answer": 0,
+        "hint": "How do you keep up with technology that changes every few months?",
+        "why": "A dedicated unit shortens buying and tactics cycles, and links drones with manned aircraft and land shooters in strike exercises."
+      },
+      {
+        "type": "predict",
+        "entryId": "sgp-eq-himars",
+        "q": "Why do precise weapons suit Singapore's small, built-up territory?",
+        "options": [
+          "Built-up areas call for strikes on single points with little damage around them, using few rounds",
+          "Precise rockets are always cheaper than shells",
+          "Singapore has no room for guns"
+        ],
+        "answer": 0,
+        "hint": "In a crowded area, what matters more: volume of fire, or hitting exactly the right place?",
+        "a": "Built-up areas call for low-collateral point strikes, and guided rockets can hit a deep target with few rounds.",
+        "why": "Built-up areas call for low-collateral point strikes, and guided rockets can hit a deep target with few rounds."
+      }
+    ]
+  },
+  "sgp-1-4": {
+    "objective": "After this lesson you can explain how Singapore finds hostile fire and targets, and prepares accurate firing data.",
+    "intro": "Weapon-locating radars, drones, weather and survey data, and what Singapore learned running radars under fire in Afghanistan.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "sgp-les-counterfire",
+        "situation": "From 2007 to 2013, Singapore Artillery deployed weapon-locating radar teams to Afghanistan, where rockets and mortars came from any direction.",
+        "q": "What did the radar teams do for the bases they protected?",
+        "options": [
+          "Warned of incoming rockets and mortars and worked out where they were fired from",
+          "Fired back with Singapore guns",
+          "Directed air strikes",
+          "Guarded convoys between bases"
+        ],
+        "answer": 0,
+        "hint": "What does a weapon-locating radar do when a rocket is fired?",
+        "why": "They ran the radars under real fire, warning bases and calculating firing points for the response."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-eq-tpq53",
+        "situation": "A radar is watching one fixed sector. Mortar rounds start arriving from the side.",
+        "q": "What should the operators do?",
+        "options": [
+          "Switch to watching all the way round, to cover fire from any direction",
+          "Keep watching the fixed sector",
+          "Shut the radar down and rely on observers",
+          "Move to a new fixed sector and wait"
+        ],
+        "answer": 0,
+        "hint": "Which mode sees fire coming from the side?",
+        "why": "Watching a fixed sector reaches furthest, out to 60 km; rotating all the way round covers fire from any direction."
+      },
+      {
+        "type": "choice",
+        "entryId": "sgp-eq-safari-arthur",
+        "q": "Why does Singapore keep a mix of tracked and wheeled weapon-locating radars?",
+        "options": [
+          "To keep counter-fire cover for armoured, motorised and static forces alike",
+          "Because one radar can never see shells on its own",
+          "To confuse enemy intelligence",
+          "Because older radars cannot be retired"
+        ],
+        "answer": 0,
+        "hint": "Different forces move in different ways. Which radar can keep up with each?",
+        "why": "A mix of tracked and wheeled radars keeps counter-fire coverage for armoured, motorised and static forces."
+      },
+      {
+        "type": "match",
+        "entryId": "sgp-eq-safari-arthur",
+        "q": "Match each radar or item to its description.",
+        "pairs": [
+          [
+            "SAFARI",
+            "Mortar and artillery to 40 km, rockets to 60 km, 10 targets at once"
+          ],
+          [
+            "ARTHUR",
+            "Artillery and mortars to 40 km, 100 rounds per minute, 8 targets at once"
+          ],
+          [
+            "AN/TPQ-36 and AN/TPQ-37",
+            "Legacy US radars still in FATA units"
+          ],
+          [
+            "Bronco All-Terrain Tracked Carrier",
+            "Reported: tracked chassis for SAFARI"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-eq-uav",
+        "situation": "A battalion commander needs to see beyond the next hill now. The air force's larger drone is busy elsewhere.",
+        "q": "What can the battalion use?",
+        "options": [
+          "Its own small drone, set up in minutes, sending live video",
+          "A weapon-locating radar",
+          "The precision strike launcher",
+          "Nothing until the larger drone is free"
+        ],
+        "answer": 0,
+        "hint": "What does the battalion carry for itself?",
+        "why": "Its own small drones give commanders eyes beyond line of sight without waiting for air force assets."
+      },
+      {
+        "type": "order",
+        "entryId": "sgp-ttp-fams",
+        "q": "Put Singapore's preparation for accurate unguided fire in order.",
+        "steps": [
+          "Recce and survey troops find safe gun positions and fix their location",
+          "The weather system measures wind, temperature and pressure",
+          "The weather data is sent to the batteries",
+          "The gun command posts apply the corrections"
+        ],
+        "why": "Accurate position and weather data let unguided rounds hit with the first shots, saving ammunition and time."
+      },
+      {
+        "type": "predict",
+        "entryId": "sgp-eq-tpq53",
+        "q": "Why does a weapon-locating radar that needs fewer people suit Singapore?",
+        "options": [
+          "A conscript force has limited manpower, so fewer soldiers can run each radar",
+          "Fewer people make the radar more accurate",
+          "The radar needs no training"
+        ],
+        "answer": 0,
+        "hint": "What is in short supply in a small conscript army?",
+        "a": "Automation lets fewer soldiers run each radar, which matters in a conscript force; all-round cover and digital links also speed counter-fire.",
+        "why": "Automation lets fewer soldiers run each radar, which matters in a conscript force; all-round cover and digital links also speed counter-fire."
+      }
+    ]
+  },
+  "sgp-1-5": {
+    "objective": "After this lesson you can explain how Singapore keeps automated guns safe, how it supports its artillery, and why it trains overseas.",
+    "intro": "Gun safety after the 2019 accident, ammunition and field support, live firing overseas, and simulation at home.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "sgp-ttp-fire-control",
+        "situation": "A maintenance technician is inside a gun turret while the crew prepare to lower the barrel.",
+        "q": "What do the safety rules require?",
+        "options": [
+          "The technician stays in a marked safe area, and the gun commander calls warnings before any barrel movement",
+          "Technicians are exempt from the crew's drills",
+          "The barrel may move once the crew can see the technician",
+          "Only the driver controls barrel movement"
+        ],
+        "answer": 0,
+        "hint": "Who must be protected, and how will they know the barrel is about to move?",
+        "why": "After a fatal 2019 accident, the SAF marked safe areas in the turret and made warnings compulsory before any barrel movement, for crews and technicians alike."
+      },
+      {
+        "type": "choice",
+        "entryId": "sgp-ttp-fire-control",
+        "q": "Why do automated gun turrets need strict drills before the barrel moves?",
+        "options": [
+          "Moving barrels and recoil can crush people inside the turret",
+          "The drills make the gun fire faster",
+          "The drills are only paperwork",
+          "Automation removes all risk"
+        ],
+        "answer": 0,
+        "hint": "Heavy machinery moving by itself, with people nearby...",
+        "why": "Highly automated turrets bring pinch and recoil hazards in firing and maintenance, so crews need strict discipline."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-sus-ammo",
+        "situation": "An artillery battalion deploys overseas for a major exercise. It needs port handling, transport and repairs, as well as ammunition.",
+        "q": "How is it supported?",
+        "options": [
+          "A forward support group runs transport, supply and repair, while one central command manages ammunition",
+          "The battalion carries everything itself, with no support unit",
+          "Each gun crew arranges its own supplies",
+          "Each battery keeps its own ammunition stock"
+        ],
+        "answer": 0,
+        "hint": "Who handles the heavy, specialist work so the gunners can fire?",
+        "why": "Ammunition is managed centrally, and forward support groups run field transport, supply and repair on big deployments."
+      },
+      {
+        "type": "match",
+        "entryId": "sgp-trn-overseas",
+        "q": "Match each exercise or location to its description.",
+        "pairs": [
+          [
+            "Exercise Thunder Warrior",
+            "Annual 155mm live firing at Waiouru, New Zealand, since 1997"
+          ],
+          [
+            "Exercise Forging Sabre",
+            "Joint sense-strike in the US, over an area more than 20 times Singapore's size"
+          ],
+          [
+            "Exercise Wallaby",
+            "Combined-arms manoeuvre and live firing at Shoalwater Bay, Australia"
+          ],
+          [
+            "Fort Sill and NTC",
+            "Where the US Army does most division-level live firing at home"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-trn-overseas",
+        "situation": "Singapore has no long-range live-firing areas at home.",
+        "q": "How does it train at full range?",
+        "options": [
+          "It sends whole artillery units overseas to fire at full range",
+          "It fires reduced charges on home ranges only",
+          "It fires out over the sea off its own coast",
+          "It relies on simulation alone"
+        ],
+        "answer": 0,
+        "hint": "Where can a long-range gun fire safely if not at home?",
+        "why": "Full-range live fire and large-scale manoeuvre cannot be done on a small island, so whole units train overseas."
+      },
+      {
+        "type": "scenario",
+        "entryId": "sgp-trn-ai",
+        "situation": "National Service lasts two years, and ammunition and training land are limited.",
+        "q": "How does the Artillery Institute give gunners more practice?",
+        "options": [
+          "More simulators and combined virtual exercises, so less live firing is needed",
+          "A longer, four-year course",
+          "More live firing on home ranges",
+          "Sending every gunner abroad for training"
+        ],
+        "answer": 0,
+        "hint": "How can you practise more without more shells or land?",
+        "why": "Simulation gives more repetitions within a two-year national service and saves ammunition and land."
+      },
+      {
+        "type": "predict",
+        "entryId": "sgp-trn-overseas",
+        "q": "What does training overseas give Singapore's artillery, and what does it cost?",
+        "options": [
+          "Ranges big enough for full-range fire and joint drills, at the cost of moving whole units abroad",
+          "Cheaper ammunition, at no extra cost",
+          "Training without needing any partners"
+        ],
+        "answer": 0,
+        "hint": "Think about space gained, and the effort of getting there.",
+        "a": "It gives ranges far larger than Singapore itself, for full-range live fire and joint sense-and-strike drills; the cost is moving whole units by sea and air each time.",
+        "why": "It gives ranges far larger than Singapore itself, for full-range live fire and joint sense-and-strike drills; the cost is moving whole units by sea and air each time."
+      }
+    ]
+  }
+}
