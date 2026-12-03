@@ -2497,6 +2497,11 @@ function KitCard({ k, onClose }) {
   const split = clips.length > 0 && wide;
   const showInfo = !clips.length || wide || tab === 'info';
   const showWatch = clips.length > 0 && (wide || tab === 'watch');
+  // No photo from an official source (no article on file, or none could be shown): the first approved video stands in.
+  const photoless = noPhoto || (wiki !== 'loading' && wiki !== 'idle' && !hasPhoto);
+  const watchRef = useRef(null);
+  const toVideo = () => { if (!wide) setTab('watch'); else if (watchRef.current) watchRef.current.scrollIntoView({ block: 'start', behavior: 'smooth' }); };
+  const still = clips[0];
   return (
     <Card className="relative">
       <CardCloseX onClose={onClose} />
@@ -2535,8 +2540,23 @@ function KitCard({ k, onClose }) {
         {!noPhoto && wiki && typeof wiki === 'object' && wiki.extract && (
           <p className={`text-base leading-relaxed max-w-[70ch] ${t.muted}`}>{wiki.extract}</p>
         )}
-        {!noPhoto && wiki !== 'loading' && wiki !== 'idle' && !hasPhoto && (
-          <div className={`text-sm ${t.faint}`}>No photo could be shown here (offline, blocked, or the article has none). Use the links below.</div>
+        {photoless && still && (
+          <figure>
+            <button type="button" onClick={toVideo} aria-label={'Watch the video: ' + (still.en || still.t)}
+              className={`relative block w-full aspect-video rounded overflow-hidden group ${t.soft}`}>
+              <img src={'https://i.ytimg.com/vi/' + still.v + '/hqdefault.jpg'} alt="" loading="lazy" className="w-full h-full object-cover" />
+              <span className="absolute inset-0 flex items-center justify-center">
+                <span className="w-14 h-14 rounded-full bg-black/60 text-white flex items-center justify-center group-hover:bg-black/75"><Play size={26} /></span>
+              </span>
+            </button>
+            <figcaption className={`mt-1 text-xs ${t.faint}`}>
+              No photo from an official source in this app yet. This still is from the video “{still.en || still.t}” ({still.ch}).{' '}
+              <button type="button" onClick={toVideo} className={`font-semibold underline underline-offset-2 ${t.link}`}>Watch {clips.length > 1 ? 'the ' + clips.length + ' videos' : 'the video'}</button> to see it in use.
+            </figcaption>
+          </figure>
+        )}
+        {photoless && !still && (
+          <div className={`text-sm p-3 rounded-lg border ${t.info}`}>No photo from an official source in this app yet, and no video. Use Search Wikipedia or Google Images below to see it.</div>
         )}
         <div>
           <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Key Figures</div>
@@ -2563,7 +2583,7 @@ function KitCard({ k, onClose }) {
           <span className={t.faint}> (opens outside the app, not checked)</span>
         </div>
       </div>}
-      {showWatch && <div className={`min-w-0 ${split ? 'sticky top-20' : ''}`}><KitVideos clips={clips} /></div>}
+      {showWatch && <div ref={watchRef} className={`min-w-0 scroll-mt-20 ${split ? 'sticky top-20' : ''}`}><KitVideos clips={clips} /></div>}
       </div>
       <CardCloseFoot onClose={onClose} />
     </Card>
