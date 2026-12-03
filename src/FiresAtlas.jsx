@@ -553,7 +553,7 @@ function EntryCard({ entry, startOpen, query, onClose }) {
                 </ul>
               )}
             </div>
-            <RelatedLinks ids={entry.relatedIds} label="Related:" own={entry.country} />
+            <RelatedLinks ids={entry.relatedIds} label="Related" own={entry.country} />
           </div>
         </div>
       )}
@@ -567,6 +567,7 @@ function EntryCard({ entry, startOpen, query, onClose }) {
 // The card's own army comes first; the rest follow the usual country order.
 function RelatedLinks({ ids, label, own }) {
   const { t, go } = useApp();
+  const [open, setOpen] = useState(false);
   const found = asList(ids).map((rid) => ENTRY_BY_ID[rid]).filter(Boolean);
   if (!found.length) return null;
   const groups = {};
@@ -574,8 +575,10 @@ function RelatedLinks({ ids, label, own }) {
   const order = Object.keys(groups).sort((a, b) => (b === own) - (a === own) || byCountry(a, b));
   return (
     <div>
-      <div>{label}</div>
-      <div className="mt-1.5 space-y-2">
+      <button type="button" aria-expanded={open} className="font-semibold inline-flex items-center gap-1" onClick={() => setOpen(!open)}>
+        {label} ({found.length}) <ChevronDown size={14} className={open ? 'rotate-180' : ''} />
+      </button>
+      {open && <div className="mt-1.5 space-y-2">
         {order.map((c) => (
           <div key={c}>
             <div className={`flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest ${t.country}`}><CountryFlag country={c} size={11} />{c}</div>
@@ -586,7 +589,7 @@ function RelatedLinks({ ids, label, own }) {
             </div>
           </div>
         ))}
-      </div>
+      </div>}
     </div>
   );
 }
@@ -2743,7 +2746,7 @@ function DevelopmentCard({ item, startOpen, onClose }) {
                 </li>
               ))}
             </ul>
-            <RelatedLinks ids={item.relatedIds} label="Background in the Library:" own={item.country} />
+            <RelatedLinks ids={item.relatedIds} label="Background in the Library" own={item.country} />
           </div>
         </div>
       )}
