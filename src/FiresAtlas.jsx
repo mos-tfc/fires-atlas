@@ -1555,7 +1555,6 @@ function UpdateDue() {
 
 function HomeView() {
   const { t, state, go, storageOk, lib, setLib } = useApp();
-  const explore = (tab) => { setLib({ ...lib, tab }); go('library'); };
   const next = nextLesson(state);
   const resume = state.last && LESSON_BY_ID[state.last.lessonId] ? LESSON_BY_ID[state.last.lessonId] : null;
   const due = dueReviews(state).length;
@@ -1588,26 +1587,6 @@ function HomeView() {
           <div className="mt-1 text-sm">New to artillery? Seven short plain-English reads, with videos, before the lessons.</div>
         </button>
       )}
-
-      <div>
-        <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>Explore</div>
-        <div className="grid grid-cols-2 gap-2 sm:gap-3">
-          {[
-            { icon: Lightbulb, name: 'Developments', text: 'Artillery news, with Key Insights each month.', open: () => openWorld(go, 'Developments') },
-            { icon: Target, name: 'Ranges', text: 'Guns, mortars and missiles compared as rings.', open: () => explore('Ranges') },
-            { icon: Share2, name: 'Military Map', text: 'How the armies in this app link and compare.', open: () => explore('Map') },
-            { icon: Zap, name: 'Kill Chain', text: 'Watch armies go from finding a target to striking it.', open: () => explore('Kill Chain') }
-          ].map((c) => (
-            <button key={c.name} type="button" onClick={c.open} className={`flex flex-col text-left rounded-xl border p-3 sm:p-4 min-w-0 ${t.card}`}>
-              <div className="flex items-start gap-1.5 sm:gap-2">
-                {React.createElement(c.icon, { size: 18, className: `shrink-0 mt-0.5 sm:mt-1 ${t.link}` })}
-                <div className="font-bold text-sm sm:text-lg leading-snug">{c.name}</div>
-              </div>
-              <div className={`mt-1 text-xs sm:text-sm line-clamp-3 sm:line-clamp-none ${t.muted}`}>{c.text}</div>
-            </button>
-          ))}
-        </div>
-      </div>
 
       <Card>
         {resume || next ? (
@@ -1686,22 +1665,35 @@ const WORLD_ARMIES = REGIONS.flatMap((r) => r.armies).filter((c) => ALL_COUNTRIE
 
 // On Learn, below the course: where the depth is. New learners are pointed there after Part 1.
 function WorldPointer() {
-  const { t, state, go } = useApp();
+  const { t, state, go, lib, setLib } = useApp();
   const part1 = lessonsOf((ALL_TOPICS.find((x) => x.part === 1 && !x.country) || {}).key);
   const part1Done = part1.length > 0 && part1.every((l) => lessonStatus(l, state).passed);
-  const text = state.track === 'new' && !part1Done
-    ? 'When you have finished Part 1, go deeper in World: how other armies do it, and what recent conflicts have taught.'
-    : WORLD_ARMIES.length + ' armies, grouped by region, and ' + LIVE_CONFLICTS.length + ' conflicts with their lessons.';
+  const worldText = state.track === 'new' && !part1Done
+    ? 'After Part 1: how other armies do it, recent conflicts and the latest developments.'
+    : WORLD_ARMIES.length + ' armies by region, ' + LIVE_CONFLICTS.length + ' conflicts, Developments and Key Insights.';
+  const cards = [
+    { name: 'World', Icon: Globe, text: worldText, open: () => go('world') },
+    { name: 'Explore', Icon: Compass, text: 'Videos, Ranges, Kill Chain, Compare and more, across every army.', open: () => { setLib({ ...lib, tab: 'Home' }); go('library'); } }
+  ];
   return (
-    <button type="button" onClick={() => go('world')} className={`w-full text-left p-4 rounded-xl border ${t.card}`}>
-      <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Go deeper</div>
-      <div className="mt-0.5 flex items-center gap-2 font-bold text-lg"><Globe size={18} /> World</div>
-      <div className={`mt-1 text-sm ${t.muted}`}>{text}</div>
-    </button>
+    <div>
+      <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>Go deeper</div>
+      <div className="grid grid-cols-2 gap-2 sm:gap-3">
+        {cards.map((c) => (
+          <button key={c.name} type="button" onClick={c.open} className={`flex flex-col text-left rounded-xl border p-3 sm:p-4 min-w-0 ${t.card}`}>
+            <div className="flex items-start gap-1.5 sm:gap-2">
+              {React.createElement(c.Icon, { size: 18, className: `shrink-0 mt-0.5 sm:mt-1 ${t.link}` })}
+              <div className="font-bold text-sm sm:text-lg leading-snug">{c.name}</div>
+            </div>
+            <div className={`mt-1 text-xs sm:text-sm ${t.muted}`}>{c.text}</div>
+          </button>
+        ))}
+      </div>
+    </div>
   );
 }
 
-// Developments now lives in World as News (owner, 3 Dec 2026); older links land there too.
+// Developments now lives in World (owner, 3 Dec 2026); older links land there too.
 const WORLD_SECTIONS = ['Armies', 'Conflicts', 'Developments', 'Key Insights'];
 const openWorld = (go, sec, mem) => { Object.assign(VIEW_MEMORY, { 'world.sec': sec }, mem || {}); go('world'); };
 
