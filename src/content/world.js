@@ -3,13 +3,23 @@
 // since the core course in Learn is built on it). A conflict lists entry ids, newest lessons first; an id that
 // no longer exists is skipped. Add a new army to its region here, and a new case study as a conflict.
 export const REGIONS = [
-  { name: 'Americas', armies: ['United States'] },
-  { name: 'Europe', armies: ['Russia', 'Ukraine'] },
-  { name: 'Northeast Asia', armies: ['China', 'Japan', 'North Korea', 'South Korea'] },
-  { name: 'South Asia', armies: ['India'] },
-  { name: 'Southeast Asia', armies: ['Indonesia', 'Malaysia', 'Singapore', 'Thailand'] },
-  { name: 'Oceania', armies: ['Australia'] }
+  { name: 'Americas', armies: ['United States'], centre: [-98, 30] },
+  { name: 'Europe', armies: ['Russia', 'Ukraine'], centre: [32, 52] },
+  { name: 'Northeast Asia', armies: ['China', 'Japan', 'North Korea', 'South Korea'], centre: [122, 37] },
+  { name: 'South Asia', armies: ['India'], centre: [79, 20] },
+  { name: 'Southeast Asia', armies: ['Indonesia', 'Malaysia', 'Singapore', 'Thailand'], centre: [108, 6] },
+  { name: 'Oceania', armies: ['Australia'], centre: [134, -24] }
 ];
+
+// The globe: one tappable dot per army [longitude, latitude] (a capital or the country's middle; Singapore is too small
+// to draw at this scale, so its dot is all it has), and the world outline's name where it differs from the army's.
+// Outline: Natural Earth 1:110m via world-atlas (public domain), public/world-110m.json. Borders are simplified.
+export const ARMY_POINTS = {
+  'United States': [-98, 39], Russia: [37.6, 55.8], Ukraine: [31, 49.2], China: [104, 34], Japan: [138.5, 36.5],
+  'North Korea': [126.9, 40.1], 'South Korea': [127.9, 36.4], India: [78.9, 22], Indonesia: [113, -2.5],
+  Malaysia: [101.9, 4.2], Singapore: [103.82, 1.35], Thailand: [100.9, 15.5], Australia: [134, -25.5]
+};
+export const OUTLINE_NAMES = { 'United States': 'United States of America' };
 
 export const CONFLICTS = [
   {

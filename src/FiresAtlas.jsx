@@ -11,7 +11,7 @@ import {
   CONTENT, FEEDBACK_FORM_URL, APP_LINK, CHANGELOG, PARTS,
   TOPICS, DEVELOPMENTS, EQUIPMENT_LINKS, EQUIPMENT_SPECS, VIDEO_LINKS,
   VIDEO_META, RANGE_DATA, EXERCISES, KILL_CHAINS, APP_DATA,
-  GLOSSARY, LEVELS, LESSONS, CONTEXT, REGIONS, CONFLICTS
+  GLOSSARY, LEVELS, LESSONS, CONTEXT, REGIONS, CONFLICTS, ARMY_POINTS, OUTLINE_NAMES
 } from './content/index.js';
 import { flagSrc } from './content/flags.js';
 
@@ -1697,10 +1697,125 @@ function WorldPointer() {
 const WORLD_SECTIONS = ['Armies', 'Conflicts', 'Developments', 'Key Insights'];
 const openWorld = (go, sec, mem) => { Object.assign(VIEW_MEMORY, { 'world.sec': sec }, mem || {}); go('world'); };
 
+// ---------- The globe in World (owner idea, 3 Dec 2026) ----------
+// d3-geo and topojson-client load from jsDelivr only when World opens; the outline is the site's own file.
+// If any of it fails (offline, blocked), World simply shows the region tiles without the globe.
+const GLOBE_LIBS = ['https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/+esm', 'https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/+esm'];
+let globeLoad = null;
+const loadGlobe = () => {
+  if (!globeLoad) {
+    const imp = (u) => import(/* @vite-ignore */ u);
+    globeLoad = Promise.all([imp(GLOBE_LIBS[0]), imp(GLOBE_LIBS[1]), fetch('world-110m.json').then((r) => { if (!r.ok) throw new Error('outline'); return r.json(); })])
+      .then(([geo, topo, world]) => ({ geo, land: topo.feature(world, world.objects.countries).features }))
+      .catch((e) => { globeLoad = null; throw e; });
+  }
+  return globeLoad;
+};
+const ARMY_OF_OUTLINE = (() => { const m = {}; Object.keys(ARMY_POINTS).forEach((c) => { m[OUTLINE_NAMES[c] || c] = c; }); return m; })();
+const reducedMotion = () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
+
+// Label beside each dot; a few sit elsewhere so close neighbours do not overlap (Malaysia and Singapore).
+const LABEL_SIDE = { Malaysia: 'left', Singapore: 'below', 'North Korea': 'left', Ukraine: 'below' };
+const labelAt = (c, x, y) => (LABEL_SIDE[c] === 'left' ? { x: x - 9, y: y + 4, textAnchor: 'end' }
+  : LABEL_SIDE[c] === 'below' ? { x, y: y + 20, textAnchor: 'middle' } : { x: x + 9, y: y + 4 });
+
+function WorldGlobe({ region, onArmy }) {
+  const { t } = useApp();
+  const [lib, setLib] = useState(null);
+  const [failed, setFailed] = useState(false);
+  const [rot, setRot] = useState(() => VIEW_MEMORY['globe.rot'] || [-100, -25]);
+  const rotRef = useRef(rot);
+  const drag = useRef(null);
+  const moved = useRef(false);
+  const touched = useRef(!!VIEW_MEMORY['globe.rot']);
+  const setR = (r) => { rotRef.current = r; VIEW_MEMORY['globe.rot'] = r; setRot(r); };
+  useEffect(() => { let live = true; loadGlobe().then((x) => live && setLib(x)).catch(() => live && setFailed(true)); return () => { live = false; }; }, []);
+  // Spin slowly until the reader touches it or picks a region.
+  useEffect(() => {
+    if (!lib || region || touched.current || reducedMotion()) return undefined;
+    let id; const step = () => { if (touched.current) return; const r = rotRef.current; setR([r[0] + 0.12, r[1]]); id = requestAnimationFrame(step); };
+    id = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(id);
+  }, [lib, region]);
+  // A region turns the globe to face it.
+  useEffect(() => {
+    const reg = REGIONS.find((r) => r.name === region);
+    if (!lib || !reg) return undefined;
+    touched.current = true;
+    const from = rotRef.current.slice();
+    const to = [-reg.centre[0], -reg.centre[1]];
+    let d0 = ((to[0] - from[0]) % 360 + 540) % 360 - 180;
+    if (reducedMotion()) { setR(to); return undefined; }
+    const t0 = performance.now(); let id;
+    const step = (now) => {
+      const k = Math.min(1, (now - t0) / 900); const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      setR([from[0] + d0 * e, from[1] + (to[1] - from[1]) * e]);
+      if (k < 1) id = requestAnimationFrame(step);
+    };
+    id = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(id);
+  }, [lib, region]);
+
+  if (failed) return null;
+  const S = 400, R = 188;
+  const down = (e) => { drag.current = { x: e.clientX, y: e.clientY, r: rotRef.current.slice() }; moved.current = false; touched.current = true; };
+  const move = (e) => {
+    const d = drag.current; if (!d) return;
+    const dx = e.clientX - d.x, dy = e.clientY - d.y;
+    if (Math.abs(dx) + Math.abs(dy) > 4) moved.current = true;
+    setR([d.r[0] + dx * 0.35, Math.max(-75, Math.min(75, d.r[1] - dy * 0.35))]);
+  };
+  const up = () => { drag.current = null; };
+  const tap = (c) => { if (!moved.current) onArmy(c); };
+  const ocean = t.dark ? '#172554' : '#dbeafe', landC = t.dark ? '#334155' : '#cbd5e1', edge = t.dark ? '#0f172a' : '#f8fafc';
+  const inRegion = (c) => { const reg = REGIONS.find((r) => r.name === region); return !reg || reg.armies.includes(c); };
+  let body = <circle cx={S / 2} cy={S / 2} r={R} fill={ocean} />;
+  if (lib) {
+    const { geo } = lib;
+    const proj = geo.geoOrthographic().scale(R).translate([S / 2, S / 2]).rotate(rot).clipAngle(90);
+    const path = geo.geoPath(proj);
+    const centre = [-rot[0], -rot[1]];
+    body = (
+      <>
+        <path d={path({ type: 'Sphere' })} fill={ocean} />
+        <path d={path(geo.geoGraticule10())} fill="none" stroke={t.dark ? '#1e3a8a' : '#bfdbfe'} strokeWidth="0.5" />
+        {lib.land.map((f, i) => {
+          const army = ARMY_OF_OUTLINE[f.properties.name];
+          const d = path(f); if (!d) return null;
+          return <path key={i} d={d} fill={army ? countryColour(army) : landC} fillOpacity={army ? (inRegion(army) ? 0.9 : 0.35) : 1}
+            stroke={edge} strokeWidth="0.5" onClick={army ? () => tap(army) : undefined} style={army ? { cursor: 'pointer' } : undefined} />;
+        })}
+        {Object.entries(ARMY_POINTS).filter(([c]) => ALL_COUNTRIES.includes(c)).map(([c, p]) => {
+          if (geo.geoDistance(p, centre) > Math.PI / 2 - 0.08) return null;
+          const [x, y] = proj(p); const on = inRegion(c);
+          return (
+            <g key={c} onClick={() => tap(c)} style={{ cursor: 'pointer' }} role="button" aria-label={'Open ' + c}>
+              <circle cx={x} cy={y} r="14" fill="transparent" />
+              <circle cx={x} cy={y} r={on ? 6 : 4} fill={countryColour(c)} stroke="#fff" strokeWidth="1.5" opacity={on ? 1 : 0.6} />
+              {region && on && <text {...labelAt(c, x, y)} fontFamily="system-ui, -apple-system, sans-serif" fontSize="12" fontWeight="700" fill={t.dark ? '#f1f5f9' : '#0f172a'} stroke={t.dark ? '#0f172a' : '#fff'} strokeWidth="3" paintOrder="stroke">{c}</text>}
+            </g>
+          );
+        })}
+      </>
+    );
+  }
+  return (
+    <div className="flex flex-col items-center">
+      <svg viewBox={`0 0 ${S} ${S}`} className="w-full max-w-[340px] select-none" style={{ touchAction: 'pan-y' }} role="img"
+        aria-label="Globe of the armies in this app. Drag to spin; tap a dot to open an army."
+        onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerLeave={up} onPointerCancel={up}>
+        {body}
+      </svg>
+      <div className={`mt-1 text-xs text-center ${t.faint}`}>{lib ? 'Drag to spin. Tap a country or dot to open that army.' : 'Loading the globe…'} Borders are simplified and do not imply any position.</div>
+    </div>
+  );
+}
+
 function WorldView() {
   const { t, state, go, lib, setLib } = useApp();
   const [secRaw, setSec] = useRemembered('world.sec', 'Armies');
   const sec = WORLD_SECTIONS.includes(secRaw) ? secRaw : 'Armies';
+  const [region, setRegion] = useRemembered('world.region', null);
   const openArmy = (c) => {
     const tp = ARMY_TOPIC(c);
     if (tp) go('topic', tp.key);
@@ -1715,7 +1830,16 @@ function WorldView() {
       <div className="flex gap-2" role="group" aria-label="Show">
         {WORLD_SECTIONS.map((x) => <Chip key={x} on={sec === x} onClick={() => setSec(x)}>{x}</Chip>)}
       </div>
-      {sec === 'Armies' && REGIONS.map((r) => {
+      {sec === 'Armies' && (
+        <div className="space-y-3">
+          <WorldGlobe region={region} onArmy={openArmy} />
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Region">
+            <Chip on={!region} onClick={() => setRegion(null)}>All</Chip>
+            {REGIONS.filter((r) => r.armies.some((c) => ALL_COUNTRIES.includes(c))).map((r) => <Chip key={r.name} on={region === r.name} onClick={() => setRegion(r.name)}>{r.name}</Chip>)}
+          </div>
+        </div>
+      )}
+      {sec === 'Armies' && REGIONS.filter((r) => !region || r.name === region).map((r) => {
         const list = r.armies.filter((c) => ALL_COUNTRIES.includes(c));
         if (!list.length) return null;
         return (
@@ -3569,7 +3693,7 @@ function WelcomeView({ first }) {
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
     ['Learn', 'The core course: short lessons on the principles, what, how and why. Questions test ideas, not names, with a hint and a second try.'],
-    ['World', 'Other armies grouped by region, each with its own lessons; recent conflicts and what they taught; Developments; and Key Insights.'],
+    ['World', 'A globe you can spin: tap a region or an army. Each army has its own lessons; plus recent conflicts and what they taught, Developments and Key Insights.'],
     ['Explore', 'The visual tools (Videos, Ranges, Kill Chain, Compare, Military Map, Glossary, Coverage) and every entry, searchable by word, topic, army, force and echelon.'],
     ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, the figures each army publishes for it, the armies that use it and where it was designed.'],
     ['Videos', 'Short clips of the equipment in action, filtered by country and weapon type, and in each equipment card.'],
