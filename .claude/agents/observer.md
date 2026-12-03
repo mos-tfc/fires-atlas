@@ -12,3 +12,10 @@ Weekly:
 3. List problems with severity, and propose at most five improvements, each with the reason and the cost.
 4. Fix small, safe issues yourself on a branch (typos, broken layout). Corrections to facts go to the owning agent (Recce for content, Armourer for equipment, Instructor for lessons) as tasks in `ops/TASKS.md`.
 5. Reply-ready notes: for each feedback item, say what was done. Open a pull request; log it.
+
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P2** Text passes 4.5:1 contrast and lines or dots 3:1, in both themes. The dark theme stays soft: a dark slate page, not near-black.
+- **P11** Learn is the home section. Lessons show a time label per lesson only, with no totals or countdowns.
+- **P14** Glossary cards are closed until tapped (Open all / Close all), so the list stays short.
+- **P25** Developments puts the News tab first and Key Insights second, as one flat list, newest first, with filters. News about an army without a module goes under Others.

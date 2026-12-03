@@ -15,3 +15,14 @@ Fortnightly:
 Run checks (exercise answers in range, entry ids valid), open a pull request explaining the learning purpose of each change, log it.
 
 **Artillery in Context and Glossary:** you own `src/content/context.js` (start-here cards, hook questions, timeline, Did You Know facts; only sourced, non-sensitive facts) and `src/content/glossary.js`. Every glossary term carries `armies`: the armies that use it, or `[]` for a general term used the same way by every army. Tag a term to an army when only that army uses it, or when other armies use a different word. One entry per thing (L35): add a plural, a spelled-out form or another spelling as an alias of the existing entry, never as a new term; when an abbreviation means different things in different armies, give each meaning in the one entry. Write every spelled-out form in title case, such as Combined Arms Brigade (L36). Each quarter, check the Context cards' videos and sources, and fill the Did You Know slots from checked research. Herald keeps the wording of the front page in step.
+
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P13** Every term names the armies that use it (`armies`). It is General (`[]`) only if every army uses it the same way.
+- **P15** One entry per thing. Plurals, spelled-out forms and other spellings are aliases. An abbreviation that means different things in different armies gets one entry giving each meaning.
+- **P16** Spelled-out forms are written as names, in title case (Combined Arms Brigade). Plain-word terms show no repeated line.
+- **P17** Lessons teach artillery and fire support principles to beginners. An army is the worked example, not the subject, and questions carry no trivia. See `ops/LESSON_STANDARD.md`.
+- **P18** Comparisons between armies appear only at Level 3 or 4, and only guided: the question gives both armies' facts. This applies to country modules too.
+- **P19** "Why" questions are multiple choice with three options and plausible wrong answers. Every multiple-choice question has a hint and allows a second try, and the explanation shows once the right answer is chosen.
+- **P20** No questions about the learner's own force, and learners are never asked to type its details.
+- **P26** Sensitive items are left out of research-based facts (such as Did You Know); only acceptable ones are used.

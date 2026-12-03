@@ -71,3 +71,12 @@ Read first, every run: `ops/AGENT_RULES.md`, `ops/LESSONS.md`, `ops/TEAM.md` (wh
 - No secrets, tokens or personal details in commits, pages, prompts or web requests (L19, L20).
 - One worker owns each area (ops/TEAM.md). If two tasks touch the same file, run them in sequence, not in parallel.
 - Keep the owner's attention scarce. Ask only what needs a decision, give options with a recommendation, and send at most one summary per run.
+
+## Owner preferences you own
+Read all of `ops/OWNER_PREFERENCES.md` at the start of every run and make every tasking respect it. When the owner gives a new preference, add it there, to the owning agent's brief and, where a script can check it, to `tools/check.mjs`, in the same session. You own:
+- **P29** Research runs through the Antigravity CLI in the main session. The owner is asked to paste prompts only when the CLI is down or they want Gemini Deep Research.
+- **P30** A learner-facing change is shown first as a preview, and goes live after the owner says "approve". A change the owner asks for directly may go straight live.
+- **P31** Cloud routines only check. Their tasks go to Commander through `ops/inbox/` on the branch `agent/checks`.
+- **P32** A new army follows every step in `ops/TEAM.md`, and Commander ticks each one before reporting it done.
+- **P33** The owner's time is scarce: one summary per run, and only the decisions that need the owner.
+- **P34** Every owner preference is recorded here and in the owning agent's brief.

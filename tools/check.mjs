@@ -187,6 +187,33 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const [k, ex] of missing) warn(`Map: ${k.replace('|', ' and ')} train together (${[...new Set(ex)].join(', ')}) but have no linked entries (Liaison, L34)`);
 }
 
+// Owner preferences that a script can check (ops/OWNER_PREFERENCES.md).
+{
+  // P3: each army colour passes 3:1 on white and on the dark cards (#1e293b).
+  const lum = (h) => { const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((x) => (x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4)); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+  const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
+  const cc = (src.match(/const COUNTRY_COLOUR = \{([^}]*)\}/) || ['', ''])[1];
+  for (const m of cc.matchAll(/'?([A-Za-z ]+)'?:\s*'(#[0-9a-fA-F]{6})'/g)) {
+    const [, army, hex] = m;
+    if (ratio(hex, '#ffffff') < 3 || ratio(hex, '#1e293b') < 3) fail(`Army colour ${army} ${hex} is below 3:1 on white or on the dark cards (P3)`);
+  }
+  // P5: country descriptions stay one short sentence, like China's.
+  for (const tp of D.TOPICS) if (tp.country && String(tp.description || '').length > 260) fail(`Topic ${tp.key}: description is ${tp.description.length} characters; keep it to one sentence of about 250 (P5)`);
+  // P27: every Ranges row is in a group the view shows.
+  for (const r of D.RANGE_DATA) if (!['Guns', 'Mortars', 'Rockets and Missiles'].includes(r.k)) fail(`Range ${r.n}: group "${r.k}" is not shown; use Guns, Mortars, or Rockets and Missiles (P27)`);
+  // P6: systems with neither an official photo nor an approved video.
+  const same = {};
+  const vs = (src.match(/const VIDEO_SAME = \{([^}]*)\}/) || ['', ''])[1];
+  for (const m of vs.matchAll(/'([^']+)':\s*'([^']+)'/g)) same[m[1]] = m[2];
+  const names = new Set(Object.values(D.EQUIPMENT_LINKS).flat().map((k) => k.n));
+  const bare = [...names].filter((n) => {
+    let sp = D.EQUIPMENT_SPECS[n]; if (sp && sp.same) sp = D.EQUIPMENT_SPECS[sp.same];
+    const clips = (D.VIDEO_LINKS[n] || D.VIDEO_LINKS[same[n]] || []).filter((c) => c.ok);
+    return !(sp && sp.w) && !clips.length;
+  });
+  if (bare.length) warn(`${bare.length} systems have neither an official photo nor a video; Armourer looks for clips first (P6): ${bare.join(', ')}`);
+}
+
 // L33: the site serves the committed public/app.js, so it must match a fresh build of src/.
 {
   const { spawnSync } = await import('node:child_process');

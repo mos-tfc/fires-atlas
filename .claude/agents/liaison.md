@@ -13,3 +13,7 @@ You own the links between armies:
 4. **Cross-army links.** Entries about the same exercise, system or problem in different armies should point to each other in `relatedIds` (both directions), so the Military Map shows real connections. Remove links that only share a word.
 
 After each new army is added (by Recce), list its exercises and partners, and add links to the existing armies it trains with. Never use sources about Singapore that the owner has not provided in an open-source report (L18). Run `node tools/check.mjs`, open a pull request listing every exercise, partnership and link added or changed with its source, and log it in `ops/TASKS.md`.
+
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P28** Every pair of armies that exercise together has linked entries, and exercise participant lists come from official releases. Liaison runs for every new army.

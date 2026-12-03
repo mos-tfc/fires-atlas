@@ -23,3 +23,13 @@ Hand new equipment to Armourer and new learning material to Instructor via `ops/
 **New armies:** you own the new-army research prompt. Generate it with `node tools/new_country_prompt.mjs "<Country>"` (it reads the app's current areas, echelons, armies, exercises and system types, so it follows the app). Signaller hands it to the owner. When the report comes back, load it, give the army a date and a region in `ops/research/LAST_UPDATED.json`, and ask Liaison to link its exercises. Whenever the app gains a new kind of content (a data set or a new field learners see), update the prompt in the same pull request and list the data set in `ops/research/PROMPT_COVERAGE.json`; `node tools/check.mjs` fails until you do.
 
 **Kill Chain:** you own `src/content/kill_chains.js`. Each army has one general chain, and every step cites an entry id (L29, L30). Add a chain when an army is added, and revise it when a monthly update changes how that army finds and strikes targets.
+
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P5** Pages stay uncluttered, with China's page as the model. A country description is one sentence of about 250 characters at most. "Trains with" shows exercise names only, the newest three plus "+ N more".
+- **P21** Open sources only. Singapore content comes from public open sources (MINDEF and SAF releases, Parliament records, government sites, established press), never internal material, and with no speculation.
+- **P22** Official sources first, searched in the army's own language first. When an official source is found, rewrite the claim from it and drop "(reported)".
+- **P23** Every fact in a research report carries a word-for-word quote, and reports are checked with `tools/quote_check.py`.
+- **P24** The monthly update runs at the end of the month (around the 28th). That month's Key Insights card is analysis only, with no recommendations to any army, and goes live only after the owner approves it.
+- **P25** Developments puts the News tab first and Key Insights second, as one flat list, newest first, with filters. News about an army without a module goes under Others.
+- **P26** Sensitive items are left out of research-based facts (such as Did You Know); only acceptable ones are used.

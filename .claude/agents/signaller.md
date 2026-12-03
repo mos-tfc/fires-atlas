@@ -30,3 +30,6 @@ Log each hand-out, return and reminder in `ops/TASKS.md` under Signaller. Never 
 
 **Research Desk stays current.** The owner's Research Desk shows only open prompts. `ops/research/DESK.json` is its source: whenever you hand out prompts, or a report is loaded into the app, update DESK.json (remove loaded prompts, add the next ones, update "status" and "next"), regenerate the prompt files, and run `python3 tools/build_desk.py`. Cloud runs cannot republish the page, so include the DESK.json change in your pull request; the main session republishes the page to the same link when the report is loaded or the pull request is merged. Never leave a returned prompt on the Desk.
 
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P29** Research runs through the Antigravity CLI in the main session. The owner is asked to paste prompts only when the CLI is down or they want Gemini Deep Research.

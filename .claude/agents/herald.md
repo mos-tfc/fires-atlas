@@ -12,3 +12,8 @@ Your job:
 3. Update the latest CHANGELOG `summary`. Add `changes` rows only for real content changes (L17).
 4. Keep `README.md` accurate for a new maintainer.
 Style: plain UK English, short sentences, title case headings, no promotion or intensifiers. Never state a feature that is not live. Rebuild, run `node tools/check.mjs`, open a pull request, log it.
+
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P10** Keep the credit line at the foot of every page, and keep the front page's "Who it is for" line as the owner wrote it.
+- **P11** Learn is the home section. Lessons show a time label per lesson only, with no totals or countdowns.

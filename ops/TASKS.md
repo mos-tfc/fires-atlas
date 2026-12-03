@@ -57,6 +57,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-12-02 · Team set up: Commander (manager) and Engineer added, recce-thailand added, ops/TEAM.md coverage map; Adjutant now reports to Commander; research runs through the Antigravity CLI · Done
 - 2026-12-02 · Cloud routines changed to checks only (owner decision): Weekly Checks and Instructor Checks write task reports to ops/inbox/ on branch agent/checks; Commander reads them each run · Done
 - 2026-12-02 · Singapore–Thailand Map link fixed: Kocha Singa added (MINDEF, 25th and 26th editions), Cobra Gold participants completed (MINDEF 6 Mar 2026), 10 reciprocal entry links. L34 check added · Done
+- 2026-12-03 · ops/OWNER_PREFERENCES.md created: 34 owner preferences, each with its owning agent; every agent brief lists the ones it owns; check.mjs enforces P3, P5, P27 (fail) and P6 (warn) · Done
 ### Engineer
 - 2026-12-02 · tools/check.mjs now fails when public/app.js is out of date (L33) · Done
 ### Herald
@@ -73,6 +74,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-11-21 · Malaysia added from owner's research report: 25 entries, 14 glossary terms, 5 news items, kill chain (drone to ASTROS salvo), 5 range sets; recce-malaysia added · Done
 - 2026-11-20 · Indonesia added from owner's research report: 26 entries, 19 glossary terms, 5 news items, kill chain, 4 range sets; recce-indonesia researcher added · Done
 ### Armourer
+- 2026-12-03 · OPEN (P6, tasked by Commander): find approved-quality clips for the 18 systems with neither an official photo nor a video (listed by `node tools/check.mjs`): JETS, XM1180 C-DAEM, ATLAS II, AN/TMQ-52, 1V12, WS-35, GP155 / GP1, FCCS, AXYS-ISR, Technesis 81mm, SS-80, AS4000, Expal Talos, Truck Mounted Gun (no SIGMA clips, L11), SRAMS, Precision Land Shooter, SAFARI, FAMS. Official channels first; load as ok:false for the owner · Open
 - 2026-11-21 · Singapore: 16 new systems, 6 matched (HIMARS, GMLRS, TPQ-53, ARTHUR, TPQ-36/37); 6 clips pending; origin pills handle 'reported' and 'not disclosed' · Waiting on owner (?review)
 - 2026-11-21 · Malaysia: 25 new systems with specs and country data, 7 matched to existing cards (Malaysia added to their armies), 23 clips pending review; no clip for 11 systems · Waiting on owner (?review)
 - 2026-11-20 · Indonesia: specs, photos and country data for 24 systems; 36 YouTube clips (oEmbed-checked) added as pending; no clip yet for AV-UCF, Pindad Mo-3, Minibe, AXYS-ISR · Waiting on owner (review clips at ?review)

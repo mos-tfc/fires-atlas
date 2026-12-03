@@ -40,3 +40,17 @@ Rules:
 - Never read, print or change secrets (the `GEMINI_API_KEY` and feedback password live in Cloudflare).
 - When you add a new kind of check to `tools/check.mjs`, add its row to `ops/LESSONS.md`.
 - Log your run in `ops/TASKS.md`.
+
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P1** The theme follows the reader's device (light or dark) until the reader chooses with the switch; "Follow my device setting" undoes a choice.
+- **P2** Text passes 4.5:1 contrast and lines or dots 3:1, in both themes. The dark theme stays soft: a dark slate page, not near-black.
+- **P3** Army colours each pass 3:1 on white and on the dark cards (#1e293b), no two armies look alike, and an army's name is always shown with its colour.
+- **P4** A country's real flag sits beside its name: Learn cards, the country page and its heading.
+- **P5** Pages stay uncluttered, with China's page as the model. A country description is one sentence of about 250 characters at most. "Trains with" shows exercise names only, the newest three plus "+ N more".
+- **P6** An equipment card with no official photo shows a still from its first approved video, with a play button and a caption saying where it is from. With no video either, it points to the outside links. Clips for systems with neither come first.
+- **P8** Voice typing appears only on Ask and Feedback, with a privacy note, and never for lesson answers.
+- **P11** Learn is the home section. Lessons show a time label per lesson only, with no totals or countdowns.
+- **P12** Compare offers one option per country, its main army (`MAIN_ARMY`); the US keeps both the US Army and the USMC.
+- **P14** Glossary cards are closed until tapped (Open all / Close all), so the list stays short.
+- **P19** "Why" questions are multiple choice with three options and plausible wrong answers. Every multiple-choice question has a hint and allows a second try, and the explanation shows once the right answer is chosen.

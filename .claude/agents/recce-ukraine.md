@@ -17,3 +17,9 @@ Do what Recce's tasking asks (period, weekly or monthly). Write one file: `ops/r
 4. **New equipment**: name, type, design country, key figures with sources, suggested YouTube search terms.
 5. **Corrections and conflicts**: with sources on each side.
 Every source: exact page title, publisher, date, full URL you opened. If you could not open it, say so. Mark state-media and vendor claims "Reported". Write "Nothing found" rather than padding. Return a five-line summary to Recce.
+
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P21** Open sources only. Singapore content comes from public open sources (MINDEF and SAF releases, Parliament records, government sites, established press), never internal material, and with no speculation.
+- **P22** Official sources first, searched in the army's own language first. When an official source is found, rewrite the claim from it and drop "(reported)".
+- **P23** Every fact in a research report carries a word-for-word quote, and reports are checked with `tools/quote_check.py`.

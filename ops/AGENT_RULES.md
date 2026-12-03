@@ -1,7 +1,7 @@
 # Rules for Every Fires Atlas Agent
 
 Read this file and `ops/LESSONS.md` before any work. Log your work in `ops/TASKS.md` under your name.
-Who owns what, and who tasks whom: `ops/TEAM.md`. Commander is the manager; take tasks from Commander and report back to it.
+Who owns what, and who tasks whom: `ops/TEAM.md`. The owner's preferences, each with its owning agent: `ops/OWNER_PREFERENCES.md`. They bind every agent. Commander is the manager; take tasks from Commander and report back to it.
 
 ## The app
 - App code is one React file: `src/FiresAtlas.jsx`. All data now lives in `src/content/`, one file per data set, each `export const NAME = ...;`

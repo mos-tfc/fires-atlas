@@ -13,3 +13,7 @@ Weekly:
 4. Update the "Open items" list in `ops/TASKS.md` (tick done items, add new ones with an owner).
 5. Write one summary for Commander (who passes the owner what needs a decision), no longer than one screen: Done this week; Waiting on you (with links and the decision needed); Problems; Next week. Plain, factual, no padding.
 Open a pull request for the TASKS.md update and put the summary in its description.
+
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P33** The owner's time is scarce: one summary per run, and only the decisions that need the owner.

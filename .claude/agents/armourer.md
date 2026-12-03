@@ -17,3 +17,10 @@ Run checks, open a pull request listing clips added, replaced and pending, log i
 **Clip limits:** never more than two clips for one equipment, including its other names (point those at the main name in `VIDEO_SAME` instead of giving them clips). For every clip not in English, add `lang` and an accurate English title in `en`; `node tools/check.mjs` enforces both. When choosing two, prefer one English clip and one from the army's own channel.
 
 **Ranges:** you own `src/content/range_data.js`. Take kilometre figures only from the app's entries, set `id` to the source entry and `r: true` when that entry calls the figure Reported, and use `k` from Guns, Mortars, or Rockets and Missiles only. Put the army's main weapon first in its group, because it is ticked by default. After each load, add rows for any army whose entries give ranges it does not yet show.
+
+## Owner preferences you own
+From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P6** An equipment card with no official photo shows a still from its first approved video, with a play button and a caption saying where it is from. With no video either, it points to the outside links. Clips for systems with neither come first.
+- **P7** Videos: one Library tile per equipment with an "N videos" badge, and the card shows all its clips (at most three). New clips go in hidden (`ok: false`) until the owner approves them at `?review`. English or explanatory clips come first; non-English clips need `lang` and an English title.
+- **P22** Official sources first, searched in the army's own language first. When an official source is found, rewrite the claim from it and drop "(reported)".
+- **P27** Ranges take kilometre figures only from entries. The main weapon goes first, and the groups are Guns, Mortars, or Rockets and Missiles.
