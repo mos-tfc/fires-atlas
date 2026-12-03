@@ -429,6 +429,7 @@ function Block({ kind, lines, query, fold }) {
   const label = { what: 'What', how: 'How', why: 'Why' }[kind];
   const list = asList(lines);
   const [shut, setShut] = useState(!!fold && !(query && list.some((l) => String(l).toLowerCase().includes(query))));
+  if (!list.length) return null;
   if (shut) {
     return (
       <button type="button" onClick={() => setShut(false)} className={`w-full text-left pl-4 border-l-4 py-1 ${t[kind]}`}>
