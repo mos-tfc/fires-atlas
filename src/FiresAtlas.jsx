@@ -1980,18 +1980,75 @@ function WorldView() {
   );
 }
 
+// One source in full: title (link), publisher, year, and a label when it speaks for one side (P45).
+function SourceLine({ src, n }) {
+  const { t } = useApp();
+  return (
+    <span className="min-w-0 break-words">
+      {n != null && <span className="font-bold mr-1.5">[{n}]</span>}
+      <a href={src.url} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${t.link}`}>{src.title}</a>
+      <span className={t.muted}>{src.publisher ? ', ' + src.publisher : ''}{src.year && src.year !== 'undated' ? ', ' + src.year : ''}</span>
+      {src.k && <span className="ml-1.5 inline-block align-middle"><Tag tone={/^Official/.test(src.k) ? 'info' : 'warn'}>{src.k}</Tag></span>}
+    </span>
+  );
+}
+
+// A conflict's timeline, like Artillery in Context: tap a date to read more and see its sources.
+const splitEvent = (txt) => {
+  const m = /^(.{3,100}?):\s+(.*)$/.exec(txt || '');
+  const when = m ? m[1] : '';
+  const body = m ? m[2] : txt;
+  const s1 = /^(.+?[.!?])\s+(?=[A-Z‘“"(])/.exec(body);
+  return { when, head: s1 ? s1[1] : body, more: s1 ? body.slice(s1[0].length) : '' };
+};
+function ConflictTimeline({ cf, rows }) {
+  const { t } = useApp();
+  const [sel, setSel] = useRemembered('conflict.era.' + cf.id, null);
+  return (
+    <div className={`rounded-xl border p-4 ${t.card}`}>
+      <div className="font-semibold">Timeline</div>
+      <div className={`text-xs mt-0.5 mb-3 ${t.muted}`}>Tap a date to read more and see its sources.</div>
+      <ol className={`border-l-2 pl-4 space-y-1 ${t.border}`}>
+        {rows.map((r, i) => {
+          const ev = splitEvent(r.t); const on = sel === i;
+          return (
+            <li key={i} className="relative">
+              <span className={`absolute -left-[23px] top-3 w-3 h-3 rounded-full ${on ? 'bg-amber-500 ring-4 ring-amber-500/30' : 'bg-teal-500'}`} />
+              <button type="button" onClick={() => setSel(on ? null : i)} aria-expanded={on}
+                className={`w-full text-left rounded-lg px-2 py-1.5 ${on ? t.info : ''}`}>
+                {ev.when && <div className="text-sm font-bold flex items-center gap-1">{ev.when}<ChevronDown size={14} className={`transition-transform ${on ? 'rotate-180' : ''} ${t.muted}`} /></div>}
+                <div className={`text-sm ${on ? '' : t.muted}`}>{ev.head}</div>
+              </button>
+              {on && (
+                <div className="px-2 pb-2">
+                  {ev.more && <p className="text-sm leading-relaxed max-w-[70ch]">{ev.more}</p>}
+                  <div className={`mt-2 text-xs font-bold uppercase tracking-wide ${t.muted}`}>{asList(r.s).length === 1 ? 'Source' : 'Sources'}</div>
+                  <ul className="mt-1 space-y-1.5">
+                    {asList(r.s).map((src, j) => <li key={j} className="text-sm leading-snug"><SourceLine src={src} /></li>)}
+                  </ul>
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </div>
+  );
+}
+
 // A conflict's case study: one dropdown per part, every line with numbered source links.
 const STUDY_PARTS = [['timeline', 'Timeline'], ['forces', 'Forces and Systems'], ['how', 'How Fires Were Used'], ['lessons', 'Lessons Published'], ['harm', 'Civilian Harm and the Law of Armed Conflict']];
 function CaseStudy({ cf }) {
   const { t } = useApp();
   const [open, setOpen] = useRemembered('conflict.open.' + cf.id, []);
   const study = cf.study || {};
-  const parts = STUDY_PARTS.filter(([k]) => asList(study[k]).length);
-  if (!parts.length) return null;
+  const parts = STUDY_PARTS.filter(([k]) => k !== 'timeline' && asList(study[k]).length);
+  if (!parts.length && !asList(study.timeline).length) return null;
   const flip = (k) => setOpen(open.includes(k) ? open.filter((x) => x !== k) : open.concat(k));
   return (
     <div className="space-y-2">
       <h2 className="text-lg font-bold">Case Study</h2>
+      {asList(study.timeline).length > 0 && <ConflictTimeline cf={cf} rows={study.timeline} />}
       {parts.map(([k, label]) => {
         const isOpen = open.includes(k);
         const rows = asList(study[k]);
@@ -2024,13 +2081,8 @@ function CaseStudy({ cf }) {
                     <div className="text-sm font-bold">Sources</div>
                     <ol className="mt-2 space-y-2">
                       {list.map((src, j) => (
-                        <li key={j} id={'src-' + cf.id + '-' + k + '-' + (j + 1)} className="text-sm leading-snug flex gap-2">
-                          <span className="shrink-0 font-bold">[{j + 1}]</span>
-                          <span className="min-w-0 break-words">
-                            <a href={src.url} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${t.link}`}>{src.title}</a>
-                            <span className={t.muted}>{src.publisher ? ', ' + src.publisher : ''}{src.year && src.year !== 'undated' ? ', ' + src.year : ''}</span>
-                            {src.k && <span className="ml-1.5 inline-block align-middle"><Tag tone={/^Official/.test(src.k) ? 'info' : 'warn'}>{src.k}</Tag></span>}
-                          </span>
+                        <li key={j} id={'src-' + cf.id + '-' + k + '-' + (j + 1)} className="text-sm leading-snug">
+                          <SourceLine src={src} n={j + 1} />
                         </li>
                       ))}
                     </ol>
