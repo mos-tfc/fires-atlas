@@ -3327,9 +3327,9 @@ function WelcomeView({ first }) {
   const start = (track) => { update({ welcomed: true, track: track || null }); if (track === 'new') go('context'); else if (!first) back(); };
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
-    ['Learn', 'Short lessons. Each covers what, how and why, then checks your understanding.'],
-    ['Library', 'Every entry, searchable by country, force, echelon and type, with side-by-side Compare and an A to Z Glossary.'],
-    ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, key figures, the armies that use it and where it was designed.'],
+    ['Learn', 'Short lessons on the principles: what, how and why. Questions test ideas, not names, with a hint and a second try.'],
+    ['Library', 'Every entry, searchable by country, force, echelon and type, with related entries grouped by army, side-by-side Compare and an A to Z Glossary.'],
+    ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, the figures each army publishes for it, the armies that use it and where it was designed.'],
     ['Videos', 'Short clips of the equipment in action, filtered by country and weapon type, and in each equipment card.'],
     ['Ranges and Military Map', 'Weapon ranges as rings, and how the armies link and compare.'],
     ['Kill Chain', 'Watch armies go from finding a target to striking it, step by step, with sourced timings.'],
@@ -3394,7 +3394,11 @@ function WelcomeView({ first }) {
 
       <section className="space-y-3">
         <H>Who It Is For</H>
-        <p className="text-base leading-relaxed">Anyone who studies or practises fire support: gunners, fire support officers, planners, instructors and students.</p>
+        <p className="text-base leading-relaxed">Anyone who studies or practises fire support: gunners, fire support officers, planners, instructors and students. No background is needed: new readers start with a plain-English introduction.</p>
+      </section>
+
+      <section className="space-y-3">
+        <H>What Is Inside</H>
         <div className="grid grid-cols-2 gap-2 sm:gap-3">
           {parts.map(([h, p]) => (
             <div key={h} className={`p-3 rounded-lg border min-w-0 ${t.card}`}>
@@ -3407,7 +3411,7 @@ function WelcomeView({ first }) {
 
       <section className="space-y-3">
         <H>Questions to Carry with You</H>
-        <p className="text-base leading-relaxed max-w-[70ch]">The lessons use the United States as a worked example, because its doctrine is openly published and explains its reasons. As you read, set it against what you know of your own force.</p>
+        <p className="text-base leading-relaxed max-w-[70ch]">The core lessons teach principles, using the United States as the worked example because its doctrine is openly published and explains its reasons. The country modules then show how each army does it. As you read, set both against what you know of your own force.</p>
         <ul className="list-disc pl-5 space-y-2 text-base leading-relaxed">
           <li>How does our own force do this, and why is it different?</li>
           <li>Which of their problems do we share, and which do we not have?</li>
