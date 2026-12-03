@@ -27,3 +27,4 @@ From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
 - **P20** No questions about the learner's own force, and learners are never asked to type its details.
 - **P26** Sensitive items are left out of research-based facts (such as Did You Know); only acceptable ones are used.
 - **P35** Every Learn question must give a general learner a takeaway. Test ideas (purpose, reasons, cause and effect, trade-offs, what to do), never names of roles, codes, units, systems, programmes, formats or documents, and not memorised sequences. Fewer, better questions are fine: retire weak ones rather than force replacements.
+- **P36** A country module's questions stay about that army: no other country in the question, the options or the explanation, unless it is part of that army's own story (such as where it trains). Wrong options never make false claims about real armies or their relationships (for example, "targets are passed to US forces").

@@ -54,3 +54,5 @@ From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
 - **P12** Compare offers one option per country, its main army (`MAIN_ARMY`); the US keeps both the US Army and the USMC.
 - **P14** Glossary cards are closed until tapped (Open all / Close all), so the list stays short.
 - **P19** "Why" questions are multiple choice with three options and plausible wrong answers. Every multiple-choice question has a hint and allows a second try, and the explanation shows once the right answer is chosen.
+- **P37** A glossary term tagged to one army is linked only on that army's cards; general terms link everywhere; with no army known, only general terms link.
+- **P38** Equipment figures follow the army that uses it: where an army publishes its own figures, its cards show them (`byArmy`), citing that army's entry; otherwise the original figures, with a note. Labels must not mislead (a road range is not a firing range).

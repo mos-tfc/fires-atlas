@@ -104,10 +104,15 @@ function TopicIcon({ topic, size, className }) {
     className={`inline-block shrink-0 rounded-[2px] ring-1 ring-black/15 object-cover ${className || ''}`} style={{ width: Math.round(size * 4 / 3), height: size }} />;
   return React.createElement(topicIcon(topic), { size, className });
 }
+// The army a lesson is about: the country of a country topic; Parts 1 to 4 use the US as the worked example.
+const lessonArmy = (lesson) => { const tp = lesson && TOPICS.find((x) => x.key === lesson.topic); return (tp && tp.country) || 'United States'; };
 const topicName = (key) => { const x = TOPICS.find((y) => y.key === key); return x ? (x.country ? x.country + ': ' + x.name : x.name) : key; };
 
 // The spelled-out form, only when it adds something (plain-word terms such as 'Kill chain' have none).
 const fullOf = (g) => (g.full && g.full.toLowerCase() !== String(g.term).toLowerCase() ? g.full : '');
+// A term is linked only where it applies: general terms everywhere; an army's own terms only on that army's cards.
+// With no army known, only general terms are linked, so no term is ever linked to the wrong army.
+const termFits = (g, army) => { const a = asList(g.armies); return !a.length || (!!army && a.includes(army)); };
 // Glossary lookup, including aliases (for example CFL and FSCL).
 const TERMS = Object.create(null);
 GLOSSARY.forEach((g) => {
@@ -325,7 +330,8 @@ function kitAliases(n) {
   });
   return [...out].filter((x) => x.length >= 2);
 }
-function TermScope({ children, kit }) {
+// army: the army the card is about. Glossary terms tagged to other armies are not linked inside it (P37).
+function TermScope({ children, kit, army }) {
   const owners = new Map(); // term or "kit:<name>" -> key of the TermText part that shows it as a link
   const byAlias = Object.create(null);
   // A system may also list short forms the text uses (a: ['THS', 'Krab']).
@@ -333,7 +339,7 @@ function TermScope({ children, kit }) {
   const names = Object.keys(byAlias).sort((x, y) => y.length - x.length);
   // A name may be followed by a plural s (CAESARs) or a hyphenated suffix (Krasnopol-M2, Vulcano-derived).
   const kitRe = names.length ? new RegExp('((?<![\\w/-])(?:' + names.map(escRe).join('|') + '))(?=(?:s|\u2019s|\'s)?(?![\\w/]))') : null;
-  return <TermScopeCtx.Provider value={{ owners, byAlias, kitRe }}>{children}</TermScopeCtx.Provider>;
+  return <TermScopeCtx.Provider value={{ owners, byAlias, kitRe, army }}>{children}</TermScopeCtx.Provider>;
 }
 
 // A card title: equipment names in it open the equipment card. The title comes first in the card,
@@ -350,7 +356,7 @@ function KitTitle({ text, query }) {
       const name = 'kit:' + kit.n, key = myId.current + ':t' + ci;
       if (!scope.owners.has(name)) scope.owners.set(name, key);
       if (scope.owners.get(name) === key) {
-        const open = (e) => { e.stopPropagation(); e.preventDefault(); go('kit', { n: kit.n, q: kit.q }); };
+        const open = (e) => { e.stopPropagation(); e.preventDefault(); go('kit', { n: kit.n, q: kit.q, army: scope.army }); };
         return <span key={ci} role="link" tabIndex={0} title="Photo and key figures" onClick={open}
           onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') open(e); }}
           className={`underline underline-offset-4 cursor-pointer ${t.link}`}>{chunk}</span>;
@@ -380,14 +386,14 @@ function TermText({ text, query }) {
     const kit = scope && scope.byAlias && scope.byAlias[chunk];
     if (kit && ci % 2 === 1) {
       if (claim('kit:' + kit.n, myId.current + ':k' + ci)) {
-        out.push(<button key={'k' + ci} type="button" onClick={(e) => { e.stopPropagation(); go('kit', { n: kit.n, q: kit.q }); }}
+        out.push(<button key={'k' + ci} type="button" onClick={(e) => { e.stopPropagation(); go('kit', { n: kit.n, q: kit.q, army: scope && scope.army }); }}
           className={`font-semibold underline underline-offset-4 ${t.link}`} title="Photo and key figures">{chunk}</button>);
       } else out.push(<Highlight key={'k' + ci} text={chunk} query={query} />);
       return;
     }
     String(chunk).split(TERM_PATTERN).forEach((part, i) => {
       const key = ci + '-' + i;
-      if (TERMS[part] && claim(part, myId.current + ':' + key)) {
+      if (TERMS[part] && termFits(TERMS[part], scope && scope.army) && claim(part, myId.current + ':' + key)) {
         out.push(<button key={key} type="button" onClick={(e) => { e.stopPropagation(); setOpen(open === part ? null : part); }}
           className={`font-semibold underline decoration-dotted underline-offset-4 ${t.term}`}>{part}</button>);
       } else out.push(<Highlight key={key} text={part} query={query} />);
@@ -464,7 +470,7 @@ function EntryCard({ entry, startOpen, query, onClose }) {
   const saveNote = () => { update((s) => ({ notes: { ...s.notes, [entry.id]: draft.trim() } })); setEditing(false); };
 
   return (
-    <TermScope kit={EQUIPMENT_LINKS[entry.id]}>
+    <TermScope kit={EQUIPMENT_LINKS[entry.id]} army={entry.country}>
     <Card className={onClose ? 'relative' : ''}>
       {onClose && <CardCloseX onClose={onClose} />}
       <button type="button" onClick={() => setOpen(!open)} className={`w-full text-left ${onClose ? 'pr-12' : ''}`}>
@@ -1860,7 +1866,7 @@ function EntryStep({ entry, onNext }) {
   const { t } = useApp();
   const [stage, setStage] = useState(0);
   return (
-    <TermScope kit={EQUIPMENT_LINKS[entry.id]}>
+    <TermScope kit={EQUIPMENT_LINKS[entry.id]} army={entry.country}>
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-1.5">
         <Tag>{entry.force}</Tag>
@@ -2023,8 +2029,8 @@ function LessonView({ lessonId }) {
     body = (
       <div className="space-y-4">
         <div className={`text-sm font-bold uppercase tracking-widest ${t.muted}`}>Question {exIndex + 1} of {exercises.length}</div>
-        <Exercise key={exIndex} ex={exercises[exIndex]}
-          onResult={(ok, again) => { setResults((r) => ({ ...r, [exIndex]: ok ? (again ? 'retry' : true) : false })); setAnswered(true); }} />
+        <TermScope army={lessonArmy(lesson)}><Exercise key={exIndex} ex={exercises[exIndex]}
+          onResult={(ok, again) => { setResults((r) => ({ ...r, [exIndex]: ok ? (again ? 'retry' : true) : false })); setAnswered(true); }} /></TermScope>
         {answered && (
           <Btn className="w-full sm:w-auto" onClick={advance}>
             {exIndex + 1 === exercises.length ? 'See the result' : 'Next question'} <ArrowRight size={18} />
@@ -2108,7 +2114,7 @@ function ReviewView() {
       </div>
       <ProgressBar value={pos / queue.length} />
       <div className={`text-sm ${t.muted}`}>From: {item.lesson.title}</div>
-      <Exercise key={item.key + ':' + pos} ex={item.ex} onResult={(ok, again) => record(item.key, ok && !again)} />
+      <TermScope army={lessonArmy(item.lesson)}><Exercise key={item.key + ':' + pos} ex={item.ex} onResult={(ok, again) => record(item.key, ok && !again)} /></TermScope>
       {answered && (
         <Btn className="w-full sm:w-auto" onClick={() => { setPos(pos + 1); setAnswered(false); }}>
           {pos + 1 === queue.length ? 'Finish' : 'Next question'} <ArrowRight size={18} />
@@ -2519,7 +2525,14 @@ function KitCard({ k, onClose }) {
     setWiki('loading');
     wikiLookup(spec.w).then((res) => setWiki(res));
   }, [k.n]);
-  const rows = spec ? asList(spec.r) : [];
+  // Each army's own published figures where they differ (byArmy); otherwise the original figures (P38).
+  const byArmy = (spec && spec.byArmy) || {};
+  const armies = Object.keys(byArmy).sort(byCountry);
+  const origin = VIDEO_META[k.n] && VIDEO_META[k.n].o;
+  const [view, setView] = useState(k.army && byArmy[k.army] ? k.army : '');
+  const rows = view && byArmy[view] ? asList(byArmy[view].r) : spec ? asList(spec.r) : [];
+  const usersOf = VIDEO_META[k.n] ? asList(VIDEO_META[k.n].c) : [];
+  const noOwn = k.army && !byArmy[k.army] && usersOf.includes(k.army) && k.army !== origin;
   const hasPhoto = wiki && typeof wiki === 'object' && wiki.img && !imgFail;
   // Videos sit beside the photo and figures on wider screens; on phones a tab switches between them.
   const clips = videosFor(k.n);
@@ -2590,7 +2603,15 @@ function KitCard({ k, onClose }) {
           <div className={`text-sm p-3 rounded-lg border ${t.info}`}>No photo from an official source in this app yet, and no video. Use Search Wikipedia or Google Images below to see it.</div>
         )}
         <div>
-          <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Key Figures</div>
+          <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Key Figures{view ? ': ' + view : ''}</div>
+          {armies.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5 mb-2" role="group" aria-label="Figures for">
+              <span className={`text-xs ${t.muted}`}>Figures for:</span>
+              <Chip on={!view} onClick={() => setView('')}>{origin ? 'Original (' + origin + ')' : 'Original'}</Chip>
+              {armies.map((a) => <Chip key={a} on={view === a} onClick={() => setView(a)}><span className="inline-flex items-center gap-1"><CountryFlag country={a} size={10} />{a}</span></Chip>)}
+            </div>
+          )}
+          {noOwn && !view && <div className={`mb-2 text-xs ${t.muted}`}>No figures published by {k.army} were found in open sources, so these are the original figures. {k.army}'s own may differ.</div>}
           {rows.length ? (
             <table className="w-full text-sm">
               <tbody>
@@ -2636,7 +2657,7 @@ function KitLinks({ kit }) {
         {rest.map((k, i) => {
           const spec = specsFor(k.n);
           return (
-            <button key={k.n + i} type="button" onClick={() => go('kit', { n: k.n, q: k.q })}
+            <button key={k.n + i} type="button" onClick={() => go('kit', { n: k.n, q: k.q, army: scope && scope.army })}
               className={`flex items-start justify-between gap-2 text-left rounded-lg border px-3 py-2 min-w-0 ${t.border} ${t.card}`}>
               <span className="min-w-0">
                 <span className="block font-semibold leading-snug">{k.n}</span>
@@ -2656,7 +2677,7 @@ function DevelopmentCard({ item, startOpen, onClose }) {
   const { t, go } = useApp();
   const [open, setOpen] = useState(!!startOpen);
   return (
-    <TermScope kit={item.equipment}>
+    <TermScope kit={item.equipment} army={item.country}>
     <Card className={onClose ? 'relative' : ''}>
       {onClose && <CardCloseX onClose={onClose} />}
       <button type="button" onClick={() => setOpen(!open)} className={`w-full text-left ${onClose ? 'pr-12' : ''}`}>

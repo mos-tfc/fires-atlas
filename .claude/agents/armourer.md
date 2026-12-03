@@ -24,3 +24,4 @@ From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
 - **P7** Videos: one Library tile per equipment with an "N videos" badge, and the card shows all its clips (at most three). New clips go in hidden (`ok: false`) until the owner approves them at `?review`. English or explanatory clips come first; non-English clips need `lang` and an English title.
 - **P22** Official sources first, searched in the army's own language first. When an official source is found, rewrite the claim from it and drop "(reported)".
 - **P27** Ranges take kilometre figures only from entries. The main weapon goes first, and the groups are Guns, Mortars, or Rockets and Missiles.
+- **P38** Equipment figures follow the army that uses it: where an army publishes its own figures, its cards show them (`byArmy`), citing that army's entry; otherwise the original figures, with a note. Labels must not mislead (a road range is not a firing range).
