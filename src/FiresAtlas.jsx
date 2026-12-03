@@ -2560,6 +2560,8 @@ function KitCard({ k, onClose }) {
     wikiLookup(spec.w).then((res) => setWiki(res));
   }, [k.n]);
   // Each army's own published figures where they differ (byArmy); otherwise the original figures (P38).
+  // Related reading that is not this card's figures (owner, 3 Dec 2026), folded like Sources.
+  const [showRel, setShowRel] = useState(false);
   const byArmy = (spec && spec.byArmy) || {};
   const armies = Object.keys(byArmy).sort(byCountry);
   const origin = VIDEO_META[k.n] && VIDEO_META[k.n].o;
@@ -2675,6 +2677,20 @@ function KitCard({ k, onClose }) {
             </div>
           )}
         </div>
+        {spec && asList(spec.rel).length > 0 && (
+          <div className="text-sm">
+            <button type="button" onClick={() => setShowRel(!showRel)} aria-expanded={showRel} className={`inline-flex items-center gap-1 text-xs font-bold uppercase tracking-widest ${t.muted}`}>
+              Related ({asList(spec.rel).length}) <ChevronDown size={14} className={showRel ? 'rotate-180' : ''} />
+            </button>
+            {showRel && (
+              <ul className="mt-1 space-y-1.5">
+                {asList(spec.rel).map((x, i) => (
+                  <li key={i}><a href={x.url} target="_blank" rel="noreferrer" className={`italic underline ${t.link}`}>{x.title}</a> ({x.publisher}, {x.year}){x.note && <div className={`text-xs ${t.muted}`}>{x.note}</div>}</li>
+                ))}
+              </ul>
+            )}
+          </div>
+        )}
         <div className="text-sm">
           <a href={specsUrl(k.q)} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${t.link}`}>Search Wikipedia</a>
           {' · '}
