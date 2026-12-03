@@ -2679,15 +2679,49 @@ const CHANGE_KINDS = {
   withdrawn: { label: 'Withdrawn', tone: 'bad' }
 };
 
+// Groups a release's changes by topic (course order), so a long release reads as a short list of dropdowns.
+const groupChanges = (changes) => {
+  const by = {};
+  asList(changes).forEach((c) => { const k = c.topic || '_general'; (by[k] = by[k] || []).push(c); });
+  const order = ALL_TOPICS.map((x) => x.key);
+  return Object.keys(by)
+    .sort((a, b) => (order.indexOf(a) === -1 ? 999 : order.indexOf(a)) - (order.indexOf(b) === -1 ? 999 : order.indexOf(b)))
+    .map((k) => ({ key: k, name: k === '_general' ? 'General' : topicName(k), items: by[k] }));
+};
+const kindCounts = (items) => Object.keys(CHANGE_KINDS)
+  .map((k) => ({ k, n: items.filter((c) => c.kind === k).length }))
+  .filter((x) => x.n > 0);
+
+function ChangeItem({ c }) {
+  const { t, go } = useApp();
+  const kind = CHANGE_KINDS[c.kind] || { label: c.kind || 'Change', tone: 'info' };
+  const entry = ENTRY_BY_ID[c.entryId];
+  return (
+    <li className="flex gap-3">
+      <span className="shrink-0 pt-0.5"><Tag tone={kind.tone}>{kind.label}</Tag></span>
+      <span className="min-w-0 text-sm sm:text-base leading-snug">
+        {entry ? (
+          <button type="button" className={`font-semibold text-left ${t.link}`} onClick={() => go('entry', entry.id)}>{entry.title}</button>
+        ) : <span className="font-semibold">{c.title || (c.topic ? topicName(c.topic) : 'General')}</span>}
+        {(!entry || !/^New entry:/.test(c.summary || '')) && <span className="block">{c.summary}</span>}
+      </span>
+    </li>
+  );
+}
+
 function NewsView() {
-  const { t, state, update, go } = useApp();
+  const { t, state, update } = useApp();
   const unread = isNewer(CONTENT.version, state.seenVersion);
   const records = CHANGELOG.slice().sort((a, b) => (a.version < b.version ? 1 : -1));
+  // Newest release open, older ones closed; every topic group starts closed.
+  const [openVer, setOpenVer] = useRemembered('news.ver', records[0] ? [records[0].version] : []);
+  const [openGroup, setOpenGroup] = useRemembered('news.group', []);
+  const flip = (list, set, k) => set(list.includes(k) ? list.filter((x) => x !== k) : list.concat(k));
   return (
     <div className="space-y-4">
       <div>
         <h1 className="text-2xl font-bold">What's New</h1>
-        <p className={`mt-1 ${t.muted}`}>Content version {CONTENT.version}, released {CONTENT.released}. Content is reviewed against open sources.</p>
+        <p className={`mt-1 ${t.muted}`}>Content version {CONTENT.version}, released {CONTENT.released}. Content is reviewed against open sources. Tap a release or a topic to open it.</p>
       </div>
       <UpdateDue />
       {unread && (
@@ -2699,37 +2733,59 @@ function NewsView() {
           </div>
         </Card>
       )}
-      {records.map((r) => (
-        <Card key={r.version}>
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="text-lg font-bold">Version {r.version}</span>
-            <span className={`text-sm ${t.muted}`}>{r.date}</span>
-            {isNewer(r.version, state.seenVersion) && <Tag tone="info"><Star size={12} /> New for you</Tag>}
+      {records.map((r) => {
+        const isOpen = openVer.includes(r.version);
+        const changes = asList(r.changes);
+        const groups = groupChanges(changes);
+        return (
+          <div key={r.version} className={`rounded-xl border ${t.card}`}>
+            <button type="button" onClick={() => flip(openVer, setOpenVer, r.version)} aria-expanded={isOpen}
+              className="w-full text-left p-4 flex items-start gap-2">
+              <span className="min-w-0 flex-1">
+                <span className="flex flex-wrap items-center gap-2">
+                  <span className="text-lg font-bold">Version {r.version}</span>
+                  <span className={`text-sm ${t.muted}`}>{r.date}</span>
+                  {isNewer(r.version, state.seenVersion) && <Tag tone="info"><Star size={12} /> New for you</Tag>}
+                </span>
+                <span className={`block mt-0.5 text-sm ${t.muted}`}>
+                  {changes.length ? changes.length + (changes.length === 1 ? ' change' : ' changes') + ' across ' + groups.length + (groups.length === 1 ? ' topic' : ' topics') : 'No changes to individual entries'}
+                </span>
+              </span>
+              <ChevronDown size={20} aria-hidden="true" className={`shrink-0 mt-1 transition-transform ${t.muted} ${isOpen ? 'rotate-180' : ''}`} />
+            </button>
+            {isOpen && (
+              <div className="px-4 pb-4 -mt-1 space-y-3">
+                {r.summary && <p className="text-base leading-relaxed max-w-[70ch]">{r.summary}</p>}
+                {groups.length > 0 && (
+                  <div className="space-y-2">
+                    {groups.map((g) => {
+                      const gk = r.version + '|' + g.key;
+                      const gOpen = openGroup.includes(gk);
+                      return (
+                        <div key={g.key} className={`rounded-lg border ${t.card}`}>
+                          <button type="button" onClick={() => flip(openGroup, setOpenGroup, gk)} aria-expanded={gOpen}
+                            className="w-full text-left px-3 py-2.5 flex items-center gap-2">
+                            <span className="min-w-0 flex-1 font-semibold">{g.name}</span>
+                            <span className="flex flex-wrap justify-end gap-1">
+                              {kindCounts(g.items).map((x) => <Tag key={x.k} tone={CHANGE_KINDS[x.k].tone}>{x.n} {CHANGE_KINDS[x.k].label}</Tag>)}
+                            </span>
+                            <ChevronDown size={18} aria-hidden="true" className={`shrink-0 transition-transform ${t.faint} ${gOpen ? 'rotate-180' : ''}`} />
+                          </button>
+                          {gOpen && (
+                            <ul className="px-3 pb-3 space-y-2.5">
+                              {g.items.map((c, i) => <ChangeItem key={i} c={c} />)}
+                            </ul>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            )}
           </div>
-          {r.summary && <p className="mt-1 text-base leading-relaxed max-w-[70ch]">{r.summary}</p>}
-          {asList(r.changes).length === 0 ? (
-            <p className={`mt-2 text-sm ${t.muted}`}>No changes to individual entries in this release.</p>
-          ) : (
-            <ul className="mt-3 space-y-3">
-              {r.changes.map((c, i) => {
-                const kind = CHANGE_KINDS[c.kind] || { label: c.kind || 'Change', tone: 'info' };
-                const entry = ENTRY_BY_ID[c.entryId];
-                return (
-                  <li key={i} className="flex gap-3">
-                    <span className="shrink-0 pt-0.5"><Tag tone={kind.tone}>{kind.label}</Tag></span>
-                    <span className="min-w-0 text-base leading-snug">
-                      {entry ? (
-                        <button type="button" className={`font-semibold text-left ${t.link}`} onClick={() => go('entry', entry.id)}>{entry.title}</button>
-                      ) : <span className="font-semibold">{c.title || (c.topic ? topicName(c.topic) : 'General')}</span>}
-                      <span className="block">{c.summary}</span>
-                    </span>
-                  </li>
-                );
-              })}
-            </ul>
-          )}
-        </Card>
-      ))}
+        );
+      })}
     </div>
   );
 }
