@@ -68,6 +68,6 @@ Owner (decides: clips, new armies, Key Insights, merges of new features, rules)
    - Armourer: specs, clips (`ok: false`) and range rows.
    - Instructor: lessons, exercises and glossary.
    - Liaison: exercises and links to other armies.
-   - Engineer: COUNTRY_COLOUR, MAIN_ARMY, the flag in `src/content/flags.js` and the views.
+   - Engineer: COUNTRY_COLOUR, MAIN_ARMY, the flag in `src/content/flags.js`, the army's region in `src/content/world.js` (World tab) and the views.
 5. Sentry checks the whole change, then Herald updates the front page and What's New.
 6. Commander adds a `recce-<country>` researcher by copying an existing one and changing its scope, sources and search language.

@@ -3,7 +3,7 @@ import {
   Search, BookOpen, GraduationCap, MessageSquare, Settings, ChevronRight, ChevronLeft, ChevronDown,
   Bookmark, FileText, X, Send, CheckCircle2, Info, Lightbulb, Lock, Sun, Moon, RotateCcw, Star,
   ArrowRight, ArrowUp, ArrowDown, Check, Play, Copy, Trash2,
-  Users, Crosshair, Rocket, Plane, Zap, Target, Calculator, Cpu, Shield, Truck, Flag, Share2, Mic, MicOff
+  Users, Crosshair, Rocket, Plane, Zap, Target, Calculator, Cpu, Shield, Truck, Flag, Share2, Mic, MicOff, Globe
 } from 'lucide-react';
 
 // Data (content) now lives in src/content/, one file per data set; see src/content/index.js.
@@ -11,7 +11,7 @@ import {
   CONTENT, FEEDBACK_FORM_URL, APP_LINK, CHANGELOG, PARTS,
   TOPICS, DEVELOPMENTS, EQUIPMENT_LINKS, EQUIPMENT_SPECS, VIDEO_LINKS,
   VIDEO_META, RANGE_DATA, EXERCISES, KILL_CHAINS, APP_DATA,
-  GLOSSARY, LEVELS, LESSONS, CONTEXT
+  GLOSSARY, LEVELS, LESSONS, CONTEXT, REGIONS, CONFLICTS
 } from './content/index.js';
 import { flagSrc } from './content/flags.js';
 
@@ -1435,8 +1435,9 @@ function lessonStatus(lesson, state) {
   return { passed, open: state.freeStudy || prevPassed, best: p ? p.best : null, changed };
 }
 
+// The next lesson in the core course (Parts 1-4). Army modules live in the World tab and are taken in any order.
 function nextLesson(state) {
-  for (const topic of ALL_TOPICS) {
+  for (const topic of ALL_TOPICS.filter((x) => !x.country)) {
     const found = lessonsOf(topic.key).find((l) => {
       const s = lessonStatus(l, state);
       return s.open && !s.passed;
@@ -1549,8 +1550,8 @@ function HomeView() {
           <div className={t.muted}>No lessons have been added yet.</div>
         ) : (
           <>
-            <div className="text-xl font-bold">Every lesson passed</div>
-            <div className={`mt-1 ${t.muted}`}>Keep it fresh in Review, or browse the Library. New content arrives with each monthly update.</div>
+            <div className="text-xl font-bold">Core course complete</div>
+            <div className={`mt-1 ${t.muted}`}>Go deeper with other armies and recent conflicts in World, keep it fresh in Review, or browse the Library.</div>
           </>
         )}
       </Card>
@@ -1563,13 +1564,12 @@ function HomeView() {
       )}
 
       <div>
-        <h2 className="text-lg font-bold mb-3">Topics</h2>
+        <h2 className="text-lg font-bold mb-3">The Course</h2>
         {ALL_TOPICS.length === 0 ? <Empty>No topics have been added yet.</Empty> : (
           <div className="space-y-5">
             {PARTS.map((pt) => {
-              // Country topics (Part 5) run A–Z by country; other parts keep their teaching order.
-              const inPart = ALL_TOPICS.filter((x) => x.part === pt.part)
-                .sort((x, y) => (x.country && y.country ? x.country.localeCompare(y.country) : 0));
+              // Learn holds the core course only; army modules are in the World tab (owner, 3 Dec 2026).
+              const inPart = ALL_TOPICS.filter((x) => x.part === pt.part && !x.country);
               if (inPart.length === 0) return null;
               return (
                 <div key={pt.part}>
@@ -1600,7 +1600,114 @@ function HomeView() {
         )}
       </div>
 
+      <WorldPointer />
+
       <div className={`text-sm ${t.faint}`}>Content version {CONTENT.version}, released {CONTENT.released}.</div>
+    </div>
+  );
+}
+
+// ---------- World: other armies by region, and recent conflicts (owner, 3 Dec 2026) ----------
+const ARMY_TOPIC = (c) => TOPICS.find((x) => x.country === c);
+const conflictEntries = (cf) => uniq(asList(cf.entries)).map((id) => ENTRY_BY_ID[id]).filter(Boolean);
+const LIVE_CONFLICTS = CONFLICTS.filter((cf) => conflictEntries(cf).length > 0);
+const WORLD_ARMIES = REGIONS.flatMap((r) => r.armies).filter((c) => ALL_COUNTRIES.includes(c));
+
+// On Learn, below the course: where the depth is. New learners are pointed there after Part 1.
+function WorldPointer() {
+  const { t, state, go } = useApp();
+  const part1 = lessonsOf((ALL_TOPICS.find((x) => x.part === 1 && !x.country) || {}).key);
+  const part1Done = part1.length > 0 && part1.every((l) => lessonStatus(l, state).passed);
+  const text = state.track === 'new' && !part1Done
+    ? 'When you have finished Part 1, go deeper in World: how other armies do it, and what recent conflicts have taught.'
+    : WORLD_ARMIES.length + ' armies, grouped by region, and ' + LIVE_CONFLICTS.length + ' conflicts with their lessons.';
+  return (
+    <button type="button" onClick={() => go('world')} className={`w-full text-left p-4 rounded-xl border ${t.card}`}>
+      <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Go deeper</div>
+      <div className="mt-0.5 flex items-center gap-2 font-bold text-lg"><Globe size={18} /> World</div>
+      <div className={`mt-1 text-sm ${t.muted}`}>{text}</div>
+    </button>
+  );
+}
+
+function WorldView() {
+  const { t, state, go, lib, setLib } = useApp();
+  const [sec, setSec] = useRemembered('world.sec', 'Armies');
+  const openArmy = (c) => {
+    const tp = ARMY_TOPIC(c);
+    if (tp) go('topic', tp.key);
+    else { setLib({ ...lib, tab: 'Entries', query: '', filters: { country: c } }); go('library'); }
+  };
+  return (
+    <div className="space-y-5">
+      <div>
+        <h1 className="text-2xl font-bold">World</h1>
+        <p className={`mt-1 ${t.muted}`}>Other armies and recent conflicts, for depth when you want it. The core course is in Learn.</p>
+      </div>
+      <div className="flex gap-2" role="group" aria-label="Show">
+        {['Armies', 'Conflicts'].map((x) => <Chip key={x} on={sec === x} onClick={() => setSec(x)}>{x}</Chip>)}
+      </div>
+      {sec === 'Armies' && REGIONS.map((r) => {
+        const list = r.armies.filter((c) => ALL_COUNTRIES.includes(c));
+        if (!list.length) return null;
+        return (
+          <div key={r.name}>
+            <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>{r.name}</div>
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+              {list.map((c) => {
+                const tp = ARMY_TOPIC(c);
+                const ls = tp ? lessonsOf(tp.key) : [];
+                const done = ls.filter((l) => lessonStatus(l, state).passed).length;
+                const n = APP_DATA.filter((e) => e.country === c).length;
+                return (
+                  <button key={c} type="button" onClick={() => openArmy(c)} className={`flex flex-col text-left rounded-xl border p-3 min-w-0 ${t.card}`}>
+                    <div className="flex items-center gap-2 font-bold leading-snug"><CountryFlag country={c} size={16} /><span className="truncate">{c}</span></div>
+                    <div className={`mt-1 text-xs ${t.muted}`}>{tp ? done + '/' + ls.length + ' lessons · ' + n + ' entries' : 'The core course · ' + n + ' entries'}</div>
+                    {tp && ls.length > 0 && <div className="mt-2"><ProgressBar value={done / ls.length} /></div>}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        );
+      })}
+      {sec === 'Armies' && <p className={`text-sm ${t.muted}`}>The United States opens in the Library: the core course in Learn is built on its doctrine.</p>}
+      {sec === 'Conflicts' && (
+        <div className="space-y-3">
+          <p className={`text-sm ${t.muted}`}>What recent fighting has taught about fires, drawn from entries across the armies in this app.</p>
+          {LIVE_CONFLICTS.map((cf) => {
+            const es = conflictEntries(cf);
+            const armies = uniq(es.map((e) => e.country)).sort(byCountry);
+            return (
+              <button key={cf.id} type="button" onClick={() => go('conflict', cf.id)} className={`w-full text-left rounded-xl border p-3 sm:p-4 ${t.card}`}>
+                <div className="font-bold text-base sm:text-lg leading-snug">{cf.name}</div>
+                <div className={`mt-0.5 text-xs ${t.muted}`}>{cf.when} · {es.length} {es.length === 1 ? 'entry' : 'entries'}</div>
+                <div className={`mt-1 text-sm ${t.muted}`}>{cf.blurb}</div>
+                <div className="mt-2 flex flex-wrap items-center gap-1.5">{armies.map((a) => <CountryFlag key={a} country={a} size={12} />)}</div>
+              </button>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function ConflictView({ id }) {
+  const { t } = useApp();
+  const cf = CONFLICTS.find((x) => x.id === id);
+  if (!cf) return <Empty>Not found.</Empty>;
+  const es = conflictEntries(cf);
+  return (
+    <div className="space-y-4">
+      <div>
+        <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Conflict · {cf.when}</div>
+        <h1 className="text-2xl font-bold">{cf.name}</h1>
+        <p className={`mt-1 ${t.muted}`}>{cf.blurb}</p>
+      </div>
+      <div className="grid grid-cols-2 gap-2 sm:gap-3">
+        {es.map((e) => <EntryTile key={e.id} entry={e} />)}
+      </div>
     </div>
   );
 }
@@ -1625,6 +1732,27 @@ function TrainsWith({ country }) {
   );
 }
 
+// An army's page gathers its material: one tap to its entries, kill chain, ranges and videos, already filtered to that army.
+function ArmyShortcuts({ country }) {
+  const { t, go, lib, setLib } = useApp();
+  const tool = (tab, mem) => { Object.assign(VIEW_MEMORY, mem || {}); setLib({ ...lib, tab, ...(tab === 'Entries' ? { query: '', filters: { country } } : {}) }); go('library'); };
+  const chain = KILL_CHAINS.find((c) => c.c === country);
+  const kinds = ['Guns', 'Mortars', 'Rockets and Missiles'].filter((k) => RANGE_DATA.some((x) => x.k === k && x.c === country));
+  const clips = Object.keys(VIDEO_META).some((n) => VIDEO_META[n].c.includes(country) && videosFor(n).length);
+  const items = [
+    { label: 'Entries (' + APP_DATA.filter((e) => e.country === country).length + ')', open: () => tool('Entries') },
+    chain && { label: 'Kill Chain', open: () => tool('Kill Chain', { 'chain.key': chain.key, 'chain.step': 0 }) },
+    kinds.length && { label: 'Ranges', open: () => tool('Ranges', { 'ranges.kind': kinds[0], 'ranges.left': country, 'ranges.sel': null }) },
+    clips && { label: 'Videos', open: () => tool('Videos', { 'videos.country': country, 'videos.kind': null, 'videos.q': '' }) }
+  ].filter(Boolean);
+  return (
+    <div className="mt-3 flex flex-wrap items-center gap-2" role="group" aria-label={'Explore ' + country}>
+      <span className="text-sm font-semibold">Explore:</span>
+      {items.map((x) => <Chip key={x.label} onClick={x.open}>{x.label}</Chip>)}
+    </div>
+  );
+}
+
 function TopicView({ topicKey }) {
   const { t, state, go, lib, setLib } = useApp();
   const topic = TOPICS.find((x) => x.key === topicKey);
@@ -1637,6 +1765,7 @@ function TopicView({ topicKey }) {
         <h1 className="text-2xl font-bold">{topic.name}</h1>
         <p className={`mt-1 ${t.muted}`}>{topic.description}</p>
         {topic.country && EXERCISES.some((x) => x.armies.includes(topic.country)) && <TrainsWith country={topic.country} />}
+        {topic.country && <ArmyShortcuts country={topic.country} />}
       </div>
       {list.length === 0 && <Empty>Lessons for this topic have not been added yet. Its entries are in the Library.</Empty>}
       {LEVELS.map((lv) => {
@@ -3349,7 +3478,8 @@ function WelcomeView({ first }) {
   const start = (track) => { update({ welcomed: true, track: track || null }); if (track === 'new') go('context'); else if (!first) back(); };
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
-    ['Learn', 'Short lessons on the principles: what, how and why. Questions test ideas, not names, with a hint and a second try.'],
+    ['Learn', 'The core course: short lessons on the principles, what, how and why. Questions test ideas, not names, with a hint and a second try.'],
+    ['World', 'Other armies grouped by region, each with its own lessons, and recent conflicts with what they taught. Go deeper when you are ready.'],
     ['Library', 'Every entry, searchable by country, force, echelon and type, with related entries grouped by army, side-by-side Compare and an A to Z Glossary.'],
     ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, the figures each army publishes for it, the armies that use it and where it was designed.'],
     ['Videos', 'Short clips of the equipment in action, filtered by country and weapon type, and in each equipment card.'],
@@ -3367,9 +3497,9 @@ function WelcomeView({ first }) {
           <div className="pt-1 space-y-2">
             <div className="font-semibold">How much do you know about artillery?</div>
             <div className="flex flex-wrap gap-2">
-              <Btn onClick={() => start('new')}><Play size={18} /> I'm new to it</Btn>
-              <Btn kind="ghost" onClick={() => start('some')}>Some military background</Btn>
-              <Btn kind="ghost" onClick={() => start('expert')}>Gunner or staff</Btn>
+              <Btn onClick={() => start('new')}><Play size={18} /> New to Artillery</Btn>
+              <Btn kind="ghost" onClick={() => start('some')}>Some Background</Btn>
+              <Btn kind="ghost" onClick={() => start('expert')}>Gunner</Btn>
             </div>
             <div className={`text-xs ${t.muted}`}>New readers start with a short plain-English introduction. You can change this later in More.</div>
           </div>
@@ -3555,6 +3685,7 @@ function MoreView() {
 
       <Card>
         <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
+          <NavRow icon={<Bookmark size={20} />} label="Saved" hint={state.bookmarks.length + ' saved entries, with your notes'} onClick={() => go('saved')} />
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
           <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<BookOpen size={20} />} label="Coverage" hint="How many entries each army has in each topic" onClick={() => go('coverage')} />
@@ -3573,7 +3704,7 @@ function MoreView() {
           <div className="py-3">
             <div className="font-semibold">Your starting point</div>
             <div className="mt-2 flex flex-wrap gap-2">
-              {[['new', 'New to artillery'], ['some', 'Some background'], ['expert', 'Gunner or staff']].map(([k, label]) => (
+              {[['new', 'New to Artillery'], ['some', 'Some Background'], ['expert', 'Gunner']].map(([k, label]) => (
                 <Chip key={k} on={state.track === k} onClick={() => update({ track: k })}>{label}</Chip>
               ))}
             </div>
@@ -3836,13 +3967,13 @@ function AskView() {
 // ==========================================
 const TABS = [
   { view: 'home', label: 'Learn', Icon: GraduationCap },
+  { view: 'world', label: 'World', Icon: Globe },
   { view: 'library', label: 'Library', Icon: BookOpen },
   { view: 'review', label: 'Review', Icon: RotateCcw },
-  { view: 'saved', label: 'Saved', Icon: Bookmark },
   { view: 'more', label: 'More', Icon: Settings }
 ];
 // The tab that stays lit while a deeper page is open.
-const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'saved', more: 'more', news: 'more', developments: 'more', dev: 'more', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'more' };
+const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'more', more: 'more', world: 'world', conflict: 'world', news: 'more', developments: 'more', dev: 'more', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'more' };
 
 // Counts the visit once per page load, whichever page the reader lands on (not only the welcome page):
 // unique visitors once per browser, ever; visits once per browser per day (Singapore date).
@@ -3891,7 +4022,8 @@ export default function App() {
 
   const due = dueReviews(state).length;
   const unread = isNewer(CONTENT.version, state.seenVersion);
-  const activeTab = TAB_OF[cur.view] || 'home';
+  const topicOfView = cur.view === 'topic' ? TOPICS.find((x) => x.key === cur.param) : cur.view === 'lesson' && LESSON_BY_ID[cur.param] ? TOPICS.find((x) => x.key === LESSON_BY_ID[cur.param].topic) : null;
+  const activeTab = topicOfView && topicOfView.country ? 'world' : TAB_OF[cur.view] || 'home';
   const paramKey = typeof cur.param === 'string' ? cur.param : cur.param ? JSON.stringify(cur.param) : '';
 
   let page;
@@ -3901,6 +4033,8 @@ export default function App() {
   else if (cur.view === 'entry') page = <EntryView key={paramKey} id={cur.param} />;
   else if (cur.view === 'review') page = <ReviewView />;
   else if (cur.view === 'saved') page = <SavedView />;
+  else if (cur.view === 'world') page = <WorldView />;
+  else if (cur.view === 'conflict') page = <ConflictView key={paramKey} id={cur.param} />;
   else if (cur.view === 'news') page = <NewsView />;
   else if (cur.view === 'developments') page = <DevelopmentsView />;
   else if (cur.view === 'context') page = <ContextView />;

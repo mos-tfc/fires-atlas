@@ -13,7 +13,7 @@ const kitCode = src.slice(a, b);
 // kitCode is app code that reads the data by name, so pass the imported data in as arguments.
 const D = new Function(...dataNames, kitCode + `
 return { CONTENT, CHANGELOG, TOPICS, APP_DATA, GLOSSARY, LESSONS, DEVELOPMENTS, EQUIPMENT_LINKS, EQUIPMENT_SPECS,
-  VIDEO_LINKS, VIDEO_META, RANGE_DATA, KILL_CHAINS, EXERCISES, kitAliases };`)(...dataNames.map((n) => CONTENT_MODULE[n]));
+  VIDEO_LINKS, VIDEO_META, RANGE_DATA, KILL_CHAINS, EXERCISES, REGIONS, CONFLICTS, kitAliases };`)(...dataNames.map((n) => CONTENT_MODULE[n]));
 
 const fails = [], warns = [];
 const fail = (m) => fails.push(m), warn = (m) => warns.push(m);
@@ -282,6 +282,13 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const [k, n] of Object.entries(other)) warn(`Lessons ${k}: ${n} questions bring in another army (P36)`);
   for (const [k, r] of Object.entries(byTopic)) if (r.trivia || r.long || r.compare)
     warn(`Lessons ${k}: ${r.trivia} with trivia codes, ${r.long} over 30 words, ${r.compare} naming another army at Level 1-2 (LESSON_STANDARD, L37)`);
+}
+
+// World tab: every army sits in a region, and every conflict lists entries that exist (owner, 3 Dec 2026).
+{
+  const inRegion = new Set(D.REGIONS.flatMap((r) => r.armies));
+  for (const c of new Set(D.APP_DATA.map((e) => e.country))) if (c && c !== 'Others' && !inRegion.has(c)) fail(`World: ${c} has entries but no region in src/content/world.js`);
+  for (const cf of D.CONFLICTS) { const gone = cf.entries.filter((id) => !ids.has(id)); if (gone.length) warn(`World conflict ${cf.id}: entries not found: ${gone.join(', ')}`); }
 }
 
 // L33: the site serves the committed public/app.js, so it must match a fresh build of src/.
