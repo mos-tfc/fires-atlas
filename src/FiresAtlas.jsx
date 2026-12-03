@@ -4040,10 +4040,15 @@ function MoreView() {
           {moving ? <Btn kind="ghost" disabled={!paste.trim()} onClick={restore}>Restore</Btn>
             : <Btn kind="ghost" onClick={() => setMoving(true)}><Copy size={16} /> Move to Another Device</Btn>}
           {confirmReset ? (
-            <>
-              <Btn onClick={() => { update({ ...DEFAULT_STATE, dark: state.dark, themeSet: state.themeSet, seenVersion: CONTENT.version }); setConfirmReset(false); setMessage('Progress cleared.'); }}>Confirm: Clear Everything</Btn>
-              <Btn kind="ghost" onClick={() => setConfirmReset(false)}>Cancel</Btn>
-            </>
+            // A second confirmation, spelling out what goes (owner, 3 Dec 2026). Cancel is the first button.
+            <div role="alertdialog" aria-label="Clear your progress?" className={`w-full p-3 rounded-lg border space-y-2 ${t.bad}`}>
+              <div className="font-bold">Clear your progress?</div>
+              <p className="text-sm">This deletes, on this device: {passed} passed {passed === 1 ? 'lesson' : 'lessons'}, {Object.keys(state.review).length} review {Object.keys(state.review).length === 1 ? 'question' : 'questions'}, {state.bookmarks.length} saved {state.bookmarks.length === 1 ? 'entry' : 'entries'} and {Object.values(state.notes).filter(Boolean).length} {Object.values(state.notes).filter(Boolean).length === 1 ? 'note' : 'notes'}. It cannot be undone. To keep a copy, press Cancel, then Move to Another Device.</p>
+              <div className="flex flex-wrap gap-2">
+                <Btn kind="ghost" onClick={() => setConfirmReset(false)}>Cancel</Btn>
+                <Btn onClick={() => { update({ ...DEFAULT_STATE, dark: state.dark, themeSet: state.themeSet, seenVersion: CONTENT.version, welcomed: true, track: state.track }); setConfirmReset(false); setMessage('Progress cleared.'); }}><Trash2 size={16} /> Yes, Clear Everything</Btn>
+              </div>
+            </div>
           ) : <Btn kind="ghost" onClick={() => setConfirmReset(true)}><Trash2 size={16} /> Clear Progress</Btn>}
         </div>
         {message && <div className={`mt-2 text-sm ${t.muted}`}>{message}</div>}
