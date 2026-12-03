@@ -2731,10 +2731,17 @@ function ChangeItem({ c }) {
 function NewsView() {
   const { t, state, update } = useApp();
   const unread = isNewer(CONTENT.version, state.seenVersion);
-  const records = datedUpdates();
+  const all = datedUpdates();
+  // Month chips, newest first; the newest month is shown first. 'All' lists every date.
+  const FULL_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const monthOf = (d) => (d || '').slice(0, 7);
+  const monthName = (m) => FULL_MONTHS[+m.slice(5, 7) - 1] + ' ' + m.slice(0, 4);
+  const months = [...new Set(all.map((r) => monthOf(r.date)))].sort().reverse();
+  const [month, setMonth] = useRemembered('news.month', months[0] || 'All');
+  const records = month === 'All' ? all : all.filter((r) => monthOf(r.date) === month);
   const keyOf = (r) => r.version + '@' + r.date;
   // Newest update open, older ones closed; every topic group starts closed.
-  const [openVer, setOpenVer] = useRemembered('news.open', records[0] ? [keyOf(records[0])] : []);
+  const [openVer, setOpenVer] = useRemembered('news.open', all[0] ? [keyOf(all[0])] : []);
   const [openGroup, setOpenGroup] = useRemembered('news.group', []);
   const flip = (list, set, k) => set(list.includes(k) ? list.filter((x) => x !== k) : list.concat(k));
   return (
@@ -2744,6 +2751,14 @@ function NewsView() {
         <p className={`mt-1 ${t.muted}`}>Content version {CONTENT.version}, released {CONTENT.released}. Content is reviewed against open sources. Tap a date or a topic to open it.</p>
       </div>
       <UpdateDue />
+      {months.length > 1 && (
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by month">
+          {months.map((m) => (
+            <Chip key={m} on={month === m} onClick={() => setMonth(m)}>{monthName(m)} ({all.filter((r) => monthOf(r.date) === m).length})</Chip>
+          ))}
+          <Chip on={month === 'All'} onClick={() => setMonth('All')}>All</Chip>
+        </div>
+      )}
       {unread && (
         <Card>
           <div className="font-bold">New and Updated labels are showing in Explore</div>
