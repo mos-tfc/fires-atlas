@@ -117,7 +117,9 @@ ${list || '<p>No feedback yet.</p>'}</body></html>`;
 
 // ---------- shared totals ----------
 // GET /api/count/<name> reads a total; POST adds one. Totals carried over from the earlier counter service on 19 Nov 2026.
-const COUNT_START = { supporters: 7, visits: 27 };
+// visits: each browser once per day (public total). visitors: each browser once, ever (private).
+// visitors starts at 44: the old 'visits' total on 3 Dec 2026, when it still counted each browser once, ever.
+const COUNT_START = { supporters: 7, visits: 27, visitors: 44 };
 // Singapore date (UTC+8), daysAgo days back, as YYYY-MM-DD.
 function sgDate(daysAgo) {
   return new Date(Date.now() + 8 * 3600 * 1000 - daysAgo * 86400 * 1000).toISOString().slice(0, 10);
@@ -133,6 +135,8 @@ async function adminStats(request, env) {
   if (!env.FEEDBACK) return new Response('Storage is not set up yet.', { status: 503 });
   let total = parseInt((await env.FEEDBACK.get('count:visits')) || '', 10);
   if (!Number.isFinite(total)) total = COUNT_START.visits;
+  let uniques = parseInt((await env.FEEDBACK.get('count:visitors')) || '', 10);
+  if (!Number.isFinite(uniques)) uniques = COUNT_START.visitors;
   const days = [];
   for (let i = 0; i < 60; i++) days.push(sgDate(i));
   const vals = await Promise.all(days.map(async (d) => parseInt((await env.FEEDBACK.get('day:visits:' + d)) || '0', 10) || 0));
@@ -140,7 +144,7 @@ async function adminStats(request, env) {
   const today = vals[0];
   const week = vals.slice(0, 7).reduce((a, b) => a + b, 0);
   const month = days.filter((d) => d.slice(0, 7) === days[0].slice(0, 7)).reduce((a, d) => a + byDay[d], 0);
-  const data = { today, last7Days: week, thisMonth: month, total, dates: 'Singapore time; daily tallies start 3 Dec 2026', byDay };
+  const data = { today, last7Days: week, thisMonth: month, total, uniqueVisitors: uniques, dates: 'Singapore time; daily tallies start 3 Dec 2026', byDay };
   if (new URL(request.url).searchParams.get('format') === 'json') {
     return new Response(JSON.stringify(data, null, 2), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
   }
@@ -157,8 +161,9 @@ table{width:100%;border-collapse:collapse;margin-top:16px}td,th{text-align:left;
 <div class="grid"><div class="tile"><div class="n">${fmt(today)}</div><div class="l">Today</div></div>
 <div class="tile"><div class="n">${fmt(week)}</div><div class="l">Last 7 days</div></div>
 <div class="tile"><div class="n">${fmt(month)}</div><div class="l">This month</div></div>
-<div class="tile"><div class="n">${fmt(total)}</div><div class="l">Total (shown publicly)</div></div></div>
-<p>A visit is counted once per browser, the first time it opens Fires Atlas. Dates are Singapore time. Daily tallies start on 3 December 2026; the total includes earlier visits.</p>
+<div class="tile"><div class="n">${fmt(total)}</div><div class="l">Total visits (shown publicly)</div></div>
+<div class="tile"><div class="n">${fmt(uniques)}</div><div class="l">Unique visitors (private)</div></div></div>
+<p>A visit is counted once per browser per day (Singapore time), so refreshing or opening several pages does not add more; coming back on another day does. Unique visitors count each browser once, ever. Until 3 December 2026 each browser was counted only once, so earlier repeat visits are not included. Daily tallies start on 3 December 2026.</p>
 <table><thead><tr><th>Date</th><th>Visits</th></tr></thead><tbody>${rows}</tbody></table></body></html>`;
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' } });
 }

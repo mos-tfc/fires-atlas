@@ -3312,8 +3312,6 @@ function WelcomeView({ first }) {
     if (!counterBase()) return undefined;
     let live = true;
     counter('get', 'supporters').then((n) => { if (live) setSupporters(n); }).catch(() => {});
-    const visitedKey = 'fires_atlas_visited_' + COUNTER_ID;
-    if (!remember.get(visitedKey)) counter('hit', 'visits').then(() => remember.set(visitedKey)).catch(() => {});
     return () => { live = false; };
   }, []);
   const support = () => {
@@ -3494,7 +3492,7 @@ const authorMode = (() => {
   } catch (err) { return false; }
 })();
 
-// Public visitor total (the true count from the website's own counter). Today, week and month are on the author's private page.
+// Public total visits (each browser once per day, from the website's own counter). Today, week, month and unique visitors are on the author's private page.
 function VisitTotal() {
   const { t } = useApp();
   const [n, setN] = useState(null);
@@ -3819,7 +3817,23 @@ const TABS = [
 // The tab that stays lit while a deeper page is open.
 const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'saved', more: 'more', news: 'more', developments: 'more', dev: 'more', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'more' };
 
+// Counts the visit once per page load, whichever page the reader lands on (not only the welcome page):
+// unique visitors once per browser, ever; visits once per browser per day (Singapore date).
+const countVisit = () => {
+  if (!counterBase()) return;
+  // Unique visitors: each browser once, ever (the same key as before, so earlier visitors are not counted again).
+  const visitedKey = 'fires_atlas_visited_' + COUNTER_ID;
+  if (!remember.get(visitedKey)) counter('hit', 'visitors').then(() => remember.set(visitedKey)).catch(() => {});
+  // Visits: each browser once per day (Singapore date), so refreshing or opening more pages does not add more.
+  const dayKey = 'fires_atlas_visit_day_' + COUNTER_ID;
+  const sgToday = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+  let lastDay = null;
+  try { lastDay = window.localStorage.getItem(dayKey); } catch (e) { /* storage blocked */ }
+  if (lastDay !== sgToday) counter('hit', 'visits').then(() => { try { window.localStorage.setItem(dayKey, sgToday); } catch (e) { /* storage blocked */ } }).catch(() => {});
+};
+
 export default function App() {
+  useEffect(countVisit, []);
   const [state, update, storageOk] = useStore();
   const [stack, setStack] = useState([{ view: 'home', param: null }]);
   const [lib, setLib] = useState({ tab: 'Entries', query: '', filters: {} });
