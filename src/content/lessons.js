@@ -10427,8 +10427,7 @@ export const LESSONS = [
           ]
         ],
         "reviewed": "P35",
-        "why": "A mobile reserve, regional battalions and Marine artillery each answer a different need across the islands.",
-        "reviewedP36": true
+        "why": "A mobile reserve, regional battalions and Marine artillery each answer a different need across the islands."
       },
       {
         "type": "scenario",

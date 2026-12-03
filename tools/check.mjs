@@ -232,7 +232,9 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
 // L37: lessons follow ops/LESSON_STANDARD.md. Warnings, one line per topic: trivia in questions (specialty codes,
 // document numbers), questions over about 30 words, and other armies named in Level 1 or 2 questions (comparisons belong at Level 3+, guided).
 {
-  const ARMY_WORDS = { 'United States': /\b(US|U\.S\.|American|USMC|Marine Corps)\b/, Russia: /\bRussia/, 'South Korea': /\bSouth Korea|\bROK\b/, Ukraine: /\bUkrain/, China: /\bChin(a|ese)\b|\bPLA\b/, Japan: /\bJapan/, Australia: /\bAustralia/, 'North Korea': /\bNorth Korea/, Indonesia: /\bIndonesia/, Malaysia: /\bMalaysia/, Singapore: /\bSingapore/, India: /\bIndia\b|\bIndian\b/, Thailand: /\bThai/ };
+  const ARMY_WORDS = { 'United States': /\b(US|U\.S\.|United States|American|USMC)\b/, Russia: /\bRussia/, 'South Korea': /\bSouth Korea|\bROK\b/, Ukraine: /\bUkrain/, China: /\bChin(a|ese)\b|\bPLA\b/, Japan: /\bJapan/, Australia: /\bAustralia/, 'North Korea': /\bNorth Korea/, Indonesia: /\bIndonesia/, Malaysia: /\bMalaysia/, Singapore: /\bSingapore/, India: /\bIndia\b|\bIndian\b/, Thailand: /\bThai/ };
+  // Other nations have marines too (Indonesia, Thailand, South Korea): 'Marine Corps' alone is not the US (fixed 3 Dec 2026).
+  for (const t of ['The Marine Corps, part of the Navy', 'Royal Thai Marine Corps', 'ROK Marine Corps']) if (ARMY_WORDS['United States'].test(t)) fail(`check.mjs: '${t}' wrongly read as the US army`);
   const TRIVIA = /\b1[0-9][A-Z]\b|\b0[0-9]{3}\b|\bMOS\b|\b(ATP|FM|JP|TC)\s?\d|\bAFSC\b/;
   const topicArmy = (tp) => (tp && tp.country) || 'United States';
   const byTopic = {};
