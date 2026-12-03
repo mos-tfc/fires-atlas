@@ -1,0 +1,297 @@
+{
+  "jpn-1-1": {
+    "title": "Fires for Island Defence, and the Rules",
+    "objective": "After this lesson you can explain how Japan brings fire to a landing force, and the legal conditions that govern its use of force.",
+    "intro": "Japan plans to defend and retake remote islands, often alongside allies. Strict conditions set by its government govern when it may use force at all.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "jpn-trn-ardb-jtac",
+        "q": "Which US unit trains live with the ARDB’s joint terminal attack controllers?",
+        "options": [
+          "The Marine Corps 5th Air Naval Gunfire Liaison Company",
+          "The 1st Multi-Domain Task Force",
+          "The 75th Ranger Regiment",
+          "The 18th Field Artillery Brigade"
+        ],
+        "answer": 0,
+        "why": "The 2026 training linked ARDB controllers with ANGLICO.",
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "jpn-ttp-allied-fires",
+        "q": "Before Japanese and allied units fire together, what must they agree?",
+        "options": [
+          "Common fire support coordinating measures",
+          "One shared gun type",
+          "A single ammunition stock",
+          "One language"
+        ],
+        "answer": 0,
+        "hint": "What stops two nations' shells landing on each other's troops?",
+        "why": "Agreed measures, set before a crisis, prevent fratricide."
+      },
+      {
+        "type": "order",
+        "entryId": "jpn-ttp-three-conditions",
+        "q": "Japan may use force only if three conditions are met. Put them in the order they are tested.",
+        "steps": [
+          "An armed attack has occurred against Japan, or against a close partner and threatens Japan's survival",
+          "There is no other appropriate means to repel it",
+          "Force is limited to the minimum necessary"
+        ],
+        "why": "All three must be met, and they shape how Japan plans long-range fires."
+      },
+      {
+        "type": "scenario",
+        "entryId": "jpn-ttp-three-conditions",
+        "situation": "An adversary is preparing missiles for launch, but no armed attack has yet occurred.",
+        "q": "Can Japan use its counterstrike capability?",
+        "options": [
+          "No: an armed attack must have begun",
+          "Yes, pre-emptively",
+          "Yes, if the targets are military",
+          "Yes, if the missiles are aimed at Japan"
+        ],
+        "answer": 0,
+        "hint": "What does the first condition require to have happened already?",
+        "why": "Counterstrike may be used only after an armed attack has begun; pre-emptive strike is not permitted."
+      },
+      {
+        "type": "predict",
+        "entryId": "jpn-trn-ardb-jtac",
+        "q": "Why does Japan's amphibious brigade keep its own controllers for air and naval fire?",
+        "options": [
+          "In the first hours of a landing there is little heavy artillery ashore, so it depends on air and naval fire",
+          "Its artillery cannot fire at night",
+          "Aircraft are cheaper than guns"
+        ],
+        "answer": 0,
+        "hint": "What fire support is available before the guns come ashore?",
+        "a": "Its own controllers let the landing force call air and naval fire from the start (analysis).",
+        "why": "Its own controllers let the landing force call air and naval fire from the start (analysis)."
+      }
+    ]
+  },
+  "jpn-1-2": {
+    "title": "Guns, Shells and Supply",
+    "objective": "After this lesson you can explain what Japan's ban on cluster munitions means for its gunners, and how it keeps tracked guns supplied.",
+    "intro": "Japan has given up cluster munitions, and it supplies its tracked guns with armoured ammunition vehicles.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "jpn-pol-cluster",
+        "q": "Why did Japan destroy all its cluster munitions?",
+        "options": [
+          "It joined the international treaty that bans them",
+          "They had expired",
+          "They were too heavy to move",
+          "Its guns could not fire them"
+        ],
+        "answer": 0,
+        "hint": "What did Japan sign up to?",
+        "why": "As a party to the Convention on Cluster Munitions, Japan destroyed its whole stockpile and kept none."
+      },
+      {
+        "type": "match",
+        "entryId": "jpn-pol-cluster",
+        "q": "Match each figure to what it counts.",
+        "pairs": [
+          [
+            "14,011",
+            "Cluster munitions destroyed"
+          ],
+          [
+            "Over 2 million",
+            "Submunitions inside them"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "jpn-eq-type99-arv",
+        "situation": "A tracked self-propelled battery is firing heavily in snow, under shellfire, far from the depot.",
+        "q": "What resupplies it in position?",
+        "options": [
+          "Its armoured, tracked ammunition vehicle, passing rounds by conveyor",
+          "Unarmoured trucks by night",
+          "Helicopters only",
+          "Nothing: it withdraws to reload"
+        ],
+        "answer": 0,
+        "hint": "What can reach a tracked gun across the same ground, under fire?",
+        "why": "Armoured resupply keeps tracked guns firing without going back to the depot."
+      },
+      {
+        "type": "choice",
+        "entryId": "jpn-eq-type99-arv",
+        "q": "Which US vehicle does the same job?",
+        "options": [
+          "M992 FAASV",
+          "M1089 wrecker",
+          "M88A2 HERCULES",
+          "M985 HEMTT"
+        ],
+        "answer": 0,
+        "why": "Both pass rounds to the gun under armour.",
+        "retired": true
+      },
+      {
+        "type": "predict",
+        "entryId": "jpn-pol-cluster",
+        "q": "What does giving up cluster munitions mean for Japanese gunners facing area targets?",
+        "options": [
+          "No cluster shells: they rely on high explosive, guided rounds and other weapons",
+          "They can fire only at point targets",
+          "They use mortars instead of guns"
+        ],
+        "answer": 0,
+        "hint": "What is left once cluster shells are gone?",
+        "a": "Area targets must be handled with unitary high explosive, guided rounds and other weapons.",
+        "why": "Area targets must be handled with unitary high explosive, guided rounds and other weapons."
+      }
+    ]
+  },
+  "jpn-1-3": {
+    "title": "Find, Compute and Train",
+    "objective": "After this lesson you can explain how Japan's digital fire network handles targets, and why its gunners still learn manual methods.",
+    "intro": "Japan's own digital network passes targets from radars and observers to the best battery. Its artillery school teaches the gunnery behind it.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "jpn-eq-fccs",
+        "q": "What does Japan's digital fire network do with a target?",
+        "options": [
+          "Checks it against friendly positions, ranks it, and sends it to the best-placed battery",
+          "Prints it for the commander",
+          "Passes it on by voice",
+          "Stores it for later"
+        ],
+        "answer": 0,
+        "hint": "Who should fire, and is it safe?",
+        "why": "Digital processing removes the delays and errors of passing targets by voice."
+      },
+      {
+        "type": "order",
+        "entryId": "jpn-ttp-tfd",
+        "q": "Put the digital fire direction steps in order.",
+        "steps": [
+          "The fire direction officer enters the round, fuse and target",
+          "The system takes the battery position from inertial navigation",
+          "It computes firing data with weather, wind and propellant temperature",
+          "It sends elevation and direction to each gun"
+        ],
+        "why": "Digital computation speeds the first round and lets dispersed guns mass on one point."
+      },
+      {
+        "type": "scenario",
+        "entryId": "jpn-eq-jtps-p16",
+        "situation": "Enemy mortar bombs are landing near a Japanese battery.",
+        "q": "What does the radar do with the firing point it locates?",
+        "options": [
+          "Sends it through the fire network to cue counter-battery fire",
+          "Stores it for after-action review",
+          "Passes it by voice to the infantry only",
+          "Nothing: it only warns"
+        ],
+        "answer": 0,
+        "hint": "How long will the enemy mortar stay there?",
+        "why": "Counter-battery fire depends on locating the enemy before it moves."
+      },
+      {
+        "type": "choice",
+        "entryId": "jpn-trn-fuji",
+        "q": "Why does Japan train all its gunners at one artillery school?",
+        "options": [
+          "So units from different regional armies use the same procedures and can mass fire together",
+          "There is only one firing range",
+          "To save on instructors",
+          "Because the guns are kept there"
+        ],
+        "answer": 0,
+        "hint": "What happens when units from different regions must fire together?",
+        "why": "One school for gunnery means one set of procedures across the army."
+      },
+      {
+        "type": "predict",
+        "entryId": "jpn-trn-fuji",
+        "q": "Why do Japanese students learn manual chart calculation before the digital system?",
+        "options": [
+          "To understand the gunnery behind the computer, check it, and keep firing if it fails",
+          "Manual methods are faster",
+          "The computer is used only in peacetime"
+        ],
+        "answer": 0,
+        "hint": "What happens if the system is jammed?",
+        "a": "Knowing the manual method lets crews check the computer and carry on without it.",
+        "why": "Knowing the manual method lets crews check the computer and carry on without it."
+      }
+    ]
+  },
+  "jpn-1-4": {
+    "title": "Missiles, Drones and Stockpiles",
+    "objective": "After this lesson you can explain what loitering munitions give Japan's infantry, and why Japan is changing how it buys and stores ammunition.",
+    "intro": "Japan is giving its ground units small attack drones and rebuilding its ammunition stocks for a long war.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "jpn-eq-lm",
+        "q": "Why give loitering munitions to Japan's ground units?",
+        "options": [
+          "They give infantry precision fire beyond their own weapons, without waiting for divisional artillery",
+          "To replace all artillery",
+          "For air defence",
+          "For training only"
+        ],
+        "answer": 0,
+        "hint": "What does an infantry unit lack beyond its rifles' range?",
+        "why": "Small attack drones put precise fire in the infantry's own hands."
+      },
+      {
+        "type": "scenario",
+        "entryId": "jpn-eq-lm",
+        "situation": "An infantry company sees landing craft beyond its direct-fire weapons; divisional artillery is busy elsewhere.",
+        "q": "What can it use itself?",
+        "options": [
+          "Loitering munitions, launched and guided by its own operators",
+          "Only its rifles",
+          "A request to the navy only",
+          "Nothing"
+        ],
+        "answer": 0,
+        "hint": "What can strike beyond the company's direct-fire weapons, without the artillery?",
+        "why": "Loitering munitions give infantry precision fire beyond their own weapons (reported role: landing craft and armour)."
+      },
+      {
+        "type": "choice",
+        "entryId": "jpn-sus-budget",
+        "q": "Why is Japan building protected, dispersed ammunition stores, including in its south-western islands?",
+        "options": [
+          "To hold stocks near the likely fight, spread out so one strike cannot destroy them",
+          "To store ammunition for export",
+          "To reduce the cost of storage",
+          "Because older depots were full"
+        ],
+        "answer": 0,
+        "hint": "Where would a war be fought, and what happens to one big store if it is hit?",
+        "why": "Protected, dispersed stores keep ammunition available close to where it would be needed."
+      },
+      {
+        "type": "predict",
+        "entryId": "jpn-sus-budget",
+        "q": "Why move from yearly orders to multi-year bulk buying of ammunition?",
+        "options": [
+          "Firms expand production lines only if they can count on orders for several years",
+          "Bulk buying is required by law",
+          "Ammunition lasts only one year"
+        ],
+        "answer": 0,
+        "hint": "Would a factory build a new line for a single year's order?",
+        "a": "Steady, multi-year orders steady the supply chain (analysis: stocks and production decide how long a force can fight).",
+        "why": "Steady, multi-year orders steady the supply chain (analysis: stocks and production decide how long a force can fight)."
+      }
+    ]
+  }
+}

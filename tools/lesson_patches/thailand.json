@@ -1,0 +1,314 @@
+{
+  "tha-1-1": {
+    "title": "Organisation, Observers and the Artillery Center",
+    "objective": "After this lesson you can explain how Thailand organises its artillery to reinforce any region, and how its observers turn contact into fire.",
+    "intro": "Thailand keeps direct-support artillery in its divisions and heavy guns and rockets in one army-level division that can reinforce any region.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "tha-org-overview",
+        "q": "Match each need to the part of Thai artillery that meets it.",
+        "pairs": [
+          [
+            "Reinforce any region with self-propelled guns and rockets",
+            "The army-level artillery division"
+          ],
+          [
+            "Direct support for each infantry division",
+            "Artillery regiments inside the divisions"
+          ],
+          [
+            "Amphibious and coastal fire",
+            "The marines' own artillery regiment"
+          ],
+          [
+            "Doctrine, schooling and annual training",
+            "The artillery centre"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Heavy assets are held centrally so they can go where the crisis is."
+      },
+      {
+        "type": "scenario",
+        "entryId": "tha-org-overview",
+        "situation": "Fighting breaks out on one stretch of the border and the local region needs more long-range fire.",
+        "q": "Which feature of Thai organisation helps most?",
+        "options": [
+          "The army-level artillery division holds guns and rockets that can reinforce any region",
+          "Every infantry division already owns long-range rockets",
+          "Air strikes replace artillery along the border",
+          "Fire support can only be used in the region that owns it"
+        ],
+        "answer": 0,
+        "hint": "Where are the heavy guns and rockets held?",
+        "why": "Holding them in one division lets the army send them to a border crisis, as in 2025."
+      },
+      {
+        "type": "scenario",
+        "entryId": "tha-ttp-observers",
+        "situation": "An advance guard meets the enemy on the road. Its leading company needs fire at once.",
+        "q": "How does Thai doctrine get that fire quickly?",
+        "options": [
+          "A forward observer squad with the leading company calls fire straight to the supporting battery",
+          "The company asks brigade, which tasks the artillery the next day",
+          "The battery waits until it has a fully surveyed position",
+          "Only the infantry's own mortars may fire on contact"
+        ],
+        "answer": 0,
+        "hint": "Who is already with the lead company?",
+        "why": "Observers travelling with the lead companies remove a layer of command delay."
+      },
+      {
+        "type": "choice",
+        "entryId": "tha-trn-artillery-center",
+        "q": "Why keep the artillery school, the artillery division and the gun factory together at Lopburi?",
+        "options": [
+          "It ties training, doctrine and local gun assembly closely together",
+          "Lopburi has the only firing range",
+          "It is cheaper to guard",
+          "Guns cannot be moved elsewhere"
+        ],
+        "answer": 0,
+        "hint": "What can schools, units and factories do when they sit side by side?",
+        "why": "Being together links what is taught, how units fight and what the factory builds."
+      }
+    ]
+  },
+  "tha-1-2": {
+    "title": "Guns, Rockets and Drones",
+    "objective": "After this lesson you can explain why Thailand builds and buys its fire support from several sources, and what guidance and home-built drones give it.",
+    "intro": "Thailand assembles guns at home, develops guided rockets with foreign partners and builds its own attack drones.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "tha-eq-atmg",
+        "q": "Match each system to where its design comes from.",
+        "pairs": [
+          [
+            "M758 ATMG",
+            "Israel’s ATMOS 2000, assembled at Lopburi"
+          ],
+          [
+            "DTI-1G",
+            "Chinese technology transfer, developed by Thailand’s DTI"
+          ],
+          [
+            "D11A",
+            "Israel’s PULS, localised by DTI"
+          ],
+          [
+            "CAESAR",
+            "France"
+          ],
+          [
+            "KB-5E",
+            "Thai Aviation Industries"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "tha-eq-dti1g",
+        "q": "Why does guidance matter for Thailand's new rocket launcher?",
+        "options": [
+          "It turns an area rocket into a precise deep-strike weapon that needs fewer rounds and lowers the risk to civilians",
+          "It doubles the number of tubes",
+          "It removes the need for a crew",
+          "It lets the rocket fly without fuel"
+        ],
+        "answer": 0,
+        "hint": "What does an unguided rocket salvo do around its target?",
+        "why": "Guidance means fewer rockets for the same effect, and less harm nearby."
+      },
+      {
+        "type": "choice",
+        "entryId": "tha-eq-himars-plan",
+        "q": "Why does Thailand field rocket systems from several different countries?",
+        "options": [
+          "It balances between suppliers while seeking proven, air-portable precision rockets",
+          "Rules require several suppliers",
+          "Each region chooses its own",
+          "It has no rocket units"
+        ],
+        "answer": 0,
+        "hint": "What risk comes from depending on one supplier?",
+        "why": "Buying from several sources spreads the risk, while Thailand seeks proven precision rockets."
+      },
+      {
+        "type": "choice",
+        "entryId": "tha-eq-kb5e",
+        "q": "Why does Thailand build its own one-way attack drones?",
+        "options": [
+          "A cheap strike tool free of foreign export approvals",
+          "They are faster than any foreign drone",
+          "Foreign drones cannot fly in Thailand",
+          "They replace all artillery"
+        ],
+        "answer": 0,
+        "hint": "What can a foreign supplier withhold in a crisis?",
+        "why": "Home-built drones avoid export approvals and can take risk ahead of crewed aircraft (reported)."
+      }
+    ]
+  },
+  "tha-2-1": {
+    "title": "Position, Weather and Fire Direction",
+    "objective": "After this lesson you can explain how a Thai battery goes from march to fire, and why weather data and automation matter at long range.",
+    "intro": "A battery must fire soon after it halts, and accurately at long range. Drills, weather data and automation all help.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "tha-ttp-hasty-occupation",
+        "q": "Put the emergency occupation in order.",
+        "steps": [
+          "A reconnaissance party moves ahead of the gun column",
+          "The battery receives a fire mission on the march",
+          "The commander picks a firing site beside the route",
+          "The position is fixed by map or by the survey NCO with the aiming instrument",
+          "The fire direction centre computes the first firing data"
+        ],
+        "why": "Standard drills let a battery go from road march to firing quickly."
+      },
+      {
+        "type": "scenario",
+        "entryId": "tha-ttp-met",
+        "situation": "A long-barrelled 155mm battery is firing at 40 km. The upper winds have changed since the last weather report.",
+        "q": "What is the likely effect, and what is the army buying to deal with it?",
+        "options": [
+          "The rounds land well off target; the army is seeking radar weather equipment",
+          "No effect: long-range rounds ignore the wind",
+          "The gun cannot fire until the wind drops",
+          "Only the fuse is affected"
+        ],
+        "answer": 0,
+        "hint": "How long is the shell in the air at 40 km?",
+        "why": "Analysis: at long range, unmeasured upper winds and air density move the fall of shot a long way."
+      },
+      {
+        "type": "choice",
+        "entryId": "tha-eq-fire-direction",
+        "q": "Why does automating fire direction and gun laying help a battery survive?",
+        "options": [
+          "It shortens the time the battery stays in one position",
+          "It makes the guns lighter",
+          "It removes the need for observers",
+          "It lets the battery fire without ammunition"
+        ],
+        "answer": 0,
+        "hint": "What does manual plotting cost in time?",
+        "why": "Less manual plotting means quicker firing and a quicker move away."
+      }
+    ]
+  },
+  "tha-3-1": {
+    "title": "From Towed Guns to Precision Fires",
+    "objective": "After this lesson you can explain why Thailand is moving from towed guns and unguided rockets to mobile guns, guided rockets and drones.",
+    "intro": "Between 2021 and 2026 Thailand's fires shifted towards mobile guns, guided long-range rockets, drones and radars.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "tha-ttp-conops",
+        "q": "Match each step of Thailand’s shift to its date.",
+        "pairs": [
+          [
+            "2024",
+            "Army White Paper sets fire-system priorities to 2037"
+          ],
+          [
+            "13 November 2025",
+            "DTI hands over the DTI-1G and D11A"
+          ],
+          [
+            "December 2025",
+            "Reported: KB-5E used against radars ahead of F-16 strikes"
+          ],
+          [
+            "18 November 2026",
+            "Reported: plan to buy HIMARS announced"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "tha-org-ta-battery",
+        "situation": "Reported: a new launcher can fire rockets out to 150 km and beyond, far further than any observer on the ground can see.",
+        "q": "What does the 2024 plan put alongside long-range weapons to deal with this?",
+        "options": [
+          "Drones for artillery units, target-detection radars and fire direction systems",
+          "More towed 105mm guns",
+          "Larger observer squads only",
+          "Shorter-range rockets"
+        ],
+        "answer": 0,
+        "hint": "What is range worth if no one can see the target?",
+        "why": "As ranges grow, observers on the ground can no longer see targets; drones and radars must find them."
+      },
+      {
+        "type": "choice",
+        "entryId": "tha-ttp-conops",
+        "q": "What exposed Thailand's towed batteries and unguided rocket salvoes?",
+        "options": [
+          "Long-range rockets, drones and air defences spreading in the region",
+          "A shortage of crews",
+          "Ageing barracks",
+          "New training rules"
+        ],
+        "answer": 0,
+        "hint": "What threats can now find and hit slow-moving guns?",
+        "why": "Analysis: a battlefield of drones and long-range fire punishes guns that are slow to move."
+      }
+    ]
+  },
+  "tha-4-1": {
+    "title": "Lessons from 2025: Rockets, Drones and Stockpiles",
+    "objective": "After this lesson you can explain what the 2025 border fighting showed about range, drones and the need to keep production going.",
+    "intro": "Border fighting in 2025 tested Thai artillery and drones in combat, and showed how quickly small stocks run down.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "tha-les-border-2025",
+        "situation": "Enemy 122mm rockets are striking border villages from about 20 km away.",
+        "q": "What advantage do Thailand's long-barrelled wheeled guns offer, and what else is needed?",
+        "options": [
+          "They can fire from beyond the rockets' reach, but faster target finding and precision munitions are still needed",
+          "They make radar and observers unnecessary",
+          "They can stop rockets in flight",
+          "They must move closer than the rockets to fire"
+        ],
+        "answer": 0,
+        "hint": "Compare the two ranges, then ask what protects the villages.",
+        "why": "Analysis: 40 km guns can outrange 20 km rockets, but protecting towns also needs faster target finding and precision."
+      },
+      {
+        "type": "choice",
+        "entryId": "tha-les-drones",
+        "q": "What role are Thailand's attack drones reported to have played in December 2025?",
+        "options": [
+          "Attacking radars and jammers so crewed aircraft could strike with less risk",
+          "Carrying supplies to forward posts",
+          "Laying smoke for infantry",
+          "Replacing all Thai artillery"
+        ],
+        "answer": 0,
+        "hint": "What would crewed aircraft want removed before they attack?",
+        "why": "Reported: cheap drones blinded enemy sensors, letting aircraft keep their larger weapons for hardened targets."
+      },
+      {
+        "type": "choice",
+        "entryId": "tha-sus-lessons",
+        "q": "Why do analysts warn about the first small production batch of Thailand's attack drones?",
+        "options": [
+          "A long fight would use it up unless production can be repeated",
+          "The drones cannot be stored",
+          "The drones need foreign approval to fly",
+          "The air force cannot operate them"
+        ],
+        "answer": 0,
+        "hint": "Small batches deter; what happens when fighting lasts?",
+        "why": "Reported: prototype batches deter in peacetime, but long, intense fighting needs factories or supply agreements behind them."
+      }
+    ]
+  }
+}

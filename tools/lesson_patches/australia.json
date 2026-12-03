@@ -1,0 +1,377 @@
+{
+  "aus-1-1": {
+    "title": "Who Links the Fires, and Who Owns the Guns",
+    "objective": "After this lesson you can explain how Australia joins every kind of fire at combat-team level, and why it fights spread across island frontages.",
+    "intro": "Australia puts small joint fires teams with its combat teams, and plans to fight spread across wide island frontages where guns cannot cover everything.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "aus-org-jft-jfecc",
+        "q": "What does an Australian joint fires team do?",
+        "options": [
+          "Coordinates artillery, mortars, air and naval fire for its combat team",
+          "Fires the guns",
+          "Repairs radios",
+          "Plans logistics"
+        ],
+        "answer": 0,
+        "hint": "Which kinds of fire does the manoeuvre commander need at hand?",
+        "why": "One team at combat-team level coordinates surface, air and naval fire, so the commander has every effect at hand."
+      },
+      {
+        "type": "match",
+        "entryId": "aus-org-brigade-arty",
+        "q": "Match each brigade to its RAA regiment.",
+        "pairs": [
+          [
+            "1st Brigade (Darwin, light)",
+            "8th/12th Regiment"
+          ],
+          [
+            "7th Brigade (Brisbane, motorised)",
+            "1st Regiment"
+          ],
+          [
+            "3rd Brigade (Townsville, armoured)",
+            "4th Regiment"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "aus-les-littoral",
+        "situation": "A brigade is spread across a 1,000 km island frontage. Its towed guns cannot cover every battlegroup, and enemy loitering munitions threaten supporting warships.",
+        "q": "What fire support is most reliable?",
+        "options": [
+          "Aircraft, called in by trained observers and controllers",
+          "Towed artillery moved forward",
+          "Naval gunfire only",
+          "Infantry mortars only"
+        ],
+        "answer": 0,
+        "hint": "Which support can reach a 1,000 km frontage, and which is threatened at sea?",
+        "why": "Dispersed littoral operations outrun towed guns, and warships are at risk, so air support called by skilled controllers is essential."
+      },
+      {
+        "type": "choice",
+        "entryId": "aus-org-10-bde",
+        "q": "Why put long-range strike, air defence and targeting under one fires brigade?",
+        "options": [
+          "One headquarters for strike, protection and targeting supports denial across the sea approaches",
+          "To save on headquarters staff",
+          "To train recruits",
+          "To replace the divisions"
+        ],
+        "answer": 0,
+        "hint": "What must work together to deny the northern approaches?",
+        "why": "Strike, protection and targeting work as one system under one commander."
+      },
+      {
+        "type": "predict",
+        "entryId": "aus-org-jft-jfecc",
+        "q": "Why put army air controllers inside artillery teams rather than rely on the air force?",
+        "options": [
+          "So one team can control air strikes alongside artillery and mortars without waiting for an outside party",
+          "Air force controllers are not trained",
+          "Aircraft are cheaper than guns"
+        ],
+        "answer": 0,
+        "hint": "Who is with the combat team when the air strike is needed?",
+        "a": "Having air controllers in the same team keeps every kind of fire under one forward coordinator.",
+        "why": "Having air controllers in the same team keeps every kind of fire under one forward coordinator."
+      }
+    ]
+  },
+  "aus-1-2": {
+    "title": "Guns, Rockets and What They Fire",
+    "objective": "After this lesson you can explain why Australia is buying ship-killing land missiles, how its law limits munition choices, and why it buys drones in small steps.",
+    "intro": "Australia is adding long-range missiles, armoured guns and drones. Its law bans cluster munitions, even when it fights alongside allies who use them.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "aus-eq-as9",
+        "q": "Which howitzer is the AS9 Huntsman based on?",
+        "options": [
+          "The Korean K9 Thunder",
+          "The US M109A7",
+          "The German PzH 2000",
+          "The French CAESAR"
+        ],
+        "answer": 0,
+        "why": "Hanwha Defence Australia builds it in Geelong.",
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "aus-eq-himars",
+        "q": "Why does Australia want land-based missiles that can hit ships?",
+        "options": [
+          "To give the army a sea-denial role across the approaches to Australia",
+          "To replace the navy",
+          "For air defence",
+          "For training"
+        ],
+        "answer": 0,
+        "hint": "Where would an attack on Australia come from?",
+        "why": "Land missiles that can strike ships let the army help deny the sea approaches."
+      },
+      {
+        "type": "scenario",
+        "entryId": "aus-pol-cluster",
+        "situation": "An Australian observer serves in a coalition with a state that uses cluster munitions. The Australian officer alone chooses the munition for a target.",
+        "q": "May the officer request cluster munitions?",
+        "options": [
+          "No: Australian personnel may not expressly request them when the choice is theirs",
+          "Yes, in coalition operations",
+          "Yes, with the ally's consent",
+          "Yes, against armour only"
+        ],
+        "answer": 0,
+        "hint": "Whose choice is the munition in this case?",
+        "why": "The law protects work in coalitions, but not an Australian request where Australia controls the choice."
+      },
+      {
+        "type": "match",
+        "entryId": "aus-eq-munitions",
+        "q": "Match each target to the round Australia uses against it.",
+        "pairs": [
+          [
+            "General area and point targets",
+            "Ordinary 155mm high explosive"
+          ],
+          [
+            "Armoured vehicles",
+            "Sensor-fused anti-armour shells"
+          ],
+          [
+            "A precise point far behind the lines",
+            "Unitary guided rockets"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "The suite matches allied supply chains and contains no cluster warheads, which Australian law bans."
+      },
+      {
+        "type": "predict",
+        "entryId": "aus-eq-lm",
+        "q": "Why does Australia buy loitering munitions in small steps?",
+        "options": [
+          "With no land borders and fast-changing technology, large buys would date quickly",
+          "They are too expensive to buy in bulk",
+          "Its industry cannot make them"
+        ],
+        "answer": 0,
+        "hint": "How fast does drone technology change?",
+        "a": "Small increments keep up with the threat without over-investing in hardware that dates.",
+        "why": "Small increments keep up with the threat without over-investing in hardware that dates."
+      }
+    ]
+  },
+  "aus-1-3": {
+    "title": "Find, Compute and Decide",
+    "objective": "After this lesson you can explain how Australia finds targets for its guns, and who stays responsible when AI speeds up strikes.",
+    "intro": "Australia layers drones, radars and observers to find targets, and keeps a human responsible for every strike, even when AI helps.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "aus-org-20-regt",
+        "q": "Why is the artillery's surveillance drone launched by catapult and caught by a skyhook line?",
+        "options": [
+          "It needs no runway, so it can work from the field",
+          "It flies faster",
+          "It saves fuel",
+          "It is quieter"
+        ],
+        "answer": 0,
+        "hint": "What does a normal aircraft need to take off and land?",
+        "why": "No runway means the drone can operate close to the guns it serves."
+      },
+      {
+        "type": "choice",
+        "entryId": "aus-ttp-ta-layers",
+        "q": "What is the range of the AN/TPQ-48 counter-mortar radar?",
+        "options": [
+          "10.2 km",
+          "60 km",
+          "2 km",
+          "100 km"
+        ],
+        "answer": 0,
+        "why": "It covers 360 degrees and sets up in under 20 minutes.",
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "aus-ttp-cp",
+        "q": "What does an Australian battery call its fire direction cell?",
+        "options": [
+          "The Command Post, run by a Command Post Officer",
+          "The Fire Direction Center",
+          "The JFECC",
+          "The Gun Line"
+        ],
+        "answer": 0,
+        "why": "Australia keeps Commonwealth terms while using AFATDS.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "aus-ttp-targeting",
+        "situation": "An AI tool flags a target and recommends a long-range rocket strike within seconds.",
+        "q": "Who approves the strike?",
+        "options": [
+          "A human commander, who stays legally responsible",
+          "The AI tool",
+          "The launcher crew, automatically",
+          "Nobody: it is pre-approved"
+        ],
+        "answer": 0,
+        "hint": "Can software be held responsible under the law of war?",
+        "why": "AI supports decisions only; collateral damage estimation and the law of armed conflict still apply."
+      },
+      {
+        "type": "predict",
+        "entryId": "aus-eq-c2",
+        "q": "Why does Australia keep the same version of its fire control software as its main ally?",
+        "options": [
+          "Fire missions pass directly between the two nations' units without workarounds",
+          "It is cheaper",
+          "The software cannot be changed"
+        ],
+        "answer": 0,
+        "hint": "What happens when two nations' systems do not match?",
+        "a": "Matching versions let bilateral missions flow directly; sharing data across services is still the gap.",
+        "why": "Matching versions let bilateral missions flow directly; sharing data across services is still the gap."
+      }
+    ]
+  },
+  "aus-1-4": {
+    "title": "Survive and Sustain",
+    "objective": "After this lesson you can explain how Australia's guns survive counter-fire, why air defence sits in its fires brigade, and why it is making ammunition at home.",
+    "intro": "Drones and precision counter-fire make static gun lines fatal. Long sea routes make ammunition supply a national risk.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "aus-ttp-survive",
+        "q": "Put a self-propelled gun's fire mission in order.",
+        "steps": [
+          "Wait in a concealed hide",
+          "Move to the firing position",
+          "Fire",
+          "Return to cover before counter-battery fire arrives"
+        ],
+        "why": "The gun is exposed only for the moments it takes to fire."
+      },
+      {
+        "type": "choice",
+        "entryId": "aus-eq-ad",
+        "q": "Why does Australia keep ground air defence inside its fires brigade?",
+        "options": [
+          "It protects the rocket launchers and guns as one system",
+          "Air defence crews are gunners by tradition",
+          "It is cheaper",
+          "The air force has no air defence"
+        ],
+        "answer": 0,
+        "hint": "What will the enemy try to hit from the air?",
+        "why": "Air defence inside the fires brigade protects its launchers and guns as part of one system."
+      },
+      {
+        "type": "match",
+        "entryId": "aus-sus-arty-log",
+        "q": "Match each vehicle to the rounds it carries.",
+        "pairs": [
+          [
+            "AS9 Huntsman",
+            "48"
+          ],
+          [
+            "AS10 resupply vehicle",
+            "104"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "aus-sus-gweo",
+        "situation": "Overseas factories are backlogged and the sea routes to Australia could be contested.",
+        "q": "What is Australia building to reduce the risk?",
+        "options": [
+          "Its own guided rocket and 155mm shell production",
+          "More imports",
+          "Smaller stocks",
+          "Nothing"
+        ],
+        "answer": 0,
+        "hint": "What removes the long sea route from the supply chain?",
+        "why": "Making rockets and shells at home reduces exposure to backlogs and contested sea lanes."
+      },
+      {
+        "type": "predict",
+        "entryId": "aus-sus-arty-log",
+        "q": "Why does a self-propelled regiment strain supply more than a towed one?",
+        "options": [
+          "It fires faster and moves further, emptying its racks, and needs fuel, power, spares and repair as well",
+          "It carries no ammunition",
+          "It needs more crew"
+        ],
+        "answer": 0,
+        "hint": "What does a fast, armoured gun use up besides shells?",
+        "a": "Faster guns empty their racks quickly and bring a heavier load of fuel and repair needs.",
+        "why": "Faster guns empty their racks quickly and bring a heavier load of fuel and repair needs."
+      }
+    ]
+  },
+  "aus-1-5": {
+    "title": "Training the Gunners and Testing New Kit",
+    "objective": "After this lesson you can explain how a small army keeps artillery standards consistent, tests new equipment, and controls armed drones.",
+    "intro": "Australia's artillery is small, so it trains at one school and tests new equipment on a few large exercises. Armed drones raise new questions of authority.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "aus-trn-school",
+        "q": "Why does Australia train all its artillery trades at one school?",
+        "options": [
+          "To keep gunnery, communications and range safety to one standard across a small army",
+          "There is only one range",
+          "Instructors refuse to travel",
+          "To keep equipment secret"
+        ],
+        "answer": 0,
+        "hint": "What matters in a small army where everyone must work together?",
+        "why": "One school keeps one standard."
+      },
+      {
+        "type": "scenario",
+        "entryId": "aus-trn-exercises",
+        "situation": "Australia has just received long-range rocket launchers, long-range missiles and a new air defence system, and wants to test them with allies at scale.",
+        "q": "How did Australia test them?",
+        "options": [
+          "On a large coalition exercise, firing alongside allied launchers",
+          "Small unit drills only",
+          "By simulation only",
+          "By waiting several years"
+        ],
+        "answer": 0,
+        "hint": "Where does a small army get large-scale rehearsal?",
+        "why": "A few big coalition exercises are where new fires equipment is tested first."
+      },
+      {
+        "type": "predict",
+        "entryId": "aus-les-fpv-authority",
+        "q": "Why does an armed first-person-view drone raise a question that a mortar or howitzer does not?",
+        "options": [
+          "It puts finding, identifying and striking in one operator's hands, so who may clear the strike must be set out",
+          "It is less accurate",
+          "It cannot be used near friendly troops"
+        ],
+        "answer": 0,
+        "hint": "With a gun, how many people check the target before it is hit?",
+        "a": "The checks between observer and shooter prevent mistakes; cheap drones remove them unless doctrine puts them back (analysis).",
+        "why": "The checks between observer and shooter prevent mistakes; cheap drones remove them unless doctrine puts them back (analysis)."
+      }
+    ]
+  }
+}

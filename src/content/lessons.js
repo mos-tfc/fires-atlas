@@ -9287,8 +9287,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "Fires for Island Defence, and the Rules",
-    "objective": "After this lesson you can explain how Japan brings joint fires to a landing force and the legal conditions on its use of force.",
-    "intro": "Who calls the fires, who fires alongside, and when Japan may strike.",
+    "objective": "After this lesson you can explain how Japan brings fire to a landing force, and the legal conditions that govern its use of force.",
+    "intro": "Japan plans to defend and retake remote islands, often alongside allies. Strict conditions set by its government govern when it may use force at all.",
     "entryIds": [
       "jpn-trn-ardb-jtac",
       "jpn-ttp-allied-fires",
@@ -9306,12 +9306,13 @@ export const LESSONS = [
           "The 18th Field Artillery Brigade"
         ],
         "answer": 0,
-        "why": "The 2026 training linked ARDB controllers with ANGLICO."
+        "why": "The 2026 training linked ARDB controllers with ANGLICO.",
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "jpn-ttp-allied-fires",
-        "q": "What must US and Japanese units agree before firing together?",
+        "q": "Before Japanese and allied units fire together, what must they agree?",
         "options": [
           "Common fire support coordinating measures",
           "One shared gun type",
@@ -9319,18 +9320,19 @@ export const LESSONS = [
           "One language"
         ],
         "answer": 0,
-        "why": "Shared measures prevent fratricide."
+        "hint": "What stops two nations' shells landing on each other's troops?",
+        "why": "Agreed measures, set before a crisis, prevent fratricide."
       },
       {
         "type": "order",
         "entryId": "jpn-ttp-three-conditions",
-        "q": "Put the Three Conditions in order.",
+        "q": "Japan may use force only if three conditions are met. Put them in the order they are tested.",
         "steps": [
-          "An armed attack has occurred against Japan, or against a close partner and threatens Japan’s survival",
+          "An armed attack has occurred against Japan, or against a close partner and threatens Japan's survival",
           "There is no other appropriate means to repel it",
           "Force is limited to the minimum necessary"
         ],
-        "why": "All three must be met."
+        "why": "All three must be met, and they shape how Japan plans long-range fires."
       },
       {
         "type": "scenario",
@@ -9340,17 +9342,26 @@ export const LESSONS = [
         "options": [
           "No: an armed attack must have begun",
           "Yes, pre-emptively",
-          "Yes, if the US agrees",
-          "Yes, against civilian targets only"
+          "Yes, if the targets are military",
+          "Yes, if the missiles are aimed at Japan"
         ],
         "answer": 0,
-        "why": "Pre-emptive strike is not permitted."
+        "hint": "What does the first condition require to have happened already?",
+        "why": "Counterstrike may be used only after an armed attack has begun; pre-emptive strike is not permitted."
       },
       {
         "type": "predict",
         "entryId": "jpn-trn-ardb-jtac",
-        "q": "Why does the amphibious brigade keep its own terminal controllers?",
-        "a": "In the first hours of a landing there is little heavy artillery ashore, so the force depends on air and naval fire, and needs its own controllers to call it in at once."
+        "q": "Why does Japan's amphibious brigade keep its own controllers for air and naval fire?",
+        "options": [
+          "In the first hours of a landing there is little heavy artillery ashore, so it depends on air and naval fire",
+          "Its artillery cannot fire at night",
+          "Aircraft are cheaper than guns"
+        ],
+        "answer": 0,
+        "hint": "What fire support is available before the guns come ashore?",
+        "a": "Its own controllers let the landing force call air and naval fire from the start (analysis).",
+        "why": "Its own controllers let the landing force call air and naval fire from the start (analysis)."
       }
     ],
     "addedIn": "2026.12"
@@ -9361,8 +9372,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Guns, Shells and Supply",
-    "objective": "After this lesson you can describe Japan’s new guns and mortars, its cluster munition ban and armoured resupply.",
-    "intro": "The Type 19, its guided shells, and what Japan gave up.",
+    "objective": "After this lesson you can explain what Japan's ban on cluster munitions means for its gunners, and how it keeps tracked guns supplied.",
+    "intro": "Japan has given up cluster munitions, and it supplies its tracked guns with armoured ammunition vehicles.",
     "entryIds": [
       "jpn-eq-type19",
       "jpn-eq-mortars",
@@ -9374,15 +9385,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "jpn-pol-cluster",
-        "q": "When did Japan finish destroying its cluster munitions?",
+        "q": "Why did Japan destroy all its cluster munitions?",
         "options": [
-          "February 2015",
-          "December 2008",
-          "March 2026",
-          "It has not"
+          "It joined the international treaty that bans them",
+          "They had expired",
+          "They were too heavy to move",
+          "Its guns could not fire them"
         ],
         "answer": 0,
-        "why": "Japan is a party to the Convention on Cluster Munitions."
+        "hint": "What did Japan sign up to?",
+        "why": "As a party to the Convention on Cluster Munitions, Japan destroyed its whole stockpile and kept none."
       },
       {
         "type": "match",
@@ -9397,21 +9409,23 @@ export const LESSONS = [
             "Over 2 million",
             "Submunitions inside them"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "jpn-eq-type99-arv",
-        "situation": "A tracked Type 99 battery is firing heavily in snow, under shellfire, far from the depot.",
+        "situation": "A tracked self-propelled battery is firing heavily in snow, under shellfire, far from the depot.",
         "q": "What resupplies it in position?",
         "options": [
-          "The Type 99 ammunition resupply vehicle, armoured, with a conveyor",
+          "Its armoured, tracked ammunition vehicle, passing rounds by conveyor",
           "Unarmoured trucks by night",
           "Helicopters only",
           "Nothing: it withdraws to reload"
         ],
         "answer": 0,
-        "why": "It is armoured, sealed and crosses the same ground as the gun."
+        "hint": "What can reach a tracked gun across the same ground, under fire?",
+        "why": "Armoured resupply keeps tracked guns firing without going back to the depot."
       },
       {
         "type": "choice",
@@ -9424,13 +9438,22 @@ export const LESSONS = [
           "M985 HEMTT"
         ],
         "answer": 0,
-        "why": "Both pass rounds to the gun under armour."
+        "why": "Both pass rounds to the gun under armour.",
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "jpn-pol-cluster",
-        "q": "What does the ban mean for Japanese gunners facing area targets?",
-        "a": "They have no DPICM shells or cluster rockets, so they must rely on unitary HE, guided rounds and other weapons for area effects."
+        "q": "What does giving up cluster munitions mean for Japanese gunners facing area targets?",
+        "options": [
+          "No cluster shells: they rely on high explosive, guided rounds and other weapons",
+          "They can fire only at point targets",
+          "They use mortars instead of guns"
+        ],
+        "answer": 0,
+        "hint": "What is left once cluster shells are gone?",
+        "a": "Area targets must be handled with unitary high explosive, guided rounds and other weapons.",
+        "why": "Area targets must be handled with unitary high explosive, guided rounds and other weapons."
       }
     ],
     "addedIn": "2026.12"
@@ -9441,8 +9464,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Find, Compute and Train",
-    "objective": "After this lesson you can describe how Japan locates enemy guns, computes firing data and trains its gunners.",
-    "intro": "From the radar to the gun display, and the school behind it.",
+    "objective": "After this lesson you can explain how Japan's digital fire network handles targets, and why its gunners still learn manual methods.",
+    "intro": "Japan's own digital network passes targets from radars and observers to the best battery. Its artillery school teaches the gunnery behind it.",
     "entryIds": [
       "jpn-eq-jtps-p16",
       "jpn-eq-fccs",
@@ -9453,60 +9476,71 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "jpn-eq-fccs",
-        "q": "What is the US counterpart of the FCCS?",
+        "q": "What does Japan's digital fire network do with a target?",
         "options": [
-          "AFATDS",
-          "JETS",
-          "AN/TPQ-53",
-          "PrSM"
+          "Checks it against friendly positions, ranks it, and sends it to the best-placed battery",
+          "Prints it for the commander",
+          "Passes it on by voice",
+          "Stores it for later"
         ],
         "answer": 0,
-        "why": "Both route targets to the best shooter."
+        "hint": "Who should fire, and is it safe?",
+        "why": "Digital processing removes the delays and errors of passing targets by voice."
       },
       {
         "type": "order",
         "entryId": "jpn-ttp-tfd",
         "q": "Put the digital fire direction steps in order.",
         "steps": [
-          "The fire direction officer enters round, fuze and target",
+          "The fire direction officer enters the round, fuse and target",
           "The system takes the battery position from inertial navigation",
-          "It computes firing data with met, wind and propellant temperature",
-          "It sends quadrant elevation and deflection to the guns"
+          "It computes firing data with weather, wind and propellant temperature",
+          "It sends elevation and direction to each gun"
         ],
-        "why": "This replaced the older FADAC."
+        "why": "Digital computation speeds the first round and lets dispersed guns mass on one point."
       },
       {
         "type": "scenario",
         "entryId": "jpn-eq-jtps-p16",
-        "situation": "Enemy mortar bombs are landing near a battery.",
-        "q": "What does the JTPS-P16 do with the firing point it locates?",
+        "situation": "Enemy mortar bombs are landing near a Japanese battery.",
+        "q": "What does the radar do with the firing point it locates?",
         "options": [
-          "Sends it through the FCCS to cue counter-battery fire",
+          "Sends it through the fire network to cue counter-battery fire",
           "Stores it for after-action review",
-          "Passes it by voice to infantry only",
+          "Passes it by voice to the infantry only",
           "Nothing: it only warns"
         ],
         "answer": 0,
-        "why": "Counter-battery fire must land before the mortars move."
+        "hint": "How long will the enemy mortar stay there?",
+        "why": "Counter-battery fire depends on locating the enemy before it moves."
       },
       {
         "type": "choice",
         "entryId": "jpn-trn-fuji",
-        "q": "What is the US counterpart of the Fuji School?",
+        "q": "Why does Japan train all its gunners at one artillery school?",
         "options": [
-          "The Fires Center of Excellence at Fort Sill",
-          "West Point",
-          "The National Training Center",
-          "Fort Bragg"
+          "So units from different regional armies use the same procedures and can mass fire together",
+          "There is only one firing range",
+          "To save on instructors",
+          "Because the guns are kept there"
         ],
         "answer": 0,
-        "why": "Both set artillery doctrine and gunnery standards."
+        "hint": "What happens when units from different regions must fire together?",
+        "why": "One school for gunnery means one set of procedures across the army."
       },
       {
         "type": "predict",
         "entryId": "jpn-trn-fuji",
-        "q": "Why do Fuji students learn manual chart calculation before the FCCS?",
-        "a": "To understand the gunnery behind the computer, check its output, and keep firing if the digital system fails or is jammed."
+        "q": "Why do Japanese students learn manual chart calculation before the digital system?",
+        "options": [
+          "To understand the gunnery behind the computer, check it, and keep firing if it fails",
+          "Manual methods are faster",
+          "The computer is used only in peacetime"
+        ],
+        "answer": 0,
+        "hint": "What happens if the system is jammed?",
+        "a": "Knowing the manual method lets crews check the computer and carry on without it.",
+        "why": "Knowing the manual method lets crews check the computer and carry on without it."
       }
     ],
     "addedIn": "2026.12"
@@ -9517,8 +9551,8 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "title": "Missiles, Drones and Stockpiles",
-    "objective": "After this lesson you can describe Japan’s anti-ship and long-range missiles, its loitering munitions, air defence for gun areas and its ammunition build-up.",
-    "intro": "Sea denial, new strike weapons, and the stocks to keep firing.",
+    "objective": "After this lesson you can explain what loitering munitions give Japan's infantry, and why Japan is changing how it buys and stores ammunition.",
+    "intro": "Japan is giving its ground units small attack drones and rebuilding its ammunition stocks for a long war.",
     "entryIds": [
       "jpn-org-ssm",
       "jpn-eq-type25",
@@ -9530,15 +9564,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "jpn-eq-lm",
-        "q": "Which plan includes loitering munitions for Japan’s ground units?",
+        "q": "Why give loitering munitions to Japan's ground units?",
         "options": [
-          "The 2022 Defense Buildup Program",
-          "The 2015 security legislation",
-          "The Convention on Cluster Munitions",
-          "Orient Shield"
+          "They give infantry precision fire beyond their own weapons, without waiting for divisional artillery",
+          "To replace all artillery",
+          "For air defence",
+          "For training only"
         ],
         "answer": 0,
-        "why": "It funds small attack drones for ground units."
+        "hint": "What does an infantry unit lack beyond its rifles' range?",
+        "why": "Small attack drones put precise fire in the infantry's own hands."
       },
       {
         "type": "scenario",
@@ -9548,30 +9583,40 @@ export const LESSONS = [
         "options": [
           "Loitering munitions, launched and guided by its own operators",
           "Only its rifles",
-          "A request to the Navy only",
+          "A request to the navy only",
           "Nothing"
         ],
         "answer": 0,
-        "why": "They give infantry precision fire beyond their own weapons."
+        "hint": "What can strike beyond the company's direct-fire weapons, without the artillery?",
+        "why": "Loitering munitions give infantry precision fire beyond their own weapons (reported role: landing craft and armour)."
       },
       {
         "type": "choice",
         "entryId": "jpn-sus-budget",
-        "q": "Which period does Japan’s defence build-up budget cover?",
+        "q": "Why is Japan building protected, dispersed ammunition stores, including in its south-western islands?",
         "options": [
-          "2023–2027",
-          "2015–2019",
-          "2026–2035",
-          "2020–2022"
+          "To hold stocks near the likely fight, spread out so one strike cannot destroy them",
+          "To store ammunition for export",
+          "To reduce the cost of storage",
+          "Because older depots were full"
         ],
         "answer": 0,
-        "why": "It funds ammunition production and storage."
+        "hint": "Where would a war be fought, and what happens to one big store if it is hit?",
+        "why": "Protected, dispersed stores keep ammunition available close to where it would be needed."
       },
       {
         "type": "predict",
         "entryId": "jpn-sus-budget",
-        "q": "Why move from single-year orders to multi-year bulk buying?",
-        "a": "Firms will only expand production lines if they can count on orders for several years; steady orders steady the supply chain."
+        "q": "Why move from yearly orders to multi-year bulk buying of ammunition?",
+        "options": [
+          "Firms expand production lines only if they can count on orders for several years",
+          "Bulk buying is required by law",
+          "Ammunition lasts only one year"
+        ],
+        "answer": 0,
+        "hint": "Would a factory build a new line for a single year's order?",
+        "a": "Steady, multi-year orders steady the supply chain (analysis: stocks and production decide how long a force can fight).",
+        "why": "Steady, multi-year orders steady the supply chain (analysis: stocks and production decide how long a force can fight)."
       }
     ],
     "addedIn": "2026.12"
@@ -9582,8 +9627,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "Who Links the Fires, and Who Owns the Guns",
-    "objective": "After this lesson you can describe how Australian artillery links fires to manoeuvre units and how its regiments and the 10th (Fires) Brigade are organised.",
-    "intro": "Teams forward, regiments with brigades, long-range fires in one brigade.",
+    "objective": "After this lesson you can explain how Australia joins every kind of fire at combat-team level, and why it fights spread across island frontages.",
+    "intro": "Australia puts small joint fires teams with its combat teams, and plans to fight spread across wide island frontages where guns cannot cover everything.",
     "entryIds": [
       "aus-org-jft-jfecc",
       "aus-les-littoral",
@@ -9594,15 +9639,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "aus-org-jft-jfecc",
-        "q": "How many people are in an Australian Joint Fires Team?",
+        "q": "What does an Australian joint fires team do?",
         "options": [
-          "Six",
-          "Two",
-          "Twelve",
-          "Twenty"
+          "Coordinates artillery, mortars, air and naval fire for its combat team",
+          "Fires the guns",
+          "Repairs radios",
+          "Plans logistics"
         ],
         "answer": 0,
-        "why": "The JFT coordinates artillery, mortars, air and naval fire for a combat team."
+        "hint": "Which kinds of fire does the manoeuvre commander need at hand?",
+        "why": "One team at combat-team level coordinates surface, air and naval fire, so the commander has every effect at hand."
       },
       {
         "type": "match",
@@ -9621,7 +9667,8 @@ export const LESSONS = [
             "3rd Brigade (Townsville, armoured)",
             "4th Regiment"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
@@ -9629,32 +9676,42 @@ export const LESSONS = [
         "situation": "A brigade is spread across a 1,000 km island frontage. Its towed guns cannot cover every battlegroup, and enemy loitering munitions threaten supporting warships.",
         "q": "What fire support is most reliable?",
         "options": [
-          "Aircraft, called by JTACs and JFOs",
+          "Aircraft, called in by trained observers and controllers",
           "Towed artillery moved forward",
           "Naval gunfire only",
           "Infantry mortars only"
         ],
         "answer": 0,
-        "why": "This was the lesson of Exercise Predators Run 2024."
+        "hint": "Which support can reach a 1,000 km frontage, and which is threatened at sea?",
+        "why": "Dispersed littoral operations outrun towed guns, and warships are at risk, so air support called by skilled controllers is essential."
       },
       {
         "type": "choice",
         "entryId": "aus-org-10-bde",
-        "q": "Which US formation inspired the 10th (Fires) Brigade?",
+        "q": "Why put long-range strike, air defence and targeting under one fires brigade?",
         "options": [
-          "The Multi-Domain Task Force",
-          "Division artillery",
-          "The field artillery brigade",
-          "The Marine Littoral Regiment"
+          "One headquarters for strike, protection and targeting supports denial across the sea approaches",
+          "To save on headquarters staff",
+          "To train recruits",
+          "To replace the divisions"
         ],
         "answer": 0,
-        "why": "It combines rockets, air defence, intelligence and signals."
+        "hint": "What must work together to deny the northern approaches?",
+        "why": "Strike, protection and targeting work as one system under one commander."
       },
       {
         "type": "predict",
         "entryId": "aus-org-jft-jfecc",
-        "q": "Why put Army JTACs inside artillery teams rather than rely on the Air Force?",
-        "a": "So one team at combat-team level can control air strikes alongside artillery and mortars, without waiting for an outside air control party."
+        "q": "Why put army air controllers inside artillery teams rather than rely on the air force?",
+        "options": [
+          "So one team can control air strikes alongside artillery and mortars without waiting for an outside party",
+          "Air force controllers are not trained",
+          "Aircraft are cheaper than guns"
+        ],
+        "answer": 0,
+        "hint": "Who is with the combat team when the air strike is needed?",
+        "a": "Having air controllers in the same team keeps every kind of fire under one forward coordinator.",
+        "why": "Having air controllers in the same team keeps every kind of fire under one forward coordinator."
       }
     ],
     "addedIn": "2026.12"
@@ -9665,8 +9722,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Guns, Rockets and What They Fire",
-    "objective": "After this lesson you can describe Australia’s AS9 Huntsman, HIMARS and PrSM programme, loitering munitions, munition suite and cluster munition law.",
-    "intro": "The weapons, and the law on what they may fire.",
+    "objective": "After this lesson you can explain why Australia is buying ship-killing land missiles, how its law limits munition choices, and why it buys drones in small steps.",
+    "intro": "Australia is adding long-range missiles, armoured guns and drones. Its law bans cluster munitions, even when it fights alongside allies who use them.",
     "entryIds": [
       "aus-eq-as9",
       "aus-eq-himars",
@@ -9686,59 +9743,72 @@ export const LESSONS = [
           "The French CAESAR"
         ],
         "answer": 0,
-        "why": "Hanwha Defence Australia builds it in Geelong."
+        "why": "Hanwha Defence Australia builds it in Geelong.",
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "aus-eq-himars",
-        "q": "How many HIMARS launchers can Australia field after the October 2026 decision?",
+        "q": "Why does Australia want land-based missiles that can hit ships?",
         "options": [
-          "Up to 90",
-          "20",
-          "42 only",
-          "150"
+          "To give the army a sea-denial role across the approaches to Australia",
+          "To replace the navy",
+          "For air defence",
+          "For training"
         ],
         "answer": 0,
-        "why": "A second long-range fires regiment was funded."
+        "hint": "Where would an attack on Australia come from?",
+        "why": "Land missiles that can strike ships let the army help deny the sea approaches."
       },
       {
         "type": "scenario",
         "entryId": "aus-pol-cluster",
-        "situation": "An Australian observer is in a coalition with a state that has not joined the cluster munition convention. The Australian officer alone chooses the munition for a target.",
+        "situation": "An Australian observer serves in a coalition with a state that uses cluster munitions. The Australian officer alone chooses the munition for a target.",
         "q": "May the officer request cluster munitions?",
         "options": [
           "No: Australian personnel may not expressly request them when the choice is theirs",
           "Yes, in coalition operations",
-          "Yes, with the ally’s consent",
+          "Yes, with the ally's consent",
           "Yes, against armour only"
         ],
         "answer": 0,
-        "why": "Section 72.41 protects coalition work but not an Australian request where Australia controls the choice."
+        "hint": "Whose choice is the munition in this case?",
+        "why": "The law protects work in coalitions, but not an Australian request where Australia controls the choice."
       },
       {
         "type": "match",
         "entryId": "aus-eq-munitions",
-        "q": "Match each munition to its role.",
+        "q": "Match each target to the round Australia uses against it.",
         "pairs": [
           [
-            "M795",
-            "Standard 155mm HE"
+            "General area and point targets",
+            "Ordinary 155mm high explosive"
           ],
           [
-            "SMArt 155",
-            "Sensor-fuzed anti-armour"
+            "Armoured vehicles",
+            "Sensor-fused anti-armour shells"
           ],
           [
-            "M31A2 GMLRS",
-            "Unitary guided rocket"
+            "A precise point far behind the lines",
+            "Unitary guided rockets"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "The suite matches allied supply chains and contains no cluster warheads, which Australian law bans."
       },
       {
         "type": "predict",
         "entryId": "aus-eq-lm",
         "q": "Why does Australia buy loitering munitions in small steps?",
-        "a": "With no land borders and fast-changing technology, large buys would date quickly; small increments keep up with the threat and support local industry."
+        "options": [
+          "With no land borders and fast-changing technology, large buys would date quickly",
+          "They are too expensive to buy in bulk",
+          "Its industry cannot make them"
+        ],
+        "answer": 0,
+        "hint": "How fast does drone technology change?",
+        "a": "Small increments keep up with the threat without over-investing in hardware that dates.",
+        "why": "Small increments keep up with the threat without over-investing in hardware that dates."
       }
     ],
     "addedIn": "2026.12"
@@ -9749,8 +9819,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Find, Compute and Decide",
-    "objective": "After this lesson you can describe how Australia acquires targets, computes firing data and controls targeting.",
-    "intro": "Drones in an artillery regiment, the command post, and the human decision.",
+    "objective": "After this lesson you can explain how Australia finds targets for its guns, and who stays responsible when AI speeds up strikes.",
+    "intro": "Australia layers drones, radars and observers to find targets, and keeps a human responsible for every strike, even when AI helps.",
     "entryIds": [
       "aus-org-20-regt",
       "aus-ttp-ta-layers",
@@ -9762,15 +9832,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "aus-org-20-regt",
-        "q": "How is the Integrator drone recovered?",
+        "q": "Why is the artillery's surveillance drone launched by catapult and caught by a skyhook line?",
         "options": [
-          "A skyhook line catches its wing",
-          "It lands on a runway",
-          "By parachute",
-          "It is not recovered"
+          "It needs no runway, so it can work from the field",
+          "It flies faster",
+          "It saves fuel",
+          "It is quieter"
         ],
         "answer": 0,
-        "why": "No runway is needed."
+        "hint": "What does a normal aircraft need to take off and land?",
+        "why": "No runway means the drone can operate close to the guns it serves."
       },
       {
         "type": "choice",
@@ -9783,7 +9854,8 @@ export const LESSONS = [
           "100 km"
         ],
         "answer": 0,
-        "why": "It covers 360 degrees and sets up in under 20 minutes."
+        "why": "It covers 360 degrees and sets up in under 20 minutes.",
+        "retired": true
       },
       {
         "type": "choice",
@@ -9796,27 +9868,37 @@ export const LESSONS = [
           "The Gun Line"
         ],
         "answer": 0,
-        "why": "Australia keeps Commonwealth terms while using AFATDS."
+        "why": "Australia keeps Commonwealth terms while using AFATDS.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "aus-ttp-targeting",
-        "situation": "An AI tool flags a target and recommends a HIMARS strike within seconds.",
+        "situation": "An AI tool flags a target and recommends a long-range rocket strike within seconds.",
         "q": "Who approves the strike?",
         "options": [
           "A human commander, who stays legally responsible",
           "The AI tool",
-          "The launcher crew automatically",
+          "The launcher crew, automatically",
           "Nobody: it is pre-approved"
         ],
         "answer": 0,
-        "why": "AI supports decisions only; CDE and the law of armed conflict still apply."
+        "hint": "Can software be held responsible under the law of war?",
+        "why": "AI supports decisions only; collateral damage estimation and the law of armed conflict still apply."
       },
       {
         "type": "predict",
         "entryId": "aus-eq-c2",
-        "q": "Why keep the same AFATDS version as the US?",
-        "a": "So fire missions pass directly between Australian and US units without workarounds, as on Talisman Sabre 2021."
+        "q": "Why does Australia keep the same version of its fire control software as its main ally?",
+        "options": [
+          "Fire missions pass directly between the two nations' units without workarounds",
+          "It is cheaper",
+          "The software cannot be changed"
+        ],
+        "answer": 0,
+        "hint": "What happens when two nations' systems do not match?",
+        "a": "Matching versions let bilateral missions flow directly; sharing data across services is still the gap.",
+        "why": "Matching versions let bilateral missions flow directly; sharing data across services is still the gap."
       }
     ],
     "addedIn": "2026.12"
@@ -9827,8 +9909,8 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "title": "Survive and Sustain",
-    "objective": "After this lesson you can explain how Australian artillery survives and how it is supplied, from the gun line to home production.",
-    "intro": "Move fast, defend the guns, keep the ammunition coming.",
+    "objective": "After this lesson you can explain how Australia's guns survive counter-fire, why air defence sits in its fires brigade, and why it is making ammunition at home.",
+    "intro": "Drones and precision counter-fire make static gun lines fatal. Long sea routes make ammunition supply a national risk.",
     "entryIds": [
       "aus-ttp-survive",
       "aus-eq-ad",
@@ -9839,27 +9921,28 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "aus-ttp-survive",
-        "q": "Put an AS9 fire mission in order.",
+        "q": "Put a self-propelled gun's fire mission in order.",
         "steps": [
           "Wait in a concealed hide",
           "Move to the firing position",
           "Fire",
           "Return to cover before counter-battery fire arrives"
         ],
-        "why": "Rehearsed on Exercise Pozieres Run 2026."
+        "why": "The gun is exposed only for the moments it takes to fire."
       },
       {
         "type": "choice",
         "entryId": "aus-eq-ad",
-        "q": "Which regiment operates NASAMS?",
+        "q": "Why does Australia keep ground air defence inside its fires brigade?",
         "options": [
-          "16th Regiment RAA, in the 10th Brigade",
-          "20th Regiment",
-          "4th Regiment",
-          "An Air Force wing"
+          "It protects the rocket launchers and guns as one system",
+          "Air defence crews are gunners by tradition",
+          "It is cheaper",
+          "The air force has no air defence"
         ],
         "answer": 0,
-        "why": "Australia keeps air defence inside the artillery."
+        "hint": "What will the enemy try to hit from the air?",
+        "why": "Air defence inside the fires brigade protects its launchers and guns as part of one system."
       },
       {
         "type": "match",
@@ -9874,27 +9957,37 @@ export const LESSONS = [
             "AS10 resupply vehicle",
             "104"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "aus-sus-gweo",
-        "situation": "Overseas factories are backlogged and sea routes to Australia are contested.",
+        "situation": "Overseas factories are backlogged and the sea routes to Australia could be contested.",
         "q": "What is Australia building to reduce the risk?",
         "options": [
-          "Its own GMLRS and 155mm shell production",
+          "Its own guided rocket and 155mm shell production",
           "More imports",
           "Smaller stocks",
           "Nothing"
         ],
         "answer": 0,
-        "why": "Port Wakefield makes GMLRS; Maryborough will forge M795 bodies."
+        "hint": "What removes the long sea route from the supply chain?",
+        "why": "Making rockets and shells at home reduces exposure to backlogs and contested sea lanes."
       },
       {
         "type": "predict",
         "entryId": "aus-sus-arty-log",
-        "q": "Why does a self-propelled regiment strain logistics more than a towed one?",
-        "a": "It fires faster and moves further, emptying its racks quickly, and needs fuel, power, spares and repair as well as ammunition."
+        "q": "Why does a self-propelled regiment strain supply more than a towed one?",
+        "options": [
+          "It fires faster and moves further, emptying its racks, and needs fuel, power, spares and repair as well",
+          "It carries no ammunition",
+          "It needs more crew"
+        ],
+        "answer": 0,
+        "hint": "What does a fast, armoured gun use up besides shells?",
+        "a": "Faster guns empty their racks quickly and bring a heavier load of fuel and repair needs.",
+        "why": "Faster guns empty their racks quickly and bring a heavier load of fuel and repair needs."
       }
     ],
     "addedIn": "2026.12"
@@ -9905,8 +9998,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "Massed Fires Along the DMZ",
-    "objective": "After this lesson you can describe how the KPA organises and masses artillery and protects it in hardened sites.",
-    "intro": "Volume, groups and concrete.",
+    "objective": "After this lesson you can explain why North Korea relies on massed, old-design artillery and how it concentrates fire for a breakthrough.",
+    "intro": "North Korea fields the largest artillery force in the world, much of it close to the border. It expects to lose the air early, so artillery is its main fire support.",
     "entryIds": [
       "kpa-ttp-arty-groups",
       "kpa-org-coastal",
@@ -9918,15 +10011,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "kpa-org-tube-arty",
-        "q": "Roughly how many artillery pieces does North Korea field?",
+        "q": "Why does North Korea keep so much artillery, right down to regiment level?",
         "options": [
-          "Over 13,500",
-          "About 1,500",
-          "About 4,000",
-          "About 50,000"
+          "To mass dense fire along a short front",
+          "To guard its coasts",
+          "For parades",
+          "To defend against air attack"
         ],
         "answer": 0,
-        "why": "The world’s largest artillery force, mostly Soviet-calibre."
+        "hint": "How long is the front, and how many guns can be packed along it?",
+        "why": "Artillery down to regiment gives dense fire along the DMZ."
       },
       {
         "type": "match",
@@ -9941,7 +10035,8 @@ export const LESSONS = [
             "Division",
             "Two 152mm battalions, a 122mm battalion and a 122mm rocket battalion"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
@@ -9954,12 +10049,13 @@ export const LESSONS = [
           "They use naval gunfire"
         ],
         "answer": 0,
-        "why": "Artillery groups form at regiment, division and corps."
+        "hint": "Where does the extra firepower come from?",
+        "why": "Artillery groups form at regiment, division and corps, and higher levels reinforce the ones at the main effort."
       },
       {
         "type": "scenario",
         "entryId": "kpa-ttp-arty-groups",
-        "situation": "The KPA expects to lose control of the air early in a war.",
+        "situation": "The North Korean army expects to lose control of the air early in a war.",
         "q": "What does it rely on for fire support?",
         "options": [
           "Massed ground artillery in artillery groups",
@@ -9968,13 +10064,23 @@ export const LESSONS = [
           "Special forces"
         ],
         "answer": 0,
-        "why": "Massed artillery is its main fire support arm."
+        "hint": "What is left if the sky belongs to the enemy?",
+        "why": "Analysis: expecting to lose the air, the KPA makes massed artillery its main fire support.",
+        "reviewedP36": true
       },
       {
         "type": "predict",
         "entryId": "kpa-org-tube-arty",
-        "q": "Why keep so many old Soviet-design guns rather than fewer modern ones?",
-        "a": "They are simple to build and maintain at home, and volume along a short front matters more to the KPA than precision or mobility."
+        "q": "Why keep so many old-design guns rather than fewer modern ones?",
+        "options": [
+          "They are simple to build and keep running at home, and volume matters more on a short front",
+          "They are more accurate",
+          "Modern guns cannot reach the border"
+        ],
+        "answer": 0,
+        "hint": "What can a country under sanctions make and repair itself?",
+        "a": "Simple designs and sheer numbers suit a short front and a home industry.",
+        "why": "Simple designs and sheer numbers suit a short front and a home industry."
       }
     ],
     "addedIn": "2026.12"
@@ -9985,8 +10091,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Rockets, Missiles and Drones",
-    "objective": "After this lesson you can describe North Korea’s rocket, missile and drone fires and how they are changing.",
-    "intro": "From unguided barrages to guided salvos.",
+    "objective": "After this lesson you can explain how North Korea blurs heavy rockets and missiles, and why combat use abroad matters to it.",
+    "intro": "North Korea's heaviest rockets behave like short-range missiles, and some fly paths designed to beat missile defence.",
     "entryIds": [
       "kpa-eq-240mm",
       "kpa-eq-deep-fires",
@@ -9997,15 +10103,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "kpa-eq-deep-fires",
-        "q": "How many 600mm KN-25 rockets fit on one launcher truck?",
+        "q": "What does putting several large guided rockets on one launcher give North Korea?",
         "options": [
-          "Up to six",
-          "One",
-          "Twelve",
-          "Forty"
+          "Salvo deep fire across most of the South from one vehicle",
+          "Air defence",
+          "Cheaper training",
+          "Better armour"
         ],
         "answer": 0,
-        "why": "Against one Scud on the same chassis."
+        "hint": "Compare one missile per truck with several.",
+        "why": "Multi-tube guided rockets deliver a salvo where a missile launcher carries only one round."
       },
       {
         "type": "match",
@@ -10024,27 +10131,38 @@ export const LESSONS = [
             "KN-23",
             "Up to 690 km"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "kpa-eq-deep-fires",
-        "situation": "A KN-23 flies a low, manoeuvring path instead of a simple arc.",
+        "situation": "A North Korean missile flies a low, manoeuvring path instead of a simple arc.",
         "q": "What is the aim?",
         "options": [
-          "To complicate missile defence",
+          "To make missile defence harder",
           "To save fuel",
           "To carry more warheads",
           "To fly further"
         ],
         "answer": 0,
-        "why": "Quasi-ballistic flight is harder to intercept."
+        "hint": "What does an interceptor expect a ballistic missile to do?",
+        "why": "A low, manoeuvring path is harder to predict and intercept."
       },
       {
         "type": "predict",
         "entryId": "kpa-eq-deep-fires",
-        "q": "Why does using missiles in Ukraine matter for North Korea?",
-        "a": "It gives combat feedback: Ukrainian sources say accuracy improved from 1–3 km to 50–100 m."
+        "q": "Why does it matter to North Korea that its missiles have been used in the Russia–Ukraine war?",
+        "options": [
+          "Combat use gives feedback to improve their accuracy",
+          "It earns no benefit",
+          "It tests its air defences"
+        ],
+        "answer": 0,
+        "hint": "What can a test range not show you?",
+        "a": "Reported: accuracy improved from 1–3 km to 50–100 m after combat use.",
+        "why": "Reported: accuracy improved from 1–3 km to 50–100 m after combat use.",
+        "reviewedP36": true
       }
     ],
     "addedIn": "2026.12"
@@ -10055,8 +10173,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Special Weapons and the Rules",
-    "objective": "After this lesson you can explain North Korea’s nuclear release rules, its chemical and cluster munitions, and its targeting of civilians.",
-    "intro": "What North Korea is prepared to use, and on whom.",
+    "objective": "After this lesson you can explain how North Korea's nuclear law ties into its rocket artillery, and why it stays outside weapons bans.",
+    "intro": "North Korea has given its heavy rocket units nuclear missions and keeps chemical and cluster weapons outside any treaty limits.",
     "entryIds": [
       "kpa-pol-nuclear",
       "kpa-eq-chem-cluster",
@@ -10066,48 +10184,60 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "kpa-pol-nuclear",
-        "q": "Who holds command of North Korea’s nuclear forces?",
+        "q": "What does “monolithic command” mean in North Korea's nuclear law?",
         "options": [
-          "Kim Jong Un, as President of State Affairs",
-          "The Army chief of staff",
-          "The Party congress",
-          "Corps commanders"
+          "Release authority rests in one person's hands",
+          "Corps commanders decide",
+          "The Party congress votes",
+          "The army chief decides"
         ],
         "answer": 0,
-        "why": "The 2022 law calls it “monolithic command”."
+        "hint": "How many people can authorise nuclear use?",
+        "why": "The 2022 law puts release authority with the head of state alone."
       },
       {
         "type": "scenario",
         "entryId": "kpa-pol-nuclear",
-        "situation": "An attack puts North Korea’s nuclear command and control in danger.",
+        "situation": "An attack puts North Korea's nuclear command and control in danger.",
         "q": "What does the 2022 law order?",
         "options": [
           "An automatic and immediate nuclear strike",
-          "A ceasefire request",
-          "Nothing until Kim decides",
+          "A request for a ceasefire",
+          "Nothing until the leader decides",
           "A conventional barrage only"
         ],
         "answer": 0,
-        "why": "This automatic fallback aims to defeat decapitation."
+        "hint": "What is the law trying to prevent an enemy from doing?",
+        "why": "The automatic fallback aims to defeat a decapitation strike."
       },
       {
         "type": "choice",
         "entryId": "kpa-eq-chem-cluster",
-        "q": "Is North Korea a party to the Convention on Cluster Munitions?",
+        "q": "Why does North Korea stay outside the treaties that ban cluster and chemical weapons?",
         "options": [
-          "No, and it still produces them",
-          "Yes",
-          "Yes, but it keeps a stock",
-          "It has signed but not ratified"
+          "To keep area-denial weapons against stronger forces, with no limit on them",
+          "It has no such weapons",
+          "The treaties do not apply to armies",
+          "To sell them abroad"
         ],
         "answer": 0,
-        "why": "The 2026 Monitor lists recent production."
+        "hint": "Against a stronger opponent, what do these weapons offer?",
+        "why": "Analysis: staying outside the treaties removes any limit on weapons that deny ground to a stronger force."
       },
       {
         "type": "predict",
         "entryId": "kpa-pol-nuclear",
-        "q": "Why put tactical nuclear missions on 600mm rocket launchers?",
-        "a": "To deter stronger US and ROK conventional forces with weapons that can be used on the battlefield, and to make allied counterforce strikes harder."
+        "q": "Why give tactical nuclear missions to heavy rocket launchers?",
+        "options": [
+          "To deter stronger conventional forces with weapons usable on the battlefield",
+          "Rockets are cheaper than aircraft",
+          "To replace all conventional artillery"
+        ],
+        "answer": 0,
+        "hint": "Who does North Korea see as stronger in a conventional fight?",
+        "a": "Analysis: battlefield nuclear rockets aim to deter stronger US and South Korean forces and complicate strikes against them.",
+        "why": "Analysis: battlefield nuclear rockets aim to deter stronger US and South Korean forces and complicate strikes against them.",
+        "reviewedP36": true
       }
     ],
     "addedIn": "2026.12"
@@ -10118,8 +10248,8 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "title": "Finding and Firing",
-    "objective": "After this lesson you can describe how the KPA finds targets, directs fire and defends its guns.",
-    "intro": "Old sensors, wired command posts, and a gap against drones.",
+    "objective": "After this lesson you can explain how North Korea finds enemy guns, and what combat experience abroad is teaching it.",
+    "intro": "North Korea long relied on ground sensors to find targets. It is now adding drones, and some of its troops have used them in battle.",
     "entryIds": [
       "kpa-eq-ta",
       "kpa-ttp-fdc",
@@ -10129,7 +10259,7 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "kpa-eq-ta",
-        "q": "Which sensors does KPA doctrine list for finding enemy guns?",
+        "q": "Which sensors does North Korean doctrine list for finding enemy guns?",
         "options": [
           "Sound- and flash-ranging, signals and radars",
           "Satellites only",
@@ -10137,7 +10267,8 @@ export const LESSONS = [
           "None"
         ],
         "answer": 0,
-        "why": "Drones are now being added."
+        "hint": "What can be fielded on the ground, without aircraft?",
+        "why": "Ground sensors were what it could field; drones are now being added."
       },
       {
         "type": "order",
@@ -10148,12 +10279,13 @@ export const LESSONS = [
           "Signals and radars",
           "Drones flown in Kursk"
         ],
-        "why": "Ground sensors first; drones are new."
+        "why": "Ground sensors first; drones are new.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "kpa-eq-ta",
-        "situation": "KPA personnel return from Kursk after flying reconnaissance drones with Russian units.",
+        "situation": "North Korean personnel return from Russia's Kursk region after flying reconnaissance drones in battle.",
         "q": "What have they learned that peacetime could not teach?",
         "options": [
           "Linking drones, electronic warfare and artillery in battle",
@@ -10162,13 +10294,23 @@ export const LESSONS = [
           "Nothing new"
         ],
         "answer": 0,
-        "why": "Whether it spreads across the KPA is not yet shown."
+        "hint": "What did they do in battle that they could not practise at home?",
+        "why": "Whether this spreads across the whole army is not yet shown.",
+        "reviewedP36": true
       },
       {
         "type": "predict",
         "entryId": "kpa-eq-ta",
-        "q": "Why did the KPA rely on ground sensors for so long?",
-        "a": "It had little airborne surveillance, so acoustic, optical and signals sensors on the ground were what it could field."
+        "q": "Why did North Korea rely on ground sensors for so long?",
+        "options": [
+          "It had little airborne surveillance, so ground sensors were what it could field",
+          "Ground sensors see further than drones",
+          "Drones are banned"
+        ],
+        "answer": 0,
+        "hint": "What did it lack in the air?",
+        "a": "With little airborne surveillance, acoustic, optical and signals sensors on the ground were its main means; drones are a cheap way to see deeper.",
+        "why": "With little airborne surveillance, acoustic, optical and signals sensors on the ground were its main means; drones are a cheap way to see deeper."
       }
     ],
     "addedIn": "2026.12"
@@ -10178,9 +10320,9 @@ export const LESSONS = [
     "topic": "north-korea",
     "level": 1,
     "order": 5,
-    "title": "Stocks and the Russia Trade",
-    "objective": "After this lesson you can explain how the KPA supplies its guns and what its shell exports to Russia reveal.",
-    "intro": "Caves full of shells, and what happened when they were sold.",
+    "title": "Stocks and Supply",
+    "objective": "After this lesson you can explain how North Korea stores ammunition to fire at once, and why supply limits any advance.",
+    "intro": "North Korea's roads, fuel and transport are weak. It stores ammunition in caves near its guns, which lets them open fire but not follow an advance.",
     "entryIds": [
       "kpa-sus-stockpiles",
       "kpa-sus-shells-russia",
@@ -10190,7 +10332,7 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "kpa-sus-stockpiles",
-        "q": "How long does the DIA assess KPA stocks would actually last?",
+        "q": "Doctrine calls for six months of supplies. How long do outside assessments say stocks would really last?",
         "options": [
           "Two to three months",
           "Six months",
@@ -10198,40 +10340,51 @@ export const LESSONS = [
           "A year"
         ],
         "answer": 0,
-        "why": "Doctrine calls for six months."
+        "hint": "Is doctrine always met in practice?",
+        "why": "The gap between doctrine and real stocks limits how long North Korea could fight."
       },
       {
         "type": "scenario",
         "entryId": "kpa-sus-stockpiles",
-        "situation": "Allied strikes cut the roads behind the KPA’s forward guns on the first day.",
+        "situation": "Strikes cut the roads behind the forward guns on the first day.",
         "q": "Can the guns keep firing?",
         "options": [
           "Yes, for a time, from ammunition stored in nearby caves",
           "No, they are empty at once",
           "Only by air resupply",
-          "Only with Russian help"
+          "Only by rail"
         ],
         "answer": 0,
-        "why": "Caves hold 30–90 days near the guns; resupply for an advance is the weak point."
+        "hint": "Where is the ammunition kept?",
+        "why": "Caves near the guns hold weeks of ammunition; supplying an advance is the weak point."
       },
       {
         "type": "choice",
         "entryId": "kpa-sus-stockpiles",
-        "q": "What limits a sustained KPA advance south?",
+        "q": "What limits a sustained North Korean advance south?",
         "options": [
-          "Poor roads, fuel, transport and railways",
+          "Poor roads, and too little fuel, transport and working railways",
           "Too many trucks",
           "Too much fuel",
           "Nothing"
         ],
         "answer": 0,
+        "hint": "What does an advancing army need behind it?",
         "why": "Logistics is one of its main weaknesses."
       },
       {
         "type": "predict",
         "entryId": "kpa-sus-stockpiles",
         "q": "Why store ammunition in caves rather than move it forward in trucks?",
-        "a": "Transport and fuel are weak and would be struck; stocks in caves let guns open fire immediately, at the cost of following an advance."
+        "options": [
+          "Transport and fuel are weak and would be struck; caves let guns open fire at once",
+          "Caves keep shells cooler",
+          "Trucks are needed for troops"
+        ],
+        "answer": 0,
+        "hint": "What would happen to supply convoys under air attack?",
+        "a": "Stocks in caves let guns fire immediately, at the cost of not being able to follow an advance.",
+        "why": "Stocks in caves let guns fire immediately, at the cost of not being able to follow an advance."
       }
     ],
     "addedIn": "2026.12"
@@ -12827,8 +12980,8 @@ export const LESSONS = [
     "order": 6,
     "addedIn": "2026.12",
     "title": "Observers, Bunkers and How Much Fire Reaches Seoul",
-    "objective": "After this lesson you can explain how KPA guns observe and lay fire from fixed positions, why estimates of the threat to Seoul differ, and how KPA artillery training has changed since 2024.",
-    "intro": "DMZ observation posts, gunnery from bunkers, the 2025 Seoul fire model, the Saetbyol-4, officer training and firing contests. Several entries are analysis or reported.",
+    "objective": "After this lesson you can explain the weak points of North Korean artillery: its observers, its fixed bunkers, and its real rate of fire.",
+    "intro": "Counting North Korea's guns overstates the threat. Its observers, bunkers, rate of fire and dud rate all limit what reaches Seoul.",
     "entryIds": [
       "kpa-ttp-ops",
       "kpa-ttp-harts-gunnery",
@@ -12841,29 +12994,32 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "kpa-ttp-ops",
-        "situation": "A ROK unit wants to reduce the accuracy of KPA artillery along its sector without first destroying every gun.",
+        "situation": "A South Korean unit wants to reduce the accuracy of North Korean artillery in its sector without first destroying every gun.",
         "q": "Based on the entry, what is the most direct way?",
         "options": [
-          "Screen or suppress the KPA observation posts with smoke and counter-fire",
+          "Screen or suppress the North Korean observation posts with smoke and counter-fire",
           "Wait for the guns to run out of ammunition",
           "Move all troops into the open",
-          "Jam the guns’ GPS receivers"
+          "Jam the guns' satellite receivers"
         ],
         "answer": 0,
-        "why": "KPA observers rely mainly on the naked eye and binoculars, so smoke and nearby counter-fire cut their effectiveness. Without observers the guns lose their eyes."
+        "hint": "How do the observers see the targets?",
+        "why": "Analysis: observers rely mainly on the naked eye and binoculars, so smoke and nearby fire take away the guns' eyes.",
+        "reviewedP36": true
       },
       {
         "type": "choice",
         "entryId": "kpa-ttp-harts-gunnery",
         "q": "What is the main trade-off of laying guns from aiming marks inside fixed bunkers?",
         "options": [
-          "Fast, simple opening fire on planned targets, but rigid once targets shift or guns must move",
+          "A fast, simple first salvo on planned targets, but rigid once targets shift or guns must move",
           "Very long range but no protection",
-          "High mobility but slow first salvo",
+          "High mobility but a slow first salvo",
           "Digital accuracy but heavy crews"
         ],
         "answer": 0,
-        "why": "Wall marks and landlines make the first salvo quick for conscript crews, but tie the guns to fixed positions."
+        "hint": "What do wall marks make easy, and what do they make hard?",
+        "why": "Reported: marks and wire suit conscript crews firing planned targets, but tie the guns to fixed positions."
       },
       {
         "type": "scenario",
@@ -12871,13 +13027,14 @@ export const LESSONS = [
         "situation": "A briefing says North Korea could fire hundreds of thousands of rounds at Seoul in the first hour.",
         "q": "Which points from the 2025 study would you raise?",
         "options": [
-          "None: tube count equals rounds delivered",
-          "Sustained rates are low (41 rounds an hour per 240mm launcher, 3 per Koksan), about 25% may be duds, and buildings shrink each round’s lethal radius",
-          "All KPA guns are invulnerable in tunnels",
-          "Seoul is beyond the range of all KPA artillery"
+          "Sustained rates are low, about a quarter of rounds may be duds, and buildings shrink each round's lethal radius",
+          "None: every tube means rounds delivered",
+          "All the guns are invulnerable in tunnels",
+          "Seoul is beyond the range of all its artillery"
         ],
-        "answer": 1,
-        "why": "The study models about 475 rounds in the first hour from guns in survivable shelters. Duds (Nautilus) and urban shielding reduce effect further. Missiles, by contrast, are becoming more accurate."
+        "answer": 0,
+        "hint": "Count rounds that arrive and work, not guns.",
+        "why": "Analysis: the study models about 475 rounds in the first hour from guns in shelters; duds and city buildings cut the effect further."
       },
       {
         "type": "match",
@@ -12900,13 +13057,22 @@ export const LESSONS = [
             "Joint rocket, missile and drone drill at Wonsan",
             "12 September 2026"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "kpa-eq-saetbyol4",
-        "q": "North Korea is building more hangars for the Saetbyol-4. Why might it still struggle to use it to cue deep fires?",
-        "a": "CSIS notes North Korea has yet to meet challenges such as airspace deconfliction and reliable long-distance, high-speed communications. Without fast datalinks, a long-endurance drone can watch but cannot pass time-sensitive targets to the guns and missiles in time."
+        "q": "North Korea is building more hangars for a large surveillance drone. Why might it still struggle to use it to cue deep fires?",
+        "options": [
+          "Without fast, reliable data links it can watch but not pass targets to the guns in time",
+          "It cannot fly at night",
+          "It is too small to carry cameras"
+        ],
+        "answer": 0,
+        "hint": "What links the drone's picture to the launchers?",
+        "a": "Analysis: airspace control and long-distance, high-speed communications are challenges it has not yet met.",
+        "why": "Analysis: airspace control and long-distance, high-speed communications are challenges it has not yet met."
       }
     ]
   },
@@ -12917,8 +13083,8 @@ export const LESSONS = [
     "order": 5,
     "addedIn": "2026.12",
     "title": "Training the Gunners and Testing New Kit",
-    "objective": "After this lesson you can describe how Australia trains its artillery soldiers and officers, how it tests new fires units on large exercises, and why armed FPV drones raise a targeting authority question.",
-    "intro": "The School of Artillery, Talisman Sabre 2025, Pozieres Run 2026 and the FPV drone debate. The FPV entry is analysis.",
+    "objective": "After this lesson you can explain how a small army keeps artillery standards consistent, tests new equipment, and controls armed drones.",
+    "intro": "Australia's artillery is small, so it trains at one school and tests new equipment on a few large exercises. Armed drones raise new questions of authority.",
     "entryIds": [
       "aus-trn-school",
       "aus-trn-exercises",
@@ -12928,35 +13094,45 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "aus-trn-school",
-        "q": "Where are Royal Australian Artillery soldiers trained in their trade, and where were the new small drones and the AS9 first taught?",
+        "q": "Why does Australia train all its artillery trades at one school?",
         "options": [
-          "At different units across the country",
-          "At the School of Artillery, Puckapunyal",
-          "Only overseas with US forces",
-          "At the Royal Military College, Duntroon"
+          "To keep gunnery, communications and range safety to one standard across a small army",
+          "There is only one range",
+          "Instructors refuse to travel",
+          "To keep equipment secret"
         ],
-        "answer": 1,
-        "why": "Initial employment courses for gunners, observers and command systems operators run at Puckapunyal, and the CorvoX and Vector drones (March 2026) and the first AS9 course (June 2026) ran there too."
+        "answer": 0,
+        "hint": "What matters in a small army where everyone must work together?",
+        "why": "One school keeps one standard."
       },
       {
         "type": "scenario",
         "entryId": "aus-trn-exercises",
-        "situation": "Australia has just received HIMARS, PrSM and NASAMS and wants to test them with allies at scale.",
-        "q": "Based on the entry, how did it do this in 2025?",
+        "situation": "Australia has just received long-range rocket launchers, long-range missiles and a new air defence system, and wants to test them with allies at scale.",
+        "q": "How did Australia test them?",
         "options": [
+          "On a large coalition exercise, firing alongside allied launchers",
           "Small unit drills only",
-          "On Talisman Sabre 2025: HIMARS fired in a composite battery with Singapore and the US, Australia fired its first PrSM, and NASAMS fired AIM-120 at Bradshaw",
-          "By waiting for a US combat training centre rotation",
-          "By simulation only"
+          "By simulation only",
+          "By waiting several years"
         ],
-        "answer": 1,
-        "why": "Talisman Sabre is the big coalition rehearsal where new fires equipment is tested first; Pozieres Run 2026 did the same for the AS9."
+        "answer": 0,
+        "hint": "Where does a small army get large-scale rehearsal?",
+        "why": "A few big coalition exercises are where new fires equipment is tested first."
       },
       {
         "type": "predict",
         "entryId": "aus-les-fpv-authority",
-        "q": "Why does an armed FPV drone raise a question that a mortar or howitzer does not?",
-        "a": "With guns, an observer or JTAC checks and clears the target and a separate unit fires. An FPV drone puts finding, identifying and striking in one operator's hands, so unless doctrine says who may clear a strike, the pilot becomes a de facto targeting authority."
+        "q": "Why does an armed first-person-view drone raise a question that a mortar or howitzer does not?",
+        "options": [
+          "It puts finding, identifying and striking in one operator's hands, so who may clear the strike must be set out",
+          "It is less accurate",
+          "It cannot be used near friendly troops"
+        ],
+        "answer": 0,
+        "hint": "With a gun, how many people check the target before it is hit?",
+        "a": "The checks between observer and shooter prevent mistakes; cheap drones remove them unless doctrine puts them back (analysis).",
+        "why": "The checks between observer and shooter prevent mistakes; cheap drones remove them unless doctrine puts them back (analysis)."
       }
     ]
   },
@@ -13146,8 +13322,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Organisation, Observers and the Artillery Center",
-    "objective": "After this lesson you can describe how Thailand organises its artillery, how observers bring fire to the infantry, and where Thai gunners train.",
-    "intro": "The Artillery Division and divisional regiments, the Marine Artillery Regiment, forward observers, the Artillery Center at Lopburi, and Cobra Gold and Hanuman Guardian.",
+    "objective": "After this lesson you can explain how Thailand organises its artillery to reinforce any region, and how its observers turn contact into fire.",
+    "intro": "Thailand keeps direct-support artillery in its divisions and heavy guns and rockets in one army-level division that can reinforce any region.",
     "entryIds": [
       "tha-org-overview",
       "tha-ttp-observers",
@@ -13158,39 +13334,42 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "tha-org-overview",
-        "q": "Match each Thai artillery body to its role.",
+        "q": "Match each need to the part of Thai artillery that meets it.",
         "pairs": [
           [
-            "Artillery Division (Lopburi)",
-            "Army-level general support: self-propelled guns, rockets and target acquisition"
+            "Reinforce any region with self-propelled guns and rockets",
+            "The army-level artillery division"
           ],
           [
-            "Divisional artillery regiments",
-            "Direct support for the infantry divisions of the four Army Areas"
+            "Direct support for each infantry division",
+            "Artillery regiments inside the divisions"
           ],
           [
-            "Marine Artillery Regiment",
-            "The Marine Corps’ own guns for amphibious and coastal missions"
+            "Amphibious and coastal fire",
+            "The marines' own artillery regiment"
           ],
           [
-            "Artillery Center",
-            "Branch doctrine, schooling and annual regimental training"
+            "Doctrine, schooling and annual training",
+            "The artillery centre"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Heavy assets are held centrally so they can go where the crisis is."
       },
       {
         "type": "scenario",
         "entryId": "tha-org-overview",
-        "situation": "Fighting breaks out on one stretch of the border and the local Army Area needs more long-range fire.",
+        "situation": "Fighting breaks out on one stretch of the border and the local region needs more long-range fire.",
         "q": "Which feature of Thai organisation helps most?",
         "options": [
-          "The national Artillery Division holds self-propelled guns and rockets that can reinforce any Army Area",
+          "The army-level artillery division holds guns and rockets that can reinforce any region",
           "Every infantry division already owns long-range rockets",
-          "The Marine Corps provides all general-support fire for the Army",
-          "Fire support can only be used within the Army Area that owns it"
+          "Air strikes replace artillery along the border",
+          "Fire support can only be used in the region that owns it"
         ],
         "answer": 0,
-        "why": "Holding heavy guns and rockets in one army-level division lets the Army send them where a crisis is, as along the Cambodian border in 2025. The US Army instead gives every division its own artillery headquarters."
+        "hint": "Where are the heavy guns and rockets held?",
+        "why": "Holding them in one division lets the army send them to a border crisis, as in 2025."
       },
       {
         "type": "scenario",
@@ -13198,26 +13377,28 @@ export const LESSONS = [
         "situation": "An advance guard meets the enemy on the road. Its leading company needs fire at once.",
         "q": "How does Thai doctrine get that fire quickly?",
         "options": [
-          "A forward observer squad travelling with the leading company calls fire directly to the supporting battery",
-          "The company asks brigade headquarters, which then tasks the artillery the next day",
-          "The battery waits until it has occupied a fully surveyed position",
-          "Only the infantry’s own mortars may fire on contact"
+          "A forward observer squad with the leading company calls fire straight to the supporting battery",
+          "The company asks brigade, which tasks the artillery the next day",
+          "The battery waits until it has a fully surveyed position",
+          "Only the infantry's own mortars may fire on contact"
         ],
         "answer": 0,
-        "why": "Observers already with the lead companies send the call for fire straight to the battery’s Fire Direction Center, which computes the data and adjusts after the first round. It is the same idea as US Fire Support Teams."
+        "hint": "Who is already with the lead company?",
+        "why": "Observers travelling with the lead companies remove a layer of command delay."
       },
       {
         "type": "choice",
         "entryId": "tha-trn-artillery-center",
-        "q": "Which US institution is the Artillery Center at Camp Bhumibol most like?",
+        "q": "Why keep the artillery school, the artillery division and the gun factory together at Lopburi?",
         "options": [
-          "The Fires Center of Excellence at Fort Sill",
-          "A US division artillery headquarters",
-          "A US Army depot such as Watervliet Arsenal",
-          "The US Marine Corps"
+          "It ties training, doctrine and local gun assembly closely together",
+          "Lopburi has the only firing range",
+          "It is cheaper to guard",
+          "Guns cannot be moved elsewhere"
         ],
         "answer": 0,
-        "why": "Like Fort Sill, it combines branch schooling, equipment trials and live-fire training. It also sits next to the Artillery Division and the gun factory at Lopburi."
+        "hint": "What can schools, units and factories do when they sit side by side?",
+        "why": "Being together links what is taught, how units fight and what the factory builds."
       }
     ]
   },
@@ -13228,8 +13409,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Guns, Rockets and Drones",
-    "objective": "After this lesson you can name Thailand’s main guns, rocket programmes and loitering munitions, and say where each comes from.",
-    "intro": "The M758 ATMG, the mixed 155mm and 105mm fleet, the DTI-1G and D11A prototypes, the proposed HIMARS buy and the KB-5E.",
+    "objective": "After this lesson you can explain why Thailand builds and buys its fire support from several sources, and what guidance and home-built drones give it.",
+    "intro": "Thailand assembles guns at home, develops guided rockets with foreign partners and builds its own attack drones.",
     "entryIds": [
       "tha-eq-atmg",
       "tha-eq-fleet",
@@ -13265,46 +13446,50 @@ export const LESSONS = [
             "KB-5E",
             "Thai Aviation Industries"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "tha-eq-dti1g",
-        "q": "Which unit received the guided DTI-1G rocket launcher on 13 November 2025?",
+        "q": "Why does guidance matter for Thailand's new rocket launcher?",
         "options": [
-          "The Artillery Division",
-          "The Artillery Center",
-          "The Royal Thai Air Force",
-          "The Marine Artillery Regiment"
+          "It turns an area rocket into a precise deep-strike weapon that needs fewer rounds and lowers the risk to civilians",
+          "It doubles the number of tubes",
+          "It removes the need for a crew",
+          "It lets the rocket fly without fuel"
         ],
         "answer": 0,
-        "why": "The DTI-1G went to the Artillery Division and the CS/AH2 105mm gun to the Artillery Center. Guidance lets a rocket hit deep point targets with fewer rounds."
+        "hint": "What does an unguided rocket salvo do around its target?",
+        "why": "Guidance means fewer rockets for the same effect, and less harm nearby."
       },
       {
         "type": "choice",
         "entryId": "tha-eq-himars-plan",
-        "q": "What was reported on 18 November 2026 about HIMARS?",
+        "q": "Why does Thailand field rocket systems from several different countries?",
         "options": [
-          "Thailand intended to commit up to US$123 million towards buying HIMARS",
-          "Thailand had received its first HIMARS battalion",
-          "Thailand cancelled the D11A",
-          "HIMARS would be built at Lopburi"
+          "It balances between suppliers while seeking proven, air-portable precision rockets",
+          "Rules require several suppliers",
+          "Each region chooses its own",
+          "It has no rocket units"
         ],
         "answer": 0,
-        "why": "The White House announcement gave an amount, about 4 billion baht. Launcher numbers, delivery dates and munitions were not published."
+        "hint": "What risk comes from depending on one supplier?",
+        "why": "Buying from several sources spreads the risk, while Thailand seeks proven precision rockets."
       },
       {
         "type": "choice",
         "entryId": "tha-eq-kb5e",
-        "q": "Which Thai service formally received the KB-5E loitering munition on 30 October 2026?",
+        "q": "Why does Thailand build its own one-way attack drones?",
         "options": [
-          "The Royal Thai Air Force",
-          "The Artillery Division",
-          "The Royal Thai Marine Corps",
-          "The Weapon Production Center"
+          "A cheap strike tool free of foreign export approvals",
+          "They are faster than any foreign drone",
+          "Foreign drones cannot fly in Thailand",
+          "They replace all artillery"
         ],
         "answer": 0,
-        "why": "The KB-5E sits with the Air Force’s Directorate of Armament for training and tactical development, unlike US loitering munitions held inside Army units."
+        "hint": "What can a foreign supplier withhold in a crisis?",
+        "why": "Home-built drones avoid export approvals and can take risk ahead of crewed aircraft (reported)."
       }
     ]
   },
@@ -13315,8 +13500,8 @@ export const LESSONS = [
     "order": 3,
     "addedIn": "2026.12",
     "title": "Position, Weather and Fire Direction",
-    "objective": "After this lesson you can explain how a Thai battery fixes its position on the march, why it needs weather data, and what the Army is automating.",
-    "intro": "Emergency occupation drills, survey with map and aiming instrument, radar weather equipment and automated fire direction.",
+    "objective": "After this lesson you can explain how a Thai battery goes from march to fire, and why weather data and automation matter at long range.",
+    "intro": "A battery must fire soon after it halts, and accurately at long range. Drills, weather data and automation all help.",
     "entryIds": [
       "tha-ttp-hasty-occupation",
       "tha-ttp-met",
@@ -13332,24 +13517,25 @@ export const LESSONS = [
           "A reconnaissance party moves ahead of the gun column",
           "The battery receives a fire mission on the march",
           "The commander picks a firing site beside the route",
-          "The position is fixed by map estimate or by the survey NCO with the aiming instrument",
-          "The Fire Direction Center computes the first firing data"
+          "The position is fixed by map or by the survey NCO with the aiming instrument",
+          "The fire direction centre computes the first firing data"
         ],
-        "why": "Standard drills let a battery go from road march to firing quickly. Automated survey equipment, requested in August 2025, aims to reduce position error."
+        "why": "Standard drills let a battery go from road march to firing quickly."
       },
       {
         "type": "scenario",
         "entryId": "tha-ttp-met",
-        "situation": "A 155mm/52 battery is firing at 40 km. The upper winds have changed since the last weather report.",
-        "q": "What is the likely effect, and what is the Army buying to deal with it?",
+        "situation": "A long-barrelled 155mm battery is firing at 40 km. The upper winds have changed since the last weather report.",
+        "q": "What is the likely effect, and what is the army buying to deal with it?",
         "options": [
-          "The rounds land well off target; the Army is seeking radar weather equipment for the artillery",
-          "No effect, because long-range rounds ignore the wind",
-          "The gun cannot fire at all until the wind drops",
-          "Only the fuze is affected, so new fuzes are being bought"
+          "The rounds land well off target; the army is seeking radar weather equipment",
+          "No effect: long-range rounds ignore the wind",
+          "The gun cannot fire until the wind drops",
+          "Only the fuse is affected"
         ],
         "answer": 0,
-        "why": "At long range, unmeasured winds and air density move the fall of shot a long way. On 17 December 2024 the Signals Department invited proposals for radar weather equipment for the Artillery Center."
+        "hint": "How long is the shell in the air at 40 km?",
+        "why": "Analysis: at long range, unmeasured upper winds and air density move the fall of shot a long way."
       },
       {
         "type": "choice",
@@ -13362,7 +13548,8 @@ export const LESSONS = [
           "It lets the battery fire without ammunition"
         ],
         "answer": 0,
-        "why": "Less manual plotting means quicker firing and a quicker move. The US links all batteries through AFATDS; Thailand must join fire control from several countries."
+        "hint": "What does manual plotting cost in time?",
+        "why": "Less manual plotting means quicker firing and a quicker move away."
       }
     ]
   },
@@ -13373,8 +13560,8 @@ export const LESSONS = [
     "order": 4,
     "addedIn": "2026.12",
     "title": "From Towed Guns to Precision Fires",
-    "objective": "After this lesson you can explain how Thailand’s concept for fires changed between 2021 and 2026, and why it needs new sensors to use its new range.",
-    "intro": "The 2024 White Paper, deep targets and special ammunition, the Target Acquisition Battery, and checking rocket strikes.",
+    "objective": "After this lesson you can explain why Thailand is moving from towed guns and unguided rockets to mobile guns, guided rockets and drones.",
+    "intro": "Between 2021 and 2026 Thailand's fires shifted towards mobile guns, guided long-range rockets, drones and radars.",
     "entryIds": [
       "tha-ttp-conops",
       "tha-ttp-deep-targets",
@@ -13403,21 +13590,37 @@ export const LESSONS = [
             "18 November 2026",
             "Reported: plan to buy HIMARS announced"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "tha-org-ta-battery",
-        "situation": "Reported: the D11A can fire rockets out to 150 km and beyond, far further than any observer on the ground can see.",
-        "q": "What does the 2024 White Paper put alongside long-range weapons to deal with this?",
+        "situation": "Reported: a new launcher can fire rockets out to 150 km and beyond, far further than any observer on the ground can see.",
+        "q": "What does the 2024 plan put alongside long-range weapons to deal with this?",
         "options": [
           "Drones for artillery units, target-detection radars and fire direction systems",
           "More towed 105mm guns",
-          "Larger forward observer squads only",
+          "Larger observer squads only",
           "Shorter-range rockets"
         ],
         "answer": 0,
-        "why": "Range is useless without a way to find targets. The Army has a Target Acquisition Battery at Lopburi, and a 2025 contract built a radar storage building for it; the radar models are not published."
+        "hint": "What is range worth if no one can see the target?",
+        "why": "As ranges grow, observers on the ground can no longer see targets; drones and radars must find them."
+      },
+      {
+        "type": "choice",
+        "entryId": "tha-ttp-conops",
+        "q": "What exposed Thailand's towed batteries and unguided rocket salvoes?",
+        "options": [
+          "Long-range rockets, drones and air defences spreading in the region",
+          "A shortage of crews",
+          "Ageing barracks",
+          "New training rules"
+        ],
+        "answer": 0,
+        "hint": "What threats can now find and hit slow-moving guns?",
+        "why": "Analysis: a battlefield of drones and long-range fire punishes guns that are slow to move."
       }
     ]
   },
@@ -13428,8 +13631,8 @@ export const LESSONS = [
     "order": 5,
     "addedIn": "2026.12",
     "title": "Lessons from 2025: Rockets, Drones and Stockpiles",
-    "objective": "After this lesson you can explain what the 2025 border fighting is reported to have shown about counter-fire, drones and munitions supply.",
-    "intro": "Counter-fire against BM-21 rockets, drones against radars and jammers, counter-drone protection, and the stockpile problem.",
+    "objective": "After this lesson you can explain what the 2025 border fighting showed about range, drones and the need to keep production going.",
+    "intro": "Border fighting in 2025 tested Thai artillery and drones in combat, and showed how quickly small stocks run down.",
     "entryIds": [
       "tha-les-border-2025",
       "tha-les-drones",
@@ -13442,41 +13645,44 @@ export const LESSONS = [
         "type": "scenario",
         "entryId": "tha-les-border-2025",
         "situation": "Enemy 122mm rockets are striking border villages from about 20 km away.",
-        "q": "What advantage do Thailand’s 52-calibre wheeled guns offer, and what else is needed?",
+        "q": "What advantage do Thailand's long-barrelled wheeled guns offer, and what else is needed?",
         "options": [
-          "They can fire from beyond the rockets’ reach, but faster target finding and precision munitions are still needed",
+          "They can fire from beyond the rockets' reach, but faster target finding and precision munitions are still needed",
           "They make radar and observers unnecessary",
           "They can stop rockets in flight",
           "They must move closer than the rockets to fire"
         ],
         "answer": 0,
-        "why": "Thai official reports describe artillery fire used to push back ground advances in July 2025. Thai press credited ATMG guns with destroying BM-21 launchers; official battle damage figures were not published."
+        "hint": "Compare the two ranges, then ask what protects the villages.",
+        "why": "Analysis: 40 km guns can outrange 20 km rockets, but protecting towns also needs faster target finding and precision."
       },
       {
         "type": "choice",
         "entryId": "tha-les-drones",
-        "q": "What role is the KB-5E reported to have played in December 2025?",
+        "q": "What role are Thailand's attack drones reported to have played in December 2025?",
         "options": [
-          "Attacking radars and jammers so F-16s could strike with less risk",
+          "Attacking radars and jammers so crewed aircraft could strike with less risk",
           "Carrying supplies to forward posts",
           "Laying smoke for infantry",
           "Replacing all Thai artillery"
         ],
         "answer": 0,
-        "why": "Reported: cheap drones blinded enemy sensors, letting crewed aircraft keep their larger weapons for hardened targets. Neither side has published full figures."
+        "hint": "What would crewed aircraft want removed before they attack?",
+        "why": "Reported: cheap drones blinded enemy sensors, letting aircraft keep their larger weapons for hardened targets."
       },
       {
         "type": "choice",
         "entryId": "tha-sus-lessons",
-        "q": "Why do analysts warn about the first small KB-series production batch?",
+        "q": "Why do analysts warn about the first small production batch of Thailand's attack drones?",
         "options": [
           "A long fight would use it up unless production can be repeated",
           "The drones cannot be stored",
           "The drones need foreign approval to fly",
-          "The Air Force cannot operate them"
+          "The air force cannot operate them"
         ],
         "answer": 0,
-        "why": "Prototype batches deter in peacetime, but high-tempo fighting needs factories or supply agreements behind them. The same applies to guided rockets for any future HIMARS."
+        "hint": "Small batches deter; what happens when fighting lasts?",
+        "why": "Reported: prototype batches deter in peacetime, but long, intense fighting needs factories or supply agreements behind them."
       }
     ]
   }

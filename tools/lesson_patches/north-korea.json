@@ -1,0 +1,436 @@
+{
+  "kpa-1-1": {
+    "title": "Massed Fires Along the DMZ",
+    "objective": "After this lesson you can explain why North Korea relies on massed, old-design artillery and how it concentrates fire for a breakthrough.",
+    "intro": "North Korea fields the largest artillery force in the world, much of it close to the border. It expects to lose the air early, so artillery is its main fire support.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "kpa-org-tube-arty",
+        "q": "Why does North Korea keep so much artillery, right down to regiment level?",
+        "options": [
+          "To mass dense fire along a short front",
+          "To guard its coasts",
+          "For parades",
+          "To defend against air attack"
+        ],
+        "answer": 0,
+        "hint": "How long is the front, and how many guns can be packed along it?",
+        "why": "Artillery down to regiment gives dense fire along the DMZ."
+      },
+      {
+        "type": "match",
+        "entryId": "kpa-org-tube-arty",
+        "q": "Match each echelon to its artillery.",
+        "pairs": [
+          [
+            "Regiment",
+            "One 18-gun 122mm battalion and a rocket battery"
+          ],
+          [
+            "Division",
+            "Two 152mm battalions, a 122mm battalion and a 122mm rocket battalion"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "kpa-ttp-arty-groups",
+        "q": "How do higher echelons mass fire on a breakthrough sector?",
+        "options": [
+          "They attach extra artillery to the artillery groups there",
+          "They call for air support",
+          "They move guns back",
+          "They use naval gunfire"
+        ],
+        "answer": 0,
+        "hint": "Where does the extra firepower come from?",
+        "why": "Artillery groups form at regiment, division and corps, and higher levels reinforce the ones at the main effort."
+      },
+      {
+        "type": "scenario",
+        "entryId": "kpa-ttp-arty-groups",
+        "situation": "The North Korean army expects to lose control of the air early in a war.",
+        "q": "What does it rely on for fire support?",
+        "options": [
+          "Massed ground artillery in artillery groups",
+          "Close air support",
+          "Naval gunfire",
+          "Special forces"
+        ],
+        "answer": 0,
+        "hint": "What is left if the sky belongs to the enemy?",
+        "why": "Analysis: expecting to lose the air, the KPA makes massed artillery its main fire support.",
+        "reviewedP36": true
+      },
+      {
+        "type": "predict",
+        "entryId": "kpa-org-tube-arty",
+        "q": "Why keep so many old-design guns rather than fewer modern ones?",
+        "options": [
+          "They are simple to build and keep running at home, and volume matters more on a short front",
+          "They are more accurate",
+          "Modern guns cannot reach the border"
+        ],
+        "answer": 0,
+        "hint": "What can a country under sanctions make and repair itself?",
+        "a": "Simple designs and sheer numbers suit a short front and a home industry.",
+        "why": "Simple designs and sheer numbers suit a short front and a home industry."
+      }
+    ]
+  },
+  "kpa-1-2": {
+    "title": "Rockets, Missiles and Drones",
+    "objective": "After this lesson you can explain how North Korea blurs heavy rockets and missiles, and why combat use abroad matters to it.",
+    "intro": "North Korea's heaviest rockets behave like short-range missiles, and some fly paths designed to beat missile defence.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "kpa-eq-deep-fires",
+        "q": "What does putting several large guided rockets on one launcher give North Korea?",
+        "options": [
+          "Salvo deep fire across most of the South from one vehicle",
+          "Air defence",
+          "Cheaper training",
+          "Better armour"
+        ],
+        "answer": 0,
+        "hint": "Compare one missile per truck with several.",
+        "why": "Multi-tube guided rockets deliver a salvo where a missile launcher carries only one round."
+      },
+      {
+        "type": "match",
+        "entryId": "kpa-eq-deep-fires",
+        "q": "Match each system to its range.",
+        "pairs": [
+          [
+            "KN-09 (300mm)",
+            "Up to about 200 km"
+          ],
+          [
+            "KN-25 (600mm)",
+            "380 km shown"
+          ],
+          [
+            "KN-23",
+            "Up to 690 km"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "kpa-eq-deep-fires",
+        "situation": "A North Korean missile flies a low, manoeuvring path instead of a simple arc.",
+        "q": "What is the aim?",
+        "options": [
+          "To make missile defence harder",
+          "To save fuel",
+          "To carry more warheads",
+          "To fly further"
+        ],
+        "answer": 0,
+        "hint": "What does an interceptor expect a ballistic missile to do?",
+        "why": "A low, manoeuvring path is harder to predict and intercept."
+      },
+      {
+        "type": "predict",
+        "entryId": "kpa-eq-deep-fires",
+        "q": "Why does it matter to North Korea that its missiles have been used in the Russia–Ukraine war?",
+        "options": [
+          "Combat use gives feedback to improve their accuracy",
+          "It earns no benefit",
+          "It tests its air defences"
+        ],
+        "answer": 0,
+        "hint": "What can a test range not show you?",
+        "a": "Reported: accuracy improved from 1–3 km to 50–100 m after combat use.",
+        "why": "Reported: accuracy improved from 1–3 km to 50–100 m after combat use.",
+        "reviewedP36": true
+      }
+    ]
+  },
+  "kpa-1-3": {
+    "title": "Special Weapons and the Rules",
+    "objective": "After this lesson you can explain how North Korea's nuclear law ties into its rocket artillery, and why it stays outside weapons bans.",
+    "intro": "North Korea has given its heavy rocket units nuclear missions and keeps chemical and cluster weapons outside any treaty limits.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "kpa-pol-nuclear",
+        "q": "What does “monolithic command” mean in North Korea's nuclear law?",
+        "options": [
+          "Release authority rests in one person's hands",
+          "Corps commanders decide",
+          "The Party congress votes",
+          "The army chief decides"
+        ],
+        "answer": 0,
+        "hint": "How many people can authorise nuclear use?",
+        "why": "The 2022 law puts release authority with the head of state alone."
+      },
+      {
+        "type": "scenario",
+        "entryId": "kpa-pol-nuclear",
+        "situation": "An attack puts North Korea's nuclear command and control in danger.",
+        "q": "What does the 2022 law order?",
+        "options": [
+          "An automatic and immediate nuclear strike",
+          "A request for a ceasefire",
+          "Nothing until the leader decides",
+          "A conventional barrage only"
+        ],
+        "answer": 0,
+        "hint": "What is the law trying to prevent an enemy from doing?",
+        "why": "The automatic fallback aims to defeat a decapitation strike."
+      },
+      {
+        "type": "choice",
+        "entryId": "kpa-eq-chem-cluster",
+        "q": "Why does North Korea stay outside the treaties that ban cluster and chemical weapons?",
+        "options": [
+          "To keep area-denial weapons against stronger forces, with no limit on them",
+          "It has no such weapons",
+          "The treaties do not apply to armies",
+          "To sell them abroad"
+        ],
+        "answer": 0,
+        "hint": "Against a stronger opponent, what do these weapons offer?",
+        "why": "Analysis: staying outside the treaties removes any limit on weapons that deny ground to a stronger force."
+      },
+      {
+        "type": "predict",
+        "entryId": "kpa-pol-nuclear",
+        "q": "Why give tactical nuclear missions to heavy rocket launchers?",
+        "options": [
+          "To deter stronger conventional forces with weapons usable on the battlefield",
+          "Rockets are cheaper than aircraft",
+          "To replace all conventional artillery"
+        ],
+        "answer": 0,
+        "hint": "Who does North Korea see as stronger in a conventional fight?",
+        "a": "Analysis: battlefield nuclear rockets aim to deter stronger US and South Korean forces and complicate strikes against them.",
+        "why": "Analysis: battlefield nuclear rockets aim to deter stronger US and South Korean forces and complicate strikes against them.",
+        "reviewedP36": true
+      }
+    ]
+  },
+  "kpa-1-4": {
+    "title": "Finding and Firing",
+    "objective": "After this lesson you can explain how North Korea finds enemy guns, and what combat experience abroad is teaching it.",
+    "intro": "North Korea long relied on ground sensors to find targets. It is now adding drones, and some of its troops have used them in battle.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "kpa-eq-ta",
+        "q": "Which sensors does North Korean doctrine list for finding enemy guns?",
+        "options": [
+          "Sound- and flash-ranging, signals and radars",
+          "Satellites only",
+          "Fighter aircraft",
+          "None"
+        ],
+        "answer": 0,
+        "hint": "What can be fielded on the ground, without aircraft?",
+        "why": "Ground sensors were what it could field; drones are now being added."
+      },
+      {
+        "type": "order",
+        "entryId": "kpa-eq-ta",
+        "q": "Put the KPA’s sensor history in order, oldest first.",
+        "steps": [
+          "Sound- and flash-ranging",
+          "Signals and radars",
+          "Drones flown in Kursk"
+        ],
+        "why": "Ground sensors first; drones are new.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "kpa-eq-ta",
+        "situation": "North Korean personnel return from Russia's Kursk region after flying reconnaissance drones in battle.",
+        "q": "What have they learned that peacetime could not teach?",
+        "options": [
+          "Linking drones, electronic warfare and artillery in battle",
+          "How to build satellites",
+          "Naval gunfire",
+          "Nothing new"
+        ],
+        "answer": 0,
+        "hint": "What did they do in battle that they could not practise at home?",
+        "why": "Whether this spreads across the whole army is not yet shown.",
+        "reviewedP36": true
+      },
+      {
+        "type": "predict",
+        "entryId": "kpa-eq-ta",
+        "q": "Why did North Korea rely on ground sensors for so long?",
+        "options": [
+          "It had little airborne surveillance, so ground sensors were what it could field",
+          "Ground sensors see further than drones",
+          "Drones are banned"
+        ],
+        "answer": 0,
+        "hint": "What did it lack in the air?",
+        "a": "With little airborne surveillance, acoustic, optical and signals sensors on the ground were its main means; drones are a cheap way to see deeper.",
+        "why": "With little airborne surveillance, acoustic, optical and signals sensors on the ground were its main means; drones are a cheap way to see deeper."
+      }
+    ]
+  },
+  "kpa-1-5": {
+    "title": "Stocks and Supply",
+    "objective": "After this lesson you can explain how North Korea stores ammunition to fire at once, and why supply limits any advance.",
+    "intro": "North Korea's roads, fuel and transport are weak. It stores ammunition in caves near its guns, which lets them open fire but not follow an advance.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "kpa-sus-stockpiles",
+        "q": "Doctrine calls for six months of supplies. How long do outside assessments say stocks would really last?",
+        "options": [
+          "Two to three months",
+          "Six months",
+          "Two weeks",
+          "A year"
+        ],
+        "answer": 0,
+        "hint": "Is doctrine always met in practice?",
+        "why": "The gap between doctrine and real stocks limits how long North Korea could fight."
+      },
+      {
+        "type": "scenario",
+        "entryId": "kpa-sus-stockpiles",
+        "situation": "Strikes cut the roads behind the forward guns on the first day.",
+        "q": "Can the guns keep firing?",
+        "options": [
+          "Yes, for a time, from ammunition stored in nearby caves",
+          "No, they are empty at once",
+          "Only by air resupply",
+          "Only by rail"
+        ],
+        "answer": 0,
+        "hint": "Where is the ammunition kept?",
+        "why": "Caves near the guns hold weeks of ammunition; supplying an advance is the weak point."
+      },
+      {
+        "type": "choice",
+        "entryId": "kpa-sus-stockpiles",
+        "q": "What limits a sustained North Korean advance south?",
+        "options": [
+          "Poor roads, and too little fuel, transport and working railways",
+          "Too many trucks",
+          "Too much fuel",
+          "Nothing"
+        ],
+        "answer": 0,
+        "hint": "What does an advancing army need behind it?",
+        "why": "Logistics is one of its main weaknesses."
+      },
+      {
+        "type": "predict",
+        "entryId": "kpa-sus-stockpiles",
+        "q": "Why store ammunition in caves rather than move it forward in trucks?",
+        "options": [
+          "Transport and fuel are weak and would be struck; caves let guns open fire at once",
+          "Caves keep shells cooler",
+          "Trucks are needed for troops"
+        ],
+        "answer": 0,
+        "hint": "What would happen to supply convoys under air attack?",
+        "a": "Stocks in caves let guns fire immediately, at the cost of not being able to follow an advance.",
+        "why": "Stocks in caves let guns fire immediately, at the cost of not being able to follow an advance."
+      }
+    ]
+  },
+  "kpa-1-6": {
+    "title": "Observers, Bunkers and How Much Fire Reaches Seoul",
+    "objective": "After this lesson you can explain the weak points of North Korean artillery: its observers, its fixed bunkers, and its real rate of fire.",
+    "intro": "Counting North Korea's guns overstates the threat. Its observers, bunkers, rate of fire and dud rate all limit what reaches Seoul.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "kpa-ttp-ops",
+        "situation": "A South Korean unit wants to reduce the accuracy of North Korean artillery in its sector without first destroying every gun.",
+        "q": "Based on the entry, what is the most direct way?",
+        "options": [
+          "Screen or suppress the North Korean observation posts with smoke and counter-fire",
+          "Wait for the guns to run out of ammunition",
+          "Move all troops into the open",
+          "Jam the guns' satellite receivers"
+        ],
+        "answer": 0,
+        "hint": "How do the observers see the targets?",
+        "why": "Analysis: observers rely mainly on the naked eye and binoculars, so smoke and nearby fire take away the guns' eyes.",
+        "reviewedP36": true
+      },
+      {
+        "type": "choice",
+        "entryId": "kpa-ttp-harts-gunnery",
+        "q": "What is the main trade-off of laying guns from aiming marks inside fixed bunkers?",
+        "options": [
+          "A fast, simple first salvo on planned targets, but rigid once targets shift or guns must move",
+          "Very long range but no protection",
+          "High mobility but a slow first salvo",
+          "Digital accuracy but heavy crews"
+        ],
+        "answer": 0,
+        "hint": "What do wall marks make easy, and what do they make hard?",
+        "why": "Reported: marks and wire suit conscript crews firing planned targets, but tie the guns to fixed positions."
+      },
+      {
+        "type": "scenario",
+        "entryId": "kpa-les-seoul-model",
+        "situation": "A briefing says North Korea could fire hundreds of thousands of rounds at Seoul in the first hour.",
+        "q": "Which points from the 2025 study would you raise?",
+        "options": [
+          "Sustained rates are low, about a quarter of rounds may be duds, and buildings shrink each round's lethal radius",
+          "None: every tube means rounds delivered",
+          "All the guns are invulnerable in tunnels",
+          "Seoul is beyond the range of all its artillery"
+        ],
+        "answer": 0,
+        "hint": "Count rounds that arrive and work, not guns.",
+        "why": "Analysis: the study models about 475 rounds in the first hour from guns in shelters; duds and city buildings cut the effect further."
+      },
+      {
+        "type": "match",
+        "entryId": "kpa-trn-drills",
+        "q": "Match each event to its date.",
+        "pairs": [
+          [
+            "Artillery firing drill in range of Seoul",
+            "7 March 2024"
+          ],
+          [
+            "Firing contest after the Ukraine lessons conference",
+            "29 May 2025"
+          ],
+          [
+            "Western-area firing contest on the Day of the Sun",
+            "15 April 2026"
+          ],
+          [
+            "Joint rocket, missile and drone drill at Wonsan",
+            "12 September 2026"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "predict",
+        "entryId": "kpa-eq-saetbyol4",
+        "q": "North Korea is building more hangars for a large surveillance drone. Why might it still struggle to use it to cue deep fires?",
+        "options": [
+          "Without fast, reliable data links it can watch but not pass targets to the guns in time",
+          "It cannot fly at night",
+          "It is too small to carry cameras"
+        ],
+        "answer": 0,
+        "hint": "What links the drone's picture to the launchers?",
+        "a": "Analysis: airspace control and long-distance, high-speed communications are challenges it has not yet met.",
+        "why": "Analysis: airspace control and long-distance, high-speed communications are challenges it has not yet met."
+      }
+    ]
+  }
+}
