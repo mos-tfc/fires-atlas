@@ -60,6 +60,16 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-12-03 · ops/OWNER_PREFERENCES.md created: 34 owner preferences, each with its owning agent; every agent brief lists the ones it owns; check.mjs enforces P3, P5, P27 (fail) and P6 (warn) · Done
 ### Engineer
 - 2026-12-02 · tools/check.mjs now fails when public/app.js is out of date (L33) · Done
+### Commander — Alignment tracker (owner order, 3 Dec 2026; update every run)
+| Rule | What the owner wants | Owner agent | Status | Next step |
+|---|---|---|---|---|
+| P44 | What's New dated, month chips, dropdowns per date then topic | Herald | Green (live) | Dated row with every live push |
+| P45 | Conflict case studies: timeline as dropdown with dates only, numbered sources, labels, Key Takeaways | Sentry, Cartographer | Amber (preview, branch research-dec3) | Owner "push to live" |
+| P46 | One pattern per kind of thing app-wide (Sources (N), Related (N), folded sections) | Designer | Amber (preview) | Designer sweep of every screen against ops/UI_PATTERNS.md |
+| P47 | Every acronym tappable; new content brings its glossary terms | Instructor, Designer | Amber: 240 older acronyms in ops/ACRONYM_BACKLOG.json | Instructor defines 10+ a week |
+| P48 | Equipment type in brackets, title case, at first mention | Armourer, Designer | Amber (preview) | Keep `s` on every new system |
+| P49 | Each army's own name for its equipment (Singapore TPQ-53) | Armourer + Recce | Red: only Singapore TPQ-53 recorded | Antigravity research on names for systems shared by 2+ armies, then apply to entries and cards |
+
 ### Commander (research)
 - 2026-12-03 · Research started on Antigravity (owner order): level-up Ukraine, China, Japan, Thailand to ~32 entries (prompts/levelup-*.md, thin areas first, plus changes since 1 Dec) and conflict case studies (prompts/conflicts-1.md: Russia–Ukraine, Thai–Cambodian, Sindoor, Gaza, NEW Israel–Hezbollah; conflicts-2.md: Nagorno-Karabakh, Iraq/Afghanistan, Yeonpyeong, Kargil, NEW Israel–Iran). Next: quote check, Sentry, load via Recce/Cartographer (new conflicts), preview · Loaded on branch research-dec3 (preview): 53 entries (Ukraine 36, China 34, Japan 35, Thailand 33 entries; India +2, South Korea +1, 25 conflict lessons), 10 case studies (timeline, forces, how fires were used, lessons, civilian harm) incl. NEW Israel–Hezbollah and Israel–Iran. Dropped: 7 failed quotes, 1 entry with no confirmed source, 3 entries resting on blogs/uploads (Thai radars, 2 Kargil), 3 facts whose only source failed; weak hosts removed (advocacy sites, blogs, Scribd, YouTube) · Waiting on owner (push to live)
 ### Herald

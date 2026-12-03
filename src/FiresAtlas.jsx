@@ -3286,7 +3286,9 @@ function KitCard({ k, onClose }) {
       <CardCloseX onClose={onClose} />
       <div className="pr-12">
         <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Equipment</div>
-        <h2 className="text-xl sm:text-2xl font-bold leading-snug mt-0.5">{k.n}</h2>
+        {/* P49: the army's own name for the system when it differs (Singapore: TPQ-53 for the US AN/TPQ-53). */}
+        <h2 className="text-xl sm:text-2xl font-bold leading-snug mt-0.5">{(spec && spec.names && k.army && spec.names[k.army]) || k.n}</h2>
+        {spec && spec.names && k.army && spec.names[k.army] && <div className={`text-sm ${t.muted}`}>{k.army}'s name · also known as {k.n}</div>}
         {spec && spec.t && <div className={`mt-0.5 text-sm ${t.muted}`}>{spec.t}</div>}
         {VIDEO_META[k.n] && <div className="mt-2"><CountryPills n={k.n} kind /></div>}
       </div>

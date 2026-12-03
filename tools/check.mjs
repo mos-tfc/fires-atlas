@@ -335,8 +335,15 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
 // P48: every system has a short type (s) shown in brackets after its first mention in learner text.
 for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) {
   if (sp.same) continue;
-  if (!sp.s) fail(`Specs ${n}: no short type "s" for the bracket after its name, e.g. "155mm towed howitzer" (P48) - Armourer`);
+  if (!sp.s) fail(`Specs ${n}: no short type "s" for the bracket after its name, e.g. "155mm Towed Howitzer" (P48) - Armourer`);
   else if (sp.s.split(' ').length > 5) warn(`Specs ${n}: short type "${sp.s}" is over five words (P48)`);
+  if (sp.s && sp.s.split(/[ -]/).some((w, i) => /^[a-z]/.test(w) && !(i > 0 && ['and', 'or', 'of', 'for', 'on', 'with', 'to', 'a', 'an', 'the', 'in'].includes(w)))) fail(`Specs ${n}: short type "${sp.s}" must be in title case (P48)`);
+}
+
+// P49: an army's own name for a shared system belongs to an army that uses it.
+for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) for (const army of Object.keys(sp.names || {})) {
+  const users = asList((D.VIDEO_META[n] || {}).c);
+  if (!users.includes(army)) fail(`Specs ${n}: names.${army} given, but ${army} is not listed as a user in VIDEO_META (P49) - Armourer`);
 }
 
 // P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,

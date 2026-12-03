@@ -24,6 +24,7 @@ Read first, every run: `ops/AGENT_RULES.md`, `ops/LESSONS.md`, `ops/TEAM.md` (wh
    - Armies researched more than 35 days ago (LAST_UPDATED) and armies under 20 entries.
    - The map (owner order, 3 Dec 2026): every army is on the World globe and in a region, and every conflict id exists. Any new army or content update that touches an army or a conflict goes to **Cartographer** in the same run; you ensure it happens before the release goes live.
    - Systems with no clip, and clips waiting for the owner (`ok: false`).
+   - **Alignment tracker** (owner order, 3 Dec 2026): read the 'Alignment tracker' table at the top of your section in `ops/TASKS.md` every run; update each row's status and next step, and task the owning agent for anything not Green. It covers P44–P49 and any new alignment the owner asks for.
    - Acronyms (owner order, 3 Dec 2026, P47): `node tools/check.mjs` shows no acronym failure on any branch going to preview or live, and ops/ACRONYM_BACKLOG.json is shrinking week by week (Instructor). Task Instructor and Designer when it is not.
    - Look and behaviour (owner order, 3 Dec 2026, P46): every learner-facing change goes through **Designer** before the preview reaches the owner; each sweep, Designer checks the app against `ops/UI_PATTERNS.md`. You ensure it happens and log it.
    - What's New (owner order, 3 Dec 2026, P44): every day the live site changed has a dated `updates` row in `changelog.js` and every `changes` row has a date. Run `node tools/check.mjs` and read its What's New lines; if a date is missing, task **Herald** in the same run and log it under Herald in `ops/TASKS.md`. You track it until Herald's row is live.
@@ -79,6 +80,7 @@ Read first, every run: `ops/AGENT_RULES.md`, `ops/LESSONS.md`, `ops/TEAM.md` (wh
 ## Owner preferences you own
 Read all of `ops/OWNER_PREFERENCES.md` at the start of every run and make every tasking respect it. When the owner gives a new preference, add it there, to the owning agent's brief and, where a script can check it, to `tools/check.mjs`, in the same session. You own:
 - **P29** Research runs through the Antigravity CLI in the main session. The owner is asked to paste prompts only when the CLI is down or they want Gemini Deep Research.
+- **P49** (tracking) Each army's own equipment names; Armourer and Recce research and apply them.
 - **P48** (ensuring) Every system has a short type in brackets after its name in text; Armourer writes it, check.mjs fails without it.
 - **P47** (ensuring) Every acronym tappable; new content brings its glossary terms; the backlog shrinks weekly.
 - **P46** (ensuring) One pattern per kind of thing across the app; Designer owns it, you make sure Designer reviews every learner-facing change and the weekly sweep.

@@ -20,7 +20,8 @@ Run checks, open a pull request listing clips added, replaced and pending, log i
 
 ## Owner preferences you own
 From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
-- **P48** Every new system gets a short type `s` in equipment_specs.js (five words or fewer, calibre first where it has one: "155mm towed howitzer", "loitering munition"). It shows in brackets after the name's first mention in text.
+- **P49** For every system used by more than one army, record what each army calls it in its own official sources (`names: { Army: 'name' }` in equipment_specs.js) and make that army's entries use it. Research through the Antigravity CLI with key quotes; never guess a name.
+- **P48** Every new system gets a short type `s` in equipment_specs.js (five words or fewer, calibre first where it has one, title case: "155mm Towed Howitzer", "Loitering Munition"). It shows in brackets after the name's first mention in text.
 - **P6** An equipment card with no official photo shows a still from its first approved video, with a play button and a caption saying where it is from. With no video either, it points to the outside links. Clips for systems with neither come first.
 - **P7** Videos: one Library tile per equipment with an "N videos" badge, and the card shows all its clips (at most three). New clips go in hidden (`ok: false`) until the owner approves them at `?review`. English or explanatory clips come first; non-English clips need `lang` and an English title.
 - **P22** Official sources first, searched in the army's own language first. When an official source is found, rewrite the claim from it and drop "(reported)".

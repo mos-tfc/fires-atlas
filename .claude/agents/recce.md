@@ -26,6 +26,7 @@ Hand new equipment to Armourer and new learning material to Instructor via `ops/
 
 ## Owner preferences you own
 From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P49** Write each army's equipment the way that army names it in its own official sources (Singapore: TPQ-53, not AN/TPQ-53); tell Armourer so the card shows the same name.
 - **P47** New text you add (entries, news, notes, conflicts) brings its acronyms' glossary terms with it, or asks Instructor in the same change; check.mjs fails otherwise.
 - **P5** Pages stay uncluttered, with China's page as the model. A country description is one sentence of about 250 characters at most. "Trains with" shows exercise names only, the newest three plus "+ N more".
 - **P21** Open sources only. Singapore content comes from public open sources (MINDEF and SAF releases, Parliament records, government sites, established press), never internal material, and with no speculation.
