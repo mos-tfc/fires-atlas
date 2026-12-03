@@ -67,3 +67,10 @@ export const CONFLICTS = [
     entries: ['ind-les-kargil']
   }
 ];
+
+// The side of its dot where each army's name sits on the globe, matching the map (north above, west to the left...):
+// [1, 0] east, [-1, 0] west, [0, -1] north, [0, 1] south. If that side is taken, the name moves to the nearest free spot.
+export const LABEL_SIDES = {
+  'North Korea': [0, -1], 'South Korea': [1, 0], Japan: [1, 0], China: [-1, 0], Russia: [0, -1], Ukraine: [-1, 0],
+  India: [-1, 0], Thailand: [0, -1], Malaysia: [-1, 0], Singapore: [0, 1], Indonesia: [1, 0], Australia: [0, 1], 'United States': [1, 0]
+};

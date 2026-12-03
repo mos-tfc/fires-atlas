@@ -22,6 +22,7 @@ Read first, every run: `ops/AGENT_RULES.md`, `ops/LESSONS.md`, `ops/TEAM.md` (wh
    - The deploy result for the head of `main`: `curl -s https://api.github.com/repos/mos-tfc/fires-atlas/commits/<sha>/check-runs`. A build must show `completed success`.
 3. **Coverage sweep.** Go down the coverage map in `ops/TEAM.md`. For each area, read its health signal and mark it Green, Amber (due or thin) or Red (broken or wrong). At a minimum, check:
    - Armies researched more than 35 days ago (LAST_UPDATED) and armies under 20 entries.
+   - The map (owner order, 3 Dec 2026): every army is on the World globe and in a region, and every conflict id exists. Any new army or content update that touches an army or a conflict goes to **Cartographer** in the same run; you ensure it happens before the release goes live.
    - Systems with no clip, and clips waiting for the owner (`ok: false`).
    - Armies missing from Ranges, Kill Chain, Compare (MAIN_ARMY) or the exercise links.
    - Entries whose sources have no link.

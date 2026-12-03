@@ -19,8 +19,9 @@
   "FEEDBACK_FORM_URL": "App setting, not researched",
   "APP_LINK": "App setting, not researched",
   "CONTEXT": "Not asked per army: one general introduction for newcomers, from the owner’s public-level guide (Dec 2026)",
-  "REGIONS": "App setting, not researched: Engineer adds each new army to its region (src/content/world.js)",
-  "CONFLICTS": "Not asked per army: groups existing PART B lesson entries by conflict; a new case study gets its own research prompt",
-  "ARMY_POINTS": "App setting, not researched: Engineer adds each new army's globe dot (src/content/world.js)",
-  "OUTLINE_NAMES": "App setting, not researched: world outline names that differ from the army's name"
+  "REGIONS": "App setting, not researched: Cartographer adds each new army to its region (src/content/world.js)",
+  "CONFLICTS": "Not asked per army: Cartographer groups existing PART B lesson entries by conflict; a new case study gets its own research prompt",
+  "ARMY_POINTS": "App setting, not researched: Cartographer adds each new army's globe dot (src/content/world.js)",
+  "OUTLINE_NAMES": "App setting, not researched: world outline names that differ from the army's name",
+  "LABEL_SIDES": "App setting, not researched: Cartographer sets each army's name side on the globe (src/content/world.js)"
 }

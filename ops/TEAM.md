@@ -40,6 +40,7 @@ Owner (decides: clips, new armies, Key Insights, merges of new features, rules)
 | Videos | `video_links.js`, `video_meta.js` | Armourer, owner approves | Weekly | system with no clip; clip fails oEmbed; clips waiting at `?review` |
 | Ranges | `range_data.js` | Armourer | With each load | army with range figures in its entries but no rows |
 | Kill Chain | `kill_chains.js` | Recce | With each new army | army with no chain |
+| World map: globe, regions, army dots and names, Conflicts | `world.js`, `public/world-110m.json` | Cartographer | With each new army or conflict entry; monthly | check.mjs Globe/World failure; army not on the globe; names overlapping; conflict id missing |
 | Map and exercises | `exercises.js` | Liaison | Monthly | army with no exercise links; partial participant list |
 | Compare | `MAIN_ARMY`, `FORCE_ALIASES` in `FiresAtlas.jsx` | Engineer | With each new army | army missing from Compare |
 | Front page, What's New, README | `WelcomeView`, `changelog.js`, `README.md` | Herald | After any learner-facing change | counts or features out of date |
@@ -68,6 +69,7 @@ Owner (decides: clips, new armies, Key Insights, merges of new features, rules)
    - Armourer: specs, clips (`ok: false`) and range rows.
    - Instructor: lessons, exercises and glossary.
    - Liaison: exercises and links to other armies.
-   - Engineer: COUNTRY_COLOUR, MAIN_ARMY, the flag in `src/content/flags.js`, the army's region in `src/content/world.js` (World tab) and the views.
+   - Engineer: COUNTRY_COLOUR, MAIN_ARMY, the flag in `src/content/flags.js` and the views.
+   - Cartographer: the army on the World globe (region, dot, name side, outline) and any conflict entries (`src/content/world.js`).
 5. Sentry checks the whole change, then Herald updates the front page and What's New.
 6. Commander adds a `recce-<country>` researcher by copying an existing one and changing its scope, sources and search language.

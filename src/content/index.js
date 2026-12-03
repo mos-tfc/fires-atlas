@@ -19,4 +19,4 @@ export { GLOSSARY } from './glossary.js';
 export { LEVELS } from './levels.js';
 export { LESSONS } from './lessons.js';
 export { CONTEXT } from './context.js';
-export { REGIONS, CONFLICTS, ARMY_POINTS, OUTLINE_NAMES } from './world.js';
+export { REGIONS, CONFLICTS, ARMY_POINTS, OUTLINE_NAMES, LABEL_SIDES } from './world.js';

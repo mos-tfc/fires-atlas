@@ -13,7 +13,7 @@ const kitCode = src.slice(a, b);
 // kitCode is app code that reads the data by name, so pass the imported data in as arguments.
 const D = new Function(...dataNames, kitCode + `
 return { CONTENT, CHANGELOG, TOPICS, APP_DATA, GLOSSARY, LESSONS, DEVELOPMENTS, EQUIPMENT_LINKS, EQUIPMENT_SPECS,
-  VIDEO_LINKS, VIDEO_META, RANGE_DATA, KILL_CHAINS, EXERCISES, REGIONS, CONFLICTS, kitAliases };`)(...dataNames.map((n) => CONTENT_MODULE[n]));
+  VIDEO_LINKS, VIDEO_META, RANGE_DATA, KILL_CHAINS, EXERCISES, REGIONS, CONFLICTS, ARMY_POINTS, OUTLINE_NAMES, LABEL_SIDES, kitAliases };`)(...dataNames.map((n) => CONTENT_MODULE[n]));
 
 const fails = [], warns = [];
 const fail = (m) => fails.push(m), warn = (m) => warns.push(m);
@@ -288,6 +288,17 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
 {
   const inRegion = new Set(D.REGIONS.flatMap((r) => r.armies));
   for (const c of new Set(D.APP_DATA.map((e) => e.country))) if (c && c !== 'Others' && !inRegion.has(c)) fail(`World: ${c} has entries but no region in src/content/world.js`);
+  // Cartographer (owner, 3 Dec 2026): every army is on the globe, with a dot, a name side, a zoom for its region,
+  // and a country outline (or is knowingly too small to draw, like Singapore).
+  const outline = new Set(JSON.parse(fs.readFileSync(new URL('../public/world-110m.json', import.meta.url), 'utf8')).objects.countries.geometries.map((g) => g.properties.name));
+  const DOT_ONLY = ['Singapore'];
+  for (const c of new Set(D.APP_DATA.map((e) => e.country))) {
+    if (!c || c === 'Others') continue;
+    if (!D.ARMY_POINTS[c]) fail(`Globe: ${c} has no dot (ARMY_POINTS in src/content/world.js) - Cartographer`);
+    if (!D.LABEL_SIDES[c]) warn(`Globe: ${c} has no name side (LABEL_SIDES) - Cartographer`);
+    if (!outline.has(D.OUTLINE_NAMES[c] || c) && !DOT_ONLY.includes(c)) fail(`Globe: no outline named "${D.OUTLINE_NAMES[c] || c}" in public/world-110m.json; set OUTLINE_NAMES or add to DOT_ONLY - Cartographer`);
+  }
+  for (const r of D.REGIONS) if (!r.centre || !r.zoom) fail(`Globe: region ${r.name} needs centre and zoom - Cartographer`);
   for (const cf of D.CONFLICTS) { const gone = cf.entries.filter((id) => !ids.has(id)); if (gone.length) warn(`World conflict ${cf.id}: entries not found: ${gone.join(', ')}`); }
 }
 

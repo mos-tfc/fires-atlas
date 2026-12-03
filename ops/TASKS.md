@@ -80,6 +80,8 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-11-21 · Singapore: 16 new systems, 6 matched (HIMARS, GMLRS, TPQ-53, ARTHUR, TPQ-36/37); 6 clips pending; origin pills handle 'reported' and 'not disclosed' · Waiting on owner (?review)
 - 2026-11-21 · Malaysia: 25 new systems with specs and country data, 7 matched to existing cards (Malaysia added to their armies), 23 clips pending review; no clip for 11 systems · Waiting on owner (?review)
 - 2026-11-20 · Indonesia: specs, photos and country data for 24 systems; 36 YouTube clips (oEmbed-checked) added as pending; no clip yet for AV-UCF, Pindad Mo-3, Minibe, AXYS-ISR · Waiting on owner (review clips at ?review)
+### Cartographer
+- 2026-12-03 · Created on the owner's order to keep the World map current. Placed all 13 armies (regions, dots, name sides, outlines; Singapore dot only), 8 conflicts. Next: Finland (Europe) with its load · Open
 ### Instructor
 - 2026-12-03 · Lessons batch 1 (Target Acquisition, Digital Fires) LIVE (b0813af). Batch 2 PAUSED: a safety filter stopped the rewrite of the Loitering Munitions lessons. Not retried; waiting on the owner's decision. Technical Fire Direction not started · Waiting on owner
 - 2026-11-25 · Fortnightly review: 7 recall exercises rewritten as scenarios (usa-org-bcd, joint-eq-hades, usa-trn-jfo, les-nk-2020, joint-ttp-rkt-reload, usa-org-sus-maint-levels; Gaza scenario on les-gaza-2023); 153 reciprocal relatedIds added (Singapore back-links removed by Sentry, L18); glossary NALE and MARLE added; entry counts reported (US 312, others 12 to 27); proposals for owner in PR · Waiting on owner (PR)

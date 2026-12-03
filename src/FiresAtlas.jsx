@@ -11,7 +11,7 @@ import {
   CONTENT, FEEDBACK_FORM_URL, APP_LINK, CHANGELOG, PARTS,
   TOPICS, DEVELOPMENTS, EQUIPMENT_LINKS, EQUIPMENT_SPECS, VIDEO_LINKS,
   VIDEO_META, RANGE_DATA, EXERCISES, KILL_CHAINS, APP_DATA,
-  GLOSSARY, LEVELS, LESSONS, CONTEXT, REGIONS, CONFLICTS, ARMY_POINTS, OUTLINE_NAMES
+  GLOSSARY, LEVELS, LESSONS, CONTEXT, REGIONS, CONFLICTS, ARMY_POINTS, OUTLINE_NAMES, LABEL_SIDES
 } from './content/index.js';
 import { flagSrc } from './content/flags.js';
 
@@ -1716,9 +1716,6 @@ const reducedMotion = () => { try { return window.matchMedia('(prefers-reduced-m
 
 // Names on the globe never overlap (owner, 3 Dec 2026): each name tries beside its dot first, then further out
 // (right, left, above, below, then the diagonals), with a thin leader line back to the dot when it had to move.
-// The side each name prefers, matching the map: north above, west to the left, and so on (owner, 3 Dec 2026).
-const LABEL_PREFER = { 'North Korea': [0, -1], 'South Korea': [1, 0], Japan: [1, 0], China: [-1, 0], Russia: [0, -1], Ukraine: [-1, 0],
-  India: [-1, 0], Thailand: [0, -1], Malaysia: [-1, 0], Singapore: [0, 1], Indonesia: [1, 0], Australia: [0, 1], 'United States': [1, 0] };
 const GLOBE_HOME = [-100, -25];
 const placeLabels = (items, S) => {
   const boxes = [], out = [];
@@ -1730,7 +1727,7 @@ const placeLabels = (items, S) => {
   items.slice().sort((a, b) => crowd(b) - crowd(a)).forEach((it) => {
     const w = it.size * 0.62 * it.name.length + 4, h = it.size + 4;
     let best = null;
-    const pref = LABEL_PREFER[it.c];
+    const pref = LABEL_SIDES[it.c];
     const order = pref ? [pref].concat(dirs.filter(([a, b]) => a !== pref[0] || b !== pref[1])) : dirs;
     for (const d of [10, 26, 44, 64]) {
       for (const [dx, dy] of order) {
@@ -1803,12 +1800,14 @@ function WorldGlobe({ region, onArmy }) {
     return () => cancelAnimationFrame(id);
   }, [lib, region]);
 
+  const resume = useRef(0);
+  useEffect(() => () => clearTimeout(resume.current), []);
   if (failed) return null;
   const S = 400, R = 188;
   // One finger turns the globe (more finely when zoomed in); two fingers pinch to zoom.
   const gap = () => { const p = Object.values(pts.current); return p.length < 2 ? 0 : Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y); };
   const down = (e) => {
-    pts.current[e.pointerId] = { x: e.clientX, y: e.clientY }; touched.current = true; stopAnim();
+    pts.current[e.pointerId] = { x: e.clientX, y: e.clientY }; touched.current = true; stopAnim(); clearTimeout(resume.current);
     if (Object.keys(pts.current).length === 2) { drag.current = { pinch: gap(), z: zoomRef.current }; moved.current = true; return; }
     drag.current = { x: e.clientX, y: e.clientY, r: rotRef.current.slice() }; moved.current = false;
   };
@@ -1821,12 +1820,17 @@ function WorldGlobe({ region, onArmy }) {
     const k = 0.35 / zoomRef.current;
     setR([d.r[0] + dx * k, Math.max(-75, Math.min(75, d.r[1] - dy * k))]);
   };
+  // Under All the globe always goes back to spinning: 1.5 s after a drag or pinch ends (owner, 3 Dec 2026).
   const up = (e) => {
-    const wasPinch = drag.current && drag.current.pinch;
+    const was = !!drag.current;
     if (e && pts.current[e.pointerId]) delete pts.current[e.pointerId];
     drag.current = null;
-    if (wasPinch && !region && Object.keys(pts.current).length === 0) { touched.current = false; setSpin((n) => n + 1); }
+    if (was && !region && Object.keys(pts.current).length === 0) {
+      clearTimeout(resume.current);
+      resume.current = setTimeout(() => { if (!drag.current) { touched.current = false; setSpin((n) => n + 1); } }, 1500);
+    }
   };
+
   // Under All, zooming keeps the globe spinning; only a drag stops it (owner, 3 Dec 2026).
   const zoomBy = (f) => { if (region) { touched.current = true; stopAnim(); } setZ(zoomRef.current * f); };
   const tap = (c) => { if (!moved.current) onArmy(c); };
