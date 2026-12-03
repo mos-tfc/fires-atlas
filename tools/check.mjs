@@ -125,6 +125,26 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const name of dataNames) if (!cov[name]) fail(`Data set ${name} is not in ops/research/PROMPT_COVERAGE.json: add a part to tools/new_country_prompt.mjs that asks for it, then list it there`);
 }
 
+// L35: one glossary entry per thing. A plural (CABs), a spelled-out form (Loitering munition for LM) or another
+// spelling of an existing term must be an alias of that entry, never a second entry.
+{
+  const norm = (x) => String(x || '').toLowerCase().replace(/\(.*?\)/g, '').replace(/[’']/g, '').replace(/[^a-z0-9\u0e00-\u0e7f\u0400-\u04ff]+/g, '');
+  // A plural is an acronym with a lower-case s (CABs, PGMs) or an ordinary word ending in s; MLRS and TAIS are not plurals.
+  const sing = (x) => { const s = String(x || '').trim(); const n = norm(s); return (/^[A-Z0-9/-]{2,}s$/.test(s) || /[a-z]{3,}s$/.test(s)) && !/ss$/.test(n) ? n.slice(0, -1) : n; };
+  const owner = new Map();
+  const claim = (key, g, how) => {
+    if (!key) return;
+    const prev = owner.get(key);
+    if (prev && prev.term !== g.term) fail(`Glossary duplicate: "${g.term}" (${how}) is the same as "${prev.term}"; make one an alias of the other (L35)`);
+    else owner.set(key, g);
+  };
+  for (const g of D.GLOSSARY) { claim(sing(g.term), g, 'term'); for (const a of g.aliases || []) claim(sing(a), g, 'alias ' + a); }
+  for (const g of D.GLOSSARY) {
+    const f = sing(g.full);
+    if (f && f !== sing(g.term) && owner.has(f) && owner.get(f).term !== g.term) fail(`Glossary duplicate: "${g.term}" spells out as "${g.full}", which is already the entry "${owner.get(f).term}" (L35)`);
+  }
+}
+
 // Glossary terms name the armies that use them (empty list = a general term); country topics need a flag.
 {
   const armies = new Set((src.match(/const COUNTRY_COLOUR = \{([^}]*)\}/) || ['', ''])[1].match(/'[^']+'|[A-Z][a-z]+(?=:)/g).map((x) => x.replace(/'/g, '')));

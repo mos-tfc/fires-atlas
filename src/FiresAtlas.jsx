@@ -1273,7 +1273,7 @@ function GlossaryList() {
     .concat(Object.keys(COUNTRY_COLOUR).sort(byCountry).filter((a) => armyCount(a)).map((a) => ({ value: a, label: a + ' (' + armyCount(a) + ')' })));
   // A search looks through every letter; otherwise only the chosen letter is shown. The army filter applies to both.
   const list = pool.filter((g) => needle
-    ? (g.term + ' ' + g.full + ' ' + (g.plain || '')).toLowerCase().includes(needle)
+    ? (g.term + ' ' + asList(g.aliases).join(' ') + ' ' + g.full + ' ' + (g.plain || '')).toLowerCase().includes(needle)
     : (letter === 'All' || army || termLetter(g.term) === letter))
     .slice().sort((x, y) => x.term.localeCompare(y.term));
   return (
@@ -2802,7 +2802,8 @@ function ContextCard({ card, id, n, title, minutes, hook, children }) {
 function ContextView() {
   const { t, go } = useApp();
   const [open, setOpen] = useRemembered('context.open', CONTEXT.cards[0].id);
-  const terms = asList(CONTEXT.glossaryTerms).map((k) => TERMS[k]).filter(Boolean);
+  // Show each term by the name the card asks for (often the plain words), with the abbreviation in brackets when the entry is filed under one.
+  const terms = asList(CONTEXT.glossaryTerms).filter((k) => TERMS[k]).map((k) => ({ ...TERMS[k], shown: TERMS[k].term === k ? k : k + ' (' + TERMS[k].term + ')' }));
 
   // After a tap, bring the opened card's heading to just below the top bar (closing the card above would otherwise push it off screen).
   const [jump, setJump] = useState(null);
@@ -2851,7 +2852,7 @@ function ContextView() {
       ))}
       <ContextCard card={card} id="ctx-glossary" n={CONTEXT.cards.length + 1} title="Words You Will Meet">
         <dl className="space-y-2">
-          {terms.map((g) => <div key={g.term}><dt className="font-bold">{g.term}</dt><dd className={`text-sm ${t.muted}`}>{g.plain}</dd></div>)}
+          {terms.map((g) => <div key={g.shown}><dt className="font-bold">{g.shown}</dt><dd className={`text-sm ${t.muted}`}>{g.plain}</dd></div>)}
         </dl>
         <Btn kind="ghost" onClick={() => go('library')}>Open the full Glossary in the Library</Btn>
       </ContextCard>
