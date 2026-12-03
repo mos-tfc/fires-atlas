@@ -1995,7 +1995,6 @@ function CaseStudy({ cf }) {
       {parts.map(([k, label]) => {
         const isOpen = open.includes(k);
         const rows = asList(study[k]);
-        let lastGroup = null;
         return (
           <div key={k} className={`rounded-xl border ${t.card}`}>
             <button type="button" onClick={() => flip(k)} aria-expanded={isOpen} className="w-full text-left px-4 py-3 flex items-center gap-2">
@@ -2003,23 +2002,43 @@ function CaseStudy({ cf }) {
               <span className={`text-xs ${t.muted}`}>{rows.length}</span>
               <ChevronDown size={18} aria-hidden="true" className={`shrink-0 transition-transform ${t.faint} ${isOpen ? 'rotate-180' : ''}`} />
             </button>
-            {isOpen && (
-              <ul className="px-4 pb-4 space-y-2.5">
-                {rows.map((r, i) => {
-                  const head = r.g && r.g !== lastGroup ? r.g : null; lastGroup = r.g || lastGroup;
-                  return (
-                    <li key={i} className="text-sm sm:text-base leading-relaxed max-w-[70ch]">
-                      {head && <div className="font-semibold mt-1">{head}</div>}
-                      <span>{r.t}</span>
-                      {asList(r.s).map((src, j) => (
-                        <a key={j} href={src.url} target="_blank" rel="noreferrer" title={src.title + (src.publisher ? ', ' + src.publisher : '') + ', ' + src.year}
-                          className={`ml-1 align-super text-xs font-semibold ${t.link}`}>[{j + 1}]</a>
+            {isOpen && (() => {
+              // Number the sources once per part, in order of first use, and list them in full below the text.
+              const list = []; const num = (src) => { let n = list.findIndex((x) => x.url === src.url); if (n < 0) { list.push(src); n = list.length - 1; } return n + 1; };
+              let lastGroup = null;
+              const items = rows.map((r, i) => {
+                const head = r.g && r.g !== lastGroup ? r.g : null; lastGroup = r.g || lastGroup;
+                const ns = asList(r.s).map(num);
+                return (
+                  <li key={i} className="text-sm sm:text-base leading-relaxed max-w-[70ch]">
+                    {head && <div className="font-semibold mt-1">{head}</div>}
+                    <span>{r.t}</span>
+                    {ns.map((n) => <button key={n} type="button" aria-label={'Source ' + n} onClick={() => { const el = document.getElementById('src-' + cf.id + '-' + k + '-' + n); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }} className={`ml-1 text-xs font-bold ${t.link}`}>[{n}]</button>)}
+                  </li>
+                );
+              });
+              return (
+                <div className="px-4 pb-4">
+                  <ul className="space-y-2.5">{items}</ul>
+                  <div className={`mt-4 pt-3 border-t ${t.card}`}>
+                    <div className="text-sm font-bold">Sources</div>
+                    <ol className="mt-2 space-y-2">
+                      {list.map((src, j) => (
+                        <li key={j} id={'src-' + cf.id + '-' + k + '-' + (j + 1)} className="text-sm leading-snug flex gap-2">
+                          <span className="shrink-0 font-bold">[{j + 1}]</span>
+                          <span className="min-w-0 break-words">
+                            <a href={src.url} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${t.link}`}>{src.title}</a>
+                            <span className={t.muted}>{src.publisher ? ', ' + src.publisher : ''}{src.year && src.year !== 'undated' ? ', ' + src.year : ''}</span>
+                            {src.k && <span className="ml-1.5 inline-block align-middle"><Tag tone={/^Official/.test(src.k) ? 'info' : 'warn'}>{src.k}</Tag></span>}
+                          </span>
+                        </li>
                       ))}
-                    </li>
-                  );
-                })}
-                <li className={`text-xs ${t.faint}`}>Numbers link to the sources; each was checked against the page word for word. Claims by one side are marked as such.</li>
-              </ul>
+                    </ol>
+                    <p className={`mt-3 text-xs ${t.faint}`}>Every quote was checked against its page word for word. Labels show who is speaking: an official source of a party to the conflict, an advocacy group, a blog or opinion site, state media or a user-uploaded copy. Read those as one side's account. Claims by one side are marked in the text.</p>
+                  </div>
+                </div>
+              );
+            })()}
             )}
           </div>
         );
