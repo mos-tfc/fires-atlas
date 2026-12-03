@@ -5761,8 +5761,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Who Chooses the Round",
-    "objective": "After this lesson you can describe who requests, decides and approves a munition, and the limits set by guidance and law.",
-    "intro": "The observer recommends, the FDC decides, and higher commanders approve special rounds.",
+    "objective": "After this lesson you can explain who picks the shell and fuse for a target, and why many choices are made before the fight.",
+    "intro": "Ammunition is heavy, limited, and some of it is dangerous long after it lands. Armies decide carefully who chooses which round, and settle much of it in advance. The US Army is the worked example.",
     "entryIds": [
       "joint-ttp-amm-selection",
       "joint-ttp-amm-agm",
@@ -5773,68 +5773,81 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "joint-ttp-amm-selection",
-        "q": "Who makes the final decision on shell and fuze?",
+        "q": "The observer asks for a shell and fuse, but the fire direction centre decides. Why?",
         "options": [
-          "The Fire Direction Center",
-          "The forward observer",
-          "The gun section chief",
-          "The brigade commander"
+          "It sees total stocks and the other missions, not just this one target",
+          "The observer is not trained in ammunition",
+          "The fire direction centre is closer to the target",
+          "It saves radio time"
         ],
         "answer": 0,
-        "why": "The observer recommends; the FDC holds the technical authority and issues the fire order."
+        "hint": "What can the fire direction centre see that the observer cannot?",
+        "why": "The observer sees the target; the fire direction centre sees the whole picture of stocks and demands, so scarce rounds go to the right targets."
       },
       {
         "type": "match",
         "entryId": "joint-ttp-amm-agm",
-        "q": "Match each product to what it does.",
+        "q": "Match each problem to the advance planning that prevents it.",
         "pairs": [
           [
-            "High-Payoff Target List",
-            "Lists the targets whose loss most helps the mission"
+            "Scarce guided rounds spent on a single infantry squad",
+            "Decide in advance which targets get which rounds"
           ],
           [
-            "Target Selection Standards",
-            "Set how accurate and recent a target report must be"
+            "Fire wasted on old or inaccurate target reports",
+            "Set standards for how accurate and recent a report must be"
           ],
           [
-            "Attack Guidance Matrix",
-            "Assigns effect, delivery system and munition to each target type"
+            "Effort spent on targets that matter little",
+            "List the targets whose loss most helps the mission"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Planning ahead keeps scarce ammunition for the targets that matter, and speeds decisions in combat."
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-amm-approval",
-        "situation": "A battery is asked to lay a long-duration scatterable minefield.",
-        "q": "Who is likely to approve it?",
+        "situation": "A battery is asked to lay a minefield that will last a long time.",
+        "q": "Who is likely to approve it, and why?",
         "options": [
-          "A corps or theatre commander",
-          "The battery commander",
-          "The forward observer",
-          "The FDC officer"
+          "A very senior commander: long-lasting mines can trap friendly forces and endanger civilians",
+          "The battery commander: it is a routine mission",
+          "The observer: they can see the ground",
+          "The fire direction officer: it is a technical choice"
         ],
         "answer": 0,
-        "why": "Approval depends on duration; long-duration mines often need corps or theatre approval."
+        "hint": "How long will the mines stay, and who else could they hurt?",
+        "why": "The longer and wider the risk, the higher the approval: law, fratricide and stocks are all at stake."
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-amm-roe",
-        "situation": "A requested HE volley exceeds the collateral damage threshold near a hospital.",
+        "situation": "A requested volley of high explosive would exceed the limit on civilian harm near a hospital.",
         "q": "What does the staff do?",
         "options": [
-          "Pick a lower-collateral guided round or use delay fuzing",
+          "Pick a guided round with less collateral effect, or use delay fuses to bury the blast",
           "Fire the volley and report afterwards",
           "Double the volley to finish quickly",
           "Cancel all fire in the area for the day"
         ],
         "answer": 0,
-        "why": "Proportionality is weighed and the risk mitigated by changing the munition or fuze."
+        "hint": "Can the same target be hit in a less destructive way?",
+        "why": "Civilian harm can undo the aims of the war, so the staff changes the munition rather than accept the damage."
       },
       {
         "type": "predict",
         "entryId": "joint-ttp-amm-agm",
-        "q": "Why decide munition use before the fight?",
-        "a": "Ammunition is heavy and scarce. Deciding in advance stops scarce rounds being spent on low-priority targets and shortens the FDC’s decision time."
+        "q": "Why decide how munitions will be used before the fight?",
+        "options": [
+          "Ammunition is heavy and scarce; deciding early saves the best rounds and speeds decisions",
+          "Commanders are not available during the fight",
+          "Rounds cannot be changed once loaded"
+        ],
+        "answer": 0,
+        "hint": "What happens if each unit decides for itself in the heat of combat?",
+        "a": "Advance rules stop scarce rounds being spent on low-priority targets and shorten decision time.",
+        "why": "Advance rules stop scarce rounds being spent on low-priority targets and shorten decision time."
       }
     ]
   },
@@ -5844,9 +5857,9 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "addedIn": "2026.12",
-    "title": "Fuzes and Effects",
-    "objective": "After this lesson you can match shell and fuze to a target and explain why the FDC shapes the sheaf.",
-    "intro": "The right fuze often matters as much as the right shell.",
+    "title": "Fuses and Effects",
+    "objective": "After this lesson you can match a fuse to a target, explain why the level of effect matters, and why each gun gets its own firing data.",
+    "intro": "The same shell can burst above, on, or inside a target, depending on its fuse. How the rounds are spread matters as much as where they land. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-amm-effects",
       "usa-ttp-amm-matching",
@@ -5857,67 +5870,80 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-ttp-amm-matching",
-        "q": "Match each target to the preferred fuze with HE.",
+        "q": "Match each target to the fuse that works best with high explosive.",
         "pairs": [
           [
             "Troops in the open",
-            "Proximity (VT)"
+            "A proximity fuse, bursting above them"
           ],
           [
-            "Troops dug in under cover",
-            "Delay"
+            "Troops dug in under overhead cover",
+            "A delay fuse, to get through the cover first"
           ],
           [
-            "Bunker or urban structure",
-            "Delay"
+            "A building, where damage around it must be limited",
+            "A guided round with a delay fuse"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "The target's posture decides the fuse: fragments from above for troops in the open, penetration first for cover and walls."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-amm-fuzes",
-        "q": "Which fuze can be set to impact, delay, time or proximity?",
+        "q": "Why use one fuse that can be set to impact, delay, time or proximity?",
         "options": [
-          "The M782 MOFA",
-          "The M1156 PGK",
-          "The M231",
-          "The M1122"
+          "One fuse replaces several single-purpose fuses",
+          "It is the only fuse that works in rain",
+          "It makes shells fly further",
+          "It turns the shell into a guided round"
         ],
         "answer": 0,
-        "why": "The MOFA is set inductively by the PIAFS."
+        "hint": "Think about what the gun line has to carry and manage.",
+        "why": "One multi-option fuse replaces several single-purpose ones."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-amm-effects",
-        "q": "Which are the three levels of effect?",
+        "q": "Why does the commander say whether to suppress, neutralise or destroy a target?",
         "options": [
-          "Suppress, neutralise, destroy",
-          "Mark, screen, illuminate",
-          "Detect, deliver, assess",
-          "Fix, block, turn"
+          "The level of effect decides how much ammunition the mission needs",
+          "It decides which gun fires",
+          "It decides the time of attack",
+          "It tells the observer where to stand"
         ],
         "answer": 0,
-        "why": "The level sets the volume and type of ammunition."
+        "hint": "Does stopping the enemy firing for a while need as many rounds as wrecking them?",
+        "why": "The level of effect drives the volume and type of fire."
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-amm-sheaf",
         "situation": "An enemy convoy is strung out along a road.",
-        "q": "Which sheaf fits?",
+        "q": "How should the rounds be spread?",
         "options": [
-          "Linear",
-          "Circular",
-          "Converged",
-          "Parallel"
+          "Evenly along the line of the road",
+          "All on one point",
+          "Every gun aimed at the same grid",
+          "Every gun firing the same data"
         ],
         "answer": 0,
-        "why": "A linear sheaf spreads rounds evenly along a line."
+        "hint": "What shape is the target?",
+        "why": "Each gun gets its own data so the pattern of bursts matches the shape of the target."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-amm-sheaf",
-        "q": "What happens if every gun fires the same data?",
-        "a": "The rounds land in the shape of the gun line, a parallel sheaf, which rarely matches the target and leaves gaps."
+        "q": "What happens if every gun in a battery fires the same data?",
+        "options": [
+          "The rounds land in the shape of the gun line, which rarely matches the target and leaves gaps",
+          "Every round lands on the same point",
+          "The rounds scatter at random"
+        ],
+        "answer": 0,
+        "hint": "Guns stand hundreds of metres apart.",
+        "a": "Individual data shapes the lethal footprint to the enemy and closes the gaps.",
+        "why": "Individual data shapes the lethal footprint to the enemy and closes the gaps."
       }
     ]
   },
@@ -5928,8 +5954,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Screens and Mines",
-    "objective": "After this lesson you can describe smoke, illumination and artillery-delivered mines, and how mines are controlled.",
-    "intro": "Not every round is meant to destroy. The entries on timing and on precision against area fire are analysis, not confirmed.",
+    "objective": "After this lesson you can explain what artillery-delivered mines let a commander do, and how the risk to friendly forces is controlled.",
+    "intro": "Some artillery rounds do not destroy: they hide, light, or block. Shells that scatter mines can close a route in minutes. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-amm-surprise",
       "joint-ttp-amm-precision-area",
@@ -5950,7 +5976,8 @@ export const LESSONS = [
             "M825 / M825A1",
             "White phosphorus smoke"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "match",
@@ -5965,40 +5992,51 @@ export const LESSONS = [
             "ADAM",
             "Personnel"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-amm-scatmine",
-        "q": "What makes artillery mines safe to cross later?",
+        "q": "What makes artillery-laid mines safe for friendly forces to cross later?",
         "options": [
-          "A self-destruct time of hours to days",
-          "They are always cleared by engineers",
-          "They only arm at night",
-          "They are inert until a radio signal"
+          "Each mine destroys itself after a set time, from hours to days",
+          "Engineers always clear them",
+          "They arm only at night",
+          "They stay inert until a radio signal"
         ],
         "answer": 0,
-        "why": "After the self-destruct time, the mines neutralise themselves."
+        "hint": "What answers the old problem of minefields left behind for years?",
+        "why": "Self-destruct times mean the ground can be used again, unlike permanent, unmapped minefields."
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-amm-scatmine",
-        "situation": "A minefield is fired across an enemy avenue of approach.",
+        "situation": "A minefield is fired across a route the enemy is expected to use.",
         "q": "What must happen next?",
         "options": [
           "Report it, mark it on digital maps and deconflict it with friendly forces",
-          "Nothing until it self-destructs",
+          "Nothing until the mines self-destruct",
           "Tell only the firing battery",
           "Fire illumination over it"
         ],
         "answer": 0,
-        "why": "Untracked minefields can trap friendly forces."
+        "hint": "Who else might drive into it?",
+        "why": "An unreported minefield can trap friendly troops, so every one is reported and mapped."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-amm-scatmine",
-        "q": "What can a commander do with artillery-delivered mines?",
-        "a": "Block an enemy avenue of approach, protect an open flank, or fix an enemy in place so artillery can destroy it."
+        "q": "What can a commander do with artillery-laid mines?",
+        "options": [
+          "Block a route, protect a flank, or hold the enemy in place for artillery to destroy",
+          "Destroy bunkers",
+          "Light up the battlefield"
+        ],
+        "answer": 0,
+        "hint": "Think of mines as an obstacle that can be placed from far away.",
+        "a": "Mines fired at range create an obstacle quickly, where and when the commander needs it.",
+        "why": "Mines fired at range create an obstacle quickly, where and when the commander needs it."
       }
     ]
   },
@@ -6009,8 +6047,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Near Friends and Civilians",
-    "objective": "After this lesson you can explain Risk Estimate Distances and the collateral damage process.",
-    "intro": "Two kinds of risk: to own troops and to civilians.",
+    "objective": "After this lesson you can explain how armies decide when fire may land close to friendly troops, and why estimating civilian harm is a certified skill.",
+    "intro": "Sometimes artillery must land close to friendly troops, or near civilians. Armies use published distances, a clear approval rule, and trained analysts. The US Army is the worked example.",
     "entryIds": [
       "joint-ttp-amm-reds",
       "joint-ttp-amm-cde",
@@ -6020,29 +6058,31 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "joint-ttp-amm-reds",
-        "q": "What probability of incapacitation are Risk Estimate Distances based on?",
+        "q": "Why are the safe distances used in combat closer than peacetime training limits?",
         "options": [
-          "0.1%",
-          "1%",
-          "10%",
-          "0.01%"
+          "In combat, fire may have to land close to friendly troops to stop them being overrun",
+          "Combat shells are smaller",
+          "Combat troops wear more armour",
+          "Training ranges are always smaller"
         ],
         "answer": 0,
-        "why": "The figure applies to troops standing, prone or dug in."
+        "hint": "What is the risk of NOT firing close in combat?",
+        "why": "Training keeps wide buffers so accidents cannot happen; in combat the risk of fratricide is weighed against being overrun."
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-amm-reds",
-        "situation": "An observer needs 155mm HE inside the RED of friendly troops to stop an assault.",
-        "q": "What is required before the FDC fires?",
+        "situation": "An observer needs 155mm fire closer to friendly troops than the safe distance, to stop an enemy assault.",
+        "q": "What is required before the fire direction centre fires?",
         "options": [
-          "The manoeuvre commander accepts and approves the risk",
+          "The friendly ground commander accepts the risk and approves it",
           "Nothing; the observer decides alone",
-          "Theatre approval",
-          "A registration round first"
+          "Approval from the highest headquarters",
+          "A trial round first"
         ],
         "answer": 0,
-        "why": "The observer declares danger close and the commander accepts the risk."
+        "hint": "Whose soldiers are at risk?",
+        "why": "The commander whose troops bear the risk must accept it before the guns fire."
       },
       {
         "type": "choice",
@@ -6055,7 +6095,8 @@ export const LESSONS = [
           "Legal advisers only"
         ],
         "answer": 0,
-        "why": "The Joint Staff keeps a roster of certified analysts."
+        "why": "The Joint Staff keeps a roster of certified analysts.",
+        "retired": true
       },
       {
         "type": "choice",
@@ -6068,13 +6109,22 @@ export const LESSONS = [
           "FM 3-09.22"
         ],
         "answer": 0,
-        "why": "It sets a five-step method."
+        "why": "It sets a five-step method.",
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "joint-trn-amm-cde-cert",
-        "q": "Why must CDE analysts be certified?",
-        "a": "A wrong estimate carries severe strategic risk, and certification makes every service use the same method."
+        "q": "Why must the people who estimate civilian harm be certified?",
+        "options": [
+          "A wrong estimate carries severe strategic risk, and certification makes everyone use the same method",
+          "It is cheaper than training everyone",
+          "Only lawyers may make estimates"
+        ],
+        "answer": 0,
+        "hint": "What happens if two services estimate the same harm differently?",
+        "a": "Certification gives one trusted method across every service and theatre.",
+        "why": "Certification gives one trusted method across every service and theatre."
       }
     ]
   },
@@ -6085,8 +6135,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Shells and Charges",
-    "objective": "After this lesson you can describe the main HE shell, its insensitive version, the charge system and the sensor-fuzed anti-armour round.",
-    "intro": "What goes down the tube. The entry on Excalibur and the guidance kit is reported, not confirmed.",
+    "objective": "After this lesson you can explain why shells use insensitive explosive, how modular charges improved on bags, and how a sensor-fused round finds armour.",
+    "intro": "A shell is a body, a filling and a fuse, pushed out by a charge. Each part has been redesigned for safety, speed or effect. The US Army is the worked example.",
     "entryIds": [
       "joint-eq-amm-he-im",
       "joint-eq-amm-macs",
@@ -6097,42 +6147,49 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "joint-eq-amm-he-im",
-        "q": "What replaces TNT in the M795IM?",
+        "q": "Why train with a concrete-filled shell that flies like the real one?",
         "options": [
-          "IMX-101",
-          "PBXN-9",
-          "Concrete",
-          "White phosphorus"
+          "Crews practise real firing data without live explosive",
+          "It is heavier, so it builds crew strength",
+          "It measures barrel wear",
+          "It marks targets for observers"
         ],
         "answer": 0,
-        "why": "PBXN-9 is the booster; concrete fills the M1122 training round."
+        "hint": "What matches, and what is missing?",
+        "why": "Matching the real shell's flight makes practice realistic, without the cost and danger of explosive."
       },
       {
         "type": "match",
         "entryId": "joint-eq-amm-macs",
-        "q": "Match each charge to its zones.",
+        "q": "Match each problem with cloth bag charges to how modular charges solve it.",
         "pairs": [
           [
-            "M231",
-            "Zones 1 and 2"
+            "Unused bag increments had to be burnt in pits",
+            "Crews take only the modules they need"
           ],
           [
-            "M232A1",
-            "Zones 3, 4 and 5"
+            "Residue left behind in the breech",
+            "The case burns completely"
+          ],
+          [
+            "Future autoloaders need uniform charges",
+            "Rigid modules of the same shape"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Modular charges are cleaner, less wasteful and suit automatic loading."
       },
       {
         "type": "order",
         "entryId": "joint-eq-amm-bonus",
-        "q": "Put the BONUS sequence in order.",
+        "q": "Put the steps of a sensor-fused anti-armour round in order.",
         "steps": [
-          "Shell fired over the target area",
-          "Two submunitions released at a set height",
-          "Submunitions spin and scan with infrared and laser sensors",
-          "Penetrator fired down through the top armour"
+          "The shell is fired over the target area",
+          "Two submunitions are released at a set height",
+          "They slow, spin and scan the ground with sensors",
+          "On finding a vehicle, each fires a penetrator down through the thin top armour"
         ],
-        "why": "It needs neither GPS nor a laser designator."
+        "why": "The round searches as it falls, so it needs neither GPS nor a laser to hit a tank from above."
       },
       {
         "type": "scenario",
@@ -6146,13 +6203,22 @@ export const LESSONS = [
           "It extends range"
         ],
         "answer": 0,
-        "why": "TNT rounds can detonate together."
+        "hint": "What could happen to a whole stack of TNT shells?",
+        "why": "Insensitive explosive protects logisticians and gun crews from chain explosions."
       },
       {
         "type": "predict",
         "entryId": "joint-eq-amm-macs",
-        "q": "Why was the bag charge replaced?",
-        "a": "Unused increments had to be cut out and burnt in pits, which was toxic, wasteful and slow. MACS lets crews take only what they need and suits autoloaders."
+        "q": "Why were cloth bag charges replaced?",
+        "options": [
+          "Unused increments had to be cut out and burnt, which was toxic, wasteful and slow",
+          "The bags were too heavy",
+          "The bags caused misfires"
+        ],
+        "answer": 0,
+        "hint": "What happened to the parts of the charge that were not needed?",
+        "a": "Modular charges let crews take only what they need and suit autoloaders.",
+        "why": "Modular charges let crews take only what they need and suit autoloaders."
       }
     ]
   },
@@ -6162,9 +6228,9 @@ export const LESSONS = [
     "level": 3,
     "order": 2,
     "addedIn": "2026.12",
-    "title": "Rockets, Clusters and Allies",
-    "objective": "After this lesson you can explain cluster munition policy and the rocket Alternative Warhead.",
-    "intro": "The entries on the ramjet shell and on NATO interchangeability are reported or analysis, not confirmed.",
+    "title": "Rockets, Clusters and Duds",
+    "objective": "After this lesson you can explain the argument over cluster munitions, and how newer warheads keep the effect without leaving duds.",
+    "intro": "Cluster munitions cover wide areas, but their duds can kill civilians for years. Armies weigh that against military need, and look for replacements. The US Army is the worked example.",
     "entryIds": [
       "joint-eq-amm-rkt-warheads",
       "joint-eq-amm-cluster",
@@ -6175,42 +6241,45 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "joint-eq-amm-cluster",
-        "q": "What did the 2017 policy change do?",
+        "q": "Why did the US reverse its plan to phase out older cluster shells?",
         "options": [
-          "Let commanders keep legacy cluster munitions until a replacement is fielded",
-          "Banned all cluster munitions at once",
-          "Raised the dud limit to 5%",
-          "Moved approval to battery level"
+          "Peer enemies keep area weapons, and no replacement with the same effect was ready",
+          "Cluster shells had become safer",
+          "Allies asked the US to keep them",
+          "They were cheaper to store than destroy"
         ],
         "answer": 0,
-        "why": "The earlier rule required phase-out above 1% UXO by 2018."
+        "hint": "What would be left to stop massed enemy formations without them?",
+        "why": "The reversal keeps them only until a replacement that meets the dud limit is fielded in numbers."
       },
       {
         "type": "choice",
         "entryId": "joint-eq-amm-rkt-warheads",
-        "q": "What does the GMLRS Alternative Warhead use instead of submunitions?",
+        "q": "How does the area-effect rocket warhead avoid leaving duds?",
         "options": [
-          "Pre-formed tungsten fragments",
-          "A unitary 500 lb charge",
-          "Scatterable mines",
-          "An explosively formed penetrator"
+          "It bursts above the target and throws tungsten fragments instead of bomblets",
+          "Its bomblets self-destruct",
+          "It carries one large charge",
+          "It scatters mines that switch off later"
         ],
         "answer": 0,
-        "why": "It leaves no unexploded ordnance."
+        "hint": "No bomblets means nothing left to lie on the ground.",
+        "why": "Pre-formed fragments give area effect with no unexploded bomblets."
       },
       {
         "type": "scenario",
         "entryId": "joint-eq-amm-rkt-warheads",
-        "situation": "A dispersed air defence site must be attacked without leaving duds.",
+        "situation": "A spread-out air defence site must be attacked without leaving duds.",
         "q": "Which rocket fits?",
         "options": [
-          "GMLRS with the Alternative Warhead",
-          "GMLRS unitary",
-          "A DPICM rocket",
+          "A guided rocket with the fragmentation warhead",
+          "A guided rocket with a single large warhead",
+          "A cluster rocket",
           "An illumination round"
         ],
         "answer": 0,
-        "why": "The AW covers an area without UXO."
+        "hint": "Spread-out target, and no duds allowed.",
+        "why": "The fragmentation warhead covers a dispersed site without leaving unexploded bomblets."
       },
       {
         "type": "match",
@@ -6218,20 +6287,30 @@ export const LESSONS = [
         "q": "Match each side of the debate to its argument.",
         "pairs": [
           [
-            "1% rule",
-            "Duds kill civilians after the war"
+            "The case for phasing out cluster shells",
+            "Duds act like landmines and kill civilians after the war"
           ],
           [
-            "2017 reversal",
-            "Peer forces keep area weapons; DPICM has no replacement yet"
+            "The case for keeping them for now",
+            "Peer enemies keep area weapons, and there is no replacement yet"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Humanitarian concern and military need pull in opposite directions until a dud-free replacement exists."
       },
       {
         "type": "predict",
         "entryId": "joint-eq-amm-rkt-warheads",
-        "q": "Why does Increment 2 of PrSM add a multi-mode seeker?",
-        "a": "To hit moving ships and land targets, giving deep strike inside anti-access zones."
+        "q": "Why add a multi-mode seeker to a long-range missile?",
+        "options": [
+          "To hit moving ships and land targets deep inside defended zones",
+          "To fly further",
+          "To avoid needing a launcher"
+        ],
+        "answer": 0,
+        "hint": "A fixed coordinate is no use against a target that moves.",
+        "a": "A seeker lets the missile find a moving target, such as a ship, inside an area the enemy defends.",
+        "why": "A seeker lets the missile find a moving target, such as a ship, inside an area the enemy defends."
       }
     ]
   },
@@ -6241,9 +6320,9 @@ export const LESSONS = [
     "level": 3,
     "order": 3,
     "addedIn": "2026.12",
-    "title": "Training and Lessons",
-    "objective": "After this lesson you can explain how training ammunition is allocated and why production is rising.",
-    "intro": "The entries on training gaps, Ukraine and Combat Training Centre trends are reported, not confirmed.",
+    "title": "Training and Stocks",
+    "objective": "After this lesson you can explain why live training rounds are rationed, and why both smarter rounds and more ordinary rounds matter.",
+    "intro": "Crews rarely fire the most advanced rounds in peacetime, and a long war needs deep stocks of ordinary ones. The US Army is the worked example.",
     "entryIds": [
       "usa-trn-amm-strac",
       "usa-eq-amm-procurement",
@@ -6255,63 +6334,76 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-trn-amm-strac",
-        "q": "Which document allocates live training ammunition?",
+        "q": "Why are live training rounds rationed?",
         "options": [
-          "DA PAM 350-38 (STRAC)",
-          "CJCSI 3160.01",
-          "DA PAM 385-63",
-          "FM 3-09"
+          "Live ammunition is costly, damages ranges and takes heavy logistic effort",
+          "Crews do not need live practice",
+          "Live rounds are kept secret",
+          "Ranges are too small"
         ],
         "answer": 0,
-        "why": "It sets how many rounds each unit gets a year."
+        "hint": "What does each live round cost, beyond money?",
+        "why": "Rationing gives enough to certify crews safely while limiting the costliest rounds."
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-amm-strac",
-        "situation": "A crew has never fired a live Excalibur or BONUS.",
-        "q": "How is its skill on those rounds kept?",
+        "situation": "A crew has never fired a live guided shell or a sensor-fused anti-armour round.",
+        "q": "How is the crew's skill on those rounds kept?",
         "options": [
           "Mainly through simulators",
-          "By a live round each quarter",
+          "By firing one live round each quarter",
           "It is not trained at all",
-          "By attending the Joint Targeting School"
+          "By watching other units fire"
         ],
         "answer": 0,
-        "why": "STRAC limits high-cost rounds."
+        "hint": "If the real round is too costly to fire, what is the next best thing?",
+        "why": "Simulators keep the skill alive without spending rare and costly rounds."
       },
       {
         "type": "choice",
         "entryId": "usa-eq-amm-procurement",
-        "q": "Besides new guidance, what is the industrial base being funded for?",
+        "q": "Besides smarter rounds, why is money going into making more ordinary shells and charges?",
         "options": [
-          "More M795 shells and MACS charges",
-          "Fewer HE shells",
-          "Cloth bag charges",
-          "TNT-filled shells"
+          "Having enough rounds matters as much as how advanced they are",
+          "Ordinary shells are being retired",
+          "New guns need new shells",
+          "Allies demanded it"
         ],
         "answer": 0,
-        "why": "Magazine depth matters as much as sophistication."
+        "hint": "What happens in a long war if stocks run out?",
+        "why": "Depth of stocks is as important as sophistication."
       },
       {
         "type": "match",
         "entryId": "usa-eq-amm-procurement",
-        "q": "Match each investment to the problem.",
+        "q": "Match each problem to the investment that answers it.",
         "pairs": [
           [
-            "Multi-mode seekers and autonomous rounds",
-            "GPS jamming"
+            "GPS jamming could make precision rounds miss",
+            "Rounds with other seekers, or that find targets themselves"
           ],
           [
-            "More shells and charges",
-            "Magazine depth"
+            "Running out of ammunition in a long war",
+            "More ordinary shells and charges"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Armies hedge against both jamming and exhaustion."
       },
       {
         "type": "predict",
         "entryId": "usa-eq-amm-procurement",
-        "q": "Why is GPS jamming a strategic, not only a tactical, problem?",
-        "a": "An adversary able to jam GPS could make much of the precision arsenal ineffective, which weakens deterrence."
+        "q": "Why is GPS jamming a strategic problem, not only a tactical one?",
+        "options": [
+          "An enemy that can jam GPS could make much of the precision arsenal ineffective, weakening deterrence",
+          "Jamming also blocks radios",
+          "Jamming only affects training"
+        ],
+        "answer": 0,
+        "hint": "What happens to a country's threat of precise strikes if they no longer hit?",
+        "a": "If precision can be switched off, the threat it represents loses its force.",
+        "why": "If precision can be switched off, the threat it represents loses its force."
       }
     ]
   },
