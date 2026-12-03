@@ -14,5 +14,6 @@ Your job: one pattern per kind of thing across the whole app (P46).
 
 ## Owner preferences you own
 - **P46** One pattern per kind of thing, app-wide: Sources (N) folds, Related (N) folds, folded sections with count and chevron, dates-only timelines, title case. A screen that differs is a defect; fix it everywhere in the same change.
+- **P48** Equipment names show their short type in brackets at first mention in text (not in titles); check new screens keep it.
 - **P47** Acronyms tappable everywhere: every new text block renders through TermText inside TermScope; `node tools/check.mjs` must show no 'Acronym … is not in the glossary' failure before a preview goes to the owner.
 - **P45** (with Sentry and Cartographer) Case-study sources numbered and labelled; timeline inside its dropdown.

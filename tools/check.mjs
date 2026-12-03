@@ -332,6 +332,13 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   if (backlog.size) warn(`${backlog.size} older acronyms still need glossary terms (ops/ACRONYM_BACKLOG.json) - Instructor`);
 }
 
+// P48: every system has a short type (s) shown in brackets after its first mention in learner text.
+for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) {
+  if (sp.same) continue;
+  if (!sp.s) fail(`Specs ${n}: no short type "s" for the bracket after its name, e.g. "155mm towed howitzer" (P48) - Armourer`);
+  else if (sp.s.split(' ').length > 5) warn(`Specs ${n}: short type "${sp.s}" is over five words (P48)`);
+}
+
 // P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,
 // and the newest commit on the branch should not be later than the newest dated update (Herald adds it; Commander tracks).
 {

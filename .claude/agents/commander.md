@@ -79,6 +79,7 @@ Read first, every run: `ops/AGENT_RULES.md`, `ops/LESSONS.md`, `ops/TEAM.md` (wh
 ## Owner preferences you own
 Read all of `ops/OWNER_PREFERENCES.md` at the start of every run and make every tasking respect it. When the owner gives a new preference, add it there, to the owning agent's brief and, where a script can check it, to `tools/check.mjs`, in the same session. You own:
 - **P29** Research runs through the Antigravity CLI in the main session. The owner is asked to paste prompts only when the CLI is down or they want Gemini Deep Research.
+- **P48** (ensuring) Every system has a short type in brackets after its name in text; Armourer writes it, check.mjs fails without it.
 - **P47** (ensuring) Every acronym tappable; new content brings its glossary terms; the backlog shrinks weekly.
 - **P46** (ensuring) One pattern per kind of thing across the app; Designer owns it, you make sure Designer reviews every learner-facing change and the weekly sweep.
 - **P44** (tracking) What's New stays dated, one row per live day; Herald writes it, you check it every sweep and before each release goes live.

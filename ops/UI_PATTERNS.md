@@ -12,6 +12,7 @@ One way to show each kind of thing, everywhere in the app (owner, 3 Dec 2026, P4
 | Timelines | Vertical line with dots; dates only until tapped; tapped date turns amber and opens its text (Artillery in Context, conflict Timeline) | `ContextTimeline`, `TimelineBody` |
 | What / How / Why blocks | Coloured left rule and label; How and Why fold to "N points · tap to read" | `Block` |
 | Acronyms and terms in any learner text | Dotted underline; tap opens the definition under the line; first mention per card or part only; equipment names open the equipment card. Any new text block uses it; a missing acronym goes into the glossary | `TermText` inside `TermScope` |
+| Equipment names in text | First mention: name links to the card, then a muted short type in brackets, e.g. M109A7 (155mm self-propelled howitzer); not in titles; skipped when the text already says it | `TermText` + `EQUIPMENT_SPECS[n].s` |
 | Labels and buttons | Title case (P42); chips wrap, no sideways scroll | `Chip`, `Btn` |
 
 ## Checks before any learner-facing change goes to preview

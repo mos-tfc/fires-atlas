@@ -389,6 +389,14 @@ function TermText({ text, query }) {
         out.push(<button key={'k' + ci} type="button" onClick={(e) => { e.stopPropagation(); go('kit', { n: kit.n, q: kit.q, army: scope && scope.army }); }}
           className={`font-semibold underline underline-offset-4 ${t.link}`} title="Photo and key figures">{chunk}</button>);
       } else out.push(<Highlight key={'k' + ci} text={chunk} query={query} />);
+      // P48: a short type in brackets after the first mention in the text (titles stay clean), unless the text already says it.
+      {
+        const sp = specsFor(kit.n); const ty = sp && sp.s;
+        const next = String(chunks[ci + 1] || ''), prev = String(chunks[ci - 1] || '');
+        const near = (prev.slice(-40) + ' ' + next.slice(0, 40)).toLowerCase();
+        const said = near.includes(String(ty).toLowerCase()) || (/^\d+mm/.test(ty || '') && near.includes(ty.split(' ')[0]) && near.includes(ty.split(' ').slice(-1)[0]));
+        if (ty && !/^[\s’'s]*\(/.test(next) && !said && claim('ty:' + kit.n, myId.current + ':ty' + ci)) out.push(<span key={'ty' + ci} className={t.muted}> ({ty})</span>);
+      }
       return;
     }
     String(chunk).split(TERM_PATTERN).forEach((part, i) => {
