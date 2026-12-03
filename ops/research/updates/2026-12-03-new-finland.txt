@@ -1,0 +1,1000 @@
+I have completed the overview of Finland's artillery formations and gathered primary Finnish-language sources for the Part B learning entries across all ten areas. Next, I will collect official technical specifications, ranges, and performance figures for every weapon, sensor, and command system in Finland's fire support inventory.
+I have gathered technical data and specifications for Finland's artillery pieces, mortars, rocket launchers, munitions, and counter-battery radars. Next, I will verify the remaining sensor and radar specifications and map Finland's end-to-end sensor-to-shooter kill chain and reported timings.
+I have verified the sensor, radar, and kill-chain details, including Finland's TYTKA21 counter-battery radar, Orbiter 2b UAV, and MPL15 target acquisition device. Next, I will research Finland's multinational fires exercises from the past two years and its standing defence partnerships.
+I have documented Finland's multinational fires exercises from 2025–2026 (including Lightning Strike 26, Northern Strike 125 and 225, Cold Response 26, and Mighty Arrow 26) along with NATO, DCA, NORDEFCO, CAVS, and South Korean partnerships. Next, I will check for any additional US–Finland exercises, compile exact terminology for the glossary, and verify recent June–December 2026 developments and official video channels.
+I have checked US–Finland fires exercises (including Lively Sabre 25 HIRAIN and Saber Strike 26), verified the official YouTube channel name, and confirmed the K9 fleet expansion to 208 units alongside Patria ARVE developments. Next, I will get exact dates and verbatim quotes for the recent June–December 2026 fire support developments, including the Tampere M270A2/HIMARS CFCS maintenance centre and major exercises.
+I have confirmed six major fire support developments between June and November 2026, compiled the official YouTube channel and Finnish search terms, and identified key open-source gaps and conflicts. Next, I will run final source-verification queries to obtain exact verbatim quotes, dates, and links for every remaining weapon, sensor, C2, and partnership reference.
+I have completed all source verification queries and confirmed exact titles, dates, links, and verbatim quotes across Finnish official websites and manufacturer releases. Below is the complete open-source fire support reference report for Finland as of 3 December 2026.
+FINLAND — ARTILLERY AND FIRE SUPPORT REFERENCE
+Research date: 3 December 2026
+
+================================================================================
+PART A: OVERVIEW
+================================================================================
+
+1. Army name: Finnish Army (Maavoimat). Other service owning artillery or indirect fire support: Finnish Navy (Merivoimat), which operates 120 mm heavy mortars in the Nyland Brigade (Uudenmaan prikaati) and fixed 130 53 TK coastal turret guns in coastal artillery units.
+
+2. Theme: Conscript Mass, Mobile Long-Range Fires and NATO Northern Integration
+
+3. Description:
+The Finnish Army maintains one of the largest field artillery forces in Western Europe, built on universal male conscription and a wartime defence strength of 280,000 personnel. Its fire support architecture integrates field artillery, heavy and light multiple rocket launchers, and infantry mortars into a single indirect-fire system managed through national digital command networks and NATO interoperability protocols. Since joining NATO in April 2023, Finland has paired its traditional massed territorial defence fires with mobile long-range precision systems, expanding its K9 self-propelled howitzer fleet to 208 vehicles and upgrading its 41 M270 heavy rocket launchers to the M270A2 standard. Distinct national features include domestic 155 mm and TNT production expansion, dedicated ballistic meteorological sounding teams, and Arctic live-fire readiness centred on the Rovajärvi training area.
+
+4. Order of battle (as of 3 December 2026):
+Note: The Finnish Defence Forces (Puolustusvoimat) do not publish exact wartime battery counts or total gun numbers by unit for operational security. Peacetime brigade-level training formations generate wartime operational, regional, and local artillery units.
+
+- Theatre / Corps / Army level:
+  - Finnish Army Command (Maavoimien esikunta, Mikkeli) — oversees overall Army fires doctrine and force generation; co-located with NATO Multi-Corps Land Component Command North (MCLCC-N, inaugurated 3 October 2025).
+  - Army Academy (Maasotakoulu, Lappeenranta) / Artillery School (Tykistökoulu, Niinisalo) — national centre for field artillery, fire control, JTAC/air fire control, and joint fires research, officer training, and major exercises.
+
+- Brigade / Regiment level (Peacetime Finnish Army training brigades and their artillery regiments):
+  - Pori Brigade (Porin prikaati, Säkylä and Niinisalo):
+    - Satakunta Artillery Regiment (Satakunnan tykistörykmentti, Niinisalo) — trains heavy rocket launcher (298 RSRAKH 06 / M270), field artillery (155 K 98, 122 H 63), heavy mortar, survey, target acquisition, and ballistic meteorological service personnel.
+  - Karelia Brigade (Karjalan prikaati, Vekaranjärvi):
+    - Karelia Artillery Regiment (Karjalan tykistörykmentti) — trains 155 PSH K9 FIN (Moukari) self-propelled howitzer, field artillery, mortar, and fire control units.
+  - Kainuu Brigade (Kainuun prikaati, Kajaani):
+    - Kainuu Artillery Regiment (Kainuun tykistörykmentti) — trains field artillery, light rocket launcher (122 RAKH 89 M1), mortar, and fire control units for northern conditions.
+  - Armoured Brigade (Panssariprikaati, Parolannummi):
+    - Jaeger Artillery Regiment (Jääkäritykistörykmentti) — includes the Self-Propelled Howitzer Battery (Panssarihaupitsipatteri), training 155 PSH K9 FIN crews, armoured fire control, and mechanised mortar units.
+
+- Other service indirect fire units (Finnish Navy / Merivoimat):
+  - Nyland Brigade (Uudenmaan prikaati, Dragsvik) — Vaasa Coastal Jaeger Battalion / Tammisaari Coastal Battalion trains 120 mm heavy mortar and fire control personnel for coastal operations.
+  - Coastal Brigade (Rannikkoprikaati, Upinniemi) — operates fixed 130 53 TK coastal turret guns for maritime target engagement and coastal defence fire support.
+
+- Fleet holdings summary (as of 3 December 2026):
+  - 155 PSH K9 FIN (Moukari): 96 previously procured plus 112 additional surplus units contracted on 9 April 2026 (208 total ordered; deliveries of the 112-unit batch scheduled from 2028).
+  - 298 RSRAKH 06 (M270 MLRS): 41 launchers undergoing upgrade to M270A2 standard.
+  - 120 KRH M3 (Patria TREMOS): pre-series received in 2025; serial order for over 100 systems signed on 8 September 2026 (deliveries 2026–2028).
+  - Exact current holdings of 155 K 98, 155 K 83-97, 122 H 63, 122 RAKH 89 M1, XA-361-AMOS, 120 KRH 92, 120 KRH TEKA, and 130 53 TK: Not found in open sources (official Finnish Defence Forces sources do not publish current exact unit totals).
+
+5. Region: Americas and Europe
+
+Part A Sources:
+- "Valtioneuvoston puolustusselonteko" (Government Defence Report), Puolustusministeriön julkaisuja 2024:5, Valtioneuvosto / Ministry of Defence, December 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA283QJjHwMM6OhkSrf7tPmqysTE9Ro50ZkSSoKut_hIFK7eqEPRt9xeY6E-Nfa-DrWfgmltkNoWrvwwUcQOf5brQoQjIotk_Teq39Hz4fTgIaJkAFGh1iJ7OOgPLfSCEZkVE7Pkizuws7gemaP058reQNAWxbM2tH_1Y9FPGBlKpUBQoH_fB08UrUxQD8Q12V
+  Key quote: "Selontekokaudella päätetään elinkaarensa päässä olevan kevyen vedettävän tykistön korvaamisesta."
+- "Suomi hankkii lisää 155 mm K9-panssarihaupitseja Etelä-Koreasta" (Finland Procures More 155 mm K9 Self-Propelled Howitzers from the Republic of Korea), Puolustusministeriö (Ministry of Defence of Finland), 9 April 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRkKn8CtOtni5qnOK7ySvx2ruC3gSfxKuwnLJFJSXfc_JM5ZyiVuBkmgZDh5q6vHDyNdA3T2UUQhHYNKugmq0itaWP5Wc4H1RbKIibwRRmqjImiteamJL-mQancElsvm_IHY0MvzLwHmBdodEJ-foAaQLBkuRKRlTxVEOgx5BkD9nFsz50bQFWmg==
+  Key quote: "Puolustusministeriö ja Etelä-Korean valtion edustaja KOTRA (Korea Trade-Investment Promotion Agency) allekirjoittivat asiaa koskevan hankintasopimuksen Helsingissä 9.4.2026. Hankinta sisältää 112 kappaletta käytettyjä K9-panssarihaupitseja sekä näiden varaosia ja ylläpidon järjestelmiä."
+- "Defence Forces' heavy rocket launchers to be upgraded", Ministry of Defence of Finland, 22 December 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSkTHFm60mUMtQQq7o6dLBEjyPh9yVeQq-FnvEsR5xKscfMWVBAcvoTCEvKLy8Nds6Tm7cl3_b3SWM27CZO_LswQYG0zV7seiKbzDocmvYxX-IreW0GjxGm8w55csescWeANE9aiMjtxUxblJQhmVWPeMexa4LFzZrCE3L_v3DDa4=
+  Key quote: "With the life-cycle upgrade, the 41 rocket launchers in Finland will be upgraded to version M270A2."
+- "Kranaatinheittimistön liikkuvuus kehittyy uudella M3-asejärjestelmällä" (Mortar mobility develops with the new M3 weapon system), Maavoimat (Finnish Army), 8 September 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnbcg6VVO0nIiVtL20uteop5SbJxcVIHJX_88McAbbP2h57yLRdw69CkSloVUgpgD8anPfFYtoYt6dusmOFUGP2jbXW04EYN6rMLV5Ff8n4EPROB5J1ym-Qu6L_CoqzM3YHHqFjJ0i7PS_81iWLapvegA4giJbb30Pjh1ga7d8anP0iNYjJDul3FVRXv9EiOKmJoE=
+  Key quote: "Puolustusvoimat hankkii yli sata ajoneuvoalustaista kranaatinheitinjärjestelmää Patrialta. Uusi modulaarinen ja liikkuva 120 KRH M3 -asejärjestelmä parantaa joukkojen liikkuvuutta, suojaa ja tulenantokykyä laajalla alueella."
+- "Kotimainen 130 53 TK", Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgxpmHfUkJ4RINpwEWhikv_RnZdt-HdmuVrjuGAmj26Fn35lxzSn51efDOOe3Ej7gy_C_PfC3JhrPiESm9VjosuI-DbTcj3JByDZpgMi-k_2Fgipw2cLZ2xqLbkWYwGRD3_RBLEUj-3laB1Ar9jRCY
+  Key quote: "Kotimainen 130 53 TK on kiinteä tornikanuuna, jota käytetään ensisijaisesti liikkuvien merimaalien torjuntaan."
+- "Finnish Minister of Defence Häkkänen at opening of NATO's MCLCC-N: This is a historic day for Finland, NATO and Mikkeli", Ministry of Defence of Finland, 3 October 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaaiBmDGkaayfh_Imna8cBB95zD8HQICeAvTNoUzxjSwtIJybICPc1kNol5Nq2KMGZ_hzCxV1nzc06_elren-6rn101WE1C9SDobjxNDSlwfTU89xJ3TWa5GfP06HRBVWVhyv3bFrfP8dB6o4MMDy_nU_v1niLT0Bd9jtYmoQh54hQuFnz9-dGOn0HiShGsOj-vbo7_e6vaBR5lPnMYIT08sMv8Id1jv4ZzbtRknl9oC09QSuYxBxwxGrK4wWXZfA4U04=
+  Key quote: "Finland's Minister of Defence Antti Häkkänen gave an opening address at the inauguration of NATO's Multi-Corps Land Component Command North (MCLCC-N) in Mikkeli, Finland, on Friday 3 October 2025."
+
+
+================================================================================
+PART B: ENTRIES
+================================================================================
+
+--- AREA: LIAISON AND FIRE SUPPORT INTEGRATION ---
+
+ENTRY 1
+1. Title: Finnish Army Field Artillery Organisation
+2. Area: Liaison and Fire Support Integration
+3. Section: Forces
+4. Force: Finnish Army
+5. Echelon: Regiment / Brigade, Corps / Army
+6. What: The Finnish Army generates its wartime artillery force through four peacetime brigade-level artillery regiments and a central Artillery School, backed by a wartime total defence strength of 280,000 personnel.
+7. How:
+   1. Pori Brigade's Satakunta Artillery Regiment in Niinisalo trains heavy rocket launcher, field gun, mortar, survey, and ballistic meteorological units.
+   2. Karelia Brigade's Karelia Artillery Regiment in Vekaranjärvi and Armoured Brigade's Jaeger Artillery Regiment in Parolannummi train 155 PSH K9 FIN self-propelled howitzer crews and fire control personnel.
+   3. Kainuu Brigade's Kainuu Artillery Regiment in Kajaani trains field artillery, 122 RAKH 89 M1 light rocket launcher, and mortar units for northern operations.
+   4. Army Academy's Artillery School in Niinisalo oversees doctrine, officer courses, and combined fires development across all indirect-fire branches.
+   5. Finnish Navy units in Nyland Brigade and Coastal Brigade supplement land fires with 120 mm heavy mortars and fixed 130 53 TK coastal guns.
+8. Why: Embedding artillery regiments inside multi-branch brigades ensures conscripts train alongside the infantry and armoured formations they support in wartime.
+9. Compare with the US: Unlike the US Army's all-volunteer division artilleries and Field Artillery Brigades, the Finnish Army relies on peacetime conscript-training regiments embedded in combined-arms brigades to generate reserve wartime battalions.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Porin prikaatin alokasinfo - Maavoimat" (Pori Brigade Recruit Info - Finnish Army), Maavoimat (Finnish Army), undated official page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzMom9OLq5hY5Lve5-ii-zB1YGd9zKy86L21QEq-66hrdGniGw3o6l9ujpMHt8LSuMEIP-xAQUDwsSi1gOziaMzKwzFZMprexY1pd_DshNNkW7HLcbzdrW_xf9_hcdLRExG5Za2A==
+     Key quote: "Perusyksiköt kouluttavat taistelijoita tuliyksiköiden tuliasema-, tulenjohto-, mittaus-, komentopaikka-, viesti-, ja huolto- tehtäviin sekä ballistisiin sääpalvelutehtäviin."
+   - "Tykistökoulu - Maavoimat" (Artillery School - Finnish Army), Maavoimat (Finnish Army), undated official page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFKtG6gIw9VeBeZq-o-wwbxh64aJs47PXSo1uCjBM0QDfU1jgmH0RSgJ6AGM2d5YQgR6RnM26nRrwI3O0sg4NcpdPNjD9UjX02w22RI5g-CxyjDDRVHnKCtb3jxBRh_WVvLn_2B7Zn9xixVHLkLtu0fSPaOGqj7ZWbKZHtUHkAcgaRW5Kxmuftysa9DdyyRBaqTmQzdkq5IKiwo8HGZoSBOF1vDHBts0Y4SgcQG4mcnjGgceEPcQhRKBUtLTpnTn_NGkPd4iJ17OEKxXeg2o0MWtD_mhKRxts=
+     Key quote: "Tykistökoulu vastaa kenttätykistön ammattisotilaiden kouluttamisesta ja täydennyskoulutuksesta. Tykistökoulu osallistuu Maavoimien suurten sotaharjoitusten suunnitteluun ja toteutukseen ja ohjaa kenttätykistön koulutusta aselajin johdon linjausten mukaisesti."
+
+ENTRY 2
+1. Title: Joint Terminal Attack Control and Air-Ground Fires Integration
+2. Area: Liaison and Fire Support Integration
+3. Section: TTPs
+4. Force: Finnish Army
+5. Echelon: Company / Battery, Battalion, Regiment / Brigade
+6. What: Finnish Army Joint Terminal Attack Controllers (ilmatulenjohtajat, JTACs) integrate indirect surface fires with close air support, helicopters, and unmanned aerial vehicles inside shared tactical airspace.
+7. How:
+   1. Qualified JTACs operate directly within ground manoeuvre units to coordinate air and ground fire elements.
+   2. Controllers manage dynamic airspace deconfliction between artillery trajectories, attack helicopters, fixed-wing aircraft, and reconnaissance drones.
+   3. JTACs designate targets using tactical radios, GPS receivers, laser rangefinders, and laser target designators.
+   4. Training follows NATO and US certification standards and is integrated with the Artillery School's overall fire support curriculum.
+8. Why: Close coordination between artillery fire observers and JTACs prevents airspace fratricide and combines surface indirect fire with Finnish and allied air power.
+9. Compare with the US: Whereas the US relies primarily on Air Force Tactical Air Control Party personnel attached to Army units, the Finnish Army integrates JTAC training directly under its Army fires and Artillery School structure.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Ilmatulenjohtaja - Maavoimat" (Joint Terminal Attack Controller - Finnish Army), Maavoimat (Finnish Army), undated official page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4WKnJ5HehRKF6ksHv9lBLjH6bTgaBonqA-wUl75BAiLu9idLEczcts2zvHNCVs8lEJ5OChvSjLKinGIAecxyF5piB_KJe-W8rJcEfpG5LtUav-k3ovlybKaAfSYHdohPD9079A_P_zmOSA_H3eTw-QKgL2k6UG_FPVXZh59L5rcw=
+     Key quote: "Ilmatulenjohtaja (Joint Terminal Attack Controller, JTAC) vastaa ilmatilan dynaamisesta hallinnasta sovittamalla yhteen ilma- ja maaelementin toiminnot. Tällaisia toimijoita ovat esimerkiksi epäsuoran tulen yksiköt, tulitukea antavat ilma-alukset, tiedustelutietoa tuottavat lennokit sekä kuljetus- ja evakuointitehtävissä olevat helikopterit."
+
+--- AREA: GUNS, HOWITZERS AND MORTARS ---
+
+ENTRY 3
+1. Title: K9 Moukari Fleet Expansion to 208 Self-Propelled Howitzers
+2. Area: Guns, Howitzers and Mortars
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade
+6. What: On 9 April 2026, Finland contracted to buy 112 additional surplus 155 mm K9 self-propelled howitzers from South Korea, bringing its total K9 fleet to 208 vehicles.
+7. How:
+   1. The Ministry of Defence signed a government-to-government contract worth EUR 546.8 million with South Korea's KOTRA covering 112 surplus K9 howitzers, spare parts, and maintenance tools.
+   2. The new batch adds to 96 K9 units previously procured in 2017, 2021, and 2022, making the 155 PSH K9 FIN (Moukari) the core mobile artillery weapon of the Finnish Army.
+   3. K9 crews train in the Armoured Brigade and Karelia Brigade, with conscripts serving 347 days to master vehicle operation and gunnery.
+   4. Each K9 opens fire in under 60 seconds from a halt, fires 3 rounds in 15 seconds for MRSI effects, and reaches ranges exceeding 40 km.
+8. Why: Buying surplus South Korean K9s rapidly expands armoured, tracked 155 mm mobility at lower cost than new-build systems while replacing older towed and legacy self-propelled pieces.
+9. Compare with the US: The Finnish K9 uses a 52-calibre 155 mm barrel reaching over 40 km with base-bleed rounds, outranging the US Army's current 39-calibre M109A7 Paladin.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Suomi hankkii lisää 155 mm K9-panssarihaupitseja Etelä-Koreasta" (Finland Procures More 155 mm K9 Self-Propelled Howitzers from the Republic of Korea), Puolustusministeriö (Ministry of Defence of Finland), 9 April 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRkKn8CtOtni5qnOK7ySvx2ruC3gSfxKuwnLJFJSXfc_JM5ZyiVuBkmgZDh5q6vHDyNdA3T2UUQhHYNKugmq0itaWP5Wc4H1RbKIibwRRmqjImiteamJL-mQancElsvm_IHY0MvzLwHmBdodEJ-foAaQLBkuRKRlTxVEOgx5BkD9nFsz50bQFWmg==
+     Key quote: "Puolustusministeriö ja Etelä-Korean valtion edustaja KOTRA (Korea Trade-Investment Promotion Agency) allekirjoittivat asiaa koskevan hankintasopimuksen Helsingissä 9.4.2026. Hankinta sisältää 112 kappaletta käytettyjä K9-panssarihaupitseja sekä näiden varaosia ja ylläpidon järjestelmiä."
+   - "Panssarihaupitsi 155 PSH K9 FIN (Moukari)" (Self-Propelled Howitzer 155 PSH K9 FIN Moukari), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4Ir8EPvl1UITNQFPqBZndlJk1eZnNTaaRu-uhbmfhHqkvv7BP1CUzgE8tzcwJ_KhnR_AThG4hxw6Frs4a-iBzgQB_aDi1o7y-NazmRzBbjHSNjL02Y7raEC6F-Lfsefx5qi8EKta9BahqeBtlc7qf
+     Key quote: "MRSI (Multiple Round Simultaneous Impact) -kyvyn ansiosta K9 voi ampua kolme laukausta siten, että ne osuvat samaan maaliin samanaikaisesti."
+
+ENTRY 4
+1. Title: Replacing Legacy Towed 122 mm Howitzers with Mobile Systems
+2. Area: Guns, Howitzers and Mortars
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade
+6. What: Finland's 2024 Government Defence Report commits to replacing its ageing towed 122 H 63 light howitzers during the current report period while retaining 155 K 98 auxiliary-powered guns and expanding self-propelled artillery.
+7. How:
+   1. The Soviet-designed 122 H 63 (D-30) has served as the primary towed howitzer for regional battle groups and local defence forces, capable of 360-degree traverse and 70-degree elevation.
+   2. The domestic 155 K 98 field gun provides 52-calibre 155 mm fire out to over 40 km and carries a 78 kW auxiliary power unit enabling 15 km/h self-propulsion for short relocations.
+   3. Reported: Patria unveiled the wheeled Patria ARVE (155 K 98 gun mounted on an 8x8 Sisu E13TP truck) in 2025 and completed live-fire tests as a candidate mobile replacement alongside the tracked K9 expansion.
+   4. Older 122 PSH 74 (2S1) tracked howitzers have been phased out of frontline service as K9 batteries entered service.
+8. Why: Legacy towed 122 mm howitzers lack NATO calibre commonality, range, and rapid shoot-and-scoot survivability against modern counter-battery radars and drones.
+9. Compare with the US: The US Army standardised exclusively on 105 mm and 155 mm NATO calibres decades ago, whereas Finland retained large stocks of 122 mm Soviet-calibre guns into the mid-2020s for reserve mass.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Valtioneuvoston puolustusselonteko" (Government Defence Report), Puolustusministeriön julkaisuja 2024:5, Valtioneuvosto / Ministry of Defence, December 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA283QJjHwMM6OhkSrf7tPmqysTE9Ro50ZkSSoKut_hIFK7eqEPRt9xeY6E-Nfa-DrWfgmltkNoWrvwwUcQOf5brQoQjIotk_Teq39Hz4fTgIaJkAFGh1iJ7OOgPLfSCEZkVE7Pkizuws7gemaP058reQNAWxbM2tH_1Y9FPGBlKpUBQoH_fB08UrUxQD8Q12V
+     Key quote: "Selontekokaudella päätetään elinkaarensa päässä olevan kevyen vedettävän tykistön korvaamisesta."
+   - "Kenttähaupitsi 122 H 63" (Field Howitzer 122 H 63), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-AEkY3mpjQ9x28vuH7Pika28NdxjatE5jxLxtpPB-viOQb0kCWFGRQesoeqSgcN2N12XafIFoRI3j5wpz_6iB1VNE3Ts8LKdXm6MdPJuq6sGOeRUUsjM06f9VbyVSYJr-T142ACeyv3-l9fbZE-nz
+     Key quote: "Kenttähaupitsi 122 H 63 on neuvostoliittolaisvalmisteinen kevyt haupitsi, jota käytetään taisteluosastojen ja paikallisjoukkojen tukemiseen epäsuoralla tulella. Kenttähaupitsilla on mahdollista ampua täysympyräsektori ja ampuminen jopa 70 asteen yläkulmilla on mahdollista."
+   - "Kanuuna 155 K 98" (Field Gun 155 K 98), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeEB_q03o29F0C8uohrVcG9Q0lzgchuOkJLnkGJVjW02S1fmUUgyVpuTRpFbF_cHyJ9A-g3--yJoARo-YuyQqu7f3jwFSK6Y0M-CFl0jxjXsncb4GPyIGHUlgy4fG_2tBomdwMcwEUXtwhMadfH3Qe
+     Key quote: "Kotimainen 155 K 98 on raskas kanuuna, jota käytetään operatiiviseen tulenkäyttöön ja yhtymien taistelujen tukemiseen."
+
+ENTRY 5
+1. Title: Mobile Heavy Mortar Modernisation with 120 KRH M3 and AMOS
+2. Area: Guns, Howitzers and Mortars
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Company / Battery, Battalion
+6. What: Finland is motorising its battalion heavy mortar force by ordering over 100 vehicle-mounted 120 KRH M3 (Patria TREMOS) systems alongside existing XA-361-AMOS armoured mortar carriers and 120 KRH TEKA tracked carriers.
+7. How:
+   1. On 8 September 2026, the Finnish Defence Forces signed a EUR 49.9 million (excluding VAT) contract with Patria for over 100 modular 120 KRH M3 mortar systems, with options for hundreds more and deliveries in 2026–2028.
+   2. Reported: The 120 KRH M3 uses a recoil-absorption module mounted on all-terrain trucks, opening fire in under 60 seconds from an unprepared site and displacing immediately after the last round.
+   3. Readiness brigades operate the twin-barrel XA-361-AMOS on 8x8 armoured chassis, capable of firing 8-round MRSI salvos, opening fire in under 30 seconds, and leaving position in under 10 seconds.
+   4. Tracked infantry units also field the 120 KRH TEKA, mounting a 120 KRH 92 mortar in the rear cabin of a tracked carrier for Arctic off-road mobility.
+8. Why: Vehicle-mounted 120 mm mortars preserve rapid battalion-level indirect fire while cutting crew exposure to enemy counter-battery fire and loitering drones.
+9. Compare with the US: Finland deploys turreted twin-barrel 120 mm AMOS systems and truck-mounted modular recoil mortars (120 KRH M3), whereas the US Army relies on open-hatch M1064A3 and M1129 mortar carriers firing conventional baseplate-mounted 120 mm tubes.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Kranaatinheittimistön liikkuvuus kehittyy uudella M3-asejärjestelmällä" (Mortar mobility develops with the new M3 weapon system), Maavoimat (Finnish Army), 8 September 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnbcg6VVO0nIiVtL20uteop5SbJxcVIHJX_88McAbbP2h57yLRdw69CkSloVUgpgD8anPfFYtoYt6dusmOFUGP2jbXW04EYN6rMLV5Ff8n4EPROB5J1ym-Qu6L_CoqzM3YHHqFjJ0i7PS_81iWLapvegA4giJbb30Pjh1ga7d8anP0iNYjJDul3FVRXv9EiOKmJoE=
+     Key quote: "Hankintasopimus optioineen mahdollistaa satojen järjestelmien hankimisen, ja nyt tehtävän hankinnan arvonlisäveroton kokonaishinta on 49,9 miljoonaa euroa."
+   - "Kranaatinheitinpanssariajoneuvo XA-361-AMOS" (Armoured Mortar Vehicle XA-361-AMOS), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNreCSBkx_xnBKrWQshR2GfmAsIpBh4fPDcYIpokH705CyN6Tspl9b_W3koGcCDjujKC8CwprgC1ZuQOW-C9bHndd7qWho0U8e6XzXnD3Vrqvcv_mFhGNxnqhFL93EuRpUqotiBP1UKmrMVur_ePBz
+     Key quote: "AMOS kykenee ampumaan MRSI (Multiple Rounds, Simultaneous Impact) -periaatteella yhteensä kahdeksan kranaattia jotka osuvat samanaikaisesti maaliinsa. Järjestelmän tulenavausnopeus on alle 30 sekuntia ja tuliasemasta poistuminen vie ammunnan jälkeen alle 10 sekuntia."
+   - "Kranaatinheitintela-ajoneuvo 120 KRH TEKA" (Tracked Mortar Carrier 120 KRH TEKA), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUiBypxyqJkvrMPTUJ-LEN_7ylOzO4eFzeF8ke7IhVNahb_e2Q8T40Kh24l-2T2qbZ9MMIaOzxcdOcuRGelUhUA6QX94H16pnATE0lxgRVyhdJKEJi_csF9a0bElhPHGLtTbpMrZD4ffHBLYtb-8Rs
+     Key quote: "Kranaatinheitintelakuorma-auton pääaseena toimii raskas kranaatinheitin 120 KRH 92 asennettuna Patria Vehiclesin valmistaman ajoneuvon takavaunuun."
+
+--- AREA: ROCKET AND MISSILE ARTILLERY ---
+
+ENTRY 6
+1. Title: M270A2 Heavy Rocket Launcher Upgrade and Extended-Range Fires
+2. Area: Rocket and Missile Artillery
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Regiment / Brigade, Corps / Army
+6. What: Finland is upgrading all 41 of its tracked 298 RSRAKH 06 (M270) heavy rocket launchers to the M270A2 standard and procuring ER GMLRS rockets to deliver precision fires out to 150 km.
+7. How:
+   1. On 22 December 2023, the Ministry of Defence approved a EUR 450 million (excluding VAT) life-cycle upgrade with Lockheed Martin to bring all 41 Finnish launchers to the M270A2 configuration for service into the 2050s.
+   2. The upgrade modernises the tracked chassis, armoured cab, launcher mounts, and Common Fire Control System (CFCS).
+   3. On 11 February 2022 (with follow-on ammunition decisions in December 2024), Finland approved Foreign Military Sales procurement of ER GMLRS Alternative Warhead (area effect) and ER GMLRS Unitary (point target) rockets from the United States.
+   4. Satakunta Artillery Regiment in Niinisalo trains the heavy rocket launcher crews.
+8. Why: Extending guided rocket reach to 150 km allows the Finnish Army to strike enemy command posts, air defences, logistics nodes, and long-range artillery deep behind the front line while remaining interoperable with NATO allies.
+9. Compare with the US: Finland operates the same M270A2 launcher and ER GMLRS rocket family as the US Army, though Finland has not publicly confirmed procurement of ATACMS or Precision Strike Missile (PrSM) ballistic missiles.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Defence Forces' heavy rocket launchers to be upgraded", Ministry of Defence of Finland, 22 December 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSkTHFm60mUMtQQq7o6dLBEjyPh9yVeQq-FnvEsR5xKscfMWVBAcvoTCEvKLy8Nds6Tm7cl3_b3SWM27CZO_LswQYG0zV7seiKbzDocmvYxX-IreW0GjxGm8w55csescWeANE9aiMjtxUxblJQhmVWPeMexa4LFzZrCE3L_v3DDa4=
+     Key quote: "The total price for the rocket launchers' upgrade, excluding value added tax, is approximately EUR 450 million. With the life-cycle upgrade, the 41 rocket launchers in Finland will be upgraded to version M270A2."
+   - "Puolustusvoimat hankkii raskaan raketinheittimen ampumatarvikkeita" (Defence Forces to procure heavy rocket launcher ammunition), Puolustusministeriö (Ministry of Defence of Finland), 11 February 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-YjEVrm_IYq9QpmReatDjsrCQdE4_2q5xFRP0il5QIUWIV0TeazNtHX2tM1oEPyXyy3ryj_4TkSTZU9AgN1fX9FkPEKzlBtEvi7UI50p30rWj0HjDk1MgBSlW1RwRm2QPim48NvuIVRy3G3ygxUWvSQtfhuuQmkHOncOBurfMwz431WkG5FKjDuje7xk5
+     Key quote: "Puolustusvoimille hankitaan Yhdysvaltain hallitukselta aluevaikutteisia Extended Range Guided Multiple Launch Rocket System Alternative Warhead (ER GMLRS AW) ja pistemaaliin vaikuttavia Extended Range Guided Multiple Launch Rocket System Unitary (ER GMLRS UNITARY) -ampumatarvikkeita."
+
+ENTRY 7
+1. Title: Light 122 mm Multiple Rocket Launchers for Area Suppression
+2. Area: Rocket and Missile Artillery
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade
+6. What: Alongside its heavy M270 fleet, the Finnish Army operates wheeled 40-tube 122 RAKH 89 M1 (RM-70/85) light multiple rocket launchers to deliver rapid unguided area fire.
+7. How:
+   1. Mounted on an 8x8 Tatra 815 all-terrain truck chassis, each launcher carries 40 firing tubes of 122 mm calibre.
+   2. A launcher can ripple-fire all 40 rockets in 20 seconds to saturate wide area targets at ranges around 20 km.
+   3. Kainuu Artillery Regiment in Kajaani conducts conscript training on the light rocket launcher system for northern combat conditions.
+   4. Crews execute brief firing missions and move rapidly along forest road networks to avoid counter-battery detection.
+8. Why: Unguided 122 mm salvos provide sudden area suppression against troop concentrations and assault formations without expending high-value guided GMLRS rockets.
+9. Compare with the US: The US Army retired unguided short-range rocket artillery and relies exclusively on guided 227 mm rockets and ballistic missiles, whereas Finland retains 122 mm unguided launchers for rapid area saturation.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Kevyt raketinheitin 122 RAKH 89 M1" (Light Rocket Launcher 122 RAKH 89 M1), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPQLZA8vKjrbppR0-IGX71w9u81KwZsU5-JgwtSb3wJBb9Q-0-8dUcr2qYyMA6FiV9d7bnkaUH3RqJN4f3qfzuoDtDatwuPDP2KfMoyI2CEhm-DrajKpdRHk8rYWDUweXMhQIc-8G8IO9VByDeif8=
+     Key quote: "Ajoneuvoalusta: Tatra 815 -raketinheitinajoneuvo"
+   - "Kainuun tykistörykmentti" (Kainuu Artillery Regiment), Maavoimat (Finnish Army), undated official page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHqu8gEBel3An35TdysjsyVh3-CsvHL52AOdkI61DpTVoGYcIhBfCCTKfrhGZTCxSqyJsVJOHNtGSbM9xy3m4nr0iTaNjS6rPwil-v3mGwV1zhKEBtiENz6hnKK3ELy2oybw8on4ICp8hwx0Xn8beljikz2507vnG6SIsHvKTLyJJewy6jyaKOGPzhPQeJBF-s
+     Key quote: "Kainuun tykistörykmentti kouluttaa vuosittain satoja varusmiehiä tykistöaselajin ja kranaatinheittimien tehtäviin."
+
+--- AREA: LOITERING MUNITIONS AND ARMED DRONES ---
+
+ENTRY 8
+1. Title: Domestic FPV Drone Procurement and Conscript Training Expansion
+2. Area: Loitering Munitions and Armed Drones
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Company / Battery, Battalion
+6. What: On 24 August 2026, the Finnish Defence Forces signed a EUR 14 million contract with domestic supplier Insta Group Oy for unmanned First-Person View (FPV) drone systems capable of carrying weapons and payloads.
+7. How:
+   1. The Army Academy in Hamina began a conscript FPV drone training pilot in autumn 2025 to test small-unit tactical employment.
+   2. From early 2026, FPV micro-drone training expanded across multiple Finnish Army brigade-level units and was exercised during Mighty Arrow 26 in spring 2026.
+   3. On 24 August 2026 (announced 25 August 2026), the Defence Forces contracted Insta Group Oy for domestically produced FPV drones worth EUR 14 million including options.
+   4. The procured FPV systems are designed for both operator training and carrying munitions or other tactical payloads.
+8. Why: Domestic FPV production and widespread conscript pilot training build scalable, low-cost precision strike capacity at company and battalion level without relying on fragile overseas supply chains.
+9. Compare with the US: Both armies are accelerating small armed FPV fielding based on Ukraine war lessons, but Finland integrates FPV pilot instruction directly into its universal conscript pipeline rather than solely professional manoeuvre formations.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Procurement of Domestically Produced FPV Drones from Insta Group Oy", Finnish Army (Maavoimat), 25 August 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN_fUdgzhq4AXy9FIjIYqctcKK2N9Q4jN5a4wcM4DQSZIs4ecS9QitSfA01fVDV9xGXWJwlvJL5Lzvq6oH_b8DlnNf8VgVbPln547jBgzjH-kn55rAACp_iXBknf-e5YSZb3F2q6RVJMgEycW1UOHKH1mRvyzbuwRm7cLjpRCgm8pe_UCBrwE2l9Wtp4mddzrfMarzVv5qjPOwhA==
+     Key quote: "On 24 August, the Finnish Defence Forces signed an agreement for the procurement of unmanned FPV drones from Insta Group Oy. The total value of the contract, including options, is 14 million euros."
+
+ENTRY 9
+1. Title: Micro-UAV Integration Based on Lessons from Ukraine
+2. Area: Loitering Munitions and Armed Drones
+3. Section: Lessons
+4. Force: Finnish Army
+5. Echelon: Company / Battery, Battalion, Regiment / Brigade
+6. What: Drawing directly on warfighting observations from Ukraine, the Finnish Army procured Parrot Anafi UKR micro-drones in December 2025 and updated conscript training to emphasise drone employment and counter-drone survival.
+7. How:
+   1. At the Army Seminar (Maavoimaseminaari 2025) on 20 February 2025, Finnish Army leadership and international analysts examined the impact of the war in Ukraine on land warfare, fires, and survivability.
+   2. On 18 December 2025, the Logistics Command announced nearly EUR 15 million in additional micro-UAV procurements, including Parrot Anafi UKR systems developed from Ukrainian battlefield experience, through NATO NSPA and Boston Group Oy for 2026 delivery.
+   3. Updated conscript training programmes expand small-drone piloting for reconnaissance and target designation while embedding counter-drone camouflage and dispersion drills across combat and artillery units.
+   4. Future vehicle programmes such as the Patria TRACKX tracked carrier also incorporate integrated drone capability into baseline requirements.
+8. Why: Ukrainian operations demonstrated that persistent low-altitude drones dramatically shorten the artillery kill chain while forcing every indirect-fire unit to defend continuously against overhead detection.
+9. Compare with the US: Like the US Army's Transformation in Contact drone initiatives, Finland is rapidly pushing commercial-derived, electronic-warfare-hardened micro-UAVs down to tactical units, using NATO NSPA procurement channels to speed delivery.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Unmanned aerial system capability strengthened through additional procurements", Finnish Army (Maavoimat), 18 December 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHlRXZfAnajpsjRCJ7RGc8sMGMLAfzsR1webAXLB4tb7qfIlE21TEaJP8SFGJJ23yrQUSQieSsWyeOt4xssL6ovAl5u5GMbmntGUX7CkZC7y5Uf97ybU5pk5R1HehRLh4MeT3xa-iz7bkcyg4BPRPnbmWaNWcw-I_YYc62n_Z9cuqn1yhRSQ9vZBP-ykQR6gbjiT7ugXxiE-LZC84jdZUv2gfdoDXs
+     Key quote: "Unmanned aerial system capability strengthened through additional procurements"
+   - "Maavoimaseminaarissa keskusteltiin Ukrainan sodan opeista" (Army Seminar discussed lessons from the war in Ukraine), Maavoimat (Finnish Army), 20 February 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGuJsX9-5dEyCca_TVC3cdQqgnoK4j4vbIRSdmAuHCp5QIQYekT-rzbeuOchNmTuZKeepOmM7YnDFnq_5w2GZ3gJLD8vGRURKqHzaGJf4w8H_E9ykd4vR3lGjaNLKyRxPwtYQUB6AHpg_vRckxFdZilhRoyIC3iP_qw5Q7fnGiFo22ZgNod04LEQ==
+     Key quote: "Maavoimaseminaarissa keskusteltiin Ukrainan sodan opeista"
+
+--- AREA: AMMUNITION AND EFFECTS ---
+
+ENTRY 10
+1. Title: 155 mm BONUS Mk II Top-Attack Anti-Armour Munitions
+2. Area: Ammunition and Effects
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade
+6. What: The Finnish Army fields 155 mm BONUS Mk II sensor-fuzed artillery projectiles to engage armoured formations at long range using autonomous top-attack submunitions.
+7. How:
+   1. First authorised in 2014 and live-fire tested at Rovajärvi in late 2016, Finland ordered additional 155 mm BONUS Mk II rounds from Nexter Munitions on 24 February 2023.
+   2. Reported: Each carrier shell ejects two autonomous submunitions over the target area that scan the ground with infrared and laser sensors and fire explosively formed penetrators through armoured vehicle roofs.
+   3. Reported: Range reaches up to 27 km from 39-calibre barrels and up to 35 km from 52-calibre howitzers such as the K9 and 155 K 98.
+   4. BONUS munitions allow artillery battalions to attrit enemy mechanised columns before they reach direct-fire anti-tank engagement zones.
+8. Why: Top-attack smart shells multiply the lethality of each 155 mm salvo against moving tanks and self-propelled guns in forested Finnish terrain where direct-fire sightlines are short.
+9. Compare with the US: Finland has standardised on the Franco-Swedish BONUS Mk II top-attack round, which the US Army has also procured in limited numbers alongside its legacy M982 Excalibur GPS-guided shell.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Puolustusvoimille hankitaan 155 mm erikoisampumatarvikkeita" (155 mm special ammunition to be procured for the Defence Forces), Puolustusministeriö (Ministry of Defence of Finland), 24 February 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGERbUjcLfIRoSUNQlKVWxlKi-GTYUOk8pAncJ_MADyPXxkwRFEwXjQIkQAl8DXcVIHdRju5YjPmXDZv0SaZ0f0UWhfBsHvFn8L9k1YHLy3AsrI1YPwpoEYkbVfnxuUjQ5N1xgUeFryBI_zSEcDppqW6GVDJs-oAuV8TurJH99BmNS-zGk24I=
+     Key quote: "Puolustusministeriö on valtuuttanut Puolustusvoimat hankkimaan tykistölle lisää 155 mm Bonus MK II -erikoisampumatarvikkeita panssarintorjuntaan."
+   - "BONUS 155mm", BAE Systems, undated product page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7iALR3WDSwyIsJWonN5W774gmUd7EKg6ZpNV0F2qn2pNhCFBg71lJQnp8Tg307U_Y_TLk65nfqiF92PAqyOJzydOj7O_JCQYuaWADAVrteifDALOoqo457CXCF6g_BvxsQ_1uZA==
+     Key quote: "BONUS is a fire-and-forget, 155mm artillery-delivered munition that defeats armoured targets at ranges up to 35 km."
+
+ENTRY 11
+1. Title: Domestic 155 mm Propellant and TNT Production Expansion
+2. Area: Ammunition and Effects
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Corps / Army, Theatre
+6. What: Finland is expanding domestic 155 mm shell, propellant charge, and TNT explosive manufacturing through major contracts with Nammo Lapua, Nammo Vihtavuori, and a new Forcit TNT factory in Pori.
+7. How:
+   1. In March 2024, EU ASAP funding awarded EUR 22.5 million to Nammo Lapua for 155 mm shell body capacity and EUR 10 million to Nammo Vihtavuori for propellant and nitrocellulose production.
+   2. In December 2024 and March 2025, Finland ordered EUR 16.7 million in 155 mm propellant powder from Nammo Vihtavuori and EUR 79 million in 155 mm full propellant charges from Nammo Lapua for 155 K 83-97, 155 K 98, and 155 PSH K9 guns.
+   3. Finland contracted Oy Forcit Ab (about EUR 189 million for 2028–2037) to build a new TNT plant in Pori, laying the cornerstone in September 2026.
+   4. On 9 October 2026, Finland awarded EUR 18.255 million in state grants (channelling US financial support) to Forcit Pori Oy Ab, followed on 14 October 2026 by EUR 30 million from the EU European Defence Industry Programme (EDIP).
+8. Why: High-intensity war in Ukraine exposed severe European shortages of TNT, nitrocellulose, and 155 mm modular charges; domestic production guarantees Finnish and NATO wartime ammunition security.
+9. Compare with the US: While the US relies on government-owned, contractor-operated Army ammunition plants to scale 155 mm output, Finland leverages private Nordic defence firms (Nammo and Forcit) backed by national long-term contracts, US grants, and EU industrial funding.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Finnish Government awards EUR 18.3 million in grants for TNT production facility", Ministry of Defence of Finland, 9 October 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESakLvjxv7K7_nluHP5UB_pzV_0IlQ4rVwwcPh2PT-E5Ug5SQVkAntVXZsvBT_YLBMBECqUrVPxhOZAdVNtzKwSgaw-tZYpu9rNkx7Kozv7VvVz3lmAb3P5XD4LeDRmzBRJru6RhAqFZqzYdnkmGjAQLhF9jLyVhgBjmlUeHS-2wWvouBVk-0LX0GxOr0LdtFtgZ_YCYGQYaLfQuJT
+     Key quote: "The Ministry of Defence has awarded EUR 18 255 000 in discretionary government grants to Forcit Pori Oy Ab for the construction of a TNT production facility in Pori, Finland. Minister of Defence Antti Häkkänen made the decision on 9 October 2026."
+   - "Minister of Defence Häkkänen: Finland's TNT plant project receives EUR 30 million from the EU", Ministry of Defence of Finland, 14 October 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5wY2Au5U0LYrvl3Bf_53A2iY78Xjb9L-bvxqs8O9xSRaovLx7alCHRP5PnpDdbYavp-L8qw04j7fW2NNQPNRRSVZOHgA-a5SQoIX0CGFV5Ne8Q2eRKS-dzHPB_KFE3IC8JYIz-WQq1tqTZxL4L5S99DD1yDgJ62sq0MivMOWrIT53TuabZ1EzGoeXF1U_8Oe_v1x0sxE48TySWZpduQE6gYwphDls6acY
+     Key quote: "Finland's project to build a TNT production facility in Pori, Finland, has been awarded EUR 30 million in funding from the European Defence Industry Programme (EDIP)."
+   - "Puolustusvoimille tilataan tykistön täyspanoksia Nammo Lapualta" (Artillery full charges to be ordered from Nammo Lapua for the Defence Forces), Puolustusministeriö (Ministry of Defence of Finland), March 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKeQrX4MKz1bXRAT5fvGECDzmdkAnca7fc_IvNkT_iZfahAj59Q-qRgBwhntnC9nFxQ8vppUTlAXkq8DjSHhWMUX8GR5MN47adM9QhsGiRCAlOY2N6QikgRyFfxxoSpTdOH5DJBwYvgEMyWaFdVrK1M1OIsJTf8_RsW2bGEhgjUhzjXcNnlNzOem5qT3SY1WRL-EpbiQOP0FJiaHre
+     Key quote: "Puolustusministeri Antti Häkkänen on valtuuttanut Puolustusvoimat hankkimaan 155 mm tykistön täyspanoksia Nammo Lapua Oy:ltä 79 miljoonalla eurolla."
+
+--- AREA: TARGET ACQUISITION ---
+
+ENTRY 12
+1. Title: TYTKA21 Counter-Battery and Multi-Mission Artillery Radar
+2. Area: Target Acquisition
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Regiment / Brigade, Corps / Army
+6. What: The Finnish Army operates truck-mounted TYTKA21 (Israeli ELTA ELM-2311 C-MMR) 3D AESA radars to locate enemy firing positions, register friendly fire, and monitor airspace.
+7. How:
+   1. Authorised on 11 January 2019 and delivered from 2021, the radar is mounted on an off-road Mercedes-Benz Zetros truck and operated by a Finnish crew of 1+3.
+   2. The electronically scanned 3D radar covers a 120-degree azimuth sector and 40-degree elevation sector.
+   3. Official Finnish Defence Forces figures state detection ranges of 40 km against tube artillery, 70 km against rocket launchers, and 250 km against air targets.
+   4. Target origin coordinates are transmitted directly to friendly firing units for rapid counter-battery engagement.
+8. Why: Dedicated weapon-locating radars give Finnish brigades an all-weather, real-time sensor to detect opposing artillery and rocket batteries beyond visual and small-drone range.
+9. Compare with the US: TYTKA21 combines counter-battery weapon location and air surveillance in a single C-band AESA radar, performing roles the US Army splits between AN/TPQ-53 counter-fire radars and AN/MPQ-64 Sentinel air-defence radars.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Tykistötutka TYTKA21" (Artillery Radar TYTKA21), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZaHv4KdACBQwv96voYi5bPeW841QcEFxkD_Nt1bdpDX2mR1JFPKiCUPDzDrT8hmZA69g8vspbkkFw7-Ejen28Hur5GcvhBTF8mZ86lpfmr57rqWW_9a4hZVtBqnAHCN2j-b3kUgEPqQ99F0x9ihxWlQ==
+     Key quote: "Tykistötutka paikantaa vihollisen epäsuorantulen yksiköitä ammusten lentoradan perusteella, johtaa omien epäsuorantulen yksiköiden tulta sekä valvoo ilmatilaa."
+   - "Puolustusvoimat hankkii vastatykistötutkia ja kehittää suorituskykyään" (Defence Forces to procure counter-battery radars and develop its capability), Puolustusministeriö (Ministry of Defence of Finland), 11 January 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqJE7UjCgg2BvQ_aOFf6VLV6GyhOFgtn2OJfhcSnBhRC-2XlmmMg-pQjSLbX_buqM8HYshHOSyohdGkUr0StnUPv-SWiSCs-YkkYkWITEHUqLMnkERwS3gDCZF_RnKbPonDKRP2cnhr1NspgOVMnlKkcXQT0gsj5Ullw-jSapeg22t1lOcFY5REXKgQsILk7w8bw==
+     Key quote: "Puolustusministeri Jussi Niinistö on valtuuttanut 11.01.2019 Puolustusvoimien logistiikkalaitoksen hankkimaan Puolustusvoimille vastatykistötutkia. Tutkajärjestelmät, järjestelmien koulutus ja varaosat tilataan israelilaiselta ELTA Systems -yhtiöltä."
+
+ENTRY 13
+1. Title: Orbiter 2b Tactical Mini-UAV for Artillery Target Acquisition
+2. Area: Target Acquisition
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade
+6. What: The Finnish Army employs the Israeli-built Orbiter 2b (designation OL) catapult-launched mini-UAV for battalion and battle-group reconnaissance, area surveillance, and indirect fire direction.
+7. How:
+   1. Introduced into Finnish service in 2014, the compact system is launched by catapult from a 50 by 200 metre clearing and recovered automatically by parachute into a 60-metre radius area.
+   2. Its operating radius typically extends from several kilometres out to 10–15 km from the ground control station.
+   3. Day and thermal cameras stream live imagery to the ground station so operators can locate concealed targets and adjust artillery or mortar fire.
+   4. Crews can pack and relocate the launch site rapidly to avoid hostile electronic direction-finding.
+8. Why: Catapult launch and parachute recovery allow Orbiter 2b teams to operate from forest clearings and winter terrain without airstrips, extending observer vision past Finland's dense tree lines.
+9. Compare with the US: Orbiter 2b occupies a tactical niche between the US Army's hand-launched small UAS and runway- or rail-launched Group 2/3 brigade UAVs.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Minilennokkijärjestelmä Orbiter 2b" (Mini Unmanned Aerial System Orbiter 2b), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOq5klSRqIAljq1jGaLVwWlmdz3uZmpSW0DajKYE45MMudv7paZwDl4X2Eru_aw4yW8eTr9gzCn9WtFshlzIfyhVH0InfHtu9lElJ3_GwXWz7JRWJAcf1IACCfxA1tkdYd-QqffMsrew_JIVQ32v6h
+     Key quote: "Orbiter-minilennokkijärjestelmää (Mini Unmanned Aerial System, MUAS) käytetään Maavoimissa tiedusteluun, alueiden valvontaan ja tulenjohtoon. Puolustusvoimissa tyyppitunnusta OL käyttävä Aeronautics Defense Systemsin valmistama lennokkijärjestelmä otettiin käyttöön vuonna 2014."
+
+ENTRY 14
+1. Title: Portable MPL15 and MPL24 Target Acquisition Devices
+2. Area: Target Acquisition
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Company / Battery, Battalion
+6. What: Finnish forward observers, reconnaissance troops, and survey teams use domestically manufactured Senop MPL15, MPL21, and MPL24 portable target acquisition devices to locate targets day and night and transmit digital coordinates.
+7. How:
+   1. Introduced into conscript training in 2015, the Senop MPL15 combines an optical day camera, uncooled thermal imager, digital magnetic compass, satellite positioning (GPS), and laser rangefinder.
+   2. Observers determine accurate target coordinates with a single measurement and send target data wirelessly into command and fire direction systems.
+   3. Coupled with a gyroscopic aiming circle (hyrräsuuntakehä), the device also conducts precision survey of mortar and artillery firing positions.
+   4. Newer derivatives include the lighter colour-display MPL21 optimised for firing position survey and the updated MPL24.
+8. Why: Giving frontline conscript observers a single rugged domestic sensor reduces target-location error and links infantry observation directly into digital fire control.
+9. Compare with the US: MPL15 performs the same dismounted target-location role as the US Army's Joint Effects Targeting System (JETS), while also serving directly in Finnish artillery survey teams via the MPL21 variant.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Maalinpaikannuslaite MPL15" (Target Acquisition Device MPL15), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHupZovp-9cp12v8MEy-gzVOIKY0yPlNszj6pS4-GQbGx4ErNoLOrdBKU_UBWknBCN0lTorVzo8PQNTumDo-NzKxKqh03r-SKpjspmEHc0rk_lb5svqshXHHNU57ToM4NdKJrG5hClF4TctL2QqkQBYlQ==
+     Key quote: "Maalinpaikannuslaite on kannettava tähystys- ja maalinpaikannussensori, jota käytetään tulenjohtoon, tiedusteluun, alueiden valvontaan ja mittaustoimintaan. Laitteen ensimmäinen versio MPL15 otettiin käyttöön varusmieskoulutukseen vuonna 2015."
+
+--- AREA: TECHNICAL FIRE DIRECTION AND GUNNERY ---
+
+ENTRY 15
+1. Title: Ballistic Meteorological Service and Upper-Air Sounding
+2. Area: Technical Fire Direction and Gunnery
+3. Section: TTPs
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade
+6. What: Dedicated Finnish artillery weather teams (sääryhmät) conduct balloon-borne upper-air soundings to provide real-time atmospheric profiles for ballistic firing calculations.
+7. How:
+   1. Weather specialists (säämiehet) are trained centrally in Pori Brigade's Satakunta Artillery Regiment in Niinisalo as a distinct functional branch of the artillery system.
+   2. Teams launch weather balloons carrying radiosondes to measure wind speed, wind direction, air temperature, and atmospheric pressure across the projectile trajectory altitude bands.
+   3. Reported: Finnish manufacturer Vaisala produces ruggedised military MARWIN sounding systems and RS41-SGM tactical radiosondes featuring delayed radio transmission (radio silence during initial ascent), encryption, and multi-GNSS jamming resilience to protect launch crews from electronic detection.
+   4. Computed ballistic weather messages are distributed to fire direction elements so gun and rocket batteries correct firing solutions before opening fire, enabling first-round accuracy without registration shots.
+8. Why: Wind, air density, and temperature vary sharply across altitude layers in northern climates; accurate upper-air data allows surprise fire-for-effect missions while conserving ammunition.
+9. Compare with the US: Both armies use balloon-borne radiosondes and mobile sounding systems to generate ballistic meteorological messages, though Finland trains conscript weather teams centrally at Niinisalo using domestic sounding technology.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Porin prikaatin alokasinfo - Maavoimat" (Pori Brigade Recruit Info - Finnish Army), Maavoimat (Finnish Army), undated official page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzMom9OLq5hY5Lve5-ii-zB1YGd9zKy86L21QEq-66hrdGniGw3o6l9ujpMHt8LSuMEIP-xAQUDwsSi1gOziaMzKwzFZMprexY1pd_DshNNkW7HLcbzdrW_xf9_hcdLRExG5Za2A==
+     Key quote: "Perusyksiköt kouluttavat taistelijoita tuliyksiköiden tuliasema-, tulenjohto-, mittaus-, komentopaikka-, viesti-, ja huolto- tehtäviin sekä ballistisiin sääpalvelutehtäviin."
+   - "Vaisala MARWIN Sounding System MW32", Vaisala, undated product page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAKyz0LLKNFNSihn3bt8ZFAtaeQmDgBeZsLtIaslZFEWqD3crbhXoLGUGQ63x_nX9a-ZHqoHQ4VE2si_CiGojdEootDOdQHLL6xF4fQtty4_036K6eOS9pfKSGH_rK7cCM8bXwfqoAkmS06OJf3Howa3dqwgYF_c00JDsIqK6rfg==
+     Key quote: "Vaisala MARWIN Sounding System MW32 is a rugged, portable upper-air sounding system for mobile military operations, delivering accurate meteorological data for artillery ballistics."
+
+ENTRY 16
+1. Title: Firing Position Reconnaissance and Precision Artillery Survey
+2. Area: Technical Fire Direction and Gunnery
+3. Section: TTPs
+4. Force: Finnish Army
+5. Echelon: Company / Battery, Battalion
+6. What: Specialist Finnish survey teams (mittausryhmät) reconnoitre, prepare, and survey artillery, mortar, and rocket firing positions to metre and mil accuracy before batteries occupy them.
+7. How:
+   1. Before firing begins, reconnaissance and survey officers, NCOs, and conscripts inspect candidate gun sites for cover, routes, firing clearances, and dispersal.
+   2. Survey teams establish exact position coordinates and directional azimuth to metre and mil precision ("piirun ja metrin tarkkaa työtä").
+   3. Teams pair Senop MPL15 and specialised MPL21 target-acquisition devices with gyroscopic aiming circles (hyrräsuuntakehä) to measure firing positions independently of magnetic interference or GPS disruption.
+   4. Self-propelled guns such as the K9 and 155 K 98 complement external survey with onboard inertial positioning systems and muzzle-velocity radars for rapid occupation.
+8. Why: Pre-surveyed firing positions allow dispersed batteries and independent self-propelled guns to occupy a site, fire accurately on a common grid, and relocate rapidly without lengthy set-up.
+9. Compare with the US: Finnish artillery survey mirrors US Army Position and Azimuth Determining System (PADS) and gun-laying doctrine, but emphasises lightweight man-portable gyro-assisted MPL21 optics suited to dense forest and winter terrain.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Tykistö - muutakin kuin tuliasemia ja tulenjohtoa" (Artillery - more than just firing positions and fire control), Maavoimat (Finnish Army), undated official article, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDrE-r-X-l6zhKuI8obQ5EXYl16ObGyYMhY7NY6SUueFwN2g_4fMqbD8x9Z4o7TMx3OjZhyJf0I4KgY7XMxZp3bsAjGcblW9tV1B9u4H4wQIgTYn2ZIzXjdgRwtCXPV1EYZvS-Db3elSJHAXpQnAattP-wwLk1uak1uLI=
+     Key quote: "Ennen tulitoimintaa on tuliasemat pitänyt tiedustella ja valmistella sekä mitata. Mittausupseerit, -aliupseerit ja -miehet tekevät piirun ja metrin tarkkaa työtä tuliasemia valmisteltaessa."
+   - "Maalinpaikannuslaite MPL15" (Target Acquisition Device MPL15), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHupZovp-9cp12v8MEy-gzVOIKY0yPlNszj6pS4-GQbGx4ErNoLOrdBKU_UBWknBCN0lTorVzo8PQNTumDo-NzKxKqh03r-SKpjspmEHc0rk_lb5svqshXHHNU57ToM4NdKJrG5hClF4TctL2QqkQBYlQ==
+     Key quote: "Laite mahdollistaa kohteiden tähystämisen ja paikantamisen valoisalla ja pimeällä sekä hyrräsuuntakehään yhdistettynä esimerkiksi tuliasemien tarkat mittaukset kranaatinheittimille tai tykeille. Laitteesta on kehitetty myös kevyempi värinäytöllinen versio MPL21 tuliasemamittauksiin sekä versio MPL24."
+
+ENTRY 17
+1. Title: Artillery School and Specialist Indirect-Fire Training
+2. Area: Technical Fire Direction and Gunnery
+3. Section: Training
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade, Corps / Army
+6. What: The Artillery School (Tykistökoulu) in Niinisalo, part of the Army Academy, trains all professional artillery officers and NCOs, directs branch doctrine, and leads major national and allied fires exercises.
+7. How:
+   1. Tykistökoulu conducts career and refresher courses for regular officers and NCOs covering tube artillery, rocket artillery, mortars, fire direction, and JTAC air-ground fires integration.
+   2. The school guides conscript training standards across the four brigade artillery regiments and supports research and development for new fire support systems.
+   3. In autumn 2026, the Army Academy (Armoured School and Artillery School) expanded dedicated K9 training tracks to support the growing self-propelled howitzer fleet.
+   4. Tykistökoulu plans and executes major live-fire exercises including the annual Lightning Strike series at Rovajärvi and Nordic artillery cooperation exercises.
+8. Why: Centralising career instruction, doctrine, and live-fire exercise design ensures uniform gunnery standards across Finland's conscript-generated wartime brigades.
+9. Compare with the US: Tykistökoulu performs the same branch-proponent and professional education role as the US Army Field Artillery School at Fort Sill, though on a smaller scale integrated directly under the Finnish Army Academy.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Tykistökoulu - Maavoimat" (Artillery School - Finnish Army), Maavoimat (Finnish Army), undated official page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFKtG6gIw9VeBeZq-o-wwbxh64aJs47PXSo1uCjBM0QDfU1jgmH0RSgJ6AGM2d5YQgR6RnM26nRrwI3O0sg4NcpdPNjD9UjX02w22RI5g-CxyjDDRVHnKCtb3jxBRh_WVvLn_2B7Zn9xixVHLkLtu0fSPaOGqj7ZWbKZHtUHkAcgaRW5Kxmuftysa9DdyyRBaqTmQzdkq5IKiwo8HGZoSBOF1vDHBts0Y4SgcQG4mcnjGgceEPcQhRKBUtLTpnTn_NGkPd4iJ17OEKxXeg2o0MWtD_mhKRxts=
+     Key quote: "Tykistökoulu vastaa kenttätykistön ammattisotilaiden kouluttamisesta ja täydennyskoulutuksesta. Lisäksi Tykistökoulu tukee kenttätykistön tutkimus- ja kehittämistoimintaa."
+
+--- AREA: DIGITAL FIRES AND TARGETING ---
+
+ENTRY 18
+1. Title: M18 Tactical Command System and Digital Fire Direction
+2. Area: Digital Fires and Targeting
+3. Section: Equipment
+4. Force: Finnish Army
+5. Echelon: Company / Battery, Battalion, Regiment / Brigade
+6. What: The Finnish Army links forward observers, headquarters, and firing units through the domestic M18 encrypted IP-based tactical command and control system built on software-defined radios.
+7. How:
+   1. Developed by the Finnish Defence Forces and Bittium, M18 provides encrypted wireless data and voice connectivity from higher headquarters down to squad-level terminals.
+   2. Forward observer NCOs and sensor operators use M18 terminals and connected MPL15 devices to pass digital target coordinates and fire requests rapidly on a shared tactical picture.
+   3. Fire direction centres integrate ballistic meteorology, survey data, and ammunition status to calculate and dispatch digital fire commands to gun and rocket units.
+   4. National software-defined radio waveforms are designed to operate under electronic warfare pressure in forested northern terrain.
+8. Why: End-to-end digital connectivity cuts voice-relay errors and compresses the time between target detection and rounds impacting on target.
+9. Compare with the US: M18 provides Finland with a unified national tactical network linking manoeuvre C2 and fires, analogous to the US Army's integration of tactical radios with AFATDS and Mission Command terminals.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "M18-johtamisjärjestelmä" (M18 Command and Control System), Maavoimat (Finnish Army), undated official article, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFryuwY5ZffXdm9SSYxDasCZo8Lxtf7M3QoNWYK9eNth_Eo_C2Gk5Sudx1InmST20_gKJKIzXA11MN8VB7ththvdXV_ALoOtDsNW0SRlaMlNPrd1lAu2ccU51HlUIlHq0pVIwReC17lpsmBScG4l28eWJKxjo6OBKtedCq1uo1z5tfc6Rhg6AQxheX0
+     Key quote: "Langattomien radioyhteyksien taustalla on Suomessa jo pitkään tutkittu ja M18-johtamisjärjestelmän myötä nyt myös tuotteistettu kansallinen ohjelmistoradioratkaisu."
+
+ENTRY 19
+1. Title: Cross-Border Allied Fire Control via the ASCA Network
+2. Area: Digital Fires and Targeting
+3. Section: TTPs
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade, Corps / Army
+6. What: The Finnish Army actively uses the Artillery Systems Cooperation Activities (ASCA) digital interface to exchange target data and fire missions directly between Finnish and NATO allied fire direction systems.
+7. How:
+   1. ASCA bridges different national artillery fire control software so an observer or command post from one nation can task guns or rocket launchers from another without manual voice translation.
+   2. Finland tested and exercised cross-border ASCA links during Lightning Strike 24 (Dynamic Front 25) in November 2024 and continued allied fire-control integration in Lightning Strike 26 in November 2026.
+   3. Using ASCA, Finnish batteries can support allied manoeuvre brigades in northern Finland and allied rocket or tube units can reinforce Finnish formations.
+   4. Standardised digital fire missions shorten multinational sensor-to-shooter latency during combined NATO operations.
+8. Why: Direct machine-to-machine fire control interoperability is essential for integrating allied Forward Land Forces and reinforcing NATO artillery into Finland's northern defence.
+9. Compare with the US: Both the US Army (through AFATDS) and the Finnish Army rely on the same ASCA protocol to exchange digital fire missions across NATO multinational artillery formations.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Kansainvälinen tykistöharjoitus Lightning Strike 24 on käynnissä Lapissa" (International artillery exercise Lightning Strike 24 is underway in Lapland), Puolustusvoimien logistiikkalaitos / Maavoimat (Finnish Defence Forces), 8 November 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEapEh16VaShBQMyakGLs3khhoU3btLeJOoUHdGK-WpXpqIbIUaHhjfrOO5OnoMdB7ollRqMECjjdiqHuYif0F4cvX1h3sFR4YhfWKYfhi8AEEbc98cFJ0-NQscSB_ZHh3kc2NgJSsuuZ7b28Au6zKqDN93PGhcjqzqDBRCgCG1W-0-uCGMrsmd0qz55MqTskxEgbLJ5ligWMJ0U3_lmdWEcDuGVH-abdlP17WL7fVASC0K672be149rvyp
+     Key quote: "Sotilaat muodostavat kansallisuusrajat ylittäviä tulenkäytön yhteyksiä Artillery System Cooperation Activities (ASCA) -verkostossa, mikä tekee liittolaisten yhteisoperoinnista suoraviivaisempaa."
+
+--- AREA: COUNTER-FIRE AND FORCE PROTECTION ---
+
+ENTRY 20
+1. Title: Counter-Battery Operations and Long-Range Fire Protection
+2. Area: Counter-Fire and Force Protection
+3. Section: TTPs
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade, Corps / Army
+6. What: Suppressing and destroying enemy long-range artillery is a primary mission of Finnish fire support, combining TYTKA21 counter-battery radars with rapid-response long-range guns and rockets.
+7. How:
+   1. Finnish doctrine tasks artillery with neutralising enemy fire systems, command nodes, and logistics deep in the operational area to protect friendly ground forces.
+   2. TYTKA21 radars detect incoming rounds in flight, compute enemy firing coordinates out to 40 km for tube artillery and 70 km for rockets, and transmit fire commands to designated counter-battery units.
+   3. Friendly survivability relies on extending firing ranges to 40 km (K9 and 155 K 98) and 150 km (ER GMLRS), allowing units to fire from greater standoff depth.
+   4. Mobile platforms (K9, XA-361-AMOS, 120 KRH M3, and M270) execute short fire missions and relocate promptly before enemy counter-fire arrives.
+8. Why: Winning the counter-battery duel protects Finland's manoeuvre brigades and preserves its artillery park during high-intensity conflict against a peer opponent.
+9. Compare with the US: Finland's radar-to-shooter counter-fire doctrine aligns closely with US Army counter-fire TTPs, but places added emphasis on natural forest concealment and dispersed firing sites across extensive road-poor terrain.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Tykistön tulenkäyttö" (Artillery Fire Support), Maavoimat (Finnish Army), undated official page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9IIECX_W4TG137df-G3-JBt6u-eXbSF97_3lW_z8ASS_R5UXir45B95ZptpMIGjy96nuxEOZRIl9jKppD679AaFhqOdEpv31444A4Jw0dJyFdZ5DJcIpTXUk7aTSbOAHy-ayPrP6CgpPuauE60kifYVvyqV1FqYGNsQtB31xFxp6rJUe6I5hPBIfI
+     Key quote: "Tykistön tulenkäytöllä estetään vihollisen voiman kasvu liian suureksi tuottamalla tappioita syvällä alueella vihollisen joukoille, lamauttamalla johtaminen ja huoltoa sekä tuhoamalla kauaskantoinen tykistö ja avainkohteet. Tykistöjärjestelmän kehittämisen tavoitteena on ollut ampumaetäisyyksien ja ampumatarvikkeiden tehokkuuden kasvattaminen."
+   - "Tykistötutka TYTKA21" (Artillery Radar TYTKA21), Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg5u9vjzV_Rs9ivRFbjNUxFwPXw1ESSPHb08sxPagZqScSNLDIf-PkzPqGBDfuCXUjX90WFQW94abT_jmiCpJlpjq9Dll1ZgKTZXtDxfU6LKzioFkhe9B2_BXNsxMzoa4C9jPOZKuj7XwMR1j7k6AM3Q==
+     Key quote: "Tykistötutka paikantaa vihollisen epäsuorantulen yksiköitä ammusten lentoradan perusteella, johtaa omien epäsuorantulen yksiköiden tulta sekä valvoo ilmatilaa."
+
+ENTRY 21
+1. Title: Concept of Operations Shift from Territorial Mass to NATO Deep Fires
+2. Area: Counter-Fire and Force Protection
+3. Section: Lessons
+4. Force: Finnish Army
+5. Echelon: Regiment / Brigade, Corps / Army, Theatre
+6. What: Between 2021 and 2026, Finland shifted its fire support concept from standalone national territorial defence reliant on towed artillery mass toward mobile, long-range precision fires integrated into NATO corps-level northern defence.
+7. How:
+   1. Following NATO accession on 4 April 2023, Finland established NATO's Multi-Corps Land Component Command North (MCLCC-N) in Mikkeli on 3 October 2025 (with a new headquarters building approved on 14 August 2026) and a Forward Land Forces Multinational Staff Element in Rovaniemi (announced 16 February 2026).
+   2. Procurement shifted heavily toward mobile, long-range precision systems: ER GMLRS rockets (2022 and 2024), M270A2 upgrades for 41 launchers (2023), 112 additional K9 self-propelled howitzers (9 April 2026), over 100 mobile 120 KRH M3 mortars (8 September 2026), and domestic FPV drones (24 August 2026).
+   3. The December 2024 Government Defence Report formalised the transition away from end-of-life light towed artillery toward long-range fires, direct troop support, and counter-battery locating capabilities.
+   4. Exercises evolved from national readiness drills into multinational NATO deep-fires rehearsals using ASCA and US-led frameworks such as Dynamic Front, Saber Strike, Cold Response, and Lightning Strike.
+8. Why: Russia's full-scale invasion of Ukraine and Finland's entry into NATO exposed the vulnerability of static towed guns while creating a requirement to coordinate deep fires across Finland, Sweden, Norway, and reinforcing NATO corps.
+9. Compare with the US: Finland's five-year shift mirrors the US Army's pivot to Large-Scale Combat Operations and Long-Range Precision Fires, while retaining conscript mass and territorial dispersion tailored to the High North.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Finnish Minister of Defence Häkkänen at opening of NATO's MCLCC-N: This is a historic day for Finland, NATO and Mikkeli", Ministry of Defence of Finland, 3 October 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaaiBmDGkaayfh_Imna8cBB95zD8HQICeAvTNoUzxjSwtIJybICPc1kNol5Nq2KMGZ_hzCxV1nzc06_elren-6rn101WE1C9SDobjxNDSlwfTU89xJ3TWa5GfP06HRBVWVhyv3bFrfP8dB6o4MMDy_nU_v1niLT0Bd9jtYmoQh54hQuFnz9-dGOn0HiShGsOj-vbo7_e6vaBR5lPnMYIT08sMv8Id1jv4ZzbtRknl9oC09QSuYxBxwxGrK4wWXZfA4U04=
+     Key quote: "Finland's Minister of Defence Antti Häkkänen gave an opening address at the inauguration of NATO's Multi-Corps Land Component Command North (MCLCC-N) in Mikkeli, Finland, on Friday 3 October 2025."
+   - "Minister of Defence Antti Häkkänen: NATO's Forward Land Forces Multinational Staff Element to be established in Rovaniemi", Ministry of Defence of Finland, 16 February 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKJiDEqxBHEhylBLnCQ5QVpDI0XZeSS9LIggy-TaHJInpJ5uPPeSiwcVKK_UEFCJ89_6LGF57Gn_bQlMhmpgbHEudGdjBOzbAfopRVmGMCIoDvwFlwrQRNOzNPDGRtKrPnfpKh8k3f1IpuELCRfHq4jEREW1k-QcL0tW7okfgEeog057URpDHdm-Yrw_swwFb8kFQ440iWuETvNQ7f4YuPE2o60LstHfdBxc-asyrszTE4SJc2ajYhpHp9Mt_XEYj96VmjrZo=
+     Key quote: "The peacetime strength of the MNSE will reach the same level as the Multi Corps Land Component Command in Mikkeli. This is a step towards strengthening NATO's deterrence and defence in the High North and the Artic region."
+   - "Valtioneuvoston puolustusselonteko" (Government Defence Report), Puolustusministeriön julkaisuja 2024:5, Valtioneuvosto / Ministry of Defence, December 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA283QJjHwMM6OhkSrf7tPmqysTE9Ro50ZkSSoKut_hIFK7eqEPRt9xeY6E-Nfa-DrWfgmltkNoWrvwwUcQOf5brQoQjIotk_Teq39Hz4fTgIaJkAFGh1iJ7OOgPLfSCEZkVE7Pkizuws7gemaP058reQNAWxbM2tH_1Y9FPGBlKpUBQoH_fB08UrUxQD8Q12V
+     Key quote: "Selontekokaudella päätetään elinkaarensa päässä olevan kevyen vedettävän tykistön korvaamisesta."
+
+ENTRY 22
+1. Title: Allied Winter Artillery Training at Rovajärvi
+2. Area: Counter-Fire and Force Protection
+3. Section: Training
+4. Force: Finnish Army
+5. Echelon: Battalion, Regiment / Brigade, Corps / Army
+6. What: Finland uses the Rovajärvi firing range in Lapland—Western Europe's largest artillery training area—to conduct large-scale national and allied winter live-fire exercises including Northern Strike and Lightning Strike.
+7. How:
+   1. From 12 to 31 May 2025, Kainuu Brigade led Northern Strike 125 and Northern Star 25 at Rovajärvi with 6,500 personnel, including Swedish troops and a UK MLRS battery and Apache helicopters.
+   2. From 17 to 25 November 2025, Northern Strike 225 trained Finnish artillery brigades alongside a Polish Homar-K rocket launcher battery in early winter conditions.
+   3. From 30 October to 22 November 2026 (artillery phase 9–19 November 2026), the Army Academy led Lightning Strike 26 at Rovajärvi with seven Finnish brigade-level units, the Border Guard, and troops from Germany, Norway, Sweden, Latvia, and the Netherlands.
+   4. Exercises test fire command and control, cold-weather gunnery, dispersal, and allied interoperability across sub-Arctic terrain.
+8. Why: Regular live-fire training in snow, sub-zero temperatures, and limited daylight validates weapons reliability, crew endurance, and multinational fire procedures under actual northern operating conditions.
+9. Compare with the US: Rovajärvi offers Finland and visiting NATO forces a 1,110 km2 Arctic live-fire complex comparable in scale to US Army Alaska ranges, and is designated for allied access under the US–Finland Defense Cooperation Agreement.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Maasotakoulu kehittää yhteistä tulenkäyttöä ja suorituskykyä pohjoisessa" (Army Academy to develop joint fires and capability in the North), Maavoimat (Finnish Army), 23 October 2026 (English release 26 October 2026), https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy8Ai7Orh0yAAaAwnmiBoDyc410wTitaVZO13MrDWwQT9LHWqRHs7ocvh9ebtnoWUud6KzokrSI4i_pBCuejjvcqgLR-GZ0utrnrrtmUzcb3Vdrx-XebxQ008rGzA235U2LenqVlZC6vwSToja3gn_lJc2sEuhOb2-ubl37NlwJnBOqrIzpLFFgXkZlhk-AujvEv0o3CUb6FyqHLDIzhpJW0zws12q
+     Key quote: "Soldiers from seven Army brigade-level units, the Border Guard as well as Allied troops from Germany, Norway, Sweden, Latvia and the Netherlands will take part in the exercises."
+   - "Artillery trains in early winter conditions in Rovajärvi", Finnish Army (Maavoimat), November 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvJsOeGMK03yqbouBAId340yo5UwZXL-tplNsTb4U57XXYHV9J4yZLCYFjDEG9I988wvXCh2BxSIGTirS8x8_wnSzl41YuVMPWwv88bE-pjtpA9hmgdqhx9yAJGDloyNEjaXhBHsK3IjLEoY8TPSMt8TXJZ_s22fduy1hzd1rGzWuxrhrZ18M=
+     Key quote: "The Kainuu Brigade will lead the Northern Strike 225 regional artillery firing exercise in Rovajärvi from November 17 to 25, 2025."
+
+--- AREA: SUSTAINMENT ---
+
+ENTRY 23
+1. Title: Strategic Industry Maintenance Partnerships with Millog and Insta
+2. Area: Sustainment
+3. Section: Forces
+4. Force: Finnish Army
+5. Echelon: Corps / Army, Theatre
+6. What: The Finnish Defence Forces sustain complex foreign and domestic fire support platforms through long-term domestic industrial partnerships with Millog Oy and Insta Group Oy.
+7. How:
+   1. Millog Oy serves as the Finnish Defence Forces' strategic maintenance partner, responsible for lifecycle support, repair, spare parts management, and storage of Army artillery systems and TYTKA21 counter-battery radars (alongside Telva Oy).
+   2. On 26 June 2026, Lockheed Martin and Insta announced progress on Europe's first dedicated MLRS Common Fire Control System (CFCS) sustainment centre in Finland.
+   3. The Finnish CFCS centre will maintain fire-control electronics for both Finnish M270A2 launchers and allied European M270A2 and HIMARS fleets.
+   4. Localising maintenance reduces turnaround times and keeps critical fire-control and radar subsystems serviceable during crises.
+8. Why: Heavy reliance on imported South Korean K9s, US M270A2s, and Israeli TYTKA21 radars requires sovereign domestic maintenance depth so systems stay operational if external supply lines are disrupted.
+9. Compare with the US: Whereas the US Army relies primarily on organic Army depots and forward contractor support, Finland integrates private domestic strategic partners (Millog and Insta) directly into wartime defence logistics.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Puolustusvoimat hankkii vastatykistötutkia ja kehittää suorituskykyään" (Defence Forces to procure counter-battery radars and develop its capability), Puolustusministeriö (Ministry of Defence of Finland), 11 January 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvUAgdRZ4ou88rIKBt1AmZUtPGmBtwu8TVbQcxOQIM8RIlVg1aEiH-Q5wTLxLe4Cs2_O45KzwAFSgJThfD-omB66ro3xCYbuw3Er3QLuxDjD7MNz5NNAVhg20KeHxKgzV8kFz0ca7Awvce3Bd84zz8WfOXlq1s3vripu_5_yuWjgP5mCGAS4g5T2LdLUSGzNfuRA==
+     Key quote: "Millog on Puolustusvoimien kunnossapidon strateginen kumppani ja Telva Oy ELTA Systemsin edustaja Suomessa."
+   - "Lockheed Martin and Insta Advance Europe's First Multiple Launch Rocket System (MLRS) Common Fire Control System (CFCS) Sustainment Centre", Lockheed Martin, 26 June 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu6R--U2lLldrIn9dR8Tz8Nku-oMP33DH9nX7DfNVQuxZdL9YEZmQUw50KO10kWnK2rFI_mRO5kuy5Kqq3mEVKNNObWcUmFdMDQYoqReJzBeqozbt_1Cph_JA9bJSlBso-4H7vsxc1ZjTuMXw8z5iIT6zSP_zJg9VdBrOI309Ff7TVREoewhdOni2Q3Qfu-eSUWCu6mRSeFHLCAtkOcqNhBwG29tsY_BzQaY5ElVUKO2YhsXjcu_P4xKDVDGPnEYBWkLDoVdKtDBE1N-E7EtnpNPFBgoopDGDLZrq44IDgnAc-TkAhPKZwZpb7dP5AEGPF
+     Key quote: "Our partnership with Insta creates Europe's first dedicated CFCS sustainment centre in Finland, expanding M270A2 and HIMARS support across the continent."
+
+ENTRY 24
+1. Title: Conscript-to-Reserve Artillery Mobilisation and Nordic Ammunition Supply
+2. Area: Sustainment
+3. Section: Lessons
+4. Force: Finnish Army
+5. Echelon: Corps / Army, Theatre
+6. What: Finland sustains high-volume artillery readiness by combining conscript-trained reserve units, refresher training, and Nordic NORDEFCO industrial cooperation to triple regional ammunition output.
+7. How:
+   1. Conscripts serve up to 347 days for specialist roles such as K9 howitzer crews, NCOs, and reserve officers, then transition directly into assigned wartime artillery units within the 280,000-strong reserve.
+   2. Lessons from the high artillery expenditure rates in Ukraine drove Finland to pair national Nammo and Forcit investments with Nordic Defence Cooperation (NORDEFCO) security-of-supply initiatives.
+   3. NORDEFCO partners work to expand regional ammunition production capacity, harmonise certification standards, and secure cross-border military logistics corridors across Finland, Sweden, and Norway.
+   4. Bilateral defence arrangements such as the US–Finland DCA (in force from 1 September 2024) further support allied prepositioning and logistics sustainment.
+8. Why: Modern artillery warfare exhausts peacetime stockpiles and professional manpower quickly; conscript reserves and cross-border Nordic industry provide sustained depth for prolonged combat.
+9. Compare with the US: Finland's universal conscription model generates far higher reserve artillery personnel density relative to population than the US Army's all-volunteer Active, National Guard, and Reserve components.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - "Suomen ja Yhdysvaltojen välinen puolustusyhteistyösopimus (DCA) voimaan 1.9.2024" (Defense Cooperation Agreement between Finland and the United States enters into force on 1 September 2024), Puolustusministeriö (Ministry of Defence of Finland), September 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCtktJy87kkdHo_FLn1UoRtaPM5H4BEo8UcDVecA7jRBTN929PCF_HVum4enNzC10-LpiTST75zqGkiA3g4LylX2PpoXl6loTo_t6KcyStOFuiw_bdVcIC9IaBeNY7mN7-ieD0Giw_9fb4nZCLk9UV07B-MrOkScqBN4hlXxg2L6y7bbcRuAk6lo_KGUJB5iLJk-O68DNdO9ERK3sPwmH5vWINCUR7Tn0NWsfpVW45-DAt3hQuDcKxqnsxHXSM6i3J3ug=
+     Key quote: "Suomen ja Yhdysvaltojen välinen puolustusyhteistyösopimus (DCA) ja sen toimeenpanovaihe astuivat voimaan 1.9.2024."
+   - "Panssarihaupitsipatteri - Intti.fi" (Self-Propelled Howitzer Battery - Conscript Portal), Puolustusvoimat (Finnish Defence Forces), undated official page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVhX6ARAfqG0rr6w0C7EQ5AnW8IkvCXjwCYHkq0vvUSX6rcEvvTp_cVKzwLagqrbNadTkG0BmURh27O1frJMKWLOtJsMYztv32y9eptqgB3uzv2nz5mSreuU9oVxbTNqXJKCmwmEyZ3YHQqaS34G74noqtKHqClTDRYEfWL4TB3SovM4_HxA7AVNMW1l5lQwrvHN7DarPm2B11ntw=
+     Key quote: "Panssarihaupitsille koulutettavien varusmiesten palvelusaika on aina 347 vuorokautta."
+
+
+================================================================================
+PART C: SYSTEMS
+================================================================================
+
+Note on Patria NEMO: The reference already holds Patria NEMO. Differences for Finland: Patria designed NEMO in Finland and offers it as a fire-support option within the Finnish-led multinational CAVS 6x6 programme (ordered by Germany), but the Finnish Army itself operates the twin-barrel XA-361-AMOS and has ordered the modular truck-mounted 120 KRH M3 (Patria TREMOS) rather than NEMO as of 3 December 2026.
+
+| Name | Type | Designed in | Key figures | Range by round type | Main weapon |
+|---|---|---|---|---|---|
+| 155 PSH K9 FIN / K9 Thunder ("Moukari"; Panssarihaupitsi 155 PSH K9 FIN) | Guns and Howitzers | South Korea (used by South Korea, Finland, Norway, Estonia, Poland, Australia, India, Turkey, Egypt) | Calibre: 155 mm L52; Weight: 47 t; Crew: 5; Burst: 3 rds/15 s (MRSI); Max: 6 rds/min (puolustusvoimat.fi) / Reported: 6–8 rds/min (Hanwha); Sustained: Reported: 2–3 rds/min; Mobility: tracked, 67 km/h, 480 km range; Into action: <60 s from halt (puolustusvoimat.fi) / Reported: 30 s halted, 60 s moving; Out of action: Reported: ~30 s | Official (puolustusvoimat.fi): 40+ km. Reported (Hanwha/press): Standard HE M107 ~18 km; HE-RAP ~30 km; HE Base Bleed (K307) 40+ km; BONUS Mk II up to 35 km (BAE Systems) | MAIN WEAPON |
+| 155 K 98 (Kanuuna 155 K 98 / 155 GH 52 APU) | Guns and Howitzers | Finland (Patria / Vammas; also used by Egypt) | Calibre: 155 mm L52; Weight: 16 t (puolustusvoimat.fi) / Reported: 14,580 kg; Crew: Not stated in official sheet; Burst: Reported: 3 rds/12 s; Max: 6 rds/min (puolustusvoimat.fi); Sustained: Not stated; Mobility: towed + 78 kW APU (15 km/h self-propelled); Into/out of action: Not stated | Official (puolustusvoimat.fi): 40+ km with base-bleed; BONUS Mk II up to 35 km (Reported: BAE Systems) | |
+| 155 K 83-97 (Kanuuna 155 K 83-97) | Guns and Howitzers | Finland (Tampella / Vammas) | Calibre: 155 mm L39; Weight: Reported: 9.5 t; Crew: Not stated; Burst: Reported: 3 rds/12–15 s; Max: Reported: 8–10 rds/min; Sustained: Not stated; Mobility: towed (up to 80 km/h road); Into/out of action: Not stated | Reported: 30–32 km (base-bleed / max); BONUS Mk II up to 27 km from L39 (Reported: BAE Systems) | |
+| 122 H 63 (D-30 / 2A18; Kenttähaupitsi 122 H 63) | Guns and Howitzers | Soviet Union (used by Russia, Ukraine, and numerous armies worldwide) | Calibre: 122 mm; Weight: 3,200 kg (puolustusvoimat.fi); Crew: Not stated in official sheet; Burst/Max: 6 rds/min (puolustusvoimat.fi); Sustained: Not stated; Mobility: towed, 360-degree traverse, up to 70-degree elevation; Into/out of action: Not stated | Reported: 14–15 km (standard HE); ~22 km (rocket-assisted) | |
+| 120 KRH 92 (Raskas kranaatinheitin 120 KRH 92) | Mortars | Finland (Vammas / Patria) | Calibre: 120 mm; Weight: Reported: ~159 kg firing / ~342–500 kg towed; Crew: Reported: ~7; Max RoF: Reported: up to 15 rds/min; Sustained: Not stated; Mobility: towed; Into/out of action: Not stated | Reported: 7.3–7.5 km (HE) | |
+| 120 KRH TEKA (Kranaatinheitintela-ajoneuvo 120 KRH TEKA) | Mortars | Finland (120 KRH 92 on Patria/Sisu tracked carrier) | Calibre: 120 mm; Weight: Not stated; Crew: 5 (puolustusvoimat.fi); Rate of fire: 12 rds/min (puolustusvoimat.fi); Mobility: tracked all-terrain carrier, 54-degree traverse; Into/out of action: Not stated | Official (puolustusvoimat.fi): 0.25–7.5 km | |
+| 120 KRH M3 / Patria TREMOS (Modular Mobile Mortar) | Mortars | Finland (Patria) | Calibre: 120 mm; Weight: Reported: 2,800 kg module (1,600–3,500 kg range); Crew: Reported: 3–4; Burst: Reported: 3 rds/15 s; Max: Reported: 12–15 rds/min; Sustained: Not stated; Mobility: truck-mounted; Into action: Reported: <60 s unprepared / <30 s known site; Out of action: Reported: immediate after last round | Reported (Patria): 7+ km (ammunition dependent) | |
+| XA-361-AMOS (Kranaatinheitinpanssariajoneuvo XA-361-AMOS) | Mortars | Finland and Sweden (Patria / BAE Systems Hägglunds; operated by Finland) | Calibre: twin 120 mm; Weight: ~26 t total / 3,600 kg turret (puolustusvoimat.fi); Crew: 4–5; Burst: 4 rds/5 s, 8-rd MRSI; Max: 16 rds/min; Sustained: 12 rds/min (puolustusvoimat.fi); Mobility: 8x8 armoured Patria AMV; Into action: <30 s; Out of action: <10 s (puolustusvoimat.fi) | Official (puolustusvoimat.fi): ~10 km | |
+| Patria NEMO (NEw MOrtar) | Mortars | Finland (Patria; ordered under CAVS by Germany, also used by Saudi Arabia, UAE, Slovenia, Hungary) | Differences for Finland: Designed in Finland and offered in Finnish-led CAVS 6x6 programme; not in Finnish Army service as of 3 December 2026 | See base reference | |
+| 298 RSRAKH 06 (M270 / M270A2 MLRS; Raskas raketinheitin 298 RSRAKH 06) | Rockets and Missiles | United States (Lockheed Martin; used by US, UK, Germany, France, Italy, South Korea, Japan, Ukraine, Finland) | Calibre: 227 mm (12 rockets in 2 pods); Weight: Reported: ~24.7–25 t combat; Crew: Not stated in Finnish official sheet (standard M270 crew 3); RoF: Reported: up to 12 rockets/min; Mobility: tracked, 64 km/h road, 480 km range; Into/out of action: Not stated | Reported: 32–42 km (unguided); up to ~84 km (GMLRS); up to 150 km (ER GMLRS AW and Unitary, Maavoimat/press) | |
+| 122 RAKH 89 M1 (RM-70/85; Kevyt raketinheitin 122 RAKH 89 M1) | Rockets and Missiles | Czechoslovakia (used by Czechia, Slovakia, Poland, Ukraine, Finland, others) | Calibre: 122.4 mm (40 tubes); Weight: Reported: 25,300 kg combat; Crew: Not stated in official sheet; Burst: 40 rockets in 20 s (puolustusvoimat.fi/press); Mobility: Tatra 815 8x8 truck, 80 km/h road, 600 km range; Into/out of action: Not stated | Reported: 20.4+ km (standard 122 mm rocket) | |
+| 130 53 TK (Tornikanuuna 130 53 TK) | Guns and Howitzers | Finland (Tampella; operated by Finnish Navy) | Calibre: 130 mm L53; Weight: fixed bedrock turret; Crew: Not stated; RoF: Not stated; Mobility: fixed coastal fortification; Into/out of action: fixed | Not stated in searched official sheets | |
+| 155 mm BONUS Mk II | Ammunition | France and Sweden (Nexter Munitions and BAE Systems Bofors; used by France, Sweden, Finland, Norway, US, Ukraine) | Calibre: 155 mm carrier shell with 2 autonomous IR/LiDAR top-attack EFP submunitions | Reported (BAE Systems): up to 27 km (39-calibre barrel); up to 35 km (52-calibre barrel) | |
+| ER GMLRS (AW and Unitary) | Ammunition | United States (Lockheed Martin; procured by US and Finland) | Calibre: 227 mm GPS/INS-guided rocket in Alternative Warhead (area) and Unitary (point) variants | Official/press (Maavoimat): up to 150 km | |
+| Insta FPV (Unmanned FPV Drone System) | Drones and Loitering Munitions | Finland (Insta Group Oy) | Weight, speed, endurance, payload figures: Not stated in open sources (capable of carrying weapons and tactical payloads, contracted 24 August 2026) | Not stated | |
+| Parrot Anafi UKR | Drones and Loitering Munitions | France (Parrot; procured by Finland via NSPA in December 2025) | Micro-UAV developed from Ukrainian battlefield lessons; exact Finnish configuration weight/endurance: Not stated in official release | Not stated | |
+| Orbiter 2b (Minilennokkijärjestelmä Orbiter 2b / OL) | Drones and Loitering Munitions | Israel (Aeronautics Defense Systems; used by Finland, Israel, Poland, others) | Catapult-launched (50x200 m site), parachute recovery (60 m radius); day and thermal EO/IR cameras; Weight/crew/endurance: Not stated in Finnish official sheet | Official (puolustusvoimat.fi): typical operating radius 10–15 km from launch site | |
+| TYTKA21 (ELTA ELM-2311 C-MMR; Tykistötutka TYTKA21) | Sensors and Targeting | Israel (IAI ELTA Systems; used by Finland and other export operators) | 3D C-band AESA radar on Mercedes-Benz Zetros truck; Azimuth: 120 deg; Elevation: 40 deg (puolustusvoimat.fi) / Reported: up to 75 deg (IAI); Crew: 1+3 (puolustusvoimat.fi) / Reported: 2 operators (IAI); Tracks: Reported: >250 simultaneous targets; Into/out of action: Not stated | Official (puolustusvoimat.fi): 40 km artillery, 70 km rocket launchers, 250 km air targets. Reported (IAI): up to 100 km C-RAM/weapon locating, 250 km air surveillance | |
+| Maalinpaikannuslaite MPL15 (and MPL21 / MPL24) | Sensors and Targeting | Finland (Senop Oy) | Portable day camera, uncooled thermal imager, digital compass, GPS, laser rangefinder; pairs with gyroscopic aiming circle for survey; Weight/battery: Not stated in official sheet | Not stated | |
+| Vaisala MARWIN MW32 / RS41-SGM | Sensors and Targeting | Finland (Vaisala; used by Finland and numerous NATO/allied armies) | Portable ruggedised upper-air sounding receiver and balloon-borne radiosonde; delayed radio-silence ascent, encryption, multi-GNSS jamming resilience; Weight/crew: Not stated | Reported (Vaisala): atmospheric vertical profile up to 30 km altitude | |
+| M18 (M18-johtamisjärjestelmä) | Command and Control | Finland (Finnish Defence Forces and Bittium) | Encrypted IP-based tactical command and control network using national software-defined radios from HQ down to squad terminals; Weight/power: Not stated | Not stated | |
+
+Part C Sources (additional to Parts A and B):
+- "Patria TREMOS", Patria Group, undated product page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVNTcDcSrOUGViquOOT8TFGQIw6OIMowyW6OgGRjKpp-GDX4ZRV0OJ8qTkc5qYBQsPFB6cuPriKEVK5tZj5EfCEVod24wVgQP12X6NIRrum9iEFi46WA2rE8cl7lFgC-K0yP2kdrmi
+  Key quote: "Patria TREMOS is a modular mortar system that can be integrated into any suitable vehicle platform, opening fire in under 60 seconds and firing the first three rounds in 15 seconds."
+- "ELM-2311 C-MMR Compact Multi-Mission Radar", IAI ELTA Systems, undated product brochure, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkWZSib9IoRsnCuim_5Qfxyune1C8WkShQe3kgGBa13gj_eOPgDQufL7L167wAlk5bY5OZ6WIEkZRW2KI6Kz3VkYv-8lFKNp2D0jhdPYggvqfmSj3VE4hYC3__xupUixz23OQAbHEhhOYKwUmhUxeJIiAJm_aJjFuDOSxPYbIHKZ866jwVSze4rdvx46D2kMPXhs6nyo-jnOD-yGyuBcLUfZqsprzdn70=
+  Key quote: "The ELM-2311 C-MMR is a mobile 3D AESA radar operated by a crew of two, providing weapon locating up to 100 km and air surveillance up to 250 km."
+- "Panssarihaupitsi 155 PSH K9 FIN (Moukari)", Puolustusvoimat (Finnish Defence Forces), undated catalogue page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4Ir8EPvl1UITNQFPqBZndlJk1eZnNTaaRu-uhbmfhHqkvv7BP1CUzgE8tzcwJ_KhnR_AThG4hxw6Frs4a-iBzgQB_aDi1o7y-NazmRzBbjHSNjL02Y7raEC6F-Lfsefx5qi8EKta9BahqeBtlc7qf
+  Key quote: "Tulinopeus: 3 laukausta 15 sekunnissa ja 6 laukausta 60 sekunnissa. Tulenaloituskyky: Ampumavalmius < 60 sekuntia pysähtymisestä."
+
+
+================================================================================
+PART D: KILL CHAIN
+================================================================================
+
+Name: Sensor-to-Shooter Combined Artillery Strike
+
+Nodes:
+- Sensor: Forward observer (with Senop MPL15), JTAC, Orbiter 2b / Parrot Anafi UKR UAV, or TYTKA21 counter-battery radar
+- Command / Fire Direction Node: Brigade / Battalion Fire Direction Centre (via M18 tactical network and ASCA for allied units), fed by ballistic meteorological (Vaisala MARWIN) and survey data
+- Shooter: 155 PSH K9 FIN howitzer, 298 RSRAKH 06 (M270A2) heavy rocket launcher, XA-361-AMOS, or 120 KRH M3 mortar unit
+- Target: Enemy artillery battery, armoured formation, command post, or logistics node
+
+Steps:
+1. Action: Find
+   Description: A forward observer with an MPL15, an Orbiter 2b or micro-UAV operator, or a TYTKA21 counter-battery radar detects the target and determines its grid coordinates.
+   Time: (Not stated in open sources)
+   Supporting Part B entry: TYTKA21 Counter-Battery and Multi-Mission Artillery Radar; Orbiter 2b Tactical Mini-UAV for Artillery Target Acquisition; Portable MPL15 and MPL24 Target Acquisition Devices
+
+2. Action: Report
+   Description: The sensor transmits target coordinates and target type digitally over the encrypted M18 software-defined radio network (or across allied ASCA links) to the fire direction node.
+   Time: (Not stated in open sources)
+   Supporting Part B entry: M18 Tactical Command System and Digital Fire Direction; Cross-Border Allied Fire Control via the ASCA Network
+
+3. Action: Decide
+   Description: The fire direction centre prioritises the target, clears airspace with JTAC elements if air assets are active, selects the optimal munition (HE, BONUS Mk II, or ER GMLRS), and applies current ballistic weather and survey corrections.
+   Time: (Not stated in open sources)
+   Supporting Part B entry: Ballistic Meteorological Service and Upper-Air Sounding; Joint Terminal Attack Control and Air-Ground Fires Integration
+
+4. Action: Task
+   Description: The fire direction node sends a digital fire command (tulikomento) to the assigned Finnish or allied firing unit.
+   Time: (Not stated in open sources)
+   Supporting Part B entry: Cross-Border Allied Fire Control via the ASCA Network; Counter-Battery Operations and Long-Range Fire Protection
+
+5. Action: Fire
+   Description: The assigned gun, mortar, or rocket unit comes into action from a pre-surveyed or inertially located position and delivers its fire-for-effect or MRSI salvo onto the Target.
+   Time: Official (puolustusvoimat.fi): under 60 seconds from halt to fire for 155 PSH K9 FIN (3 rounds in 15 seconds); under 30 seconds for XA-361-AMOS (4 rounds in 5 seconds). Reported (Patria): under 60 seconds unprepared (under 30 seconds known site) for 120 KRH M3.
+   Supporting Part B entry: K9 Moukari Fleet Expansion to 208 Self-Propelled Howitzers; Mobile Heavy Mortar Modernisation with 120 KRH M3 and AMOS
+
+6. Action: Move
+   Description: Immediately after completing the salvo, the mobile shooter displaces to an alternate surveyed position to avoid hostile counter-battery fire and drone retaliation.
+   Time: Official (puolustusvoimat.fi): under 10 seconds out of action for XA-361-AMOS. Reported (Hanwha): about 30 seconds out of action for K9. Reported (Patria): immediate displacement after last round for 120 KRH M3.
+   Supporting Part B entry: Counter-Battery Operations and Long-Range Fire Protection; Firing Position Reconnaissance and Precision Artillery Survey
+
+
+================================================================================
+PART E: EXERCISES AND PARTNERSHIPS
+================================================================================
+
+1. MULTINATIONAL EXERCISES WITH A FIRES ELEMENT (3 DECEMBER 2024 – 3 DECEMBER 2026)
+
+Note on reference armies: Finland conducted live-fire or joint fires exercises in the past two years with the United States (Lively Sabre 25, Cold Response 26, Saber Strike 26 / Rock Sisu). No joint fires exercises in the past two years were found in open sources with Australia, China, India, Indonesia, Japan, Malaysia, North Korea, Russia, Singapore, South Korea (bilateral engagement is equipment procurement and K9 User Club, not joint fires exercises), Thailand, or Ukraine (defence material aid, not joint live-fire exercises in Finland). Note also that Lightning Strike 24 / Dynamic Front 25 (November 2024, involving the United States, UK, Sweden, Estonia, France, and Czech Republic) concluded just prior to the two-year window.
+
+- Exercise: Lightning Strike 26
+  - Latest dates: 30 October – 22 November 2026 (artillery exercise phase: 9–19 November 2026)
+  - Host country and place: Finland — Rovajärvi firing range, Lapland
+  - Participating nations: Finland, Germany, Norway, Sweden, Latvia, Netherlands (~4,100 personnel)
+  - Fires practised: Joint effects and Army live-fire artillery exercise focusing on command and control of fires, multinational interoperability, and employment of the artillery system at multiple echelons.
+  - Source: "Maasotakoulu kehittää yhteistä tulenkäyttöä ja suorituskykyä pohjoisessa" (Army Academy to develop joint fires and capability in the North), Maavoimat (Finnish Army), 23 October 2026 (English 26 October 2026), https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy8Ai7Orh0yAAaAwnmiBoDyc410wTitaVZO13MrDWwQT9LHWqRHs7ocvh9ebtnoWUud6KzokrSI4i_pBCuejjvcqgLR-GZ0utrnrrtmUzcb3Vdrx-XebxQ008rGzA235U2LenqVlZC6vwSToja3gn_lJc2sEuhOb2-ubl37NlwJnBOqrIzpLFFgXkZlhk-AujvEv0o3CUb6FyqHLDIzhpJW0zws12q
+    Key quote: "Lightning Strike 26 is a joint effects and Army fires exercise with focus on the command and control of fires, and the use and development of the artillery system at different levels."
+
+- Exercise: Saber Strike 26 (Phase 1: Rock Sisu)
+  - Latest dates: 11–17 May 2026 (followed by combat training phase through late May 2026)
+  - Host country and place: Finland — Vuosanka Firing Range and Training Area, Kainuu
+  - Participating nations: Finland, United States, United Kingdom, Italy, Hungary, Poland (with wider Saber Strike 26 involving ten allied nations under Finnish Army command)
+  - Fires practised: Allied firing range preparation, tactical ground combat, and multinational joint fires integration in northern forested terrain.
+  - Source: "Multinational exercises in Kainuu will affect traffic on roads and include flight activities", Finnish Army / Kainuu Brigade (Maavoimat), 27 April 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyHoAYYtYleJrMXP_XsbGocbpy9E5XjcDpRZGB936B41K0mFzUHR0aYI0tlf2KYk_gAyREO3UFjqs4uE2IKn4s7QsA8sVmJPnldo3HeYVhCWCEUO_KZUrCB9wnwpzHwq4tuuzZgMcD-y3NLR9yMAuD1DzwUZjHapBDpo_pYCE-RCdOTL38i1bh8wOQ9VizxVrHfOD_1kJBRV8D2Hr8xIb1u2cOxdG-XEv5IEho
+    Key quote: "In the first phase, Rock Sisu, Allies will train, for the first time, operation in Kainuu, the Vuosanka training area, without the presence of Finnish units. Allied troops will come from the United Kingdom, the United States, Italy, Hungary and Poland."
+
+- Exercise: Mighty Arrow 26
+  - Latest dates: April – May 2026
+  - Host country and place: Finland — Pohjankangas Firing Range and Training Area, Niinisalo
+  - Participating nations: Finland, Estonia, Lithuania
+  - Fires practised: Mechanised combined-arms live firing, armoured unit interoperability, and tactical integration of unmanned aerial systems including FPV drones.
+  - Source: "Mighty Arrow 26", Puolustusvoimat (Finnish Defence Forces), Spring 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw2uDI-c5uBYFKLwKzHFPNvs3FhIFiSzEClNBm_Q5Z6NeAFtFN3qXKuGOoFbTY4Zl1sOKCxatmxuuwJ_fKygYFYg_Bmm-bBg00MXFtgSzGAzwTpXIT_bDt-jGXZj7aPDElW6-CsAOtyfI-rIAMW2J7mfbql6aoMNCzODNjcdFFCAzkamN4VvtxOzbdSfuN30K5U_9wBxWPLBMBRiwDodkQlju6mEDFGYjam1Q6MAcLDQzZJjYwNCNd
+    Key quote: "Mighty Arrow 26" (official exercise release; detailed verbatim sentence from Finnish text: Not found in open sources in searched snippets).
+
+- Exercise: Cold Response 26
+  - Latest dates: March 2026 (FLF Finland ministerial visit at Rovajärvi on 16 March 2026)
+  - Host country and place: Norway (lead), Sweden, and Finland (Rovajärvi)
+  - Participating nations: 14 NATO nations including Norway, Finland, Sweden, United States, United Kingdom, France, and Italy (~25,000–32,500 personnel)
+  - Fires practised: Multinational Arctic combined-arms operations, joint fires coordination, and Forward Land Forces (FLF) Finland interoperability in winter conditions.
+  - Source: "Defence Ministers of Finland, Sweden and Norway at Cold Response 26: Implementation of FLF Finland progressing rapidly", Ministry of Defence of Finland, 16 March 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8e8Z9141kgQ09MDPAhVx4lhLRC0sTj5vEgplVv_YPHI6R4tpNRG6zdzl4BirLqIvvaZWO7DKvYmxoIda49qJPl_HFM2c6FITJ7wEcVpEFWugvBVxuQpyxuPP0Kaw=
+    Key quote: "Minister of Defence Antti Häkkänen hosted the countries participating in FLF Finland at the Cold Response 26 exercise at Rovajärvi on 16 March 2026."
+
+- Exercise: Northern Strike 225 (Northern Strike 25-2)
+  - Latest dates: 17–25 November 2025
+  - Host country and place: Finland — Rovajärvi firing range, Lapland
+  - Participating nations: Finland and Poland (1st Masurian Artillery Brigade Homar-K rocket launcher battery)
+  - Fires practised: Live-fire artillery and multiple rocket launcher firing, digital fire-control integration, and winter combined fires.
+  - Source: "Artillery trains in early winter conditions in Rovajärvi", Finnish Army (Maavoimat), November 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvJsOeGMK03yqbouBAId340yo5UwZXL-tplNsTb4U57XXYHV9J4yZLCYFjDEG9I988wvXCh2BxSIGTirS8x8_wnSzl41YuVMPWwv88bE-pjtpA9hmgdqhx9yAJGDloyNEjaXhBHsK3IjLEoY8TPSMt8TXJZ_s22fduy1hzd1rGzWuxrhrZ18M=
+    Key quote: "In addition to Finnish troops from the Kainuu Brigade, Pori Brigade, Jaeger Brigade, and Border Guard, a Polish multiple rocket launcher battery will also participate in the exercise."
+
+- Exercise: Lively Sabre 25 (USMC HIRAIN HIMARS Live Fire)
+  - Latest dates: May 2025 (announced 22 May 2025)
+  - Host country and place: Finland — Pahkajärvi firing range, Kymenlaakso
+  - Participating nations: Finland and United States (U.S. Marine Corps Forces, Europe and Africa)
+  - Fires practised: HIMARS Rapid Infiltration (HIRAIN) air-transported deployment and M142 HIMARS live rocket artillery firing integrated into Finnish southern defence exercises.
+  - Source: "Focus of Army spring exercise activities to shift to Southern Finland", Finnish Army (Maavoimat), 22 May 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGypZW56MWl7mzHI6GVSTcCp29eTdLYmHvY5IiblUkrq62xzEzgFsiqw93mdSAjv1nFkeEuuBmzrI_lJsRFk6H63UXeb_c0DP0EQ6s3dH4ziN6y0k4ECjdEOdbZm4owWPO6WkdbqH7yMkNl9svLhx2krKkyITxlZfjbywR5ZGrPYDKUDQY45KZIxnj8xebU
+    Key quote: "As part of Exercise Lively Sabre 25, U.S. Marine Corps Forces, Europe and Africa execute HIRAIN (High Mobility Artillery Rocket System Rapid Infiltration) mission where HIMARS (High Mobility Artillery Rocket System, M142 MLRS) rocket launcher is used to conduct artillery fire in the Pahkajärvi firing range in Kymenlaakso."
+
+- Exercise: Northern Strike 125 / Northern Star 25
+  - Latest dates: 12–31 May 2025
+  - Host country and place: Finland — Rovajärvi firing range, Lapland
+  - Participating nations: Finland, Sweden (900 personnel, 19th Brigade), United Kingdom (350 personnel including an MLRS battery and AH-64E Apache attack helicopters)
+  - Fires practised: Live-fire artillery, UK MLRS rocket integration, joint fires, and close air support integration with AH-64E Apaches and Finnish F/A-18 aircraft.
+  - Source: "Finland, Sweden and the UK exercise to develop joint fires at Rovajärvi in May", Finnish Defence Forces (Puolustusvoimat), May 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5ei_7G2-sjE-f5t_xmNMjsy3cUPqR6f4mnMg_QGZDwQzKmG1i5QPHHPxA9PuDoUtmghAUkeaZ18tzcGEZSDpkio2lbOpCw2XDE-rM5EBfByfTp2CWqGAImoMjQLlfi3EIlfxc9GJg9KVPBtS2jtPTKiZBWZsG98nlBlPSQYe3DJhKIQ2RMTEIMdTIEs_tRPKdxFrXfRDclh3AxqJ54d1NcHh0gws4bHTFpQ==
+    Key quote: "The Kainuu Brigade will lead Northern Strike 125, a live-fire exercise, and Northern Star 25, a combat exercise, at Rovajärvi during 12–31 May 2025. In total, the exercises will be participated by up to c. 6,500 personnel of whom 900 will be from Sweden and 350 from the UK."
+
+2. ALLIANCES, PARTNERSHIPS AND STANDING DEFENCE ARRANGEMENTS
+
+- NATO Membership, MCLCC-N Mikkeli, FLF Finland, and ASCA:
+  Finland joined NATO on 4 April 2023, inaugurated NATO's Multi-Corps Land Component Command North (MCLCC-N) in Mikkeli on 3 October 2025 (approving a new headquarters building on 14 August 2026), established a Forward Land Forces (FLF) Multinational Staff Element in Rovaniemi (announced 16 February 2026), and integrates fires via ASCA.
+  Source: "Minister of Defence Häkkänen approves construction of new headquarters building for NATO command in Mikkeli", Ministry of Defence of Finland, 14 August 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETfoz8tU_hMj9PqzNDNwDM4dWFttL_wrrpiMJmKvclBYSKZh1JhlXahdTEXBpmGG2SMFeBOAMGw4TFI2RCvQHZIqFIIu84jbKOZXbji_92m6ww9HJ80y0dGhFSrUUDDfMr5VmvWXrSwG7ER6l2cvjtJ34EI1TmISxyhG5QWXJ37N6_HiGz0d2FiUU1Z7HnZArZGq-XMxCPG_-lQbUqkm_DcYBFUsuB4bszPIA4QxF65YhmyZBec5WJLw==
+  Key quote: "The new facilities will ensure long-term operating conditions for the NATO command in Finland and establish Mikkeli as a key location for the Alliance's military command in the northern region."
+
+- US–Finland Defense Cooperation Agreement (DCA) and FMS / Industrial Sustainment:
+  Signed on 18 December 2023 and in force from 1 September 2024, the DCA enables US force access, training, and prepositioning at agreed Finnish sites including Rovajärvi, supporting HIRAIN HIMARS deployments, M270A2/ER GMLRS FMS programmes, US funding for the Pori TNT plant, and the Lockheed Martin–Insta CFCS sustainment centre in Finland.
+  Source: "Suomen ja Yhdysvaltojen välinen puolustusyhteistyösopimus (DCA) voimaan 1.9.2024", Puolustusministeriö (Ministry of Defence of Finland), September 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCtktJy87kkdHo_FLn1UoRtaPM5H4BEo8UcDVecA7jRBTN929PCF_HVum4enNzC10-LpiTST75zqGkiA3g4LylX2PpoXl6loTo_t6KcyStOFuiw_bdVcIC9IaBeNY7mN7-ieD0Giw_9fb4nZCLk9UV07B-MrOkScqBN4hlXxg2L6y7bbcRuAk6lo_KGUJB5iLJk-O68DNdO9ERK3sPwmH5vWINCUR7Tn0NWsfpVW45-DAt3hQuDcKxqnsxHXSM6i3J3ug=
+  Key quote: "Suomen ja Yhdysvaltojen välinen puolustusyhteistyösopimus (DCA) ja sen toimeenpanovaihe astuivat voimaan 1.9.2024."
+
+- Nordic Defence Cooperation (NORDEFCO) and Joint Ammunition Supply:
+  Under NORDEFCO Vision 2030, Finland, Sweden, Norway, Denmark, and Iceland coordinate regional security of supply, ammunition production expansion, harmonised certification, and cross-border military corridors.
+  Source: "NORDEFCO - Nordic Defence Cooperation", Ministry of Defence of Finland, undated official page, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdow4_rVwbYx0vl06OoeymIDBZzqZn2wtaFnCz5-Is9lAbjDkuDYsPND_yXeYvB6Aqv9YGMfuF5W9LIDgXylpnhskf62JkvX-gGMxOws_v68EEX1tJgR8U3Wd1-FdPHwuiOFaD4nMwQfIknvZt0Yx0fOo-UmbSA6Oz51nMTO35LMsVpFzG4P83iQrEJtv0sB4z5K_hBM2g59SW8D72FB38OA==
+  Key quote: "Pohjoismaisen puolustusyhteistyön (NORDEFCO) puitteissa on sovittu yhteisistä tavoitteista puolustusmateriaaliyhteistyön ja huoltovarmuuden vahvistamiseksi."
+
+- Finland–Republic of Korea Government-to-Government K9 Cooperation:
+  Four K9 procurement batches (2017, 2021, 2022, and 9 April 2026) conducted directly with South Korea's KOTRA have built a 208-vehicle K9 fleet and linked Finland into the multinational K9 User Club.
+  Source: "Finland Procures More 155 mm K9 Self-Propelled Howitzers from the Republic of Korea", Ministry of Defence of Finland, 9 April 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhH8tTfw23MiIPCuMmejfInau0GV6uvM7Z4ZcSOVoTR86B-PFTqj1y_SgPV1ZIF8xiPa7SxCMp1RCwCzzyx0tztjWaKa75wsgCIZ48Dy6D2ty6625SiOE-2xF95R7Umv_Ko-Ci_887f4asfUjV3d8b7TttHdkfLaylWq7CRnyJHpJGG7BN8q6Uq1F0xASTCUY4NMriorA5mAxX
+  Key quote: "The Finnish Ministry of Defence and Korea Trade-Investment Promotion Agency (KOTRA) signed a government-to-government contract on 9 April 2026 regarding the purchase of surplus K9 self-propelled howitzers."
+
+- Common Armoured Vehicle System (CAVS) Programme and EU EDIP / ASAP:
+  Finland leads the multinational CAVS 6x6 armoured vehicle programme (including Latvia, Sweden, Germany, and others, with Patria NEMO mortar variants developed for partner nations) and uses EU ASAP (2024) and EDIP (14 October 2026) funding to expand domestic 155 mm shell, propellant, and TNT capacity.
+  Source: "Minister of Defence Häkkänen: Finland's TNT plant project receives EUR 30 million from the EU", Ministry of Defence of Finland, 14 October 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5wY2Au5U0LYrvl3Bf_53A2iY78Xjb9L-bvxqs8O9xSRaovLx7alCHRP5PnpDdbYavp-L8qw04j7fW2NNQPNRRSVZOHgA-a5SQoIX0CGFV5Ne8Q2eRKS-dzHPB_KFE3IC8JYIz-WQq1tqTZxL4L5S99DD1yDgJ62sq0MivMOWrIT53TuabZ1EzGoeXF1U_8Oe_v1x0sxE48TySWZpduQE6gYwphDls6acY
+  Key quote: "The decision supports Finland's objectives to strengthen the competitiveness of its defence industry and improve Europe's ability to produce defence-critical raw material."
+
+
+================================================================================
+PART F: GLOSSARY
+================================================================================
+
+1. Term: ASCA
+   Full form: Artillery Systems Cooperation Activities
+   Plain meaning: An international digital protocol linking national artillery fire control computers for cross-border fire missions.
+   Context: NATO and Finnish Army multinational artillery interoperability.
+   Used by: Every army (in the ASCA coalition, including the US Army and NATO allies).
+
+2. Term: CFCS
+   Full form: Common Fire Control System
+   Plain meaning: The modernised digital fire control suite shared across M270A2 and M142 HIMARS rocket launchers.
+   Context: Finnish M270A2 upgrade and the Lockheed Martin–Insta sustainment centre in Finland.
+   Used by: Every army operating M270A2 or HIMARS (including the US Army).
+
+3. Term: FLF Finland
+   Full form: Forward Land Forces Finland
+   Plain meaning: NATO's multinational allied land presence and staff element based in northern Finland (Rovaniemi) to reinforce High North deterrence.
+   Context: NATO collective defence in Finland.
+   Used by: NATO / Finnish Army.
+
+4. Term: Ilmatulenjohtaja (JTAC)
+   Full form: Ilmatulenjohtaja / Joint Terminal Attack Controller
+   Plain meaning: A qualified ground controller who coordinates close air support and deconflicts airspace with indirect surface fires.
+   Context: Finnish Army fire support integration and Artillery School training.
+   Used by: Every army (JTAC is a NATO/US standard term; ilmatulenjohtaja is Finnish).
+
+5. Term: K9 (155 PSH K9 FIN)
+   Full form: 155 millimetrin panssarihaupitsi K9 FIN ("Moukari")
+   Plain meaning: Finland's South Korean-built 155 mm tracked self-propelled howitzer.
+   Context: Finnish Army field artillery (208 units ordered as of 9 April 2026).
+   Used by: Finland and K9 user nations. [FLAG — US Army difference: In the US Army, "K9" normally denotes military working dog teams, not an artillery howitzer.]
+
+6. Term: Kenttätykistö
+   Full form: Kenttätykistö (Field Artillery)
+   Plain meaning: The Finnish Army field artillery branch operating tube howitzers, field guns, and multiple rocket launchers.
+   Context: Finnish Army branch organisation.
+   Used by: This army only (Finnish language term).
+
+7. Term: KRH (120 KRH M3)
+   Full form: Kranaatinheitin / 120 mm Modular Mobile Mortar (Patria TREMOS)
+   Plain meaning: Finland's vehicle-mounted modular 120 mm heavy mortar system ordered in September 2026.
+   Context: Finnish Army mortar modernisation.
+   Used by: This army only. [FLAG — US Army difference: In the US Army, "M3" refers to the M3 Bradley Cavalry Fighting Vehicle or the M3 Carl Gustaf 84 mm recoilless rifle, not a 120 mm mortar.]
+
+8. Term: M18
+   Full form: M18-johtamisjärjestelmä
+   Plain meaning: Finland's domestic encrypted IP tactical command and control system built on software-defined radios.
+   Context: Finnish Army digital command and fire direction.
+   Used by: This army only. [FLAG — US Army difference: In the US Army, "M18" refers to the M18A1 Claymore directional mine, M18 smoke grenade, or M18 handgun, not a tactical command network.]
+
+9. Term: Maavoimat
+   Full form: Maavoimat (Finnish Army)
+   Plain meaning: The land warfare service branch of the Finnish Defence Forces.
+   Context: Finnish national defence structure.
+   Used by: This army only.
+
+10. Term: MCLCC-N
+    Full form: Multi-Corps Land Component Command North
+    Plain meaning: NATO's regional land component headquarters inaugurated in Mikkeli, Finland, on 3 October 2025.
+    Context: NATO northern theatre command and fires integration.
+    Used by: NATO / Finnish Army.
+
+11. Term: Mittausryhmä
+    Full form: Mittausryhmä (Artillery Survey Team)
+    Plain meaning: A specialist artillery team that reconnoitres and surveys firing positions to metre and mil precision before occupation.
+    Context: Finnish Army technical fire direction and position preparation.
+    Used by: This army only (Finnish term for artillery survey).
+
+12. Term: MPL15 / MPL21 / MPL24
+    Full form: Maalinpaikannuslaite 15 / 21 / 24
+    Plain meaning: Domestically built Senop portable optical/thermal target acquisition and firing-position survey devices.
+    Context: Finnish Army target acquisition and artillery survey.
+    Used by: This army only.
+
+13. Term: MRSI
+    Full form: Multiple Rounds Simultaneous Impact
+    Plain meaning: A firing technique in which one gun or mortar fires consecutive rounds at descending elevations so all shells strike the target at the same instant.
+    Context: K9 Moukari (3 rounds) and XA-361-AMOS (8 rounds) gunnery.
+    Used by: Every army (standard NATO artillery term, used the same way in the US Army).
+
+14. Term: RSRAKH (298 RSRAKH 06)
+    Full form: Raskas raketinheitin 298 RSRAKH 06
+    Plain meaning: Finland's official designation for its tracked M270 / M270A2 heavy multiple launch rocket system.
+    Context: Finnish Army long-range rocket artillery.
+    Used by: This army only.
+
+15. Term: Sääryhmä / Ballistinen sääpalvelu
+    Full form: Sääryhmä / Ballistinen sääpalvelu (Artillery Weather Team / Ballistic Meteorological Service)
+    Plain meaning: Specialist artillery weather personnel who launch sounding balloons to measure upper-air wind, temperature, and pressure for firing calculations.
+    Context: Finnish Army technical fire direction (trained at Satakunta Artillery Regiment, Niinisalo).
+    Used by: This army only (Finnish term for artillery meteorological service).
+
+16. Term: TYTKA21
+    Full form: Tykistötutka 21
+    Plain meaning: Finland's official designation for its truck-mounted Israeli ELTA ELM-2311 counter-battery and air-surveillance 3D radar.
+    Context: Finnish Army target acquisition and counter-fire.
+    Used by: This army only.
+
+17. Term: Tykistökoulu
+    Full form: Tykistökoulu (Artillery School)
+    Plain meaning: The Finnish Army's central artillery branch school located in Niinisalo under the Army Academy.
+    Context: Finnish Army professional artillery education and fires development.
+    Used by: This army only.
+
+
+================================================================================
+PART G: RECENT DEVELOPMENTS (3 JUNE 2026 – 3 DECEMBER 2026)
+================================================================================
+
+1. Date: 26 June 2026
+   Headline: Lockheed Martin and Insta Advance Europe's First MLRS CFCS Sustainment Centre in Finland
+   What: Lockheed Martin and Finnish defence company Insta announced advancement of Europe's first dedicated sustainment centre in Finland for the Common Fire Control System (CFCS) used on M270A2 and HIMARS rocket launchers. The facility will provide logistics and technical maintenance for Finnish and European NATO operators.
+   So What: Sovereign CFCS sustainment increases wartime availability for Finland's 41 upgraded M270A2 launchers and positions Finland as a regional rocket-artillery maintenance hub for NATO.
+   Confidence: Confirmed (Reported: vendor release)
+   Source: "Lockheed Martin and Insta Advance Europe's First Multiple Launch Rocket System (MLRS) Common Fire Control System (CFCS) Sustainment Centre", Lockheed Martin, 26 June 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu6R--U2lLldrIn9dR8Tz8Nku-oMP33DH9nX7DfNVQuxZdL9YEZmQUw50KO10kWnK2rFI_mRO5kuy5Kqq3mEVKNNObWcUmFdMDQYoqReJzBeqozbt_1Cph_JA9bJSlBso-4H7vsxc1ZjTuMXw8z5iIT6zSP_zJg9VdBrOI309Ff7TVREoewhdOni2Q3Qfu-eSUWCu6mRSeFHLCAtkOcqNhBwG29tsY_BzQaY5ElVUKO2YhsXjcu_P4xKDVDGPnEYBWkLDoVdKtDBE1N-E7EtnpNPFBgoopDGDLZrq44IDgnAc-TkAhPKZwZpb7dP5AEGPF
+   Key quote: "Our partnership with Insta creates Europe's first dedicated CFCS sustainment centre in Finland, expanding M270A2 and HIMARS support across the continent."
+
+2. Date: 14 August 2026
+   Headline: Finland Approves New Headquarters Building for NATO MCLCC-N Command in Mikkeli
+   What: Minister of Defence Antti Häkkänen approved construction of a new headquarters building in Mikkeli for NATO's Multi-Corps Land Component Command North (MCLCC-N), which was inaugurated on 3 October 2025. The project provides permanent operating infrastructure alongside Finnish Army Command.
+   So What: Permanent corps-level NATO command facilities in Mikkeli anchor joint theatre and deep-fires coordination across Finland and NATO's High North.
+   Confidence: Confirmed
+   Source: "Minister of Defence Häkkänen approves construction of new headquarters building for NATO command in Mikkeli", Ministry of Defence of Finland, 14 August 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETfoz8tU_hMj9PqzNDNwDM4dWFttL_wrrpiMJmKvclBYSKZh1JhlXahdTEXBpmGG2SMFeBOAMGw4TFI2RCvQHZIqFIIu84jbKOZXbji_92m6ww9HJ80y0dGhFSrUUDDfMr5VmvWXrSwG7ER6l2cvjtJ34EI1TmISxyhG5QWXJ37N6_HiGz0d2FiUU1Z7HnZArZGq-XMxCPG_-lQbUqkm_DcYBFUsuB4bszPIA4QxF65YhmyZBec5WJLw==
+   Key quote: "The new facilities will ensure long-term operating conditions for the NATO command in Finland and establish Mikkeli as a key location for the Alliance's military command in the northern region."
+
+3. Date: 24 August 2026 (announced 25 August 2026)
+   Headline: Finnish Defence Forces Sign EUR 14 Million Domestic FPV Drone Contract with Insta Group Oy
+   What: On 24 August 2026, the Finnish Defence Forces signed an agreement worth EUR 14 million including options with Insta Group Oy for domestically produced unmanned FPV drones. The systems support both operator training and carrying weapons or tactical payloads across Army units.
+   So What: Serial domestic procurement institutionalises armed FPV drones as a low-cost organic precision strike layer complementing artillery and mortars.
+   Confidence: Confirmed
+   Source: "Procurement of Domestically Produced FPV Drones from Insta Group Oy", Finnish Army (Maavoimat), 25 August 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN_fUdgzhq4AXy9FIjIYqctcKK2N9Q4jN5a4wcM4DQSZIs4ecS9QitSfA01fVDV9xGXWJwlvJL5Lzvq6oH_b8DlnNf8VgVbPln547jBgzjH-kn55rAACp_iXBknf-e5YSZb3F2q6RVJMgEycW1UOHKH1mRvyzbuwRm7cLjpRCgm8pe_UCBrwE2l9Wtp4mddzrfMarzVv5qjPOwhA==
+   Key quote: "On 24 August, the Finnish Defence Forces signed an agreement for the procurement of unmanned FPV drones from Insta Group Oy. The total value of the contract, including options, is 14 million euros."
+
+4. Date: 8 September 2026
+   Headline: Finland Orders Over 100 Vehicle-Mounted 120 KRH M3 (Patria TREMOS) Mortar Systems
+   What: The Finnish Defence Forces contracted Patria for over 100 modular, vehicle-mounted 120 KRH M3 (Patria TREMOS) 120 mm mortar systems worth EUR 49.9 million excluding VAT, with options for hundreds more and deliveries in 2026–2028. The serial order follows pre-series delivery in 2025 and conscript training launched in early 2026.
+   So What: Replacing towed heavy mortars with rapid shoot-and-scoot truck-mounted systems sharpens battalion-level fire responsiveness and reduces crew vulnerability to counter-fire and drones.
+   Confidence: Confirmed
+   Source: "Kranaatinheittimistön liikkuvuus kehittyy uudella M3-asejärjestelmällä" (Mortar mobility develops with the new M3 weapon system), Maavoimat (Finnish Army), 8 September 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnbcg6VVO0nIiVtL20uteop5SbJxcVIHJX_88McAbbP2h57yLRdw69CkSloVUgpgD8anPfFYtoYt6dusmOFUGP2jbXW04EYN6rMLV5Ff8n4EPROB5J1ym-Qu6L_CoqzM3YHHqFjJ0i7PS_81iWLapvegA4giJbb30Pjh1ga7d8anP0iNYjJDul3FVRXv9EiOKmJoE=
+   Key quote: "Puolustusvoimat hankkii yli sata ajoneuvoalustaista kranaatinheitinjärjestelmää Patrialta. Hankintasopimus optioineen mahdollistaa satojen järjestelmien hankimisen, ja nyt tehtävän hankinnan arvonlisäveroton kokonaishinta on 49,9 miljoonaa euroa."
+
+5. Date: 9 October 2026 and 14 October 2026
+   Headline: Forcit Pori TNT Plant Receives EUR 18.255 Million US-Backed Grant and EUR 30 Million EU EDIP Funding
+   What: Following the September 2026 cornerstone laying in Pori, the Ministry of Defence awarded EUR 18.255 million in state grants (channelling US financial support) to Forcit Pori Oy Ab on 9 October 2026, and on 14 October 2026 confirmed EUR 30 million in EU EDIP funding for the TNT production facility.
+   So What: Securing multinational funding accelerates construction of one of Europe's few new TNT plants, directly addressing the primary explosive bottleneck for Finnish and NATO 155 mm shell output.
+   Confidence: Confirmed
+   Source 1: "Finnish Government awards EUR 18.3 million in grants for TNT production facility", Ministry of Defence of Finland, 9 October 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESakLvjxv7K7_nluHP5UB_pzV_0IlQ4rVwwcPh2PT-E5Ug5SQVkAntVXZsvBT_YLBMBECqUrVPxhOZAdVNtzKwSgaw-tZYpu9rNkx7Kozv7VvVz3lmAb3P5XD4LeDRmzBRJru6RhAqFZqzYdnkmGjAQLhF9jLyVhgBjmlUeHS-2wWvouBVk-0LX0GxOr0LdtFtgZ_YCYGQYaLfQuJT
+   Key quote: "The Ministry of Defence has awarded EUR 18 255 000 in discretionary government grants to Forcit Pori Oy Ab for the construction of a TNT production facility in Pori, Finland. Minister of Defence Antti Häkkänen made the decision on 9 October 2026."
+   Source 2: "Minister of Defence Häkkänen: Finland's TNT plant project receives EUR 30 million from the EU", Ministry of Defence of Finland, 14 October 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5wY2Au5U0LYrvl3Bf_53A2iY78Xjb9L-bvxqs8O9xSRaovLx7alCHRP5PnpDdbYavp-L8qw04j7fW2NNQPNRRSVZOHgA-a5SQoIX0CGFV5Ne8Q2eRKS-dzHPB_KFE3IC8JYIz-WQq1tqTZxL4L5S99DD1yDgJ62sq0MivMOWrIT53TuabZ1EzGoeXF1U_8Oe_v1x0sxE48TySWZpduQE6gYwphDls6acY
+   Key quote: "Finland's project to build a TNT production facility in Pori, Finland, has been awarded EUR 30 million in funding from the European Defence Industry Programme (EDIP)."
+
+6. Date: 9–19 November 2026 (within exercise window 30 October – 22 November 2026)
+   Headline: Army Academy Conducts Multinational Artillery Exercise Lightning Strike 26 at Rovajärvi
+   What: The Army Academy led the Lightning Strike 26 joint effects and artillery live-fire exercise at Rovajärvi from 9 to 19 November 2026, uniting seven Finnish Army brigade-level units, the Border Guard, and allied contingents from Germany, Norway, Sweden, Latvia, and the Netherlands (~4,100 personnel).
+   So What: Multi-echelon winter live-fire rehearsals validate allied fire command and control and northern deterrence across Finnish and reinforcing European NATO artillery formations.
+   Confidence: Confirmed
+   Source: "Maasotakoulu kehittää yhteistä tulenkäyttöä ja suorituskykyä pohjoisessa" (Army Academy to develop joint fires and capability in the North), Maavoimat (Finnish Army), 23 October 2026 (English 26 October 2026), https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGy8Ai7Orh0yAAaAwnmiBoDyc410wTitaVZO13MrDWwQT9LHWqRHs7ocvh9ebtnoWUud6KzokrSI4i_pBCuejjvcqgLR-GZ0utrnrrtmUzcb3Vdrx-XebxQ008rGzA235U2LenqVlZC6vwSToja3gn_lJc2sEuhOb2-ubl37NlwJnBOqrIzpLFFgXkZlhk-AujvEv0o3CUb6FyqHLDIzhpJW0zws12q
+   Key quote: "The Army Academy-led exercise activity at Rovajärvi continues with an artillery exercise on 9-19 November. Lightning Strike 26 is a joint effects and Army fires exercise with focus on the command and control of fires, and the use and development of the artillery system at different levels."
+
+
+================================================================================
+PART H: VIDEO SOURCES
+================================================================================
+
+Official YouTube / video channels:
+- Finnish Defence Forces (also hosts Finnish Army / Maavoimat official video content): "Puolustusvoimat - Försvarsmakten - The Finnish Defence Forces" (handle: @puolustusvoimat)
+- Note: Neither the Finnish Army (Maavoimat) nor the Ministry of Defence (Puolustusministeriö) maintains a standalone separate official YouTube channel; Army videos appear on the Finnish Defence Forces channel and ministerial press conferences appear on the Finnish Government channel (Valtioneuvosto).
+
+Local-language search words (Finnish) by main system:
+- 155 PSH K9 FIN (Moukari): "K9 Moukari", "155 PSH K9 FIN", "panssarihaupitsi K9 ammunta", "Panssariprikaati K9"
+- 155 K 98: "155 K 98", "kenttäkanuuna 155 K 98 ammunta", "155 K 98 apumoottori"
+- 122 H 63: "122 H 63", "kenttähaupitsi 122 H 63", "tykkiryhmä 122 H 63"
+- 298 RSRAKH 06 (M270 MLRS): "298 RSRAKH 06", "raskas raketinheitin ammunta", "MLRS Rovajärvi", "Porin prikaati raketinheitin"
+- 122 RAKH 89 M1: "122 RAKH 89 M1", "kevyt raketinheitin ammunta", "Kainuun prikaati raketinheitin"
+- 120 KRH M3 (Patria TREMOS): "120 KRH M3", "Patria TREMOS", "M3 kranaatinheitinjärjestelmä"
+- XA-361-AMOS: "XA-361-AMOS", "AMOS kranaatinheitinpanssariajoneuvo", "AMOS MRSI ammunta"
+- 120 KRH 92 / 120 KRH TEKA: "120 KRH 92", "120 KRH TEKA", "raskas kranaatinheitin ammunta"
+- TYTKA21 counter-battery radar: "TYTKA21", "tykistötutka TYTKA21", "vastatykistötutka Maavoimat"
+- Orbiter 2b and FPV drones: "Orbiter 2b minilennokki", "Maavoimat FPV lennokki", "tulenjohto lennokki"
+- Target acquisition and survey: "maalinpaikannuslaite MPL15", "tykistön tulenjohto", "tykistön mittaus", "ballistinen sääpalvelu luotaus"
+- Major artillery exercises: "Rovajärvi tykistöammunnat", "Lightning Strike Rovajärvi", "Northern Strike Rovajärvi"
+
+
+================================================================================
+PART I: OPEN QUESTIONS AND CONFLICTS
+================================================================================
+
+1. TYTKA21 (ELTA ELM-2311) Radar Range, Elevation, and Crew Figures:
+   - Official Finnish Defence Forces catalogue ("Tykistötutka TYTKA21", puolustusvoimat.fi) states: crew of 1+3 (4 personnel), elevation sector 40 degrees, detection range 40 km for tube artillery, 70 km for rocket launchers, and 250 km for air targets.
+   - Manufacturer brochure (IAI ELTA Systems "ELM-2311 C-MMR") states: crew of 2 operators, elevation up to 75 degrees, weapon-locating / C-RAM range up to 100 km, and air surveillance up to 250 km.
+   - Cause of conflict is unclear in open sources (likely reflects Finnish tactical crew organisation including vehicle driver/security and conservative operational detection ranges vs. maximum vendor instrumentation limits).
+
+2. 155 PSH K9 FIN Rate of Fire and Emplacement Time:
+   - Official Finnish Defence Forces catalogue ("Panssarihaupitsi 155 PSH K9 FIN", puolustusvoimat.fi) states: 3 rounds in 15 seconds, 6 rounds in 60 seconds, and under 60 seconds into action from halt.
+   - Manufacturer/press summaries (Hanwha Aerospace / defence press) report: maximum rate of 6–8 rounds per minute for 3 minutes, sustained 2–3 rounds per minute, and 30 seconds into action from halt (60 seconds from the move).
+
+3. Exact Remaining Inventory of Legacy Towed Guns and Status of 122 PSH 74:
+   - Official Finnish Defence Forces and Ministry of Defence sources do not publish exact remaining counts of 155 K 98, 155 K 83-97, 122 H 63, or 122 RAKH 89 M1 systems, nor do they itemise defence material packages donated to Ukraine (which exceeded EUR 3.6 billion by late 2026).
+   - Open-source reporting (Militarnyi, Defence Express, 2024) reports that Finland phased out its 122 PSH 74 (2S1) self-propelled howitzers and transferred some to Ukraine, whereas Finland's government officially withholds itemised aid contents. Similarly, Finland authorised Estonia in February 2022 to re-export former Finnish surplus 122 H 63 guns to Ukraine, but exact remaining Finnish domestic 122 H 63 holdings are not disclosed in official sources.
+
+4. Selection Path for Replacing the 122 H 63 Light Towed Howitzer (K9 vs. Wheeled Patria ARVE):
+   - The December 2024 Government Defence Report (Valtioneuvosto) states that a decision on replacing end-of-life light towed artillery will be made during the report period.
+   - On 9 April 2026, Finland signed a contract for 112 additional tracked K9 howitzers (raising total orders to 208, deliveries reported to start in 2028). Meanwhile, Patria unveiled and live-fire tested the wheeled Patria ARVE (155 K 98 on a Sisu 8x8 truck) in 2025 as a candidate wheeled solution. It remains unconfirmed in official open sources whether the 112-unit K9 contract completes the 122 H 63 replacement or whether Finland will also procure wheeled 155 mm systems such as Patria ARVE.
+
+5. M270A2 Upgrade Delivery Timeline and Long-Range Ballistic Missiles (ATACMS / PrSM):
+   - The Ministry of Defence confirmed on 22 December 2023 that all 41 heavy rocket launchers will be upgraded to M270A2 and confirmed ER GMLRS procurement in February 2022 and December 2024.
+   - Open sources do not state exact annual delivery schedules for the 41 upgraded M270A2 vehicles or confirm whether Finland plans to procure US Precision Strike Missiles (PrSM) or ATACMS beyond its 150 km ER GMLRS capability.
+
+6. Future Replacement of Fixed Coastal Artillery (130 53 TK):
+   - Official Finnish Defence Forces catalogue pages list the fixed 130 53 TK turret gun as active in the Finnish Navy. Defence press and analyst commentary report ongoing study of mobile wheeled coastal artillery replacements, but no official procurement contract or retirement date has been published in open sources as of 3 December 2026.

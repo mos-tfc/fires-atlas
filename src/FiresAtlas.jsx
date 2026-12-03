@@ -1821,8 +1821,14 @@ function WorldGlobe({ region, onArmy }) {
     const k = 0.35 / zoomRef.current;
     setR([d.r[0] + dx * k, Math.max(-75, Math.min(75, d.r[1] - dy * k))]);
   };
-  const up = (e) => { if (e && pts.current[e.pointerId]) delete pts.current[e.pointerId]; drag.current = null; };
-  const zoomBy = (f) => { touched.current = true; stopAnim(); setZ(zoomRef.current * f); };
+  const up = (e) => {
+    const wasPinch = drag.current && drag.current.pinch;
+    if (e && pts.current[e.pointerId]) delete pts.current[e.pointerId];
+    drag.current = null;
+    if (wasPinch && !region && Object.keys(pts.current).length === 0) { touched.current = false; setSpin((n) => n + 1); }
+  };
+  // Under All, zooming keeps the globe spinning; only a drag stops it (owner, 3 Dec 2026).
+  const zoomBy = (f) => { if (region) { touched.current = true; stopAnim(); } setZ(zoomRef.current * f); };
   const tap = (c) => { if (!moved.current) onArmy(c); };
   const ocean = t.dark ? '#172554' : '#dbeafe', landC = t.dark ? '#334155' : '#cbd5e1', edge = t.dark ? '#0f172a' : '#f8fafc';
   const inRegion = (c) => { const reg = REGIONS.find((r) => r.name === region); return !reg || reg.armies.includes(c); };
