@@ -187,6 +187,28 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const [k, ex] of missing) warn(`Map: ${k.replace('|', ' and ')} train together (${[...new Set(ex)].join(', ')}) but have no linked entries (Liaison, L34)`);
 }
 
+// L37: lessons follow ops/LESSON_STANDARD.md. Warnings, one line per topic: trivia in questions (specialty codes,
+// document numbers), questions over about 30 words, and other armies named in Level 1 or 2 questions (comparisons belong at Level 3+, guided).
+{
+  const ARMY_WORDS = { 'United States': /\b(US|U\.S\.|American|USMC|Marine Corps)\b/, Russia: /\bRussia/, 'South Korea': /\bSouth Korea|\bROK\b/, Ukraine: /\bUkrain/, China: /\bChin(a|ese)\b|\bPLA\b/, Japan: /\bJapan/, Australia: /\bAustralia/, 'North Korea': /\bNorth Korea/, Indonesia: /\bIndonesia/, Malaysia: /\bMalaysia/, Singapore: /\bSingapore/, India: /\bIndia\b|\bIndian\b/, Thailand: /\bThai/ };
+  const TRIVIA = /\b1[0-9][A-Z]\b|\b0[0-9]{3}\b|\bMOS\b|\b(ATP|FM|JP|TC)\s?\d|\bAFSC\b/;
+  const topicArmy = (tp) => (tp && tp.country) || 'United States';
+  const byTopic = {};
+  for (const l of D.LESSONS) {
+    const tp = D.TOPICS.find((x) => x.key === l.topic);
+    const own = topicArmy(tp);
+    (l.exercises || []).forEach((e) => {
+      const q = [e.situation || '', e.q || ''].join(' ');
+      const r = (byTopic[l.topic] = byTopic[l.topic] || { trivia: 0, long: 0, compare: 0 });
+      if (TRIVIA.test(q)) r.trivia++;
+      if (String(e.q || '').split(/\s+/).length > 32) r.long++;
+      if (l.level <= 2 && Object.entries(ARMY_WORDS).some(([army, re]) => army !== own && re.test(q))) r.compare++;
+    });
+  }
+  for (const [k, r] of Object.entries(byTopic)) if (r.trivia || r.long || r.compare)
+    warn(`Lessons ${k}: ${r.trivia} with trivia codes, ${r.long} over 30 words, ${r.compare} naming another army at Level 1-2 (LESSON_STANDARD, L37)`);
+}
+
 // L33: the site serves the committed public/app.js, so it must match a fresh build of src/.
 {
   const { spawnSync } = await import('node:child_process');

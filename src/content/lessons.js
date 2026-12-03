@@ -6,8 +6,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.11",
     "title": "The Company Fire Support Team",
-    "objective": "After this lesson you can describe who is in a US Army FIST and a USMC FiST, and who may clear an aircraft to attack.",
-    "intro": "The company team is where fire support meets the infantry. The Army and the Marine Corps build it differently, and the difference shows most in who controls aircraft.",
+    "objective": "After this lesson you can explain what a company fire support team does, why it travels with the infantry, and who may clear an aircraft to attack.",
+    "intro": "Infantry who meet the enemy need artillery, mortar and air fire quickly. A small fire support team travels with each company to find targets and ask for that fire. The US Army and US Marine Corps are the worked example.",
     "entryIds": [
       "usa-org-fist",
       "usmc-org-fist",
@@ -18,71 +18,67 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-org-fist",
-        "q": "Who commands a US Army company FIST?",
+        "q": "What is the main job of a company fire support team?",
         "options": [
-          "An FSO (13A Lieutenant) with an FSNCO (13F Staff Sergeant)",
-          "A 13A Captain with a 13F Sergeant First Class",
-          "A US Air Force Air Liaison Officer",
-          "A Naval Aviator serving a ground tour"
+          "To find targets and ask for artillery, mortar and air fire for the company commander",
+          "To fire the company's own artillery guns",
+          "To repair the company's radios and vehicles",
+          "To plan the brigade's supply convoys"
         ],
         "answer": 0,
-        "why": "The company FIST is led by a Fire Support Officer (13A Lieutenant) and a Fire Support Sergeant (13F Staff Sergeant). The Captain and Sergeant First Class sit at battalion."
+        "why": "The team is the company commander's link to fire support: it finds targets and asks for fire. The guns themselves are further back."
       },
       {
         "type": "match",
         "entryId": "usa-org-jfo-tacp",
-        "q": "Match each person to what they do in air control.",
+        "q": "In the US Army, two different people handle air strikes for a company. Match each to what they may do.",
         "pairs": [
           [
-            "US Army 13F qualified as JFO",
-            "Passes target grids and laser marks to a remote JTAC"
+            "Joint fires observer (an Army artilleryman)",
+            "Gives the target's location and marks it with a laser"
           ],
           [
-            "US Air Force TACP JTAC",
-            "Grants aircraft clearance for Army units"
+            "Joint terminal attack controller (an Air Force specialist)",
+            "Clears the aircraft to attack"
           ],
           [
-            "USMC FAC (MOS 7502)",
-            "Naval Aviator on a ground tour who can lead a company FiST"
-          ],
-          [
-            "USMC 0861",
-            "FiST Chief and observers, frequently certified as JTACs"
+            "Company fire support team",
+            "Finds targets and asks for artillery and mortar fire"
           ]
         ]
       },
       {
         "type": "predict",
         "entryId": "usa-org-jfo-tacp",
-        "q": "Why does the US Army not make every company observer a full JTAC?",
-        "a": "Full JTAC currency needs frequent live fixed-wing sorties, which the Army cannot sustain across every company FIST. The trade-off is a two-step air-clearance link, compared with the USMC model."
+        "q": "Why does the US Army not train every company observer to clear aircraft to attack?",
+        "a": "Staying qualified means working with real aircraft often, which the Army cannot provide for every company. So the observer passes the target to a controller who may clear the attack. It works, but it adds one step."
       },
       {
         "type": "scenario",
         "entryId": "usmc-org-fist",
-        "situation": "A Marine rifle company is fighting on an island, separated from its battalion headquarters, and needs close air support now.",
-        "q": "What lets the company act without calling up to battalion?",
+        "situation": "A US Marine company is cut off from its battalion headquarters and needs an air strike now.",
+        "q": "What lets it get the strike without asking battalion?",
         "options": [
-          "An Aviator FAC or 0861 JTAC sits inside the company FiST",
-          "A US Air Force TACP is pooled at battalion",
-          "The LLDR clears aircraft automatically",
-          "Naval gunfire replaces the need for air control"
+          "A controller who may clear aircraft travels inside the company's own fire support team",
+          "The battalion sends a liaison officer by vehicle",
+          "The company's laser rangefinder clears the aircraft automatically",
+          "Ships fire instead, so no aircraft is needed"
         ],
         "answer": 0,
-        "why": "Because a FAC or 0861 JTAC is inside the FiST, the company can execute Type 1, 2 and 3 CAS directly."
+        "why": "In the US Marine Corps, the company team includes a controller who may clear aircraft, so the company can act on its own."
       },
       {
         "type": "choice",
         "entryId": "usa-eq-llsr",
-        "q": "What trade-off does the entry give for the LLDR?",
+        "q": "A laser rangefinder lets an observer hit a target with the first round. What is its drawback?",
         "options": [
-          "Its weight of about 16 to 18 kg burdens dismounted observers",
-          "It cannot designate for laser-guided weapons",
-          "It only works under armour",
-          "It needs a three-person team"
+          "It is heavy to carry on foot, about 16 to 18 kg",
+          "It cannot measure distance",
+          "It only works inside a vehicle",
+          "It needs three people to operate"
         ],
         "answer": 0,
-        "why": "The LLDR gives first-round precision without bracketing, at the cost of a 16 to 18 kg system carried by dismounted observers."
+        "why": "First-round accuracy saves time and ammunition, but the weight slows soldiers who move on foot."
       }
     ]
   },
@@ -92,9 +88,9 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "addedIn": "2026.11",
-    "title": "Battalion and Brigade Fires Cells",
-    "objective": "After this lesson you can name the fire support hub at battalion and brigade in both services and say who leads each.",
-    "intro": "Above the company, fire support moves into the command post. This is where plans are merged, targets are cleared and aircraft are requested.",
+    "title": "Fires Cells at Battalion and Brigade",
+    "objective": "After this lesson you can explain what a fires cell does inside a headquarters and why its leader works beside the commander.",
+    "intro": "Above the company, requests for fire meet in a small team inside the headquarters, called a fires cell. It merges plans, checks that fire is safe and asks for aircraft. The US Army and US Marine Corps are the worked example.",
     "entryIds": [
       "usa-org-bn-cell",
       "usmc-org-fscc",
@@ -105,71 +101,67 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usmc-org-fscc",
-        "q": "Match each headquarters to its fire support hub.",
+        "q": "Each level has its own fire support team. Match each to its main job.",
         "pairs": [
           [
-            "US Army battalion",
-            "Fires Cell inside the TOC"
+            "Company fire support team",
+            "Finds targets and asks for fire"
           ],
           [
-            "USMC battalion",
-            "FSCC inside the COC"
+            "Battalion fires cell",
+            "Merges the battalion's requests and checks they are safe"
           ],
           [
-            "US Army brigade combat team",
-            "BCT Fires Cell under the FSCOORD"
-          ],
-          [
-            "USMC regiment",
-            "Regimental FSCC with the Regimental Air Officer"
+            "Brigade fires cell",
+            "Plans fire for the whole brigade with the commander of its artillery"
           ]
         ]
       },
       {
         "type": "choice",
         "entryId": "usa-org-bde-cell",
-        "q": "Who serves as the BCT Fire Support Coordinator (FSCOORD)?",
+        "q": "In a US brigade, the commander of the supporting artillery battalion also leads fire planning. Why give one person both jobs?",
         "options": [
-          "The supporting Field Artillery Battalion Commander, dual-hatted",
-          "The BCT FSO, a 13A Major",
-          "The Targeting Officer, a 131A Warrant Officer",
-          "The Air Liaison Officer"
+          "So fire plans match where the guns are and how much ammunition they have",
+          "To save one officer's post",
+          "Because the artillery commander outranks the brigade commander",
+          "So fire no longer needs to be checked for safety"
         ],
         "answer": 0,
-        "why": "Dual-hatting the FA Battalion Commander aligns fire planning with battery positioning and ammunition logistics."
+        "why": "The same person plans the fire and commands the guns, so the plan fits where the batteries are and what ammunition they hold."
       },
       {
         "type": "predict",
         "entryId": "usa-org-bn-cell",
-        "q": "Why is the battalion the level that gets a Captain FSO inside the operations centre?",
-        "a": "Battalion is the lowest echelon with both organic indirect fire weapons (mortars) and a full battle staff. A Captain FSO holds peer rank with company commanders and the S-3, which gives authority during clearance."
+        "q": "Why does a US battalion get its own fire support officer, of the same rank as its company commanders?",
+        "a": "The battalion is the lowest level with its own mortars and a full staff. Equal rank gives the officer the authority to speak up when checking whether fire is safe."
       },
       {
         "type": "choice",
         "entryId": "usa-org-bde-cell",
-        "q": "Under Army 2030, where are deep counterfire and long-range fires being re-centralised?",
+        "q": "Why is the US Army moving long-range counter-battery fire from brigade up to division?",
         "options": [
-          "Division Artillery (DIVARTY)",
-          "The company FIST",
-          "The battalion mortar platoon",
-          "The Brigade Aviation Element"
+          "One brigade's single artillery battalion cannot win that fight against a strong enemy",
+          "Divisions are closer to the enemy than brigades",
+          "Brigades no longer have radios",
+          "Long-range fire is no longer needed"
         ],
         "answer": 0,
-        "why": "A BCT cannot win a peer counter-battery fight with a single organic cannon battalion, so the task moves up to DIVARTY."
+        "why": "Counter-battery fire against a strong enemy needs more guns and sensors than one brigade holds, so the division takes it on."
       },
       {
         "type": "scenario",
         "entryId": "usmc-org-regt-fscc",
-        "situation": "A Marine Littoral Regiment FSCC is planning fires in a contested littoral.",
-        "q": "Which units does the entry say it coordinates closely with?",
+        "situation": "A US Marine regiment working along coasts and islands has its own anti-ship missile battery and its own air defence battalion.",
+        "q": "Why must its fires cell work closely with both?",
         "options": [
-          "The Medium-Range Missile Battery (NMESIS) and the Littoral Anti-Air Battalion",
-          "The Multi-Domain Task Force and the Theatre Fires Command",
-          "The Brigade Aviation Element and the TACP",
-          "The Battlefield Coordination Detachment"
+          "Missiles, air defence and guns use the same airspace and serve one plan, so they must be planned together",
+          "They share the same supply trucks",
+          "The missile battery replaces the need for a fires cell",
+          "The air defence battalion chooses all the targets"
         ],
         "answer": 0,
-        "why": "In an MLR the FSCC works with the NMESIS battery and the Littoral Anti-Air Battalion with its G/ATOR radar."
+        "why": "In this regiment the fires cell coordinates closely with the anti-ship missile battery and the air defence battalion, so strikes and air defence fit one plan."
       }
     ]
   },
@@ -180,8 +172,8 @@ export const LESSONS = [
     "order": 3,
     "addedIn": "2026.11",
     "title": "The Tools of the Observer and the Fires Cell",
-    "objective": "After this lesson you can trace a digital call for fire from the rangefinder to the guns and name the device at each step.",
-    "intro": "Equipment sets how fast and how accurately a target reaches the guns. These three entries cover the vehicle, the network and the handheld terminal.",
+    "objective": "After this lesson you can trace how a target's location travels from an observer to the guns, and explain why digital requests beat voice radio.",
+    "intro": "A target is only useful if its location reaches the guns quickly and correctly. Observers now use laser rangefinders, handheld tablets and digital radios to do this. The US is the worked example.",
     "entryIds": [
       "usa-eq-bfist",
       "usa-eq-afats",
@@ -191,49 +183,49 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "usa-eq-afats",
-        "q": "Put the digital call for fire in order.",
+        "q": "Put the journey of a digital request for fire in order.",
         "steps": [
-          "The laser rangefinder measures the target grid",
-          "The grid is exported by Bluetooth to PFED or ATAK",
-          "The digital call for fire is sent over the radio",
-          "AFATDS checks FSCMs and computes gun data"
+          "A laser rangefinder measures where the target is",
+          "The location passes to a handheld tablet",
+          "The tablet sends a digital request for fire by radio",
+          "The fire control computer checks the safety rules and works out the aim for the guns"
         ],
-        "why": "This is the chain given in the entry: rangefinder, handheld device, radio, AFATDS."
+        "why": "No one reads the location aloud or writes it down, so each step is faster and less error-prone."
       },
       {
         "type": "choice",
         "entryId": "usa-eq-bfist",
-        "q": "What replaces the TOW pod on the M7 Bradley FIST?",
+        "q": "Why does the US Army build a special observer vehicle with a tall sensor mast?",
         "options": [
-          "The Fire Support Sensor System (FS3) mast",
-          "A 120mm mortar",
-          "A weapon-locating radar",
-          "A second radio rack only"
+          "So the team can find targets and measure their location while protected by armour",
+          "To carry extra ammunition for the guns",
+          "To jam enemy radios",
+          "To launch drones"
         ],
         "answer": 0,
-        "why": "The FS3 mast carries thermal and day optics, a laser rangefinder and inertial navigation."
+        "why": "The mast carries day and night cameras, a laser rangefinder and navigation equipment, so the team can work from under armour."
       },
       {
         "type": "predict",
         "entryId": "usa-eq-bfist",
-        "q": "Why put the fire support team under armour, and what is the cost?",
-        "a": "Dismounted observers cannot survive artillery splinters or keep up with mechanised tempo. The limitation is that the distinctive sensor mast attracts enemy anti-tank fire."
+        "q": "Why put a fire support team in an armoured vehicle, and what does it cost?",
+        "a": "Observers on foot cannot survive shell splinters or keep up with tanks and armoured vehicles. The cost is that the tall sensor mast stands out, so the enemy aims anti-tank weapons at it."
       },
       {
         "type": "match",
         "entryId": "usmc-eq-ths",
-        "q": "The Target Hand-off System sends three kinds of request. Match each to where it goes.",
+        "q": "One handheld device can send three kinds of request. Match each to who receives it.",
         "pairs": [
           [
-            "Digital call for fire",
-            "AFATDS"
+            "Request for artillery fire",
+            "The artillery's fire control computer"
           ],
           [
-            "NSFS request",
+            "Request for fire from ships",
             "Navy ships"
           ],
           [
-            "Digital 9-line CAS brief",
+            "Air strike brief",
             "Aircraft"
           ]
         ]
@@ -241,15 +233,15 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-eq-afats",
-        "q": "What does the entry give as the reason for going digital?",
+        "q": "Why did armies move from voice radio to digital requests for fire?",
         "options": [
-          "It cuts sensor-to-shooter time from minutes to seconds and removes voice grid-transcription errors",
-          "It removes the need for clearance of fires",
-          "It lets observers work without radios",
-          "It replaces the Fire Direction Center"
+          "It cuts the time from minutes to seconds and stops mistakes from reading out map grids",
+          "It removes the need to check that fire is safe",
+          "Observers no longer need radios",
+          "It replaces the team that aims the guns"
         ],
         "answer": 0,
-        "why": "Speed and the removal of transcription errors are the two stated reasons."
+        "why": "Speed, and no errors from reading coordinates aloud, are the two reasons the entry gives."
       }
     ]
   },
@@ -259,9 +251,9 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "addedIn": "2026.11",
-    "title": "Corps and Theatre Fires Headquarters",
-    "objective": "After this lesson you can say which headquarters owns long-range fires above division and what each one is for.",
-    "intro": "Rockets and missiles reach further than a division can see or control. These headquarters exist to plan and fire at that depth.",
+    "title": "Long-Range Fires Above Division",
+    "objective": "After this lesson you can explain why the longest-range rockets and missiles are controlled by high-level headquarters.",
+    "intro": "Rockets and missiles can reach hundreds of kilometres, far beyond what one division can see or control. Higher headquarters hold them so they can be aimed where they matter most. The US is the worked example.",
     "entryIds": [
       "usa-org-corps-fab",
       "usmc-org-ffcc",
@@ -272,58 +264,54 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-org-tfc",
-        "q": "Match each organisation to its description.",
+        "q": "Match each US headquarters to what it does.",
         "pairs": [
           [
-            "Theatre Fires Command",
-            "Two-star headquarters whose commander is FSCOORD for the Theatre Army"
+            "Field artillery brigade",
+            "Fires the corps's long-range rockets"
           ],
           [
-            "Multi-Domain Task Force",
-            "Strategic fires with cyber, EW and space effects against A2/AD"
+            "Theatre fires command",
+            "Plans fire support for a whole theatre of war"
           ],
           [
-            "Field Artillery Brigade",
-            "HIMARS and MLRS battalions, the strike formation of the corps"
-          ],
-          [
-            "Force Fires Coordination Center",
-            "Senior fires organisation in a Marine Expeditionary Force"
+            "Multi-domain task force",
+            "Combines long-range missiles with cyber, electronic warfare and space effects"
           ]
         ]
       },
       {
         "type": "predict",
         "entryId": "usa-org-corps-fab",
-        "q": "Why is long-range rocket artillery held at corps and not shared out to divisions?",
-        "a": "Centralising it at corps lets the commander weight the main effort across a very wide frontage without physically moving launchers across contested terrain."
+        "q": "Why are long-range rockets held at corps level instead of being shared out to divisions?",
+        "a": "Held centrally, they can be switched to wherever the main effort is across a very wide front, without driving launchers across dangerous ground."
       },
       {
         "type": "choice",
         "entryId": "usa-org-mdtf",
-        "q": "Which systems does the MDTF employ to strike deep command and control nodes?",
+        "q": "What kind of targets do the longest-range US missile units aim at?",
         "options": [
-          "Typhon (SMRF) and the Long-Range Hypersonic Weapon",
-          "NMESIS and the G/ATOR radar",
-          "Switchblade 300 and 600",
-          "81mm and 120mm mortars"
+          "Enemy command and control centres deep behind the front",
+          "Enemy infantry in the next trench",
+          "Friendly supply depots",
+          "Aircraft already in flight"
         ],
         "answer": 0,
-        "why": "The MDTF uses the Strategic Mid-Range Fires (Typhon) system and the LRHW."
+        "why": "The task force uses long-range missiles to strike command and control centres deep in enemy territory."
       },
       {
         "type": "scenario",
         "entryId": "usa-org-corps-fab",
-        "situation": "A division JAGIC finds a target that is beyond the range of the division cannon.",
-        "q": "Where does the digital call for fire go?",
+        "situation": "A division spots a target beyond the reach of its own guns.",
+        "q": "Where does the request for fire go?",
         "options": [
-          "Up to the corps, where the Field Artillery Brigade answers it",
-          "Down to the nearest company FIST",
-          "To the Battlefield Coordination Detachment for the next ATO",
-          "To the Theatre Fires Command directly"
+          "Up to corps, whose rocket brigade can reach it",
+          "Down to a company fire support team",
+          "Into the air plan for three days' time",
+          "Straight to the theatre headquarters"
         ],
         "answer": 0,
-        "why": "The FAB answers digital calls for fire forwarded upward from a division JAGIC when the target exceeds division cannon range."
+        "why": "When a target is beyond the division's guns, the request goes up to the corps rocket brigade, which can reach it."
       }
     ]
   },
@@ -333,9 +321,9 @@ export const LESSONS = [
     "level": 1,
     "order": 5,
     "addedIn": "2026.11",
-    "title": "Liaison Between Components, and Deep Sensing",
-    "objective": "After this lesson you can name the liaison teams that link land, air and sea components and the two systems that feed them deep targets.",
-    "intro": "At theatre level most fire support is liaison work: making sure the air plan includes land targets, and that pilots understand the ground. Sensing systems supply the targets.",
+    "title": "Linking Land, Air and Sea",
+    "objective": "After this lesson you can explain why land forces place liaison teams with the air force and navy, and where deep targets come from.",
+    "intro": "Aircraft and ships can strike targets for the army, but only if their planners know what the army needs. Small liaison teams sit inside each other's headquarters to make that happen. The US is the worked example.",
     "entryIds": [
       "usa-org-bcd",
       "usaf-org-asoc",
@@ -347,72 +335,68 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "usa-org-bcd",
-        "situation": "An Army commander wants deep targets in the Air Tasking Order, and wants the Fire Support Coordination Line respected when air strikes are planned.",
-        "q": "Where should the liaison team that argues for those priorities be placed?",
+        "situation": "An army commander wants the air force to strike targets deep behind enemy lines, and to respect the army's safety lines when it does.",
+        "q": "Where should the army's liaison team work?",
         "options": [
-          "Inside the Air Operations Center, around the clock",
-          "Inside the division JAGIC",
-          "With the Field Artillery Brigade",
-          "In each Air Force wing"
+          "Inside the air force's operations centre, day and night",
+          "In the army division's headquarters",
+          "With the army's rocket brigade",
+          "At each air base in turn"
         ],
         "answer": 0,
-        "why": "The BCD collocates within the AOC on a 24-hour basis, so it can take part in all six stages of the Air Tasking Cycle."
+        "why": "Sitting inside the air operations centre around the clock lets the team argue for army targets at every stage of the air planning cycle."
       },
       {
         "type": "match",
         "entryId": "joint-org-gld",
-        "q": "Match each liaison element to where it works.",
+        "q": "Match each liaison team to its job.",
         "pairs": [
           [
-            "BCD",
-            "Army liaison inside the Air Operations Center"
+            "Army team in the air operations centre",
+            "Argues for army targets in the air plan"
           ],
           [
-            "GLD",
-            "Army personnel embedded in Air Force wings"
+            "Army team at an air force wing",
+            "Briefs pilots on the ground situation"
           ],
           [
-            "NALE",
-            "Naval and amphibious liaison in the AOC"
-          ],
-          [
-            "MARLE",
-            "Marine liaison in the AOC"
+            "Navy and Marine teams in the air operations centre",
+            "Speak for ships and amphibious forces"
           ]
         ]
       },
       {
         "type": "predict",
         "entryId": "joint-org-gld",
-        "q": "Digital systems already send pilots the coordinates. Why keep Ground Liaison Detachments to brief them in person?",
-        "a": "Digital targeting systems transmit coordinates but not context. The detachments give pilots the ground picture, which prevents fratricide and keeps every asset on one targeting plan."
+        "q": "Computers already send pilots the target coordinates. Why still brief them in person?",
+        "a": "Coordinates do not tell a pilot what is happening on the ground. An in-person brief gives the picture, which helps prevent hitting friendly troops and keeps everyone on one plan."
       },
       {
         "type": "choice",
         "entryId": "usa-eq-titan",
-        "q": "What happens before TITAN passes target data to AFATDS?",
+        "q": "A US system now combines sensor reports into target tracks automatically. What must happen before the guns receive a target?",
         "options": [
-          "It correlates the tracks itself, then a human validates them",
-          "The corps commander signs each target",
-          "The data waits for the next Air Tasking Order",
-          "Analysts cross-reference separate terminals by hand"
+          "A person checks and approves it",
+          "Nothing: it goes straight to the guns",
+          "It waits for the next day's air plan",
+          "A corps commander signs every target"
         ],
         "answer": 0,
-        "why": "TITAN correlates tracks autonomously and passes target data to the fires network once a human has validated it."
+        "why": "The system does the matching, but a human validates each target before it goes to the fire control network."
       },
       {
         "type": "scenario",
         "entryId": "joint-eq-hades",
-        "situation": "A corps must find mobile missile launchers deep inside an area-denial zone, and does not want to put manned aircraft inside the threat rings.",
-        "q": "Which sensing choice fits the entry?",
+        "situation": "Mobile missile launchers are hiding deep inside an area full of enemy air defences.",
+        "q": "How can a commander look for them without flying crewed aircraft over those defences?",
         "options": [
-          "A high-altitude jet such as HADES, looking in from standoff distance",
-          "The older RC-12X Guardrail turboprops, flown closer in",
-          "A counter-battery radar at the forward edge",
-          "A Ground Liaison Detachment briefing pilots"
+          "Use a high-flying surveillance jet that looks in from a distance",
+          "Fly slow aircraft low over the area",
+          "Move a ground radar to the front line",
+          "Send a liaison team to brief pilots"
         ],
         "answer": 0,
-        "why": "HADES stares deep from high altitude and standoff distance. The legacy turboprops lacked the altitude and speed to survive contested areas."
+        "why": "A jet flying high and far away can watch deep areas while staying out of reach of the air defences."
       }
     ]
   },
@@ -423,8 +407,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.11",
     "title": "Calling for Fire",
-    "objective": "After this lesson you can give the order of a call for fire and explain how drones change the way a target is found.",
-    "intro": "The call for fire is the basic procedure of every observer. Laser rangefinders and small drones have changed how it starts and how fast it ends.",
+    "objective": "After this lesson you can describe the parts of a request for fire and explain how drones change the way targets are found.",
+    "intro": "A request for fire, often called a call for fire, tells the guns who is asking, where the target is and what it is. Every army's observers learn a version of it. Drones and laser rangefinders have made it faster. The US is the worked example.",
     "entryIds": [
       "usa-ttp-cff",
       "usmc-ttp-nsfs",
@@ -435,59 +419,59 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "usa-ttp-cff",
-        "q": "Put the three transmissions of a US Army call for fire in order.",
+        "q": "A US Army call for fire is sent in three parts. Put them in order.",
         "steps": [
-          "Observer identification and warning order",
-          "Target location (grid, polar or shift)",
-          "Target description, method of engagement and control"
+          "Who is calling, with a warning that a request is coming",
+          "Where the target is",
+          "What the target is and how to attack it"
         ],
-        "why": "Six elements are sent in three transmissions, in this order."
+        "why": "The warning comes first so the guns can get ready while the details arrive."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-cff",
-        "q": "Why do observers try to fire for effect with the first round and skip adjusting rounds?",
-        "a": "Ranging rounds warn the enemy to take cover or displace within 60 seconds, and they expose the firing battery to enemy counter-battery radars."
+        "q": "Why do observers try to hit the target with the first rounds, instead of firing test rounds to adjust?",
+        "a": "Test rounds warn the enemy to take cover or move, often within a minute, and they let enemy radars find the guns."
       },
       {
         "type": "choice",
         "entryId": "usmc-ttp-nsfs",
-        "q": "What must a naval surface fire support call account for?",
+        "q": "Fire from a ship needs extra care. Why?",
         "options": [
-          "Ship movement, flat gun trajectories and line-of-fire safety corridors",
-          "The 72-hour air tasking cycle",
-          "Radar zones over friendly command posts",
-          "The position of the Fire Support Coordination Line only"
+          "The ship moves and its guns fire on a flat path, so safe firing lanes must be set",
+          "Ships may only fire at night",
+          "Ships use different maps from the army",
+          "Ships must wait for the air plan"
         ],
         "answer": 0,
-        "why": "A ship moves and its guns fire on a flat trajectory, so the call includes line-of-fire safety corridors."
+        "why": "A moving ship and a flat trajectory mean the request must include safe lanes for the rounds to pass through."
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-uas",
-        "situation": "A company FIST cannot see behind a ridge. A platoon small drone is overhead.",
-        "q": "How does the entry describe the workflow?",
+        "situation": "An observer cannot see a target behind a ridge. A small drone is flying overhead.",
+        "q": "How does the drone help?",
         "options": [
-          "Pull the drone video onto an ATAK tablet, mensurate the grid against digital terrain data, send a digital call for fire",
-          "Move an observer onto the highest hilltop",
-          "Ask the battalion TACP for a 9-line brief",
-          "Wait for a weapon-locating radar to find the target"
+          "Its video lets the team fix the target's location and send a digital request for fire",
+          "It carries the request to the guns by flying there",
+          "It removes the need to check that fire is safe",
+          "It jams the enemy's radios"
         ],
         "answer": 0,
-        "why": "Drone video replaces the exposed hilltop observer and removes line-of-sight blind spots."
+        "why": "The drone's video shows what is behind the ridge, so no observer has to climb an exposed hilltop."
       },
       {
         "type": "choice",
         "entryId": "usmc-ttp-uas",
-        "q": "In the Marine Corps, which unit has an organic small drone operator?",
+        "q": "The US Marine Corps puts a small-drone operator in every rifle squad. What does that change?",
         "options": [
-          "Every rifle squad",
-          "Only the battalion FSCC",
-          "Only the regimental FSCC",
-          "Only the artillery battery"
+          "Targets can be found at the lowest level and passed to the company fire support team",
+          "Every squad can now fire artillery itself",
+          "Squads no longer need radios",
+          "The company no longer needs a fire support team"
         ],
         "answer": 0,
-        "why": "Every Marine rifle squad includes a sUAS operator who feeds target data to the company FiST."
+        "why": "Each squad's drone operator feeds target information to the company fire support team."
       }
     ]
   },
@@ -498,8 +482,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.11",
     "title": "Clearing Fires and Sharing the Airspace",
-    "objective": "After this lesson you can tell permissive from restrictive measures and explain how shells and aircraft use the same sky.",
-    "intro": "Fires are only useful if they are fast and safe. Coordination measures and airspace rules are how both are achieved together.",
+    "objective": "After this lesson you can tell lines that free up fire from lines that restrict it, and explain how shells and aircraft share the sky safely.",
+    "intro": "Before firing, someone must check the rounds will not hit friendly troops or aircraft. This is called clearing fires. Lines and areas drawn on the map, called coordination measures, make the check faster. The US is the worked example.",
     "entryIds": [
       "usa-ttp-clearance",
       "usmc-ttp-airspace",
@@ -509,7 +493,7 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-ttp-clearance",
-        "q": "Which of these is a restrictive measure?",
+        "q": "Some map measures restrict fire to protect people or places. Which of these does that?",
         "options": [
           "No-Fire Area",
           "Coordinated Fire Line",
@@ -517,46 +501,46 @@ export const LESSONS = [
           "Free Fire Area"
         ],
         "answer": 0,
-        "why": "The restrictive measures are the Restrictive Fire Line, No-Fire Area and Restrictive Fire Area. The other three are permissive."
+        "why": "A No-Fire Area forbids fire into it. The other three free up fire."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-clearance",
-        "q": "How does a well-placed Coordinated Fire Line speed up fires?",
-        "a": "Artillery can engage targets beyond it, for example past a ridge or river, immediately and without waiting for voice clearance from the manoeuvre companies."
+        "q": "How does a well-placed Coordinated Fire Line speed up fire?",
+        "a": "Beyond the line, for example past a ridge or river, the guns may fire at once, without waiting to check with each friendly company by radio."
       },
       {
         "type": "scenario",
         "entryId": "usmc-ttp-airspace",
-        "situation": "A company FiST wants artillery and close air support on the same objective at the same time.",
-        "q": "What does the FAC or JTAC apply?",
+        "situation": "A company wants artillery fire and an air strike on the same objective at the same time.",
+        "q": "How are the shells and the aircraft kept apart?",
         "options": [
-          "Lateral separation or brief time windows",
-          "A halt to all artillery until the aircraft leave",
-          "A new Fire Support Coordination Line",
-          "A request to the DASC to compute gun data"
+          "By direction, or by short time windows for each",
+          "By stopping all artillery until the aircraft leave",
+          "By drawing a new safety line for the whole corps",
+          "By asking the air control centre to aim the guns"
         ],
         "answer": 0,
-        "why": "For example, the guns shoot north of the target while aircraft attack from south to north, or each gets a short time window."
+        "why": "For example, the guns fire north of the target while aircraft attack from the south, or each gets a short window of time."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-airspace",
-        "q": "Who manages airspace control measures in a US Army BCT?",
+        "q": "Why does a US brigade put its fires team and its aviation team together to manage airspace?",
         "options": [
-          "The BCT Fires Cell and the Brigade Aviation Element",
-          "The company FIST",
-          "The Battlefield Coordination Detachment",
-          "The Field Artillery Brigade"
+          "Shells, helicopters and drones use the same sky, so one plan must cover them all",
+          "So they can share vehicles",
+          "Because the aviation team aims the guns",
+          "Because the fires team flies the helicopters"
         ],
         "answer": 0,
-        "why": "They manage ACAs, ROZs and coordinating altitudes through TAIS and AFATDS."
+        "why": "Together they manage the areas and heights each user may fly or fire through, using the same digital systems."
       },
       {
         "type": "predict",
         "entryId": "usmc-ttp-airspace",
-        "q": "Why rely on procedural rules for separation?",
-        "a": "High-angle 155mm trajectories reach above 30,000 ft. Procedural lateral and altitude rules allow uninterrupted combined-arms fires even under heavy EW jamming."
+        "q": "Why use fixed rules, such as set heights and lanes, to keep shells and aircraft apart?",
+        "a": "Shells can climb above 30,000 feet. Fixed rules keep working even when the enemy jams the radios."
       }
     ]
   },
@@ -566,9 +550,9 @@ export const LESSONS = [
     "level": 2,
     "order": 3,
     "addedIn": "2026.11",
-    "title": "Radar Zones, Signatures and Asking Upward",
-    "objective": "After this lesson you can explain radar zones, how a fires cell hides its emissions, and how a request climbs the echelons.",
-    "intro": "A fires cell protects its own force with radar zones, protects itself by staying quiet, and gets what it lacks by asking the echelon above.",
+    "title": "Radar Zones, Staying Hidden and Asking for Help",
+    "objective": "After this lesson you can explain how radar zones protect a force, why fires teams limit their radio use, and how a request for a distant sensor climbs the levels.",
+    "intro": "Radars that spot incoming shells are told which areas matter most. Fires teams also hide their own radio signals, and ask higher headquarters for sensors they do not have. The US is the worked example.",
     "entryIds": [
       "usa-ttp-radar",
       "usmc-ttp-ew",
@@ -583,48 +567,48 @@ export const LESSONS = [
         "pairs": [
           [
             "Critical Friendly Zone",
-            "Protects friendly manoeuvre units and command posts"
+            "Protects key friendly troops and command posts first"
           ],
           [
             "Call for Fire Zone",
-            "Covers suspected enemy battery positions"
+            "Covers places where enemy guns are expected"
           ],
           [
-            "AN/TPQ-53",
-            "Detects incoming shells and gives the point of origin"
+            "Weapon-locating radar",
+            "Spots incoming shells and works out where they were fired from"
           ]
         ]
       },
       {
         "type": "choice",
         "entryId": "usmc-ttp-ew",
-        "q": "How do Marine FiSTs and FSCCs manage their signature?",
+        "q": "How can a fires team avoid being found through its radio signals?",
         "options": [
-          "Directional antennas, remoted transceivers, brief encrypted data bursts and pre-planned analog schedules",
-          "Large tented operations centres with more radios",
-          "Continuous high-power voice transmission",
-          "Keeping all radars radiating to mask the radios"
+          "Send short coded bursts through aerials pointed away from the enemy, from small dispersed teams",
+          "Talk for longer and more loudly",
+          "Work from larger command tents",
+          "Keep every radar switched on to hide the radios"
         ],
         "answer": 0,
-        "why": "These measures, with physical dispersion, replace large command posts with small, mobile, low-signature teams."
+        "why": "Short bursts, pointed aerials and small dispersed teams leave little signal for the enemy to find."
       },
       {
         "type": "predict",
         "entryId": "usmc-ttp-ew",
-        "q": "Why is emission control treated as a matter of survival?",
-        "a": "Peer coastal and shore sensors immediately target high-power radio emitters with long-range rockets or loitering munitions."
+        "q": "Why is staying radio-quiet treated as a matter of life or death?",
+        "a": "A capable enemy detects strong radio signals and quickly strikes them with long-range rockets or loitering munitions."
       },
       {
         "type": "order",
         "entryId": "joint-ttp-collection",
-        "q": "A division needs to look 100 km deep. Put the request in order.",
+        "q": "A division needs to see 100 km behind enemy lines. Put its request for help in order.",
         "steps": [
-          "The need is beyond the reach of the division tactical drones",
-          "The division submits a Collection Requirement to corps",
-          "Corps lacks the assets and passes the request to theatre",
-          "The BCD advocates for Air Force ISR support through the ATO"
+          "The division's own drones cannot reach that far",
+          "The division asks corps for collection",
+          "Corps has no suitable sensor, so it asks theatre",
+          "The army's liaison team asks the air force for a surveillance flight"
         ],
-        "why": "Scarce strategic sensors are validated up the hierarchy so they are not spent on tactical targets."
+        "why": "Scarce long-range sensors are approved level by level, so they are not used up on short-range targets."
       }
     ]
   },
@@ -634,9 +618,9 @@ export const LESSONS = [
     "level": 2,
     "order": 4,
     "addedIn": "2026.11",
-    "title": "Joint Targeting",
-    "objective": "After this lesson you can list the six phases of the Joint Targeting Cycle and say when it is compressed.",
-    "intro": "Joint targeting ties every strike to the commander's objectives. It is deliberate by design, with a fast lane for targets that will not wait.",
+    "title": "Choosing Targets Across the Force",
+    "objective": "After this lesson you can describe the steps for choosing and striking targets, and explain why there is a fast lane for targets that will not wait.",
+    "intro": "Every strike should serve the commander's aim. A step-by-step targeting cycle makes sure it does. It is slow on purpose, so there is a fast lane for targets that will move soon. The US joint targeting cycle is the worked example.",
     "entryIds": [
       "joint-ttp-jtc",
       "joint-ttp-atc",
@@ -646,49 +630,49 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "joint-ttp-jtc",
-        "q": "Put the six phases of the Joint Targeting Cycle in order.",
+        "q": "Put the six steps of the targeting cycle in order.",
         "steps": [
-          "Commander's objectives",
-          "Target development and prioritisation",
-          "Capabilities analysis",
-          "Commander's decision",
-          "Mission planning",
-          "Combat assessment"
+          "The commander sets the aim",
+          "Find the targets and rank them",
+          "Match weapons to the targets",
+          "The commander decides",
+          "Plan the strikes",
+          "Check the results"
         ],
-        "why": "Phase 2 produces the Joint Integrated Prioritized Target List."
+        "why": "Each step depends on the one before: no ranking without an aim, no plan without a decision."
       },
       {
         "type": "choice",
         "entryId": "joint-ttp-atc",
-        "q": "How long is the planning process that produces the Air Tasking Order?",
+        "q": "What does an air tasking order do?",
         "options": [
-          "72 hours",
-          "24 hours",
-          "48 hours",
-          "96 hours"
+          "Tells each aircraft which target to strike and when",
+          "Sets the pay of air crews",
+          "Orders new aircraft from industry",
+          "Gives the weather forecast"
         ],
         "answer": 0,
-        "why": "The air tasking cycle is a six-stage, 72-hour process."
+        "why": "The air tasking order is the detailed daily plan that says which aircraft strike which targets."
       },
       {
         "type": "predict",
         "entryId": "joint-ttp-atc",
-        "q": "Why does the air tasking cycle need 72 hours?",
-        "a": "Aircraft need long lead times for maintenance, munition loading and airspace routing. The cycle gives the predictability needed to run a theatre-wide air campaign."
+        "q": "Why is the air tasking order planned about 72 hours ahead?",
+        "a": "Aircraft need time for maintenance, loading weapons and planning safe routes. Planning ahead makes a campaign with many aircraft predictable."
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-tst",
-        "situation": "A sensor finds a mobile ballistic missile launcher outside the 72-hour cycle. An Army MDTF can hit it with a Typhon missile faster than the Air Force can route a jet.",
+        "situation": "A sensor finds a mobile missile launcher that will move soon. A ground missile unit can hit it faster than an aircraft can be sent.",
         "q": "What happens?",
         "options": [
-          "The cycle is compressed and the MDTF is given immediate clearance",
-          "The target is added to the next Air Tasking Order",
-          "The strike waits for the Joint Targeting Coordination Board",
-          "The division cannon battalion engages"
+          "The steps are compressed and the fastest shooter is cleared to fire",
+          "The target waits for the next air tasking order",
+          "The strike waits for the next planning meeting",
+          "A short-range gun tries to reach it"
         ],
         "answer": 0,
-        "why": "Dynamic targeting compresses the six phases so the fastest available shooter engages a fleeting target."
+        "why": "For targets that will not wait, the cycle is compressed so the fastest available shooter can strike."
       }
     ]
   },
@@ -699,83 +683,94 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.11",
     "title": "How They Train, and Why",
-    "objective": "After this lesson you can outline the training pipeline of each service and give the reason behind its design.",
-    "intro": "Training design shows what a force values. The Army cross-trains gunners and observers; the Marine Corps makes everyone an infantry leader first.",
+    "objective": "After this lesson you can explain how training choices shape what a fire support team can do, and weigh one alternative.",
+    "intro": "How an army trains its observers shows what it values. The US Army trains its artillery officers on the guns and as observers; the US Marine Corps makes every officer an infantry leader first.",
     "entryIds": [
       "usa-trn-13f",
       "usa-trn-jfo",
       "usmc-trn-0861",
-      "joint-trn-pc"
+      "joint-trn-pc",
+      "aus-trn-school"
     ],
     "exercises": [
       {
         "type": "match",
         "entryId": "usa-trn-13f",
-        "q": "Match each course to its length.",
+        "q": "Match each US training choice to what it gives the team.",
         "pairs": [
           [
-            "13F Advanced Individual Training",
-            "13 weeks"
+            "Artillery officers learn both the guns and observer work",
+            "They know what the guns can and cannot do"
           ],
           [
-            "Field Artillery Basic Officer Leader Course",
-            "About 19 weeks"
+            "Marine officers first attend infantry officer training",
+            "They fit easily into an infantry company"
           ],
           [
-            "Joint Fires Observer course",
-            "10 training days"
-          ],
-          [
-            "The Basic School",
-            "26 weeks"
+            "Observers pass a joint course and stay current",
+            "Pilots can trust their target locations"
           ]
         ]
       },
       {
         "type": "predict",
         "entryId": "usmc-trn-0861",
-        "q": "Why does every Marine artillery officer and Aviator FAC attend The Basic School first?",
-        "a": "It creates shared infantry tactical fluency, which lets the FiST integrate inside a Marine rifle company."
+        "q": "Why does every US Marine artillery officer and air controller train as an infantry officer first?",
+        "a": "They learn to think like the infantry they support, so the fire support team fits inside a rifle company."
       },
       {
         "type": "choice",
         "entryId": "usa-trn-13f",
-        "q": "Why are 13A officers trained in both fire direction and FIST duties?",
+        "q": "Why are US artillery officers trained both to aim the guns and to work as observers?",
         "options": [
-          "So that FSOs understand the ballistic limits of the supporting batteries",
-          "So that they can replace the TACP",
-          "So that they can hold JTAC certification",
-          "So that they can command a mortar platoon"
+          "So observers understand what the guns can and cannot do",
+          "So they can replace the air force controllers",
+          "So they can clear aircraft to attack",
+          "So they can command a mortar platoon"
         ],
         "answer": 0,
-        "why": "An FSO who has worked the gun line knows what the battery can and cannot do."
+        "why": "An officer who has worked on the guns knows what the battery can do when asking it for fire."
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-jfo",
-        "situation": "A remote JTAC and an Air Force pilot receive coordinates and a laser mark from an Army observer they have never worked with.",
-        "q": "What lets them rely on that observer’s data?",
+        "situation": "A pilot receives a target location and a laser mark from an army observer the pilot has never worked with.",
+        "q": "What lets the pilot rely on that observer?",
         "options": [
-          "A joint-audited standard, so pilots and remote JTACs can rely on an Army observer's coordinates and laser mark",
-          "Authority to grant weapons release",
-          "Command of the battalion TACP",
-          "Exemption from currency requirements"
+          "The observer has passed a joint course with a shared standard and stays current",
+          "The observer has authority to order the pilot to fire",
+          "The observer commands the air force team",
+          "Observers never need refresher training"
         ],
         "answer": 0,
-        "why": "The course is governed by a joint Memorandum of Agreement and requires recurring currency."
+        "why": "A joint standard, checked by the services together, lets pilots and controllers trust any qualified observer's data."
       },
       {
         "type": "choice",
         "entryId": "joint-trn-pc",
-        "q": "Which command and control ecosystem does Project Convergence test heavily?",
+        "q": "Why is the US Army testing one shared data network for fires?",
         "options": [
-          "Next-Gen Command and Control (NGC2)",
-          "The Target Hand-off System",
-          "The Call for Fire Trainer",
-          "The Air Tasking Order"
+          "So target data no longer sits in separate systems that slow down strikes",
+          "To replace the guns",
+          "To train observers faster",
+          "To cut the number of radios"
         ],
         "answer": 0,
-        "why": "NGC2 is an integrated data layer meant to remove the data silos that delayed dynamic targeting."
+        "why": "Separate systems that could not share data delayed strikes on fleeting targets; one data layer removes that delay."
+      },
+      {
+        "type": "scenario",
+        "entryId": "aus-trn-school",
+        "situation": "Guided comparison. Australia trains its artillery soldiers, observers and officers at one School of Artillery, with courses on new guns and drones there too. Its army is much smaller than the US Army.",
+        "q": "What does Australia gain from one school for all artillery trades?",
+        "options": [
+          "One standard for gunnery, communications and safety across a small army",
+          "Cheaper ammunition",
+          "No need for observers",
+          "Faster promotion for officers"
+        ],
+        "answer": 0,
+        "why": "With every trade trained in one place, gunnery, communications and range safety stay to one standard across the whole army."
       }
     ]
   },
@@ -786,64 +781,65 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.11",
     "title": "Ukraine: Drones, Jamming and Survival",
-    "objective": "After this lesson you can explain three changes the war in Ukraine forced on observers, radars and command posts.",
-    "intro": "Ukraine is the largest test of fire support in decades. Its lessons are already written into US Army and Marine Corps change programmes.",
+    "objective": "After this lesson you can explain three ways the war in Ukraine changed observers, radars and command posts, and why Ukraine places observers differently.",
+    "intro": "Ukraine is the largest test of fire support in decades. Drones, jamming and fast counter-fire changed old habits, and other armies are now changing too.",
     "entryIds": [
       "les-ukraine-uas",
       "les-ukraine-ew",
       "les-ukraine-cb",
-      "usa-les-survivability"
+      "usa-les-survivability",
+      "ukr-ttp-three-zones"
     ],
     "exercises": [
       {
         "type": "choice",
         "entryId": "les-ukraine-uas",
-        "q": "How far did sensor-to-shooter timelines compress?",
+        "q": "Drone video linked to tablets changed how fast a target can be struck after it is seen. Roughly how fast now?",
         "options": [
-          "From 10 to 20 minutes down to 1 to 3 minutes",
-          "From 72 hours down to 24 hours",
-          "From 60 seconds down to 10 seconds",
-          "From 1 hour down to 30 minutes"
+          "In 1 to 3 minutes, down from 10 to 20",
+          "In a day, down from three days",
+          "In 10 seconds, down from a minute",
+          "In 30 minutes, down from an hour"
         ],
         "answer": 0,
-        "why": "Drone feeds linked to tablet command and control applications brought the loop down to 1 to 3 minutes."
+        "why": "Drone feeds linked straight to tablets cut the time from seeing a target to hitting it to a few minutes."
       },
       {
         "type": "order",
         "entryId": "les-ukraine-cb",
-        "q": "Put the cross-cueing of a weapon-locating radar in order.",
+        "q": "A radar and a drone work together to find enemy guns. Put the steps in order.",
         "steps": [
-          "Acoustic or incoming-fire sensors cue the radar",
-          "The radar radiates in a short burst",
-          "The raw grid goes at once to a tactical UAS",
-          "The UAS confirms the target visually before the guns fire"
+          "Other sensors hear incoming fire and alert the radar",
+          "The radar switches on for a short burst",
+          "The radar's location for the enemy gun goes at once to a drone",
+          "The drone confirms the target before the guns fire"
         ],
-        "why": "Short bursts protect the radar, and visual confirmation saves ammunition on batteries that have already moved."
+        "why": "Short bursts protect the radar from being found, and the drone check saves ammunition on guns that have already moved."
       },
       {
         "type": "predict",
         "entryId": "les-ukraine-ew",
-        "q": "Why did fires cells break large operations centres into small, buried, dispersed nodes?",
-        "a": "Russian EW arrays geolocated unencrypted or continuous radio emitters at command posts and observation posts, and cued rocket and Lancet strikes onto them."
+        "q": "Why did fires teams break large command posts into small, buried, spread-out ones?",
+        "a": "Enemy electronic warfare found command posts by their radio signals, then aimed rockets and loitering munitions at them."
       },
       {
         "type": "scenario",
         "entryId": "les-ukraine-ew",
-        "situation": "Heavy GPS jamming is degrading GPS-only precision munitions.",
-        "q": "What does the entry say this forced?",
+        "situation": "Heavy jamming is stopping GPS-guided shells from working well.",
+        "q": "What did that force gunners to do?",
         "options": [
-          "Reliance on inertial or unassisted cannon fire",
-          "A halt to all artillery fire",
-          "A switch to continuous voice radio",
-          "Moving radars closer to the front"
+          "Rely on shells guided without GPS, or on ordinary unguided fire",
+          "Stop firing altogether",
+          "Switch to constant voice radio",
+          "Move their radars closer to the front"
         ],
         "answer": 0,
-        "why": "Munitions such as Excalibur were degraded, forcing reliance on inertial and unassisted fire."
+        "why": "When GPS is jammed, guided shells that depend on it lose accuracy, so gunners fall back on other guidance or unguided fire."
       },
       {
         "type": "choice",
         "entryId": "usa-les-survivability",
-        "q": "Which paradigm is the US Army adopting for command posts?",
+        "q": "Which motto sums up how command posts must now behave?",
         "options": [
           "Hide, sense, shoot, move",
           "Mass, hold, fire, assess",
@@ -851,7 +847,21 @@ export const LESSONS = [
           "Centralise, harden, radiate, wait"
         ],
         "answer": 0,
-        "why": "Large command nodes with heavy radio signatures were rapidly destroyed in Ukraine."
+        "why": "In Ukraine, large command posts with strong radio signals were found and destroyed quickly."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ukr-ttp-three-zones",
+        "situation": "Guided comparison. US doctrine puts a fire support team with each company. Ukrainian units mostly do not: drones send video to command posts, where targets are confirmed and fire is approved.",
+        "q": "Why does Ukraine's approach make sense in its war?",
+        "options": [
+          "Drones watch the front all the time, so a forward observer adds little and is easily found",
+          "Ukraine has no artillery officers",
+          "Command posts are never attacked",
+          "Forward observers are not allowed by law"
+        ],
+        "answer": 0,
+        "why": "With drones overhead all the time, the command post sees more than a forward observer could, and the observer would be exposed."
       }
     ]
   },
@@ -862,8 +872,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.11",
     "title": "Other Theatres: Karabakh, Gaza and the Pacific",
-    "objective": "After this lesson you can state one fire support lesson from each of three other theatres.",
-    "intro": "Three further cases, each with a different problem: an entrenched defender, a dense city and a maritime theatre.",
+    "objective": "After this lesson you can state one fire support lesson from each of three other wars or theatres.",
+    "intro": "Three more cases, each with a different problem: dug-in defenders watched by drones, a crowded city, and a war at sea fought from land.",
     "entryIds": [
       "les-nk-2020",
       "les-gaza-2023",
@@ -873,42 +883,42 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "les-nk-2020",
-        "situation": "You hold entrenched positions with camouflaged trenches and static guns. The opponent flies reconnaissance drones over your rear area and pairs them with accurate artillery.",
-        "q": "What does the Karabakh case say about your position?",
+        "situation": "You hold dug-in positions with camouflaged trenches and guns that do not move. The enemy flies drones over you all day and links them to accurate artillery.",
+        "q": "What does the 2020 Nagorno-Karabakh war suggest about your position?",
         "options": [
-          "Static observation posts and earth cover will not protect it once the opponent holds the air picture",
-          "Camouflage alone keeps it safe from cued artillery",
-          "Naval gunfire is the main threat",
-          "Only hypersonic missiles can find it"
+          "Camouflage and earth cover will not save it once the enemy controls the air above",
+          "Camouflage alone keeps it safe",
+          "Ships are the main threat",
+          "Only hypersonic missiles could find it"
         ],
         "answer": 0,
-        "why": "The UAS gave persistent observation and cued artillery onto camouflaged trenches and static guns. Static OPs and overhead cover fail against local aerial sensor dominance."
+        "why": "Drones watched the battlefield constantly and guided artillery onto trenches and guns, so staying still and dug in was no longer enough."
       },
       {
         "type": "predict",
         "entryId": "les-nk-2020",
-        "q": "What did Nagorno-Karabakh show about static positions?",
-        "a": "Static ground observation posts and overhead earth cover fail when the opponent achieves local aerial sensor dominance."
+        "q": "Why do observation posts that stay in one place fail when the enemy has drones overhead all the time?",
+        "a": "The drones find them and guide fire onto them. Earth cover does not help once the enemy can watch from above all day."
       },
       {
         "type": "scenario",
         "entryId": "les-gaza-2023",
-        "situation": "A company fights through rubble and tunnels. Friendly and enemy units hold adjacent buildings, and artillery or air strikes must land within tens of metres.",
-        "q": "Which control approach does the entry describe?",
+        "situation": "A company fights through rubble and tunnels. Friendly and enemy troops hold buildings next to each other, and fire must land within tens of metres.",
+        "q": "How is fire controlled safely?",
         "options": [
-          "Fire support and air controllers in the company or battalion HQ, using shared building-numbered maps and drone feeds",
-          "Linear phase lines set at brigade level",
-          "Clearance by the theatre headquarters for each round",
-          "Waiting for the next Air Tasking Order"
+          "Fire support and air controllers work at company or battalion, with shared numbered building maps and drone video",
+          "Brigade draws long lines across the city",
+          "The theatre headquarters approves every round",
+          "Fire waits for the next air tasking order"
         ],
         "answer": 0,
-        "why": "Traditional linear phase lines cannot separate units in adjacent buildings or underground levels, so control moved down to company and battalion level."
+        "why": "Lines on a map cannot separate troops in neighbouring buildings or underground, so control moves down to company and battalion."
       },
       {
         "type": "predict",
         "entryId": "joint-les-indopac",
-        "q": "Why base sea-denial missiles on land?",
-        "a": "It imposes severe asymmetric costs on adversary navies. Mobile launchers dispersed across archipelagos are far harder to detect than multi-billion-dollar surface ships."
+        "q": "Why put anti-ship missiles on land instead of on more ships?",
+        "a": "Mobile launchers spread across islands are much harder to find than large ships, and they make an enemy navy's operations very costly."
       }
     ]
   },
