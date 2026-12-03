@@ -2065,7 +2065,7 @@ function TimelineBody({ cf, rows, nums, Marker }) {
 }
 
 // A conflict's case study: one dropdown per part, every line with numbered source links.
-const STUDY_PARTS = [['timeline', 'Timeline'], ['forces', 'Forces and Systems'], ['how', 'How Fires Were Used'], ['lessons', 'Lessons Published'], ['harm', 'Civilian Harm and the Law of Armed Conflict']];
+const STUDY_PARTS = [['timeline', 'Timeline'], ['forces', 'Forces and Systems'], ['how', 'How Fires Were Used'], ['lessons', 'Lessons Published'], ['harm', 'Civilian Harm and the Law of Armed Conflict'], ['takeaways', 'Key Takeaways (Analysis)']];
 function CaseStudy({ cf }) {
   const { t } = useApp();
   const [open, setOpen] = useRemembered('conflict.open.' + cf.id, []);
@@ -2100,6 +2100,7 @@ function CaseStudy({ cf }) {
                 return (
                   <li key={i} className="text-sm sm:text-base leading-relaxed max-w-[70ch]">
                     {head && <div className="font-semibold mt-1">{head}</div>}
+                    {r.h && <div className="font-semibold">{r.h}</div>}
                     <span>{r.t}</span>
                     {nums[i].map((n) => <Marker key={n} n={n} />)}
                   </li>
@@ -2107,7 +2108,8 @@ function CaseStudy({ cf }) {
               });
               return (
                 <div className="px-4 pb-4">
-                  {k === 'timeline' ? <TimelineBody cf={cf} rows={rows} nums={nums} Marker={Marker} /> : <ul className="space-y-2.5">{items}</ul>}
+                  {k === 'takeaways' && <p className={`mb-3 text-sm ${t.muted}`}>Our reading of this case study for learners, drawn only from the parts above. Lessons Published shows what the armies and research institutes concluded themselves.</p>}
+                  {k === 'timeline' ? <TimelineBody cf={cf} rows={rows} nums={nums} Marker={Marker} /> : <ul className={k === 'takeaways' ? 'space-y-3' : 'space-y-2.5'}>{items}</ul>}
                   <div className={`mt-4 pt-3 border-t text-sm ${t.border} ${t.muted}`}>
                     <button type="button" aria-expanded={showSrc} className="font-semibold inline-flex items-center gap-1" onClick={() => setSrcOpen(showSrc ? srcOpen.filter((x) => x !== k) : srcOpen.concat(k))}>
                       Sources ({list.length}) <ChevronDown size={14} className={showSrc ? 'rotate-180' : ''} />
@@ -2124,7 +2126,7 @@ function CaseStudy({ cf }) {
                             </li>
                           ))}
                         </ol>
-                        <p className={`mt-2 text-xs ${t.faint}`}>Quotes checked word for word. A label means the source speaks for one side.</p>
+                        <p className={`mt-2 text-xs ${t.faint}`}>Every quote was checked word for word against its page. A label marks a source that speaks for one side: a party to the conflict, an advocacy group, a blog or opinion site, state media or a user-uploaded copy. Read it as that side's account and weigh it against the other sources.</p>
                       </>
                     )}
                   </div>

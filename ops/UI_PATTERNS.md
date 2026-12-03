@@ -7,6 +7,7 @@ One way to show each kind of thing, everywhere in the app (owner, 3 Dec 2026, P4
 | Sources on a card (entry, news item, Artillery in Context card) | Foot of the card under a rule: **Sources (N) · as of YYYY-MM ⌄**, folded; each source = italic underlined title (publisher, year) | `SourcesFold` |
 | Sources for numbered text (conflict case study) | `[n]` after the line; tapping it opens **Sources (N) ⌄** and scrolls to item n; one-side sources carry a label (P45) | `CaseStudy` |
 | Related entries | **Related (N) ⌄**, folded; grouped under each army's flag and name; general lessons under "General lessons" | `RelatedLinks` |
+| Case-study takeaways | Last part 'Key Takeaways (Analysis)': bold head, one or two sentences, [n] sources of the lines it rests on; a line says how it differs from Lessons Published | `CaseStudy` |
 | Sections a learner opens | Bordered card, title left, count and chevron right, closed by default (What's New releases and topics, case-study parts) | — |
 | Timelines | Vertical line with dots; dates only until tapped; tapped date turns amber and opens its text (Artillery in Context, conflict Timeline) | `ContextTimeline`, `TimelineBody` |
 | What / How / Why blocks | Coloured left rule and label; How and Why fold to "N points · tap to read" | `Block` |
