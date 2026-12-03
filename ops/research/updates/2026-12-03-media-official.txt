@@ -1,0 +1,260 @@
+VERIFICATION (Claude, 3 Dec 2026) — every link opened before use.
+USED (page loads, shows the system, official publisher): JETS x2 (DVIDS), XM1180 x1 (DVIDS), ATLAS II x2 (DVIDS), AS4000 (ads-sa.co.za), SAFARI (army.gov.sg). Added as `op` links, not copied images.
+REJECTED: army.mil/article/115849 is a Thanksgiving message, not the Profiler; army.mil/article/296225 403; tecnesis.es, btdmonline.my, gmv.com, stengg.com, defencepioneer.sg (4 pages) all 404; roe.ru TLS error; len.co.id refused; beritatenteradarat.com.my does not resolve.
+REJECTED VIDEO: youtube kMH_1cwQELI is "SAF Day Parade 2021 Highlights", not "SG Army's New Sense and Strike Capabilities" as reported.
+NOTHING OFFICIAL FOUND (per report): WS-35, GP155/GP1, FCCS, Truck Mounted Gun, Precision Land Shooter.
+----- original report below -----
+JETS Joint Effects Targeting System, handheld target location device (US Army; maker Leonardo DRS)
+
+Official Images:
+1. Page Title: PEO Soldier Senior Enlisted Advisor Demos Joint Effects Targeting System
+   Publisher: DVIDS (Defense Visual Information Distribution Service) / Program Executive Officer (PEO) Soldier, U.S. Army (U.S. Army photo by Jason Amadi)
+   Date / Year: February 9, 2023 (taken); February 16, 2023 (posted) / 2023
+   Caption (word for word): Master Sgt. Ryan Becker, senior enlisted advisor for Product Manager Soldier Precision Targeting Devices within Program Executive Officer (PEO) Soldier, introduces Soldiers to the Joint Effects Targeting System outside the Sergeants Major (SGM) Academy at the PEO Soldier SGM Road Show in Fort Bliss, TX, Feb. 9. The SGM Road Show is an annual event that educates Soldiers and leaders about PEO Soldier's mission and future plans related to enhancing warfighting ability and combat overmatch. The displays at this year's event included personal protective equipment, individual and crew-served weapons, Soldier-borne sensors, and Nett Warrior.
+   Link: https://www.dvidshub.net/image/7637020/peo-soldier-senior-enlisted-advisor-demos-joint-effects-targeting-system
+
+2. Page Title: 2BCT trains on new targeting system
+   Publisher: DVIDS / 2nd Brigade Combat Team, 82nd Airborne Division, U.S. Army (photo by Staff Sgt. Andrew Mallett)
+   Date / Year: December 14, 2021 (taken); December 15, 2021 (posted) / 2021
+   Caption (word for word): Paratroopers assigned to 2nd Brigade Combat Team were trained on the new Joint Effects Targeting System - Target Locating Designating System(JETS-TLDS) on December 15, 2021 at Fort Bragg, NC. The system allows our soldiers to detect, recognize and precisely engage targets out to a range of 2500 meters. This new technology will greatly increase effectiveness on the battlefield.
+   Link: https://www.dvidshub.net/image/6980960/2bct-trains-new-targeting-system
+
+Official Videos:
+No official videos specifically featuring JETS found on DVIDS, army.mil, defense.gov, U.S. Army/PEO Soldier, or Leonardo DRS official channels.
+
+
+XM1180 Cannon-Delivered Area Effects Munition, C-DAEM, 155mm (US Army)
+
+Official Images:
+1. Page Title: Hit to kill: Guided munition tested at U.S. Army Yuma Proving Ground
+   Publisher: DVIDS / U.S. Army Yuma Proving Ground (photo by Ana Henderson; Photo ID 10032655, VIRIN 260818-O-WH463-2852)
+   Date / Year: August 18, 2026 (taken); October 20, 2026 (posted) / 2026
+   Caption (word for word): Yuma Test Center personnel along with teams from Project Manager Combat Ammunition Systems, DEVCOM-Armaments Center, Raytheon, and other organizations recently tested the technology for the XM1180 Cannon-Delivered Area Effects Munition Armor's Program on three 155-mm XM1180 Hit-to-kill prototype munitions.
+   Link: https://www.dvidshub.net/image/10032655/hit-kill-guided-munition-tested-us-army-yuma-proving-ground
+   (Also published on the official U.S. Army website, 2026: https://www.army.mil/article/296225/hit_to_kill_guided_munition_tested_at_u_s_army_yuma_proving_ground)
+
+Official Videos:
+No official videos of XM1180 C-DAEM found on DVIDS, army.mil, defense.gov, or official U.S. Army/DEVCOM/Yuma Proving Ground/Raytheon channels.
+
+
+ATLAS II All-Terrain Lifter Army System forklift (US Army)
+
+Official Images:
+1. Page Title: 16th CAB Receives Army's Newest ATLAS II Forklifts
+   Publisher: DVIDS / 16th Combat Aviation Brigade, U.S. Army (Courtesy Photo by Dexter Jones; Photo ID 389294, VIRIN 110324-A-7640V-023)
+   Date / Year: March 21, 2011 (taken); April 13, 2011 (posted) / 2011
+   Caption (word for word): Soldiers engage in the hands-on portion of ATLAS II operator training held on Fort Wainwright during the week of March 21. With a telescopic boom that can extend forward and upwards from the vehicle, the ATLAS II is also known as a telehandler – lifting and moving loads over obstacles, to and from places unreachable by a conventional forklift. (Photo by Dexter Jones)
+   Link: https://www.dvidshub.net/image/389294/16th-cab-receives-armys-newest-atlas-ii-forklifts
+
+2. Page Title: Conex box move
+   Publisher: DVIDS / 82nd Airborne Division, U.S. Army (U.S. Army photo by Sgt. Michelle Blesam; Photo ID 4886131)
+   Date / Year: November 1, 2018 (taken); November 8, 2018 (posted) / 2018
+   Caption (word for word): Spc. Steven Steedley (right), a 122nd Aviation Support Battalion, 82nd Combat Aviation Brigade, 82nd Airborne Division transportation specialist, moves a conex box with an All-Terrain Lifter, Army System II (ATLAS) variable-reach forklift while Staff Sgt. Luis Gonzalez (left), a 122nd ASB, 82nd CAB, 82nd Abn. Div. transportation sergeant, ground guides on Nov. 1, 2018 at Fort Bragg, North Carolina. U.S. Northern Command is providing military support to the Department of Homeland Security and U.S. Customs and Border Protection to secure the southern border of the United States.
+   Link: https://www.dvidshub.net/image/4886131/conex-box-move
+
+Official Videos:
+No official videos specifically identified as ATLAS II found on DVIDS, army.mil, defense.gov, or JLG official channels (DVIDS Video ID 830814 identifies only the earlier/general "All-Terrain Lifting Army System (ATLAS) forklift" and is excluded).
+
+
+AN/TMQ-52 Profiler meteorological system (US Army)
+
+Official Images:
+1. Page Title: The Other Snowball Effect
+   Publisher: U.S. Army / U.S. Army Acquisition Support Center (Army AL&T Magazine, army.mil; photo by SGT John Couffer, 1/1 CAV Public Affairs)
+   Date / Year: November 26, 2013 (October-December 2013 issue) / 2013
+   Caption (word for word): The Profiler Block III, basically a software application hosted on a laptop computer, can autonomously provide meteorological data messages to the AFATDS system upon request. Here, PFC Sedric Lakey, a fire support specialist assigned to 1st Brigade Combat Team, 1st Cavalry Division (1/1 CAV), performs tasks on AFATDS during a Mission Command Systems Integration training exercise March 5 at Fort Hood, TX.
+   Link: https://www.army.mil/article/115849/the_other_snowball_effect
+   (Direct image file returned in search: https://api.army.mil/e2/c/images/2013/11/26/322279/original.jpg. Note: This official article covers the AN/TMQ-52 Profiler and its Block III laptop evolution, though the photograph specifically depicts a Soldier operating AFATDS receiving Profiler Block III meteorological data; no standalone public official photograph of the HMMWV-mounted AN/TMQ-52 shelter/sensor hardware was found on DVIDS, army.mil, defense.gov, or Smiths Detection.)
+
+Official Videos:
+No official videos found on DVIDS, army.mil, defense.gov, U.S. Army YouTube, or Smiths Detection official channels.
+
+
+1V12 Mashina-M artillery fire control vehicle set (Russia)
+
+Official Images:
+1. Page Title: Машина-М (Комплекс автоматизированного управления огнем дивизиона (батареи) самоходной артиллерии сухопутных войск (индекс 1В12-3))
+   Publisher: JSC Rosoboronexport (АО «Рособоронэкспорт», Rostec State Corporation)
+   Date / Year: Not dated on catalog page (site copyright 2026)
+   Caption / Catalog label (word for word): Машина-М. Комплекс автоматизированного управления огнем дивизиона (батареи) самоходной артиллерии сухопутных войск (индекс 1В12-3)
+   Link: https://roe.ru/catalog/suhoputnye-voyska/kompleksy-sredstv-avtomatizirovannogo-upravleniya-ognem-artillerii/mashina-m/
+   (Direct catalog image path returned in search: http://roe.ru/upload/resize_cache/iblock/85d/440_257_2/oebrwn1ouorpl1jhvr0ad8oy3zn9dako.jpg)
+
+Official Videos:
+No official videos of the 1V12 Mashina-M set found on mil.ru, Rostec, VNII Signal, or Rosoboronexport official channels.
+
+
+WS-35 guided rocket / artillery round (China; maker Norinco)
+
+Nothing official found.
+(Searched norinco.cn, norincogroup.com.cn, mod.gov.cn, 81.cn, chinamil.com.cn, and official PLA/CCTV/NORINCO YouTube channels in Chinese and English; no official images or videos of WS-35 / 卫士-35 were indexed.)
+
+
+GP155 / GP1 laser-guided 155mm projectile (China; maker Norinco)
+
+Nothing official found.
+(Searched norinco.cn, norincogroup.com.cn, mod.gov.cn, 81.cn, chinamil.com.cn, and official PLA/CCTV/NORINCO YouTube channels in Chinese and English; no official images or videos of GP155 / GP1 were indexed.)
+
+
+FCCS Field artillery fire command and control system, 野戦特科射撃指揮装置 (Japan Ground Self-Defense Force)
+
+Nothing official found.
+(Searched mod.go.jp, JGSDF and ATLA pages, JGSDF official YouTube channel 陸上自衛隊広報チャンネル, official JGSDF social media, and manufacturers Toshiba and Mitsubishi Electric in Japanese and English; only text-based procurement notices, specifications, and Defense White Paper glossary entries were found, with no official images or videos specifically showing FCCS / 火力戦闘指揮統制システム or 野戦特科射撃指揮装置 / JGSQ-W3.)
+
+
+AXYS-ISR C4ISR system (Indonesian Army; maker PT Len Industri)
+
+Official Images:
+1. Page Title: AXYS - ISR - PT Len Industri (Persero)
+   Publisher: PT Len Industri (Persero) (manufacturer, DEFEND ID)
+   Date / Year: September 2025 (per image asset path 2025/09/) / 2025
+   Caption / Page description text accompanying image (word for word): AXYS-ISR adalah sistem komando digital cerdas yang mengintegrasikan sensor dari udara, laut, darat, hingga satelit dalam satu pusat kendali. Sistem ini mampu memantau area luas secara real-time, menganalisis data, serta memberikan perintah dengan presisi lebih cepat dari reaksi lawan. Dengan arsitektur terbuka serta strategi pengawasan berlapis, AXYS-ISR menjadi pusat kendali situasional yang handal untuk misi pengawasan, intelijen, dan pertahanan modern.
+   Link: https://www.len.co.id/product/axys-isr/
+   (Direct image file returned in search: https://www.len.co.id/wp-content/uploads/2025/09/AXYS-ISR-2.jpg)
+
+Official Videos:
+No official videos of AXYS-ISR found on PT Len Industri, DEFEND ID, TNI AD (tniad.mil.id), or Indonesian Ministry of Defence (kemhan.go.id) official channels.
+
+
+Technesis 81mm mortar (Malaysian Army; maker Expal)
+
+Official Images:
+1. Page Title: Malasia Post - Tecnesis
+   Publisher: Tecnesis (manufacturer, tecnesis.es)
+   Date / Year: December 20, 2024 (20 de December de 2024) / 2024
+   Caption / Page text returned in search: Tecnesis, a leading company in the engineering and development of defence systems, delivered five complete mortar sections to the Malaysian Army, including 30 units in this latest shipment. (Exact standalone image alt text was not exposed in search results.)
+   Link: https://tecnesis.es/malasia-post-tecnesis/
+   (Direct image file returned in search: https://tecnesis.es/wp-content/uploads/2024/12/malasia-post-tecnesis-25.jpg)
+
+2. Page Title: Tentera Darat Terus Mempertingkat Kesiagaan
+   Publisher: Berita Tentera Darat Malaysia (Malaysian Army official news portal, btdmonline.my)
+   Date / Year: October 26, 2022 (26 Oktober 2022) / 2022
+   Caption / Page text context returned in search: Official report and ceremony photos covering the handover at 92 Depot Kenderaan Pusat (92 DKP), Kem Batu Kentomen, Kuala Lumpur, of 72 units of 81mm Mortars (Complete Set) with TALOS Fire Control System to the Malaysian Army (exact standalone photo caption/alt text not exposed in search snippet).
+   Link: https://btdmonline.my/tentera-darat-terus-mempertingkat-kesiagaan/
+
+Official Videos:
+No official videos confirmed to show the Tecnesis 81mm mortar were found on BTDM Online (@btdmonline), Tentera Darat Malaysia, MINDEF Malaysia, Tecnesis, or Rheinmetall/Expal official channels.
+
+
+SS-80 rocket for ASTROS II (Malaysian Army; maker Avibras)
+
+Official Images:
+1. Page Title: EKS LEMBING SAKTI Uji Taring Bgd Arti Roket
+   Publisher: Berita Tentera Darat Malaysia (Malaysian Army official news portal, btdmonline.my)
+   Date / Year: December 6, 2017 (6 Disember 2017) / 2017
+   Caption (as shown in search result): Latihan penembakan roket hidup Sistem Roket Lancar Berganda (SRLB) ASTROS II, termasuk penggunaan jenis roket SS-60 dan SS-80 oleh Bateri Rejimen ke-52 Artileri Diraja (52 RAD) di Lapang Sasar Tanjung Hantu, Lumut, Perak, yang disaksikan oleh Panglima Medan Barat Tentera Darat, Lt Jen Datuk Azizan Md Delin.
+   Link: https://beritatenteradarat.com.my/eks-lembing-sakti-uji-taring-bgd-arti-roket/
+   Search result link (btdmonline.my): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsRMvKdy4JgM7HZKxd7jLcCtQNB3qUDcpIbBBtmp1PhKSL_2hRXYVvc6wtaoOQTOzMIir_0fDS0cqMhbS6Gy23g_bUeV2QCCusrFaC4IL9p43BJk4_cWHnAYc6DRr19Q8RF4586w3LptAM2dc7-pzY3_SbwhsLOznPydVMKbMrsDVbjvk6ErPnAry8GA==
+
+Official Videos:
+No official videos confirmed to specifically show the SS-80 rocket (as opposed to SS-30/SS-40 firings in Eks Lembing Sakti 2024/2025) were found on BTDM Online, Tentera Darat Malaysia, MINDEF Malaysia, or Avibras official channels.
+
+
+AS4000 artillery fire control / meteorological system (Malaysian Army; South African maker)
+
+Official Images:
+1. Page Title: African Defence Systems | Defence Systems Engineering & Integration
+   Publisher: African Defence Systems (ADS, South Africa — ads-sa.co.za)
+   Date / Year: Not dated on corporate page (current active site as of 2026)
+   Alt text / Caption (word for word as shown in search result): AS4000 fire control and battlefield management system montage
+   Link: https://ads-sa.co.za/
+   (Direct image file returned in search: https://ads-sa.co.za/images/fire-control.webp)
+
+Official Videos:
+No official videos found on African Defence Systems, Tentera Darat Malaysia, Berita Tentera Darat Malaysia, or MINDEF Malaysia official channels.
+
+
+Expal Talos digital mortar fire control system (Malaysian Army; maker Expal / Escribano)
+
+Official Images:
+1. Page Title: Tentera Darat Terus Mempertingkat Kesiagaan
+   Publisher: Berita Tentera Darat Malaysia (Malaysian Army official news portal, btdmonline.my)
+   Date / Year: October 26, 2022 (26 Oktober 2022) / 2022
+   Caption / Page text context returned in search: Official report and ceremony photos covering the handover at 92 Depot Kenderaan Pusat (92 DKP), Kem Batu Kentomen, Kuala Lumpur, of 72 units of 81mm Mortars (Complete Set) integrated with the TALOS Fire Control System to the Malaysian Army (exact standalone photo caption/alt text not exposed in search snippet).
+   Link: https://btdmonline.my/tentera-darat-terus-mempertingkat-kesiagaan/
+
+2. Page Title: GMV Talos Command and Control System
+   Publisher: GMV (original Spanish developer of TALOS integrated with Expal mortars, gmv.com)
+   Date / Year: Not dated on service page (current active site)
+   Caption / Visual context returned in search: Official TALOS product/service page displaying system architecture and branding imagery (exact standalone image alt text not exposed in search snippet).
+   Link: https://www.gmv.com/en/services/talos
+
+Official Videos:
+No official videos found on Tentera Darat Malaysia, BTDM Online, Rheinmetall/Expal, Escribano, or GMV official channels.
+
+
+Truck Mounted Gun 155mm (Singapore Army; MINDEF/SAF releases, 2025)
+
+Nothing official found.
+(No 2025 MINDEF/SAF official images or videos were found. MINDEF Singapore's official release "Media Reply on Truck Mounted Gun and Precision Land Shooter" dated October 6, 2026 at https://www.mindef.gov.sg/web/portal/mindef/news-and-events/latest-releases/article-detail/2026/October/06oct26_mr is text-only. Although third-party defence media reported that The Singapore Army posted photos on its official Facebook and Instagram pages on October 2, 2026 for the 6th Singapore Division's 50th anniversary, no direct official social media post URLs, captions, or videos were returned by open web search.)
+
+
+SRAMS Super Rapid Advanced Mortar System (Singapore Army)
+
+Official Images:
+1. Page Title: ARMY MOVES TOWARDS NEXT GEN WITH NEW HQ SENSE & STRIKE ASSETS
+   Publisher: Defence PIONEER (Ministry of Defence Singapore, defencepioneer.sg)
+   Date / Year: June 30, 2021 (30 Jun 2021) / 2021
+   Caption (word for word): The Belrex PSCV (Mortar) (front) is automated and faster to deploy compared to the 120mm Towed Mortar, allowing the Army to "shoot faster."
+   (Note: The Belrex PCSV (Mortar) integrates the 120mm SRAMS Mk II.)
+   Link: https://defencepioneer.sg/articles/ont/2021/30-jun-(2)-2021/army-moves-towards-next-gen-with-new-hq-sense-strike-assets
+
+2. Page Title: 120mm SRAMS - ST Engineering / SRAMS Mk II Product Brochure
+   Publisher: ST Engineering (manufacturer, stengg.com)
+   Date / Year: Not dated on product page (SRAMS Mk II portfolio active 2018-2026)
+   Captions (word for word as shown in search result from brochure): "SRAMS MKII on BRONCO 3", "SRAMS MKII on TERREX", "SRAMS MKII on NGPV"
+   Link: https://www.stengg.com/docs/default-source/products/srams-mkii.pdf
+   (Product overview page: https://www.stengg.com/en/defense/weapons-ammunition/120mm-srams/)
+
+Official Videos:
+1. Title: SG Army's New Sense and Strike Capabilities
+   Channel: Ministry of Defence Singapore (MINDEF Singapore, @mindefsg)
+   Date / Year: June 30, 2021 / 2021
+   Link: https://www.youtube.com/watch?v=kMH_1cwQELI
+   (Features the BELREX Protected Combat Support Vehicle (Mortar) equipped with the 120mm Advanced Mortar System / SRAMS Mk II alongside the TPQ-53 WLR and V15 mUAV; exact timestamp within the video not available in search metadata.)
+
+
+Precision Land Shooter (Singapore Army; MINDEF/SAF releases, 2025)
+
+Nothing official found.
+(No 2025 MINDEF/SAF official images or videos were found. MINDEF Singapore's official release "Media Reply on Truck Mounted Gun and Precision Land Shooter" dated October 6, 2026 at https://www.mindef.gov.sg/web/portal/mindef/news-and-events/latest-releases/article-detail/2026/October/06oct26_mr is text-only. Although third-party defence media reported that The Singapore Army posted photos on its official Facebook and Instagram pages on October 2, 2026 for the 6th Singapore Division's 50th anniversary, no direct official social media post URLs, captions, or videos were returned by open web search.)
+
+
+SAFARI weapon locating radar (Singapore Army)
+
+Official Images:
+1. Page Title: Singapore Artillery — Singapore Army
+   Publisher: The Singapore Army (Ministry of Defence Singapore, army.gov.sg)
+   Date / Year: Not dated on formation page (current official site)
+   Caption / Page description text accompanying image (as shown in search result): The SAFARI Weapon Location System is capable of locating mortar and artillery fire of ranges up to 40km and rocket fire of up to 60km respectively, providing responsive and accurate targeting data to shooters.
+   Link: https://www.army.gov.sg/our-forces/formations/singapore-artillery
+   (Direct image file returned in search: https://isomer-user-content.by.gov.sg/128/41353d83-dead-45ec-9aed-c84db2494f9f/safari-weapon-location-system.jpg)
+
+2. Page Title: Stepping up
+   Publisher: Defence PIONEER (Ministry of Defence Singapore, defencepioneer.sg)
+   Date / Year: April 1, 2018 (01 Apr 2018) / 2018
+   Caption / Accompanying text snippet (word for word as shown in search result): Part of her everyday responsibilities is the maintenance of the SAFARI Weapon Locating Radar and the Bronco tracked carrier it's mounted on, making sure they're both in tiptop condition. She and her team also operate the radar during mortar live-firing exercises.
+   Link: https://defencepioneer.sg/article/stepp-up
+
+Official Videos:
+No official videos confirmed to depict the SAFARI weapon locating radar were found on MINDEF Singapore (@mindefsg / @cyberpioneer) or The Singapore Army (@TheSingaporeArmy) channels (MINDEF's 2011 "Ep 4: Rocket Racket" video depicts the ARTHUR radar, not SAFARI, and is excluded).
+
+
+FAMS Field Artillery Meteorological System (Singapore Army)
+
+Official Images:
+1. Page Title: They lift up our big guns
+   Publisher: Defence PIONEER (Ministry of Defence Singapore, defencepioneer.sg)
+   Date / Year: November 5, 2024 (05 Nov 2024) / 2024
+   Caption (word for word): FAMS operators attaching the radiosonde to the balloon, which will collect data such as wind speed and direction.
+   (Second photo on the same page, word for word: Soldiers inflating the FAMS balloon with helium to be released to collect atmospheric data. Each balloon takes about two minutes to be inflated, and can reach altitudes of 20km.)
+   Link: https://www.defencepioneer.sg/features/they-lift-up-our-big-guns
+
+2. Page Title: ACCOUNTING FOR THE WEATHER
+   Publisher: Defence PIONEER (Ministry of Defence Singapore, defencepioneer.sg)
+   Date / Year: April 25, 2011 (25 Apr 2011) / 2011
+   Caption (word for word): The FAMS unit personnel attaching an RS92-SGP radiosonde to a helium-filled balloon, for data-capturing during the recent Exercise Thunder Warrior.
+   Link: https://defencepioneer.sg/features/2011/04/accounting-for-the-weather
+
+Official Videos:
+No official videos specifically featuring FAMS were found on MINDEF Singapore (@mindefsg / @cyberpioneer) or The Singapore Army (@TheSingaporeArmy) YouTube channels.

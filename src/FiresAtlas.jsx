@@ -2633,8 +2633,14 @@ function KitCard({ k, onClose }) {
             </figcaption>
           </figure>
         )}
-        {photoless && !still && (
+        {photoless && !still && !(spec && spec.op) && (
           <div className={`text-sm p-3 rounded-lg border ${t.info}`}>No photo from an official source in this app yet, and no video. Use Search Wikipedia or Google Images below to see it.</div>
+        )}
+        {photoless && spec && spec.op && (
+          <div className={`text-sm p-3 rounded-lg border ${t.info}`}>
+            <span className="font-semibold">Official photo{spec.op.length > 1 ? 's' : ''}</span> (opens outside the app):{' '}
+            {spec.op.map((x, i) => <span key={i}>{i ? '; ' : ''}<a href={x.url} target="_blank" rel="noreferrer" className={`italic underline ${t.link}`}>{x.title}</a> ({x.publisher}, {x.year})</span>)}.
+          </div>
         )}
         <div>
           <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Key Figures{view ? ': ' + view : ''}</div>
