@@ -95,6 +95,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 ### Designer
 - 2026-12-03 · Created on the owner's order (P46). First pass: news cards and Artillery in Context cards moved to the Sources (N) fold; news 'Background in Explore' renamed Related; conflict pages use Sources (N) and Related (N) folds like entries · Done (on research-dec3)
 - Standing: review every learner-facing change against ops/UI_PATTERNS.md before preview · Open
+- 2026-12-03 · Acronyms in conflict case studies, timelines, takeaways and blurbs now tappable like entries and Artillery in Context; 31 glossary terms added (UAV, UAS, ATGM, SAM, JDAM, GLSDB, THAAD, SM-3, LoC, DGMO, IDF, IRGC, ISPR, PIB, KCNA, DPRK, BEL, OHCHR, ICRC, UNAMA, RUSI, CSIS, ISW, INSS, IISS, FPRI, JINSA, RSIS, RAND, GAO, MP-IDSA) · Done (on research-dec3)
 ### Cartographer
 - 2026-12-03 · CONFLICTS: added Israel–Hezbollah and Israel–Iran Missile Exchanges; every conflict carries a case study (`study`); conflict cards show flags only for armies with their own entries · Done (on research-dec3)
 - 2026-12-03 · Created on the owner's order to keep the World map current. Placed all 13 armies (regions, dots, name sides, outlines; Singapore dot only), 8 conflicts. Next: Finland (Europe) with its load · Open

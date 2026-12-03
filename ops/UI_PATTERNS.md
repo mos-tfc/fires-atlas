@@ -11,6 +11,7 @@ One way to show each kind of thing, everywhere in the app (owner, 3 Dec 2026, P4
 | Sections a learner opens | Bordered card, title left, count and chevron right, closed by default (What's New releases and topics, case-study parts) | — |
 | Timelines | Vertical line with dots; dates only until tapped; tapped date turns amber and opens its text (Artillery in Context, conflict Timeline) | `ContextTimeline`, `TimelineBody` |
 | What / How / Why blocks | Coloured left rule and label; How and Why fold to "N points · tap to read" | `Block` |
+| Acronyms and terms in any learner text | Dotted underline; tap opens the definition under the line; first mention per card or part only; equipment names open the equipment card. Any new text block uses it; a missing acronym goes into the glossary | `TermText` inside `TermScope` |
 | Labels and buttons | Title case (P42); chips wrap, no sideways scroll | `Chip`, `Btn` |
 
 ## Checks before any learner-facing change goes to preview

@@ -2051,7 +2051,7 @@ function TimelineBody({ cf, rows, nums, Marker }) {
                 </button>
                 {on && (
                   <p className="px-2 pb-2.5 text-sm sm:text-base leading-relaxed max-w-[70ch]">
-                    {ev.when ? ev.head + (ev.more ? ' ' + ev.more : '') : ev.more}
+                    <TermText text={ev.when ? ev.head + (ev.more ? ' ' + ev.more : '') : ev.more} />
                     {nums[i].map((n) => <Marker key={n} n={n} />)}
                   </p>
                 )}
@@ -2065,11 +2065,13 @@ function TimelineBody({ cf, rows, nums, Marker }) {
 }
 
 // A conflict's case study: one dropdown per part, every line with numbered source links.
+const conflictKits = (cf) => { const seen = new Set(); return asList(cf.entries).flatMap((id) => asList(EQUIPMENT_LINKS[id])).filter((k) => !seen.has(k.n) && seen.add(k.n)); };
 const STUDY_PARTS = [['timeline', 'Timeline'], ['forces', 'Forces and Systems'], ['how', 'How Fires Were Used'], ['lessons', 'Lessons Published'], ['harm', 'Civilian Harm and the Law of Armed Conflict'], ['takeaways', 'Key Takeaways (Analysis)']];
 function CaseStudy({ cf }) {
   const { t } = useApp();
   const [open, setOpen] = useRemembered('conflict.open.' + cf.id, []);
   const [srcOpen, setSrcOpen] = useState([]);
+  const kits = conflictKits(cf);
   const study = cf.study || {};
   const parts = STUDY_PARTS.filter(([k]) => asList(study[k]).length);
   if (!parts.length) return null;
@@ -2101,13 +2103,13 @@ function CaseStudy({ cf }) {
                   <li key={i} className="text-sm sm:text-base leading-relaxed max-w-[70ch]">
                     {head && <div className="font-semibold mt-1">{head}</div>}
                     {r.h && <div className="font-semibold">{r.h}</div>}
-                    <span>{r.t}</span>
+                    <TermText text={r.t} />
                     {nums[i].map((n) => <Marker key={n} n={n} />)}
                   </li>
                 );
               });
               return (
-                <div className="px-4 pb-4">
+                <TermScope kit={kits}><div className="px-4 pb-4">
                   {k === 'takeaways' && <p className={`mb-3 text-sm ${t.muted}`}>Our reading of this case study for learners, drawn only from the parts above. Lessons Published shows what the armies and research institutes concluded themselves.</p>}
                   {k === 'timeline' ? <TimelineBody cf={cf} rows={rows} nums={nums} Marker={Marker} /> : <ul className={k === 'takeaways' ? 'space-y-3' : 'space-y-2.5'}>{items}</ul>}
                   <div className={`mt-4 pt-3 border-t text-sm ${t.border} ${t.muted}`}>
@@ -2130,7 +2132,7 @@ function CaseStudy({ cf }) {
                       </>
                     )}
                   </div>
-                </div>
+                </div></TermScope>
               );
             })()}
           </div>
@@ -2150,7 +2152,7 @@ function ConflictView({ id }) {
       <div>
         <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Conflict · {cf.when}</div>
         <h1 className="text-2xl font-bold">{cf.name}</h1>
-        <p className={`mt-1 ${t.muted}`}>{cf.blurb}</p>
+        <p className={`mt-1 ${t.muted}`}><TermScope kit={conflictKits(cf)}><TermText text={cf.blurb} /></TermScope></p>
       </div>
       <CaseStudy cf={cf} />
       {es.length > 0 && (
