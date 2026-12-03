@@ -5185,8 +5185,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Launchers and Crews",
-    "objective": "After this lesson you can tell the two launchers apart and describe the crew, platoon and battalion that operate them.",
-    "intro": "Two launchers, one crew of three, and a battalion of 18.",
+    "objective": "After this lesson you can explain why rocket launchers have small crews that never leave the cab, and why rocket units are held at a high level.",
+    "intro": "A rocket launcher fires a heavy, long-range punch, and the enemy will hunt it as soon as it fires. Its design and organisation follow from that. The US Army is the worked example.",
     "entryIds": [
       "usa-org-rkt-crew-platoon",
       "usa-org-rkt-battalion",
@@ -5197,21 +5197,23 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-org-rkt-crew-platoon",
-        "q": "Match each crew member to the main duty.",
+        "q": "Match each problem to how the launcher and its platoon are designed to solve it.",
         "pairs": [
           [
-            "Section Chief",
-            "Commands the vehicle and verifies the digital firing data"
+            "A long halt exposes the launcher to counter-battery fire",
+            "Nobody dismounts: the crew aims and fires from the armoured cab"
           ],
           [
-            "Gunner",
-            "Works the fire control panel"
+            "Reloading without bringing extra vehicles",
+            "The launcher's own crane changes the pods"
           ],
           [
-            "Driver",
-            "Maintains the vehicle and positions it at the firing point"
+            "Passing targets to launchers without each one transmitting",
+            "The platoon headquarters runs the data link"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Every design choice shortens the halt or shrinks the signature, because a launcher that lingers is found."
       },
       {
         "type": "choice",
@@ -5224,7 +5226,8 @@ export const LESSONS = [
           "24"
         ],
         "answer": 0,
-        "why": "Three firing batteries of six launchers each."
+        "why": "Three firing batteries of six launchers each.",
+        "retired": true
       },
       {
         "type": "match",
@@ -5239,27 +5242,37 @@ export const LESSONS = [
             "M270A2 MLRS",
             "Tracked, two pods, carried by C-17"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "joint-eq-m142",
-        "situation": "A force must fly launchers to a short, austere airfield by C-130.",
+        "situation": "A force must fly rocket launchers to a short, rough airfield in medium transport aircraft.",
         "q": "Which launcher fits, and what is given up?",
         "options": [
-          "HIMARS: it carries one pod, half the load of the M270A2",
-          "M270A2: it gives up armour",
-          "HIMARS: it gives up its crew",
-          "M270A2: it gives up range"
+          "The wheeled launcher: it carries one pod, half the load of the tracked one",
+          "The tracked launcher: it gives up armour",
+          "The wheeled launcher: it gives up its armoured cab",
+          "The tracked launcher: it gives up range"
         ],
         "answer": 0,
-        "why": "The M142 traded half the firepower for C-130 airlift and lower sustainment."
+        "hint": "Which one is light enough to fly, and what made it lighter?",
+        "why": "The wheeled launcher trades half the firepower for airlift, easier upkeep and faster road moves."
       },
       {
         "type": "predict",
         "entryId": "usa-org-rkt-battalion",
-        "q": "Why are rocket battalions held above the brigade?",
-        "a": "Their range, from 15 km to beyond 300 km, and their heavy supply needs make them theatre-level strike assets. Brigades cannot move the pods, and central control lets the corps mass fires across the whole area."
+        "q": "Why are rocket units held above the brigade?",
+        "options": [
+          "Their long range and heavy supply needs make them strike assets for the higher commander to mass",
+          "Brigades already have enough rockets",
+          "Rockets are too inaccurate for close support"
+        ],
+        "answer": 0,
+        "hint": "Who can move multi-tonne rocket pods, and who sees the whole area?",
+        "a": "Brigades cannot carry the pods, and holding the launchers centrally lets the corps mass precision fire anywhere.",
+        "why": "Brigades cannot carry the pods, and holding the launchers centrally lets the corps mass precision fire anywhere."
       }
     ]
   },
@@ -5270,8 +5283,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Hide, Fire, Reload",
-    "objective": "After this lesson you can describe the launcher cycle and how a rocket mission reaches the launcher.",
-    "intro": "The launcher survives by moving. The entry on the practice rocket is reported, not confirmed.",
+    "objective": "After this lesson you can explain the cycle a launcher follows to survive, and why it can fire from unsurveyed ground.",
+    "intro": "A launcher waits hidden, drives out to fire, leaves at once and reloads somewhere else. On-board computers make that speed possible. The US Army is the worked example.",
     "entryIds": [
       "joint-ttp-rkt-cycle",
       "joint-ttp-rkt-mission",
@@ -5282,67 +5295,79 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "joint-ttp-rkt-cycle",
-        "q": "Put the launcher cycle in order, starting from concealment.",
+        "q": "Put the launcher's cycle in order, starting from hiding.",
         "steps": [
           "Wait in the hide area",
           "Drive to the firing point on a fire mission",
-          "Fire and displace at once",
+          "Fire and leave at once",
           "Change pods at the reload point"
         ],
-        "why": "The launcher then returns to a hide area or goes to another firing point."
+        "why": "The launcher is only exposed for the short time it is firing; everything else happens somewhere else."
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-rkt-reload",
-        "situation": "You plan a rocket platoon’s cycle. After firing, each launcher drives to a reload point where a resupply truck waits.",
-        "q": "How long should you plan for a trained crew to stay at the reload point?",
+        "situation": "You plan a rocket platoon's cycle. After firing, each launcher drives to a reload point where a resupply truck waits.",
+        "q": "Why does the launcher reload itself with its own crane, rather than wait for a crane vehicle?",
         "options": [
-          "5 to 10 minutes",
-          "16 to 60 seconds",
-          "30 to 45 minutes",
-          "About 2 hours"
+          "Fewer vehicles gather at the reload point, so it is smaller and faster",
+          "Crane vehicles cannot lift rocket pods",
+          "The crew is not allowed to leave the cab",
+          "It lets the launcher fire while reloading"
         ],
         "answer": 0,
-        "why": "A trained crew reloads in 5 to 10 minutes under tactical conditions, using the crane built into the Launcher-Loader Module. The 16 to 60 seconds in the options is the time to aim and fire, not to reload."
+        "hint": "What does a crowd of vehicles in one spot look like to a drone?",
+        "why": "A self-loading launcher keeps the reload point small and the tempo high."
       },
       {
         "type": "match",
         "entryId": "joint-ttp-rkt-mission",
-        "q": "Match each method of control to its meaning.",
+        "q": "Match each need to the way the launcher is controlled.",
         "pairs": [
           [
-            "At My Command",
-            "The crew waits for a final authorisation to fire"
+            "The commander wants to approve the exact moment of launch",
+            "The crew waits for a final order to fire"
           ],
           [
-            "Time on Target",
-            "The computer times the launch so the munitions arrive at the coordinated second"
+            "Rockets from several launchers must land at the same second",
+            "The computer times each launch"
           ],
           [
-            "Highest readiness state",
-            "Pods raised and aimed at a probable target, awaiting confirmation"
+            "A target may appear at any moment",
+            "Pods raised and aimed in advance, awaiting confirmation"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "The same launcher can be held back, synchronised or kept poised, depending on what the commander needs."
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-rkt-mission",
-        "situation": "A launcher pulls onto rough, unsurveyed ground and receives a mission from AFATDS.",
-        "q": "What makes it able to fire at once?",
+        "situation": "A launcher pulls onto rough, unsurveyed ground and receives a digital fire mission.",
+        "q": "What lets it fire at once?",
         "options": [
-          "Its own computer works out the solution, correcting for the vehicle’s tilt and angle",
-          "The battery sends a survey team first",
+          "Its own computer works out the firing solution, correcting for the vehicle's tilt",
+          "A survey team arrives first",
           "The crew dismounts to set out aiming posts",
-          "The battalion computes the solution by voice"
+          "The battalion reads out the firing data by voice"
         ],
         "answer": 0,
+        "hint": "Where is the firing solution worked out?",
         "why": "Computing at the launcher removes the need for a level, surveyed position."
       },
       {
         "type": "predict",
         "entryId": "joint-ttp-rkt-cycle",
         "q": "Why does the crew never dismount at the firing point?",
-        "a": "On-board navigation and aiming do the work of survey. That saves minutes and lets the launcher leave before enemy radar can compute its point of origin."
+        "options": [
+          "On-board navigation and aiming replace survey, so it fires and leaves before enemy radar locates it",
+          "The cab is the only place safe from small arms",
+          "Crews are not trained to work outside"
+        ],
+        "answer": 0,
+        "hint": "What would dismounting add to the time at the firing point?",
+        "a": "Paying for on-board navigation saves minutes on every mission, and minutes decide survival.",
+        "why": "Paying for on-board navigation saves minutes on every mission, and minutes decide survival."
       }
     ]
   },
@@ -5353,8 +5378,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Rockets, Missiles and What They Are For",
-    "objective": "After this lesson you can name the munitions by range and say which targets justify a guided rocket.",
-    "intro": "The munitions, the standard a target must meet, and the four roles. The entry on the cannon and rocket boundary is reported, not confirmed.",
+    "objective": "After this lesson you can explain which targets justify guided rockets and missiles, and why their coordinates must be exact.",
+    "intro": "Guided rockets and missiles reach far and hit precisely, but they are costly and few. Armies decide carefully what they are used on. The US Army is the worked example.",
     "entryIds": [
       "joint-eq-rkt-munitions",
       "joint-ttp-rkt-tle",
@@ -5383,53 +5408,65 @@ export const LESSONS = [
             "PrSM Increment 1",
             "Beyond 400 km"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "joint-eq-rkt-munitions",
-        "q": "How many Precision Strike Missiles fit in one standard pod?",
+        "q": "A newer long-range missile is slimmer than the one it replaces. Why does that matter?",
         "options": [
-          "Two",
-          "One",
-          "Four",
-          "Six"
+          "Two fit in a pod instead of one, doubling a launcher's deep-strike load",
+          "It flies faster",
+          "It is harder to jam",
+          "It needs no guidance"
         ],
         "answer": 0,
-        "why": "One ATACMS fills a pod. The slimmer missile doubles the deep-strike load."
+        "hint": "Think about space in the pod.",
+        "why": "A slimmer missile packs two to a pod, so each launcher carries twice the deep-strike load."
       },
       {
         "type": "choice",
         "entryId": "joint-ttp-rkt-roles",
-        "q": "Which of these is not one of the four doctrinal roles of rocket artillery?",
+        "q": "Why are guided rockets not used against an ordinary trench line?",
         "options": [
-          "Close air support",
-          "Deep strike",
-          "Counter-fire",
-          "Suppression of Enemy Air Defences"
+          "Cannon can do that job far more cheaply; rockets are kept for deep, high-value targets",
+          "Rockets cannot hit trenches",
+          "Rockets may not be fired near friendly troops",
+          "Trenches are beyond rocket range"
         ],
         "answer": 0,
-        "why": "The fourth role is general support to manoeuvre forces."
+        "hint": "Compare the cost of one guided rocket with a few cannon shells.",
+        "why": "Analysis: rockets are the only ground weapon that can shape the deep fight, so they are saved for targets that matter to the whole plan."
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-rkt-tle",
-        "situation": "A sensor reports a command post, but its coordinates carry a large location error.",
+        "situation": "A sensor reports an enemy command post, but its position is uncertain by a large margin.",
         "q": "What does doctrine say about firing a guided rocket?",
         "options": [
-          "Withhold it until the coordinates are refined to a low Target Location Error",
-          "Fire at once, the rocket will find the target",
+          "Hold it until the target's position is refined to within a few metres",
+          "Fire at once; the rocket will find the target",
           "Fire two rockets to make up for the error",
           "Switch to a longer-range missile"
         ],
         "answer": 0,
-        "why": "A guided rocket flies accurately to the coordinates it is given. Poor coordinates mean it hits empty ground."
+        "hint": "A guided rocket goes exactly where it is told.",
+        "why": "A guided rocket flies accurately to poor coordinates as readily as to good ones, and then hits empty ground."
       },
       {
         "type": "predict",
         "entryId": "joint-ttp-rkt-tle",
-        "q": "Why is a target refined by mensuration before it goes to a launcher?",
-        "a": "Precision munitions are costly and few. Mensuration brings the coordinates to Category 1 or 2, usually within a few metres, so the rocket is not wasted."
+        "q": "Why refine a target's position before sending it to a launcher?",
+        "options": [
+          "Guided rockets are costly and few, and fly exactly to the coordinates given",
+          "Launchers cannot accept rough coordinates",
+          "It makes the rocket fly faster"
+        ],
+        "answer": 0,
+        "hint": "What happens to a precise weapon given an imprecise position?",
+        "a": "Refining the coordinates to within a few metres makes sure a scarce rocket is not wasted.",
+        "why": "Refining the coordinates to within a few metres makes sure a scarce rocket is not wasted."
       }
     ]
   },
@@ -5440,8 +5477,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Airspace, Airlift and Jamming",
-    "objective": "After this lesson you can explain how airspace is cleared for a rocket, what a HI-RAIN mission is, and how jamming is countered.",
-    "intro": "Three conditions on firing: clear air, a way in, and a navigation signal. The Ukraine entry is reported, not confirmed.",
+    "objective": "After this lesson you can explain why rocket fire needs cleared airspace, how airlift extends its reach, and how guided rockets cope with jamming.",
+    "intro": "Rockets climb very high, launchers can be flown in, and the enemy will jam GPS. Each of these shapes how rocket fire is used. The US Army is the worked example.",
     "entryIds": [
       "joint-ttp-rkt-airspace",
       "joint-ttp-hirain",
@@ -5452,14 +5489,14 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "joint-ttp-hirain",
-        "q": "Put the steps of a HI-RAIN mission in order.",
+        "q": "Put the steps of an air-landed rocket raid in order.",
         "steps": [
           "Fly the loaded launcher to a forward airfield",
           "Roll off the ramp",
           "Fire within minutes of landing",
           "Reverse back onto the aircraft and fly out"
         ],
-        "why": "Target data often arrives by satellite link while the aircraft is still in the air."
+        "why": "The launcher is on the ground only for minutes, so the enemy has no time to react."
       },
       {
         "type": "match",
@@ -5467,51 +5504,63 @@ export const LESSONS = [
         "q": "Match each airspace measure to what it protects.",
         "pairs": [
           [
-            "Zone around the firing point",
+            "A zone around the firing point",
             "The climbing rockets"
           ],
           [
-            "Zone around the target area",
+            "A zone around the target area",
             "The descending rockets"
           ],
           [
-            "Coordination altitudes",
-            "The apogee of the flight"
+            "Altitudes set above the top of the flight",
+            "The highest point of the rockets' path"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Rockets cross a great height of sky, so aircraft are routed around each part of their path."
       },
       {
         "type": "choice",
         "entryId": "joint-ttp-rkt-jamming",
-        "q": "What does a guided rocket fall back on when GPS is lost?",
+        "q": "When GPS is jammed, what keeps a guided rocket on course, and what is the catch?",
         "options": [
-          "Its Inertial Measurement Unit",
-          "A radio link to the launcher",
-          "A laser spot on the target",
+          "Its own motion sensors, but their error grows with flight time",
+          "A radio link to the launcher, which can also be jammed",
+          "A laser spot, which needs an observer near the target",
           "Nothing; it self-destructs"
         ],
         "answer": 0,
-        "why": "The unit cannot be jammed, but its error grows with time of flight."
+        "hint": "What can a rocket measure about its own movement without any outside signal?",
+        "why": "Inertial sensors cannot be jammed, but small errors add up over a long flight."
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-rkt-airspace",
-        "situation": "An urgent rocket mission is ready, but helicopters are working near the target.",
+        "situation": "An urgent rocket mission is ready, but friendly helicopters are working near the target.",
         "q": "What must happen before the launcher fires?",
         "options": [
-          "The airspace element deconflicts the airspace and sets the zones and altitudes",
+          "The airspace is deconflicted and the protective zones and altitudes are set",
           "The launcher fires and warns the aircraft afterwards",
-          "The helicopters climb above the apogee",
+          "The helicopters climb above the rockets' path",
           "The mission is passed to another launcher"
         ],
         "answer": 0,
-        "why": "Clearance takes time, which is why an automated airspace system matters."
+        "hint": "What could a rocket climbing tens of thousands of feet hit?",
+        "why": "Without clearance a rocket could strike friendly aircraft; the cost is time, unless the airspace system is automated."
       },
       {
         "type": "predict",
         "entryId": "joint-ttp-rkt-jamming",
-        "q": "Why are both the launcher and the rocket being fitted with anti-jam antennas and M-code?",
-        "a": "Both depend on GPS: the launcher to fix its own position, the rocket to guide. Hardening both keeps precision strikes possible under electronic warfare."
+        "q": "Why are both the launcher and the rocket being fitted with anti-jam GPS?",
+        "options": [
+          "Both depend on GPS: the launcher to fix its own position, the rocket to guide",
+          "Only the rocket uses GPS; the launcher's antenna is for radios",
+          "It lets them fire without clearing airspace"
+        ],
+        "answer": 0,
+        "hint": "What would the launcher not know if its GPS were jammed?",
+        "a": "Hardening both ends keeps precision strikes possible under electronic warfare.",
+        "why": "Hardening both ends keeps precision strikes possible under electronic warfare."
       }
     ]
   },
@@ -5521,9 +5570,9 @@ export const LESSONS = [
     "level": 3,
     "order": 1,
     "addedIn": "2026.12",
-    "title": "Marine Anti-Ship Missiles",
-    "objective": "After this lesson you can describe the Marine missile batteries, their launcher and the reasoning behind them.",
-    "intro": "The Marine Corps traded cannon for missiles that can sink ships. The debate entry is analysis, not confirmed.",
+    "title": "Missiles Against Ships",
+    "objective": "After this lesson you can explain why a land force would field anti-ship missiles on islands, and what an uncrewed launcher gains and costs.",
+    "intro": "In an island war, the threat may be enemy warships, not enemy guns. Ground launchers hidden on islands can hold a fleet at risk. The US Marine Corps is the worked example.",
     "entryIds": [
       "usmc-org-nmesis-units",
       "usmc-eq-nmesis",
@@ -5541,39 +5590,43 @@ export const LESSONS = [
           "21"
         ],
         "answer": 0,
-        "why": "Three go to the Marine Littoral Regiments. The rest form a rotation base."
+        "why": "Three go to the Marine Littoral Regiments. The rest form a rotation base.",
+        "retired": true
       },
       {
         "type": "match",
         "entryId": "usmc-eq-nmesis",
-        "q": "Match each part of NMESIS to its description.",
+        "q": "Match each design choice to what it gives.",
         "pairs": [
           [
-            "ROGUE-Fires",
-            "The unmanned vehicle, derived from the Joint Light Tactical Vehicle"
+            "No crew on board the launcher",
+            "Marines are out of immediate danger at the launch site"
           ],
           [
-            "Naval Strike Missile",
-            "The missile, with a 260 lb blast-fragmentation warhead"
+            "No crew support equipment",
+            "A smaller footprint, harder to find on an island"
           ],
           [
-            "Load",
-            "Two missiles on each launcher"
+            "Small enough for a medium transport aircraft",
+            "It can be moved between islands quickly"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "An uncrewed, compact launcher is safer for its people and harder to find."
       },
       {
         "type": "choice",
         "entryId": "usmc-eq-nmesis",
-        "q": "At what range can the Naval Strike Missile engage?",
+        "q": "What is the price of having no crew on the launcher?",
         "options": [
-          "Exceeding 185 km",
-          "Up to 30 km",
-          "Up to 92 km",
-          "Exactly 1,000 km"
+          "It depends on remote control links that must resist jamming",
+          "It cannot carry missiles",
+          "It can fire only at fixed targets",
+          "It cannot be moved by air"
         ],
         "answer": 0,
-        "why": "It engages moving ships and fixed land targets."
+        "hint": "If nobody is on board, how is it controlled?",
+        "why": "Without a crew, the launcher is only as good as the links that control it."
       },
       {
         "type": "scenario",
@@ -5581,19 +5634,28 @@ export const LESSONS = [
         "situation": "A launcher on an island must engage a moving ship beyond the horizon.",
         "q": "What does the launcher need that it cannot supply itself?",
         "options": [
-          "A track from outside naval or air sensors",
+          "A track of the ship from outside naval or air sensors",
           "A larger crew",
           "A second launcher beside it",
           "A surveyed firing point"
         ],
         "answer": 0,
-        "why": "Hitting a moving ship at that range needs outside sensors."
+        "hint": "Can the launcher see a ship beyond the horizon?",
+        "why": "Hitting a moving ship far away needs someone else's sensor to find and track it."
       },
       {
         "type": "predict",
         "entryId": "usmc-org-nmesis-units",
         "q": "Why did the Marine Corps give up most of its towed cannon for these units?",
-        "a": "Short-range land-attack cannon are of little use against warships. The cut freed people, lift and money for ground launchers that can threaten a fleet from austere islands."
+        "options": [
+          "Short-range cannon are of little use against warships; launchers on islands can threaten a fleet",
+          "Cannon were too expensive to maintain",
+          "The Army took over all land fire support"
+        ],
+        "answer": 0,
+        "hint": "What is the main threat in a war fought across islands?",
+        "a": "The Corps traded guns for weapons that can strike ships, freeing people, lift and money.",
+        "why": "The Corps traded guns for weapons that can strike ships, freeing people, lift and money."
       }
     ]
   },
@@ -5603,9 +5665,9 @@ export const LESSONS = [
     "level": 3,
     "order": 2,
     "addedIn": "2026.12",
-    "title": "People, Tables and Production",
-    "objective": "After this lesson you can describe how launcher crews are trained and qualified, and why production is being expanded.",
-    "intro": "Crews, the tables they qualify on, and the supply of rockets. The National Guard entry is analysis, not confirmed.",
+    "title": "Crews, Standards and Production",
+    "objective": "After this lesson you can explain how automation shapes rocket crew training, why readiness standards are fixed, and why rocket production matters.",
+    "intro": "Automated launchers need fewer specialist skills, but the same standards for everyone, and a war can use rockets faster than factories make them. The US Army is the worked example.",
     "entryIds": [
       "usa-trn-13m",
       "usa-trn-rkt-tables",
@@ -5630,39 +5692,42 @@ export const LESSONS = [
             "Tables XIII to XV",
             "Battalion"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "usa-trn-13m",
-        "q": "Why is the 13M course short against other technical artillery roles?",
+        "q": "Why is a rocket crew's course short compared with other technical artillery jobs?",
         "options": [
-          "The launcher is highly automated and its computer does the ballistics",
-          "Crews learn the rest at their units by regulation",
-          "The course omits reloading",
-          "Crews are drawn from trained 13J soldiers"
+          "The launcher's computer does the ballistics; the crew must drive, reload and enter data",
+          "Crews learn the rest at their units",
+          "The course leaves out reloading",
+          "Crews come from other trained artillery jobs"
         ],
         "answer": 0,
-        "why": "The crew must drive, reload quickly and enter digital commands accurately."
+        "hint": "Who, or what, does the firing calculations?",
+        "why": "Training time is deliberately cut by relying on software at the launcher."
       },
       {
         "type": "choice",
         "entryId": "usa-eq-aml-production",
-        "q": "To what yearly capacity is GMLRS production being raised?",
+        "q": "Why is guided rocket production being raised sharply?",
         "options": [
-          "Nearly 14,000 rockets",
-          "Nearly 1,400 rockets",
-          "About 6,000 rockets",
-          "About 50,000 rockets"
+          "Ukraine used guided rockets far faster than peacetime stock plans assumed",
+          "Old rockets are being scrapped for safety",
+          "Allies stopped making their own",
+          "Each rocket now costs less"
         ],
         "answer": 0,
-        "why": "The increase follows the rate of use seen in Ukraine."
+        "hint": "Think about what a real war revealed about stocks.",
+        "why": "War consumes precision munitions at a rate peacetime planning did not expect, so industry must scale up."
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-rkt-tables",
-        "situation": "Two battalions report that their crews are ready, each on its own commander’s judgement.",
-        "q": "What does the table system give the higher commander?",
+        "situation": "Two battalions report that their crews are ready, each on its own commander's judgement.",
+        "q": "What do standard certification tables give the higher commander?",
         "options": [
           "The same time and accuracy standards for every crew",
           "A ranking by length of service",
@@ -5670,13 +5735,22 @@ export const LESSONS = [
           "A waiver from live firing"
         ],
         "answer": 0,
-        "why": "A standard table system replaces subjective judgements of readiness."
+        "hint": "How can two commanders' 'ready' be compared?",
+        "why": "Fixed standards replace personal judgement, so readiness means the same thing in every unit."
       },
       {
         "type": "predict",
         "entryId": "usa-eq-aml-production",
-        "q": "What two problems does an unmanned launcher address?",
-        "a": "It avoids risking crews in contested deep-strike areas, and it adds rockets to a battery without adding people."
+        "q": "What two problems does an uncrewed launcher address?",
+        "options": [
+          "It avoids risking crews deep in contested areas, and adds rockets without adding people",
+          "It is cheaper than a truck, and needs no fuel",
+          "It needs no communications, and cannot be jammed"
+        ],
+        "answer": 0,
+        "hint": "Think about people: their safety and their numbers.",
+        "a": "Robotic launchers keep crews out of danger and grow firepower without growing headcount.",
+        "why": "Robotic launchers keep crews out of danger and grow firepower without growing headcount."
       }
     ]
   },
