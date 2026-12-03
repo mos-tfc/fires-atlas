@@ -1563,6 +1563,26 @@ function HomeView() {
   );
 }
 
+// A country's exercises, kept short: names only (the Map shows who takes part), the newest three first, the rest on request.
+function TrainsWith({ country }) {
+  const { t, go, lib, setLib } = useApp();
+  const [all, setAll] = useState(false);
+  const list = EXERCISES_NEWEST.filter((x) => x.armies.includes(country));
+  const shown = all ? list : list.slice(0, 3);
+  const openMap = () => { VIEW_MEMORY['map.mode'] = 'Exercises'; VIEW_MEMORY['map.a'] = country; VIEW_MEMORY['map.b'] = null; setLib({ ...lib, tab: 'Map' }); go('library'); };
+  return (
+    <div className="mt-3 text-sm">
+      <span className="font-semibold">Trains with: </span>
+      {shown.map((x, i) => (
+        <span key={x.id}>{i ? ' · ' : ''}<button type="button" className={`underline underline-offset-2 ${t.link}`} onClick={openMap}>{x.name.replace(/\s*\(.*\)\s*$/, '')}</button></span>
+      ))}
+      {list.length > 3 && (
+        <button type="button" className={`ml-2 font-semibold ${t.muted}`} onClick={() => setAll(!all)}>{all ? 'Show fewer' : '+ ' + (list.length - 3) + ' more'}</button>
+      )}
+    </div>
+  );
+}
+
 function TopicView({ topicKey }) {
   const { t, state, go, lib, setLib } = useApp();
   const topic = TOPICS.find((x) => x.key === topicKey);
@@ -1574,20 +1594,7 @@ function TopicView({ topicKey }) {
         {topic.country && <div className={`flex items-center gap-2 text-sm font-bold uppercase tracking-widest mb-1 ${t.country}`}><CountryFlag country={topic.country} size={14} />{topic.country}</div>}
         <h1 className="text-2xl font-bold">{topic.name}</h1>
         <p className={`mt-1 ${t.muted}`}>{topic.description}</p>
-        {topic.country && EXERCISES.some((x) => x.armies.includes(topic.country)) && (
-          <div className="mt-3 text-sm">
-            <span className="font-semibold">Trains with: </span>
-            {EXERCISES_NEWEST.filter((x) => x.armies.includes(topic.country)).map((x, i) => {
-              const partners = x.armies.filter((c) => c !== topic.country).concat(asList(x.others));
-              return (
-                <span key={x.id}>{i ? ' · ' : ''}
-                  <button type="button" className={`underline underline-offset-2 ${t.link}`} onClick={() => { VIEW_MEMORY['map.mode'] = 'Exercises'; VIEW_MEMORY['map.a'] = topic.country; VIEW_MEMORY['map.b'] = null; setLib({ ...lib, tab: 'Map' }); go('library'); }}>{x.name}</button>
-                  {partners.length ? <span className={t.muted}> ({partners.join(', ')})</span> : null}
-                </span>
-              );
-            })}
-          </div>
-        )}
+        {topic.country && EXERCISES.some((x) => x.armies.includes(topic.country)) && <TrainsWith country={topic.country} />}
       </div>
       {list.length === 0 && <Empty>Lessons for this topic have not been added yet. Its entries are in the Library.</Empty>}
       {LEVELS.map((lv) => {
