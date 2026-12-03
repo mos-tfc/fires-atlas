@@ -632,12 +632,13 @@ function Pick({ label, value, options, onChange, wide }) {
 }
 
 // Explore (was Library; owner, 3 Dec 2026): the tools come first, and the full entry list is one card among them.
+// Order (owner, 3 Dec 2026): easiest first for beginners, watch, see, understand, compare, look up.
 const EXPLORE_TOOLS = [
-  { tab: 'Compare', name: 'Compare', Icon: Columns2, text: 'Two armies side by side, topic by topic.' },
-  { tab: 'Map', name: 'Military Map', chip: 'Map', Icon: Share2, text: 'How the armies link, train together and compare.' },
+  { tab: 'Videos', name: 'Videos', Icon: Film, text: 'Short clips of the equipment in action.' },
   { tab: 'Ranges', name: 'Ranges', Icon: Target, text: 'Guns, mortars and missiles compared as rings.' },
   { tab: 'Kill Chain', name: 'Kill Chain', Icon: Zap, text: 'From finding a target to striking it, step by step.' },
-  { tab: 'Videos', name: 'Videos', Icon: Film, text: 'Short clips of the equipment in action.' },
+  { tab: 'Compare', name: 'Compare', Icon: Columns2, text: 'Two armies side by side, topic by topic.' },
+  { tab: 'Map', name: 'Military Map', chip: 'Map', Icon: Share2, text: 'How the armies link, train together and compare.' },
   { tab: 'Glossary', name: 'Glossary', Icon: BookA, text: 'Terms from A to Z, matched to each army.' },
   { tab: 'Entries', name: 'All Entries', chip: 'Entries', Icon: BookOpen, text: '' }
 ];
@@ -3561,7 +3562,7 @@ function WelcomeView({ first }) {
   const parts = [
     ['Learn', 'The core course: short lessons on the principles, what, how and why. Questions test ideas, not names, with a hint and a second try.'],
     ['World', 'Other armies grouped by region, each with its own lessons; recent conflicts and what they taught; Developments; and Key Insights.'],
-    ['Explore', 'The visual tools (Compare, Military Map, Ranges, Kill Chain, Videos, Glossary) and every entry, searchable by word, topic, army, force and echelon.'],
+    ['Explore', 'The visual tools (Videos, Ranges, Kill Chain, Compare, Military Map, Glossary) and every entry, searchable by word, topic, army, force and echelon.'],
     ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, the figures each army publishes for it, the armies that use it and where it was designed.'],
     ['Videos', 'Short clips of the equipment in action, filtered by country and weapon type, and in each equipment card.'],
     ['Ranges and Military Map', 'Weapon ranges as rings, and how the armies link and compare.'],
