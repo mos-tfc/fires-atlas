@@ -1,0 +1,52 @@
+# Lesson Standard
+
+This standard applies to every lesson in Learn: Parts 1 to 4 and every country module. Instructor writes to it, and Sentry checks against it. The owner set it on 3 Dec 2026.
+
+## Who the lessons are for
+
+The reader is someone who wants to understand artillery and fire support as a system. They may be a beginner, and they may not be American. They learn **principles**, meaning what a thing is for, how it works and why it is built that way. An army is the **worked example**, not the subject.
+
+## 1. Every lesson
+
+- **Objective.** State it as a skill about the principle, in plain words: "After this lesson you can explain what a company fire support team does and why it travels with the infantry." Never "describe who is in a US Army FIST".
+- **Intro.** Use two or three short sentences.
+  1. Say what battlefield problem the lesson solves, in everyday words.
+  2. Say which army is the worked example ("The US Army is the worked example.").
+- **Title.** Name the idea, not the army's own label: "Fires Cells at Battalion and Brigade", not "BCT Fires Cell".
+- **Abbreviations.** Write out every abbreviation the first time it appears in the intro and in each question, or use the plain words instead.
+
+## 2. Every question
+
+- **One idea per question,** in no more than about 30 words. Plain UK English.
+- **The answer must be in the entry text** the question points to (`entryId`). Never use outside knowledge.
+- **Wrong options are plausible but clearly wrong** to someone who read the entry. Do not use "all of the above", trick wording or two answers that are nearly the same.
+- **`why` explains the principle** in one or two plain sentences, not just the fact.
+- **No trivia.** Leave out specialty codes (13F, 0861), unit counts, course lengths, programme names, document numbers and years. Those stay in the entries. A number may be the answer only when the number is the point, for example "strikes now land within minutes instead of twenty".
+- **Ask what it is for and why it is built that way, not what it is called.** Do: "Why does the observer travel with the infantry?" Don't: "Who commands a US Army company FIST?"
+
+## 3. Levels: what each may ask
+
+| Level | Name | Ask about | Comparing armies |
+|---|---|---|---|
+| 1 | Foundations | What a thing is and what job it does | Never |
+| 2 | How it works | Steps in order; picking the right tool in a simple scenario | Never |
+| 3 | Why it is built this way | Trade-offs: what a choice gains and what it costs | Guided only |
+| 4 | Lessons and debate | What recent conflicts changed | Guided only |
+
+**A guided comparison gives the learner both facts.** The question states what each army does, using facts from the entries, and asks the learner to reason about the difference. It never relies on the learner remembering the other army.
+
+> Guided comparison, example: "US doctrine puts a fire support team with each company. Ukrainian units mostly do not: drones send video to command posts, where targets are approved. Why does Ukraine's approach make sense in its war?"
+
+At most one guided comparison per lesson. It goes last, and it points to the other army's entry (`entryId`).
+
+## 4. Country modules (Part 5)
+
+- Use the same levels and rules. Level 1 questions ask why this army organises or equips itself as it does, in principle terms, not facts from its press releases ("Why does Singapore put artillery and air strikes in one forward team?").
+- A country module may compare with the US or a neighbour only at Level 3 or 4, and only as a guided comparison.
+- Never ask learners about their own army or to type details of it (AGENT_RULES rule 2, L18).
+
+## 5. Changing existing lessons
+
+- **Rewrite questions in place.** Saved progress is keyed by `lessonId#questionNumber`, so never delete or reorder questions. New questions go at the end.
+- **Do not change lesson ids.**
+- Each rewrite goes through Sentry, which confirms every answer is supported by its entry and that `node tools/check.mjs` passes (its L37 warnings flag trivia, long questions and unguided comparisons).
