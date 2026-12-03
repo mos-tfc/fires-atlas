@@ -640,6 +640,7 @@ const EXPLORE_TOOLS = [
   { tab: 'Compare', name: 'Compare', Icon: Columns2, text: 'Two armies side by side, topic by topic.' },
   { tab: 'Map', name: 'Military Map', chip: 'Map', Icon: Share2, text: 'How the armies link, train together and compare.' },
   { tab: 'Glossary', name: 'Glossary', Icon: BookA, text: 'Terms from A to Z, matched to each army.' },
+  { tab: 'Coverage', name: 'Coverage', Icon: Calculator, text: 'How many entries each army has in each topic.' },
   { tab: 'Entries', name: 'All Entries', chip: 'Entries', Icon: BookOpen, text: '' }
 ];
 
@@ -654,12 +655,12 @@ function ExploreHome() {
       <div className="grid grid-cols-2 gap-2 sm:gap-3">
         {EXPLORE_TOOLS.map((x) => (
           <button key={x.tab} type="button" onClick={() => setLib({ ...lib, tab: x.tab })}
-            className={`flex flex-col text-left rounded-xl border p-3 sm:p-4 min-w-0 ${t.card} ${x.tab === 'Entries' ? 'col-span-2' : ''}`}>
+            className={`flex flex-col text-left rounded-xl border p-3 sm:p-4 min-w-0 ${t.card}`}>
             <div className="flex items-start gap-1.5 sm:gap-2">
               {React.createElement(x.Icon, { size: 18, className: `shrink-0 mt-0.5 sm:mt-1 ${t.link}` })}
               <div className="font-bold text-sm sm:text-lg leading-snug">{x.name}</div>
             </div>
-            <div className={`mt-1 text-xs sm:text-sm ${t.muted}`}>{x.tab === 'Entries' ? 'Search all ' + APP_DATA.length + ' entries by word, topic, army, force or echelon.' : x.text}</div>
+            <div className={`mt-1 text-xs sm:text-sm ${t.muted}`}>{x.tab === 'Entries' ? 'Search all ' + APP_DATA.length + ' entries by word, topic or army.' : x.text}</div>
           </button>
         ))}
       </div>
@@ -711,8 +712,6 @@ function Library() {
     (!q || entryText(e).includes(q))
   ), [f, q, state.seenVersion]);
   const anyFilter = Object.values(f).some(Boolean) || q;
-  // Coverage moved to More; send anyone who last left the Library on it back to Entries.
-  useEffect(() => { if (lib.tab === 'Coverage') setLib({ ...lib, tab: 'Entries' }); }, [lib.tab]);
 
   const [showFilters, setShowFilters] = useState(false);
   const nFilters = Object.values(f).filter(Boolean).length;
@@ -773,6 +772,7 @@ function Library() {
       {(lib.tab === 'Kill Chain' || lib.tab === 'Sensor to Shooter') && <KillChain />}
       {lib.tab === 'Glossary' && <GlossaryList />}
       {lib.tab === 'Videos' && <VideoLibrary />}
+      {lib.tab === 'Coverage' && <Coverage />}
     </div>
   );
 }
@@ -3562,7 +3562,7 @@ function WelcomeView({ first }) {
   const parts = [
     ['Learn', 'The core course: short lessons on the principles, what, how and why. Questions test ideas, not names, with a hint and a second try.'],
     ['World', 'Other armies grouped by region, each with its own lessons; recent conflicts and what they taught; Developments; and Key Insights.'],
-    ['Explore', 'The visual tools (Videos, Ranges, Kill Chain, Compare, Military Map, Glossary) and every entry, searchable by word, topic, army, force and echelon.'],
+    ['Explore', 'The visual tools (Videos, Ranges, Kill Chain, Compare, Military Map, Glossary, Coverage) and every entry, searchable by word, topic, army, force and echelon.'],
     ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, the figures each army publishes for it, the armies that use it and where it was designed.'],
     ['Videos', 'Short clips of the equipment in action, filtered by country and weapon type, and in each equipment card.'],
     ['Ranges and Military Map', 'Weapon ranges as rings, and how the armies link and compare.'],
@@ -3767,21 +3767,16 @@ function MoreView() {
 
       <Card>
         <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
-          <NavRow icon={<Bookmark size={20} />} label="Saved" hint={state.bookmarks.length + ' saved entries, with your notes'} onClick={() => go('saved')} />
-          <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
-          <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
-          <NavRow icon={<BookOpen size={20} />} label="Coverage" hint="How many entries each army has in each topic" onClick={() => go('coverage')} />
           <NavRow icon={<Star size={20} />} label="What's new" hint={'Content version ' + CONTENT.version + ', released ' + CONTENT.released} onClick={() => go('news')} />
+          <NavRow icon={<Bookmark size={20} />} label="Saved" hint={state.bookmarks.length + ' saved entries, with your notes'} onClick={() => go('saved')} />
+          <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
+          <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
           <NavRow icon={<MessageSquare size={20} />} label="Feedback" hint="Report an error or suggest an improvement" onClick={() => go('feedback')} />
-          <NavRow icon={<Send size={20} />} label="Ask the reference" hint="Questions answered from the entries in this app" onClick={() => go('ask')} />
         </div>
       </Card>
 
       <Card>
         <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
-          <Switch label="Dark theme" hint={state.themeSet ? 'Set by you' : 'Following your device setting'} on={t.dark} onChange={(v) => update({ dark: v, themeSet: true })} />
-          {state.themeSet && <div className="py-2"><button type="button" onClick={() => update({ themeSet: false })} className={`text-sm font-semibold ${t.link}`}>Follow my device setting</button></div>}
-          <Switch label="Free study" hint="Open every lesson without passing the one before it" on={state.freeStudy} onChange={(v) => update({ freeStudy: v })} />
           <div className="py-3">
             <div className="font-semibold">Your starting point</div>
             <div className="mt-2 flex flex-wrap gap-2">
@@ -3790,6 +3785,9 @@ function MoreView() {
               ))}
             </div>
           </div>
+          <Switch label="Dark theme" hint={state.themeSet ? 'Set by you' : 'Following your device setting'} on={t.dark} onChange={(v) => update({ dark: v, themeSet: true })} />
+          {state.themeSet && <div className="py-2"><button type="button" onClick={() => update({ themeSet: false })} className={`text-sm font-semibold ${t.link}`}>Follow my device setting</button></div>}
+          <Switch label="Free study" hint="Open every lesson without passing the one before it" on={state.freeStudy} onChange={(v) => update({ freeStudy: v })} />
         </div>
       </Card>
 
@@ -4054,7 +4052,7 @@ const TABS = [
   { view: 'more', label: 'More', Icon: Settings }
 ];
 // The tab that stays lit while a deeper page is open.
-const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'more', more: 'more', world: 'world', conflict: 'world', news: 'more', developments: 'world', dev: 'world', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'more' };
+const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'more', more: 'more', world: 'world', conflict: 'world', news: 'more', developments: 'world', dev: 'world', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'library' };
 
 // Counts the visit once per page load, whichever page the reader lands on (not only the welcome page):
 // unique visitors once per browser, ever; visits once per browser per day (Singapore date).
