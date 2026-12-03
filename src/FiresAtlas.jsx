@@ -2001,13 +2001,13 @@ const splitEvent = (txt) => {
   const s1 = /^(.+?[.!?])\s+(?=[A-Z‘“"(])/.exec(body);
   return { when, head: s1 ? s1[1] : body, more: s1 ? body.slice(s1[0].length) : '' };
 };
-function ConflictTimeline({ cf, rows }) {
+// Inside the Timeline dropdown: dates only until one is tapped; then what happened, with numbered source links.
+function TimelineBody({ cf, rows, nums, Marker }) {
   const { t } = useApp();
   const [sel, setSel] = useRemembered('conflict.era.' + cf.id, null);
   return (
-    <div className={`rounded-xl border p-4 ${t.card}`}>
-      <div className="font-semibold">Timeline</div>
-      <div className={`text-xs mt-0.5 mb-3 ${t.muted}`}>Tap a date to see what happened and its sources.</div>
+    <>
+      <div className={`text-xs mb-3 ${t.muted}`}>Tap a date to see what happened.</div>
       <ol className={`border-l-2 pl-4 space-y-1 ${t.border}`}>
         {rows.map((r, i) => {
           const ev = splitEvent(r.t); const on = sel === i;
@@ -2019,20 +2019,17 @@ function ConflictTimeline({ cf, rows }) {
                   <div className="text-sm font-bold flex items-center gap-1">{ev.when || ev.head}<ChevronDown size={14} className={`shrink-0 transition-transform ${on ? 'rotate-180' : ''} ${t.muted}`} /></div>
                 </button>
                 {on && (
-                  <div className="px-2 pb-2.5">
-                    <p className="text-sm leading-relaxed max-w-[70ch]">{ev.when ? ev.head + (ev.more ? ' ' + ev.more : '') : ev.more}</p>
-                    <div className={`mt-2 text-xs font-bold uppercase tracking-wide ${t.muted}`}>{asList(r.s).length === 1 ? 'Source' : 'Sources'}</div>
-                    <ul className="mt-1 space-y-1.5">
-                      {asList(r.s).map((src, j) => <li key={j} className="text-sm leading-snug"><SourceLine src={src} /></li>)}
-                    </ul>
-                  </div>
+                  <p className="px-2 pb-2.5 text-sm sm:text-base leading-relaxed max-w-[70ch]">
+                    {ev.when ? ev.head + (ev.more ? ' ' + ev.more : '') : ev.more}
+                    {nums[i].map((n) => <Marker key={n} n={n} />)}
+                  </p>
                 )}
               </div>
             </li>
           );
         })}
       </ol>
-    </div>
+    </>
   );
 }
 
@@ -2042,13 +2039,12 @@ function CaseStudy({ cf }) {
   const { t } = useApp();
   const [open, setOpen] = useRemembered('conflict.open.' + cf.id, []);
   const study = cf.study || {};
-  const parts = STUDY_PARTS.filter(([k]) => k !== 'timeline' && asList(study[k]).length);
-  if (!parts.length && !asList(study.timeline).length) return null;
+  const parts = STUDY_PARTS.filter(([k]) => asList(study[k]).length);
+  if (!parts.length) return null;
   const flip = (k) => setOpen(open.includes(k) ? open.filter((x) => x !== k) : open.concat(k));
   return (
     <div className="space-y-2">
       <h2 className="text-lg font-bold">Case Study</h2>
-      {asList(study.timeline).length > 0 && <ConflictTimeline cf={cf} rows={study.timeline} />}
       {parts.map(([k, label]) => {
         const isOpen = open.includes(k);
         const rows = asList(study[k]);
@@ -2062,21 +2058,22 @@ function CaseStudy({ cf }) {
             {isOpen && (() => {
               // Number the sources once per part, in order of first use, and list them in full below the text.
               const list = []; const num = (src) => { let n = list.findIndex((x) => x.url === src.url); if (n < 0) { list.push(src); n = list.length - 1; } return n + 1; };
+              const nums = rows.map((r) => asList(r.s).map(num));
+              const Marker = ({ n }) => <button type="button" aria-label={'Source ' + n} onClick={() => { const el = document.getElementById('src-' + cf.id + '-' + k + '-' + n); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }} className={`ml-1 text-xs font-bold ${t.link}`}>[{n}]</button>;
               let lastGroup = null;
               const items = rows.map((r, i) => {
                 const head = r.g && r.g !== lastGroup ? r.g : null; lastGroup = r.g || lastGroup;
-                const ns = asList(r.s).map(num);
                 return (
                   <li key={i} className="text-sm sm:text-base leading-relaxed max-w-[70ch]">
                     {head && <div className="font-semibold mt-1">{head}</div>}
                     <span>{r.t}</span>
-                    {ns.map((n) => <button key={n} type="button" aria-label={'Source ' + n} onClick={() => { const el = document.getElementById('src-' + cf.id + '-' + k + '-' + n); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }} className={`ml-1 text-xs font-bold ${t.link}`}>[{n}]</button>)}
+                    {nums[i].map((n) => <Marker key={n} n={n} />)}
                   </li>
                 );
               });
               return (
                 <div className="px-4 pb-4">
-                  <ul className="space-y-2.5">{items}</ul>
+                  {k === 'timeline' ? <TimelineBody cf={cf} rows={rows} nums={nums} Marker={Marker} /> : <ul className="space-y-2.5">{items}</ul>}
                   <div className={`mt-4 pt-3 border-t ${t.card}`}>
                     <div className="text-sm font-bold">Sources</div>
                     <ol className="mt-2 space-y-2">
@@ -2086,7 +2083,7 @@ function CaseStudy({ cf }) {
                         </li>
                       ))}
                     </ol>
-                    <p className={`mt-3 text-xs ${t.faint}`}>Every quote was checked against its page word for word. Labels show who is speaking: an official source of a party to the conflict, an advocacy group, a blog or opinion site, state media or a user-uploaded copy. Read those as one side's account. Claims by one side are marked in the text.</p>
+                    <p className={`mt-3 text-xs ${t.faint}`}>Quotes checked word for word. A label means the source speaks for one side.</p>
                   </div>
                 </div>
               );
