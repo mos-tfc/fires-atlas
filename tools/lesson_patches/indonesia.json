@@ -1,0 +1,592 @@
+{
+  "idn-1-1": {
+    "title": "Two Services, Joint Fires",
+    "objective": "After this lesson you can explain how Indonesia splits its fire support between Army and Marines, and why an island nation needs joint fires.",
+    "intro": "Indonesia's fire support is split between the Army and the Navy's Marine Corps, across thousands of islands. New long-range weapons push it towards joint fires.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "idn-org-overview",
+        "q": "Match each need to the part of Indonesia's forces that meets it.",
+        "pairs": [
+          [
+            "Move fire anywhere in the country quickly",
+            "The strategic reserve divisions"
+          ],
+          [
+            "Defend each region",
+            "Battalions under the regional commands"
+          ],
+          [
+            "Fire support for amphibious landings",
+            "The Marine Corps, part of the Navy"
+          ],
+          [
+            "Write doctrine and train gunners",
+            "The artillery centre and school in Cimahi"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "A mobile reserve, regional battalions and Marine artillery each answer a different need across the islands.",
+        "reviewedP36": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-org-overview",
+        "situation": "Artillery must move between islands with weak roads, light bridges and limited transport.",
+        "q": "What kind of fleet has Indonesia chosen?",
+        "options": [
+          "Road- and air-mobile wheeled howitzers and rocket launchers",
+          "Large tracked artillery brigades",
+          "Fixed coastal gun forts",
+          "Heavy towed 203mm guns"
+        ],
+        "answer": 0,
+        "hint": "What can cross weak roads and light bridges, or fit in an aircraft?",
+        "why": "An archipelago with weak roads favours wheeled, air-portable guns and rockets."
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-ttp-joint-fires",
+        "situation": "Indonesia has new long-range missiles, but its fire support procedures were written for one service at a time.",
+        "q": "What is the problem?",
+        "options": [
+          "The missiles need joint targeting with the Navy and Air Force to be used well",
+          "The missiles are too short-ranged for the islands",
+          "The Army has no trained gunners",
+          "The Navy has no guns to contribute"
+        ],
+        "answer": 0,
+        "hint": "Who else sees targets at that range, and who else can strike them?",
+        "why": "Long-range missiles cannot be used well without joint targeting across land, sea and air."
+      },
+      {
+        "type": "choice",
+        "entryId": "idn-ttp-joint-fires",
+        "q": "Where does Indonesia's joint fires doctrine stand?",
+        "options": [
+          "It is moving from inter-service seminars towards formal joint procedures",
+          "It has been written and fixed for decades",
+          "It is left to each service alone",
+          "It has been dropped in favour of air power"
+        ],
+        "answer": 0,
+        "hint": "What did the 2024 and 2025 seminars set out?",
+        "why": "Seminars set a modernisation plan; formal multi-domain procedures are still in progress."
+      },
+      {
+        "type": "order",
+        "entryId": "idn-trn-sgs26",
+        "q": "Put the combined land strike of Super Garuda Shield 2026 in order.",
+        "steps": [
+          "Planners set firing windows and airspace safety",
+          "Crews rehearse at the launch zones",
+          "Indonesian and allied rocket launchers fire alongside aircraft strikes"
+        ],
+        "why": "Coordination and rehearsal come before the live fire.",
+        "reviewedP36": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-les-interop",
+        "situation": "Rocket launchers from three different countries must fire into one target zone. Their safety rules, standards and radio procedures differ.",
+        "q": "What did the exercise show works?",
+        "options": [
+          "Digital data sharing, paired with repeated joint rehearsals",
+          "Digital links alone, with no rehearsals",
+          "Each launcher firing with no shared plan",
+          "Voice radio only, to avoid software faults"
+        ],
+        "answer": 0,
+        "hint": "Did the software solve it alone?",
+        "why": "Digital links sped up data sharing, but only rehearsals found the errors before live firing."
+      },
+      {
+        "type": "predict",
+        "entryId": "idn-les-interop",
+        "q": "Indonesia fields launchers from several countries. Why is integration a problem inside its own forces, not only with allies?",
+        "options": [
+          "Its own systems do not share one standard, so it must bridge them with rehearsals and translation software",
+          "Its crews speak different languages",
+          "Each service buys its own radios"
+        ],
+        "answer": 0,
+        "hint": "Do equipment from France, Brazil and the Czech Republic talk to each other by default?",
+        "a": "Multi-origin equipment needs custom gateways and drills even before allies join.",
+        "why": "Multi-origin equipment needs custom gateways and drills even before allies join.",
+        "reviewedP36": true
+      }
+    ]
+  },
+  "idn-1-2": {
+    "title": "Guns, Mortars and Rockets",
+    "objective": "After this lesson you can explain why Indonesia mixes wheeled guns, light towed guns, mortars and rockets across its islands.",
+    "intro": "Indonesia's newest gun is a wheeled 155mm, but light towed guns, mortars and unguided rockets still matter on beaches and in jungle.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "idn-eq-caesar",
+        "q": "Why is Indonesia's main modern gun mounted on a wheeled truck?",
+        "options": [
+          "Long reach and fast shoot-and-scoot that suit Indonesian roads and bridges",
+          "Tracked guns are not allowed",
+          "Wheels give more armour",
+          "It must fire on the move"
+        ],
+        "answer": 0,
+        "hint": "What do weak roads and light bridges favour?",
+        "why": "Reported: it gets in and out of action in under a minute and fits Indonesia's roads and bridges."
+      },
+      {
+        "type": "choice",
+        "entryId": "idn-eq-caesar",
+        "q": "Sources disagree on CAESAR's maximum range in Indonesian service. Which figures do they give?",
+        "options": [
+          "40 km (Army Recognition, LU ammunition) and 45 km (Malang municipal release)",
+          "20 km and 30 km",
+          "60 km and 70 km",
+          "Both give 52 km"
+        ],
+        "answer": 0,
+        "why": "Where sources disagree, the app gives each figure with its source.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-org-howitzers",
+        "situation": "Marines must land guns over a beach, and Army battalions hold scattered jungle garrisons.",
+        "q": "Why does Indonesia keep 76mm and 105mm towed guns?",
+        "options": [
+          "They are light enough where heavy 155mm vehicles cannot go",
+          "They outrange its 155mm guns",
+          "They are its newest guns",
+          "They fire guided shells"
+        ],
+        "answer": 0,
+        "hint": "Can a heavy gun vehicle cross a beach or a jungle track?",
+        "why": "Light towed guns still suit beaches, jungle and scattered garrisons."
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-eq-mo3",
+        "situation": "A Marine battalion needs high-angle fire at once, and divisional artillery is not available.",
+        "q": "What does it use?",
+        "options": [
+          "Its own 81mm mortars, reaching about 6 km",
+          "A 155mm gun battery",
+          "Rocket launchers",
+          "A rocket battalion"
+        ],
+        "answer": 0,
+        "hint": "What does every infantry battalion carry for itself?",
+        "why": "An organic mortar gives infantry immediate high-angle fire, and it is made at home."
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-org-astros",
+        "situation": "A visitor assumes Indonesia's Army rocket battalions fire GPS-guided rockets.",
+        "q": "What should the visitor be told?",
+        "options": [
+          "Confirmed live firings use unguided area rockets",
+          "They fire only ballistic missiles",
+          "They fire laser-guided shells",
+          "They fire only guided rockets"
+        ],
+        "answer": 0,
+        "hint": "What do the confirmed firings show?",
+        "why": "Indonesia's rocket battalions fill a long-range role, but with unguided rockets in confirmed firings."
+      },
+      {
+        "type": "match",
+        "entryId": "idn-eq-marine-mlrs",
+        "q": "Match each rocket system to its status.",
+        "pairs": [
+          [
+            "ASTROS II Mk6",
+            "Army (Kostrad) rocket battalions"
+          ],
+          [
+            "RM-70 Vampire",
+            "Marine Corps, 36 launchers reported"
+          ],
+          [
+            "Type 90B",
+            "Marine Corps, at least 4 reported"
+          ],
+          [
+            "R-Han 122B",
+            "Domestic 122mm rocket, not yet adopted"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "predict",
+        "entryId": "idn-org-howitzers",
+        "q": "Why does Indonesia keep three gun calibres across its islands?",
+        "options": [
+          "Beaches, jungle and scattered garrisons limit heavy vehicles, so light guns stay useful",
+          "Light guns outrange heavy ones",
+          "All three calibres share one ammunition"
+        ],
+        "answer": 0,
+        "hint": "Where can a 155mm truck not go?",
+        "a": "The trade-off is more calibres to supply and maintain across the archipelago.",
+        "why": "The trade-off is more calibres to supply and maintain across the archipelago."
+      }
+    ]
+  },
+  "idn-1-3": {
+    "title": "Missiles, Precision and Drones",
+    "objective": "After this lesson you can explain what Indonesia's new missiles, guided rockets and drones add, and why it buys from several countries.",
+    "intro": "Indonesia has added a ballistic missile, guided rockets and armed drones, from home and abroad.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "idn-eq-itbm-khan",
+        "situation": "Indonesia bases its new ballistic missile launchers in East Kalimantan, on Borneo.",
+        "q": "What does the report say this basing covers?",
+        "options": [
+          "Reported: the new capital and the northern sea approaches",
+          "Java's southern coast only",
+          "The Malacca Strait air defence zone",
+          "The land border in Papua"
+        ],
+        "answer": 0,
+        "hint": "Where is the new capital, and which seas lie to the north?",
+        "why": "Reported: it is the first modern short-range ballistic missile system in Southeast Asia."
+      },
+      {
+        "type": "match",
+        "entryId": "idn-eq-precision-munitions",
+        "q": "Match each target to the munition Indonesia would use.",
+        "pairs": [
+          [
+            "A point about 20 km away",
+            "A satellite-guided 122mm rocket"
+          ],
+          [
+            "A moving target marked by a drone",
+            "A laser-guided rocket"
+          ],
+          [
+            "A target up to 280 km away",
+            "A ballistic missile"
+          ],
+          [
+            "Saturating an area",
+            "Unguided area rockets"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Guided rounds cut the number fired per target, and the ammunition shipped between islands."
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-eq-precision-munitions",
+        "situation": "An enemy jams GPS over the target area.",
+        "q": "What keeps the missile usable?",
+        "options": [
+          "Reported: anti-jamming features and inertial-only fallback guidance",
+          "Laser designation by an observer only",
+          "A tracking radar on the launcher",
+          "Switching to unguided rockets"
+        ],
+        "answer": 0,
+        "hint": "What can a missile measure about its own flight without any outside signal?",
+        "why": "Inertial fallback keeps it usable under jamming; no live missile firing by Indonesian crews has been disclosed."
+      },
+      {
+        "type": "choice",
+        "entryId": "idn-pol-cluster",
+        "q": "What is Indonesia's position on the treaty that bans cluster munitions?",
+        "options": [
+          "It signed but has not ratified; monitors believe it holds undeclared stocks",
+          "It is a full party and has destroyed its stocks",
+          "It never signed",
+          "It has declared its types and numbers"
+        ],
+        "answer": 0,
+        "hint": "Signing and ratifying are two different steps.",
+        "why": "It supports the treaty in diplomacy but has neither confirmed nor denied holding stocks."
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-trn-anka",
+        "situation": "Indonesia needs persistent surveillance and light precision strike over its northern and western sea approaches.",
+        "q": "Which system fills this role?",
+        "options": [
+          "Reported: an armed long-endurance drone that stays up to 30 hours",
+          "A small loitering munition",
+          "A short-range counter-battery radar",
+          "An 81mm mortar"
+        ],
+        "answer": 0,
+        "hint": "Which system can stay over the sea for a day or more?",
+        "why": "Persistent armed drones close maritime surveillance gaps and can cue long-range fires.",
+        "reviewed": "P35"
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-eq-minibe",
+        "situation": "A battalion commander wants to hit an exposed weapon crew 15 km away, beyond mortar range, without firing guided shells.",
+        "q": "Which Indonesian system is designed for this?",
+        "options": [
+          "Reported: a small home-built loitering munition (25 km, 0.8 kg warhead)",
+          "A ballistic missile",
+          "An 81mm mortar",
+          "An unmanned jet fighter"
+        ],
+        "answer": 0,
+        "hint": "What reaches beyond mortar range, cheaply and precisely?",
+        "why": "A domestic loitering munition offers cheap precision beyond mortar range; its fielding is not confirmed."
+      },
+      {
+        "type": "predict",
+        "entryId": "idn-eq-ucav",
+        "q": "Why does Indonesia buy armed drones from several countries while also building its own?",
+        "options": [
+          "It lowers the risk of depending on one supplier and builds local aerospace skills",
+          "Foreign drones are not allowed",
+          "One of each type is cheapest"
+        ],
+        "answer": 0,
+        "hint": "What happens if a single supplier stops delivering?",
+        "a": "Reported: the cost is more types to train on, support and connect.",
+        "why": "Reported: the cost is more types to train on, support and connect."
+      }
+    ]
+  },
+  "idn-1-4": {
+    "title": "Finding Targets and Directing Fire",
+    "objective": "After this lesson you can explain how Indonesia finds targets in jungle and islands, and how digital fire control speeds up its fire.",
+    "intro": "Jungle and islands block observers' view. Indonesia adds drones, home-built radars and digital fire control to see and strike faster.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "idn-eq-observer-uav",
+        "situation": "Jungle and coastal islands block an observer's view, yet Indonesia's 155mm guns reach 40–45 km.",
+        "q": "What does Indonesia add to see targets at that range?",
+        "options": [
+          "Its own target-observer drones linked into digital networks",
+          "More observation posts on hilltops",
+          "Sound-ranging bases",
+          "Satellite imagery only"
+        ],
+        "answer": 0,
+        "hint": "What can see over jungle canopy and across water?",
+        "why": "Reported: artillery drones feed video straight into command networks."
+      },
+      {
+        "type": "choice",
+        "entryId": "idn-eq-wlr88",
+        "q": "Why is Indonesia's home-built counter-battery radar not yet enough?",
+        "options": [
+          "Its 20 km reach is half the range of Indonesia's own 155mm guns, and it is not in production",
+          "It cannot detect mortars",
+          "It is too heavy to move",
+          "It needs foreign approval to use"
+        ],
+        "answer": 0,
+        "hint": "Compare its reach with the guns it should cue.",
+        "why": "Reported: no serial production or issue to battalions had been confirmed."
+      },
+      {
+        "type": "order",
+        "entryId": "idn-eq-aldalbak",
+        "q": "Put the digital mortar engagement in order.",
+        "steps": [
+          "The forward observer spots the target with digital binoculars or a small drone",
+          "Target coordinates go digitally to the fire control officer",
+          "The command post checks the target and authorises the mission",
+          "The fire control computer works out direction and elevation and sends firing orders",
+          "The mortar crew fires",
+          "The observer spots the impacts and sends corrections"
+        ],
+        "why": "Reported: the computer works out the solution in seconds, and voice radio is removed from the chain."
+      },
+      {
+        "type": "match",
+        "entryId": "idn-eq-aldalbak",
+        "q": "Match each need to the tool that meets it.",
+        "pairs": [
+          [
+            "Pass targets digitally from observer to gun",
+            "A field artillery fire control system"
+          ],
+          [
+            "Work out mortar firing data in seconds",
+            "A computerised mortar fire direction system"
+          ],
+          [
+            "Correct the next salvo of unguided rockets",
+            "A radar that tracks the rockets' flight"
+          ],
+          [
+            "Locate enemy guns",
+            "A weapon-locating radar"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Each tool shortens one part of the chain from sensor to shooter."
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-eq-av-ucf",
+        "situation": "A rocket battery fires unguided rockets at long range, and the first salvo lands spread out.",
+        "q": "How does the battery correct the next salvo?",
+        "options": [
+          "Reported: a radar tracks the rockets' flight and computes corrections",
+          "It switches to GPS-guided rockets",
+          "An observer must move forward onto the target",
+          "Unguided rockets cannot be corrected"
+        ],
+        "answer": 0,
+        "hint": "What could measure how far the rockets drifted?",
+        "why": "Radar corrections keep unguided salvos accurate at long range without forward observers."
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-trn-pusdikarmed",
+        "situation": "The military academy wants cadets to practise calling for fire before range firing, but live ammunition is costly.",
+        "q": "What does it use?",
+        "options": [
+          "Virtual simulation of the forward observer's task",
+          "More live firing",
+          "Lectures with no practical work",
+          "Courses abroad"
+        ],
+        "answer": 0,
+        "hint": "How can cadets practise without firing real rounds?",
+        "why": "Simulation saves live ammunition and lets cadets practise calls for fire first."
+      },
+      {
+        "type": "predict",
+        "entryId": "idn-eq-wlr88",
+        "q": "Why build a home-made counter-battery radar when the prototype trails foreign radars?",
+        "options": [
+          "It avoids foreign export limits and builds local skill",
+          "It is more accurate than any foreign radar",
+          "It needs no crew"
+        ],
+        "answer": 0,
+        "hint": "What can a foreign supplier refuse to sell?",
+        "a": "Reported: the cost is shorter reach and, so far, no confirmed production, so the gap stays open.",
+        "why": "Reported: the cost is shorter reach and, so far, no confirmed production, so the gap stays open."
+      }
+    ]
+  },
+  "idn-1-5": {
+    "title": "Networks, Protection and Supply",
+    "objective": "After this lesson you can explain how Indonesia links equipment from many countries, protects its guns, and keeps ammunition flowing.",
+    "intro": "Indonesia must link equipment from many countries, protect it from drones and cyber attack, and make enough ammunition at home.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "idn-eq-axys",
+        "q": "Why does Indonesia send drone targeting data over its own encrypted data link?",
+        "options": [
+          "Reported: to protect the drone-to-gun chain from electronic attack, interception and foreign software limits",
+          "Foreign links cannot carry video",
+          "It reaches further than satellite links",
+          "To replace its forward observers"
+        ],
+        "answer": 0,
+        "hint": "Who controls a foreign-made data link?",
+        "why": "Analysis: home-made encryption protects the targeting link from interception and outside control."
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-eq-bms-taca",
+        "situation": "Artillery and vehicles from several foreign suppliers must share one target picture without replacing their hardware.",
+        "q": "Which component is meant to do this?",
+        "options": [
+          "Reported: a gateway that translates between different weapon systems",
+          "A headquarters planning suite",
+          "An allied standard interface built into each system",
+          "The mortar fire computer"
+        ],
+        "answer": 0,
+        "hint": "What is needed between systems that speak different languages?",
+        "why": "With equipment from many countries, translation software unites targeting without replacing hardware."
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-les-drones-cyber",
+        "situation": "Cheap drones have disabled heavy armour in recent wars.",
+        "q": "What did Indonesia's army leadership conclude?",
+        "options": [
+          "Reported: artillery and armour are not obsolete, but must fight in one network with air defence and cyber cover",
+          "Artillery is obsolete and should give way to drones",
+          "Only armour needs protecting",
+          "Cyber matters only at national level"
+        ],
+        "answer": 0,
+        "hint": "Do drones replace guns, or change how guns must fight?",
+        "why": "Reported: the army added drones and cyber to its officer and NCO schools."
+      },
+      {
+        "type": "match",
+        "entryId": "idn-eq-shorad",
+        "q": "Match each threat to the air defence that meets it.",
+        "pairs": [
+          [
+            "Fast aircraft and helicopters at short range",
+            "A very fast short-range missile on light vehicles"
+          ],
+          [
+            "Small drones",
+            "A radio jammer with a heavy machine gun"
+          ],
+          [
+            "Low-flying targets, cheaply",
+            "Older 57mm anti-aircraft guns"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Wheeled guns and launchers survive by moving fast under layered short-range defence."
+      },
+      {
+        "type": "order",
+        "entryId": "idn-sus-ammo",
+        "q": "Put Indonesia's steps towards home-made large-calibre ammunition in order.",
+        "steps": [
+          "2024: PT Pindad signs an MoU with Rheinmetall Denel Munition",
+          "June 2025: KNDS agreements on local 155mm CAESAR ammunition",
+          "July 2026: groundbreaking of the Batulicin plant in South Kalimantan"
+        ],
+        "why": "Reported: PT Pindad now makes rounds up to 105mm; the new lines aim at 155mm.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "idn-les-propellant",
+        "situation": "Indonesia can make shell casings at home, but a regional crisis cuts imports of propellant cellulose.",
+        "q": "What is the problem, and how is Indonesia responding?",
+        "options": [
+          "Shells cannot be filled without propellant; Reported: a domestic propellant plant and trials using palm waste",
+          "There is no problem: casings are enough",
+          "It will switch all artillery to missiles",
+          "It will buy finished shells instead"
+        ],
+        "answer": 0,
+        "hint": "What goes inside a shell casing to fire it?",
+        "why": "Domestic casings are of little use in a long war if propellant must still be imported."
+      },
+      {
+        "type": "predict",
+        "entryId": "idn-sus-ammo",
+        "q": "Why build a shell plant in Kalimantan rather than on Java, and why does the mixed fleet make supply harder?",
+        "options": [
+          "It spreads war reserves away from Java, and many calibres need many separate stocks moved between islands",
+          "Java has no space",
+          "All calibres share one shell"
+        ],
+        "answer": 0,
+        "hint": "What happens if every factory and store is on one island?",
+        "a": "Reported: ammunition supply, not launcher numbers, sets real combat power across the islands.",
+        "why": "Reported: ammunition supply, not launcher numbers, sets real combat power across the islands."
+      }
+    ]
+  }
+}

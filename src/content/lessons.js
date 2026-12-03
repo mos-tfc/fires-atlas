@@ -10395,8 +10395,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "Two Services, Joint Fires",
-    "objective": "After this lesson you can describe how Indonesia organises fire support across two services and how it is building joint fires.",
-    "intro": "Army and Marine artillery, and the push to join them up.",
+    "objective": "After this lesson you can explain how Indonesia splits its fire support between Army and Marines, and why an island nation needs joint fires.",
+    "intro": "Indonesia's fire support is split between the Army and the Navy's Marine Corps, across thousands of islands. New long-range weapons push it towards joint fires.",
     "entryIds": [
       "idn-org-overview",
       "idn-ttp-joint-fires",
@@ -10407,25 +10407,28 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "idn-org-overview",
-        "q": "Match each organisation to its role.",
+        "q": "Match each need to the part of Indonesia's forces that meets it.",
         "pairs": [
           [
-            "Kostrad",
-            "Strategic reserve divisions for mobile projection"
+            "Move fire anywhere in the country quickly",
+            "The strategic reserve divisions"
           ],
           [
-            "Kodam",
-            "Territorial commands for regional defence"
+            "Defend each region",
+            "Battalions under the regional commands"
           ],
           [
-            "Korps Marinir",
-            "Amphibious fire support under the Navy"
+            "Fire support for amphibious landings",
+            "The Marine Corps, part of the Navy"
           ],
           [
-            "Pusdikarmed",
-            "Field artillery school in Cimahi"
+            "Write doctrine and train gunners",
+            "The artillery centre and school in Cimahi"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "A mobile reserve, regional battalions and Marine artillery each answer a different need across the islands.",
+        "reviewedP36": true
       },
       {
         "type": "scenario",
@@ -10439,7 +10442,8 @@ export const LESSONS = [
           "Heavy towed 203mm guns"
         ],
         "answer": 0,
-        "why": "Indonesia relies on wheeled systems rather than large tracked brigades to fit island terrain and transport limits."
+        "hint": "What can cross weak roads and light bridges, or fit in an aircraft?",
+        "why": "An archipelago with weak roads favours wheeled, air-portable guns and rockets."
       },
       {
         "type": "scenario",
@@ -10453,51 +10457,64 @@ export const LESSONS = [
           "The Navy has no guns to contribute"
         ],
         "answer": 0,
-        "why": "Legacy single-service procedures cannot employ long-range missiles without joint targeting. The 2025 seminar added naval gunfire to the joint fires concept."
+        "hint": "Who else sees targets at that range, and who else can strike them?",
+        "why": "Long-range missiles cannot be used well without joint targeting across land, sea and air."
       },
       {
         "type": "choice",
         "entryId": "idn-ttp-joint-fires",
-        "q": "How does Indonesia's joint fires doctrine compare with the US?",
+        "q": "Where does Indonesia's joint fires doctrine stand?",
         "options": [
-          "Indonesia is moving from inter-service seminars towards formal procedures; the US has standing joint publications (JP 3-09)",
-          "Indonesia has a standing joint publication; the US relies on seminars",
-          "Both rely only on annual seminars",
-          "Indonesia has multi-domain task forces; the US does not"
+          "It is moving from inter-service seminars towards formal joint procedures",
+          "It has been written and fixed for decades",
+          "It is left to each service alone",
+          "It has been dropped in favour of air power"
         ],
         "answer": 0,
-        "why": "Pussenarmed seminars in 2024 and 2025 set a modernisation blueprint. Formal multi-domain procedures are still in progress."
+        "hint": "What did the 2024 and 2025 seminars set out?",
+        "why": "Seminars set a modernisation plan; formal multi-domain procedures are still in progress."
       },
       {
         "type": "order",
         "entryId": "idn-trn-sgs26",
-        "q": "Put the Super Garuda Shield 2026 combined land strike in order.",
+        "q": "Put the combined land strike of Super Garuda Shield 2026 in order.",
         "steps": [
-          "Planners coordinate firing windows and airspace safety",
-          "Crews rehearse and prepare launch zones at Martapura and Baturaja",
-          "ASTROS II, RM-70 Vampire and HIMARS fire alongside F-16 and AH-64 strikes"
+          "Planners set firing windows and airspace safety",
+          "Crews rehearse at the launch zones",
+          "Indonesian and allied rocket launchers fire alongside aircraft strikes"
         ],
-        "why": "Coordination and rehearsal came before the live fire on 4 and 7 September 2026."
+        "why": "Coordination and rehearsal come before the live fire.",
+        "reviewedP36": true
       },
       {
         "type": "scenario",
         "entryId": "idn-les-interop",
-        "situation": "ASTROS II, RM-70 Vampire and HIMARS crews must fire into one target zone. Their safety rules, standards and radio procedures differ.",
-        "q": "What did Super Garuda Shield 2026 show works?",
+        "situation": "Rocket launchers from three different countries must fire into one target zone. Their safety rules, standards and radio procedures differ.",
+        "q": "What did the exercise show works?",
         "options": [
-          "Digital data sharing paired with repeated joint rehearsals",
+          "Digital data sharing, paired with repeated joint rehearsals",
           "Digital links alone, with no rehearsals",
-          "Firing each nation's launchers with no shared plan",
+          "Each launcher firing with no shared plan",
           "Voice radio only, to avoid software faults"
         ],
         "answer": 0,
-        "why": "Next Generation Command and Control sped up data sharing, but planners still needed crew drills to surface errors early."
+        "hint": "Did the software solve it alone?",
+        "why": "Digital links sped up data sharing, but only rehearsals found the errors before live firing."
       },
       {
         "type": "predict",
         "entryId": "idn-les-interop",
-        "q": "Indonesia fields French, Brazilian, Czech and (Reported) Turkish launchers. Why is integration an internal problem, not only a coalition one?",
-        "a": "Its own systems do not share one standard. US units use standard NATO interfaces; Indonesia has to bridge multi-origin systems with rehearsals and custom digital gateways, even before allies join."
+        "q": "Indonesia fields launchers from several countries. Why is integration a problem inside its own forces, not only with allies?",
+        "options": [
+          "Its own systems do not share one standard, so it must bridge them with rehearsals and translation software",
+          "Its crews speak different languages",
+          "Each service buys its own radios"
+        ],
+        "answer": 0,
+        "hint": "Do equipment from France, Brazil and the Czech Republic talk to each other by default?",
+        "a": "Multi-origin equipment needs custom gateways and drills even before allies join.",
+        "why": "Multi-origin equipment needs custom gateways and drills even before allies join.",
+        "reviewedP36": true
       }
     ],
     "addedIn": "2026.12"
@@ -10508,8 +10525,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Guns, Mortars and Rockets",
-    "objective": "After this lesson you can compare Indonesia's guns, mortars and rocket launchers and explain why it keeps a mixed fleet.",
-    "intro": "Wheeled 155mm guns, old towed tubes and 122mm rockets.",
+    "objective": "After this lesson you can explain why Indonesia mixes wheeled guns, light towed guns, mortars and rockets across its islands.",
+    "intro": "Indonesia's newest gun is a wheeled 155mm, but light towed guns, mortars and unguided rockets still matter on beaches and in jungle.",
     "entryIds": [
       "idn-eq-caesar",
       "idn-org-howitzers",
@@ -10521,15 +10538,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "idn-eq-caesar",
-        "q": "How does Indonesia's main modern gun differ from the US Army's?",
+        "q": "Why is Indonesia's main modern gun mounted on a wheeled truck?",
         "options": [
-          "CAESAR is a wheeled 155mm/52 calibre truck mount; the US uses tracked M109A7 and towed M777A2 at 39 calibre",
-          "CAESAR is a tracked 155mm/39 calibre gun like the M109A7",
-          "CAESAR is a towed 105mm gun like the M119",
-          "CAESAR is a 203mm heavy gun"
+          "Long reach and fast shoot-and-scoot that suit Indonesian roads and bridges",
+          "Tracked guns are not allowed",
+          "Wheels give more armour",
+          "It must fire on the move"
         ],
         "answer": 0,
-        "why": "Reported: CAESAR gets in and out of action in under a minute and suits Indonesian road and bridge limits."
+        "hint": "What do weak roads and light bridges favour?",
+        "why": "Reported: it gets in and out of action in under a minute and fits Indonesia's roads and bridges."
       },
       {
         "type": "choice",
@@ -10542,21 +10560,23 @@ export const LESSONS = [
           "Both give 52 km"
         ],
         "answer": 0,
-        "why": "Where sources disagree, the app gives each figure with its source."
+        "why": "Where sources disagree, the app gives each figure with its source.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "idn-org-howitzers",
-        "situation": "Marines must land guns over a beach, and Army battalions hold dispersed jungle garrisons.",
+        "situation": "Marines must land guns over a beach, and Army battalions hold scattered jungle garrisons.",
         "q": "Why does Indonesia keep 76mm and 105mm towed guns?",
         "options": [
-          "They are light enough where heavy 155mm vehicles face transport limits",
-          "They outrange CAESAR",
-          "They are newer than CAESAR",
+          "They are light enough where heavy 155mm vehicles cannot go",
+          "They outrange its 155mm guns",
+          "They are its newest guns",
           "They fire guided shells"
         ],
         "answer": 0,
-        "why": "Pasmar 2 lands 105mm guns at Banongan. Reported: tracked M109A4-BE keep armoured artillery on Java."
+        "hint": "Can a heavy gun vehicle cross a beach or a jungle track?",
+        "why": "Light towed guns still suit beaches, jungle and scattered garrisons."
       },
       {
         "type": "scenario",
@@ -10564,27 +10584,29 @@ export const LESSONS = [
         "situation": "A Marine battalion needs high-angle fire at once, and divisional artillery is not available.",
         "q": "What does it use?",
         "options": [
-          "Its own Pindad Mo-3 81mm mortars, reaching about 5.9 km",
-          "A CAESAR battery",
-          "RM-70 Vampire rockets",
-          "An ASTROS II battalion"
+          "Its own 81mm mortars, reaching about 6 km",
+          "A 155mm gun battery",
+          "Rocket launchers",
+          "A rocket battalion"
         ],
         "answer": 0,
-        "why": "Reported: range 91 m to 5,935 m. The Mo-3 matches the US M252 in role and is made at home by PT Pindad."
+        "hint": "What does every infantry battalion carry for itself?",
+        "why": "An organic mortar gives infantry immediate high-angle fire, and it is made at home."
       },
       {
         "type": "scenario",
         "entryId": "idn-org-astros",
-        "situation": "A US officer assumes Indonesian ASTROS II battalions fire GPS-guided rockets like HIMARS GMLRS.",
-        "q": "What should he be told?",
+        "situation": "A visitor assumes Indonesia's Army rocket battalions fire GPS-guided rockets.",
+        "q": "What should the visitor be told?",
         "options": [
-          "Confirmed live firings use unguided SS-60 and SS-80 area rockets",
-          "ASTROS II fires only ballistic missiles",
-          "ASTROS II fires laser-guided shells",
-          "Indonesia's ASTROS II fires GMLRS"
+          "Confirmed live firings use unguided area rockets",
+          "They fire only ballistic missiles",
+          "They fire laser-guided shells",
+          "They fire only guided rockets"
         ],
         "answer": 0,
-        "why": "ASTROS II fills a role like HIMARS, but with unguided rockets in confirmed firings."
+        "hint": "What do the confirmed firings show?",
+        "why": "Indonesia's rocket battalions fill a long-range role, but with unguided rockets in confirmed firings."
       },
       {
         "type": "match",
@@ -10607,13 +10629,22 @@ export const LESSONS = [
             "R-Han 122B",
             "Domestic 122mm rocket, not yet adopted"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "idn-org-howitzers",
-        "q": "The US standardised on 105mm and 155mm. Why does Indonesia still keep 76mm, 105mm and 155mm guns across its islands?",
-        "a": "Beaches, jungle and dispersed garrisons limit heavy vehicles, so light towed guns stay useful while CAESAR and M109A4-BE cover heavier tasks. The trade-off is more calibres to supply and maintain across the archipelago."
+        "q": "Why does Indonesia keep three gun calibres across its islands?",
+        "options": [
+          "Beaches, jungle and scattered garrisons limit heavy vehicles, so light guns stay useful",
+          "Light guns outrange heavy ones",
+          "All three calibres share one ammunition"
+        ],
+        "answer": 0,
+        "hint": "Where can a 155mm truck not go?",
+        "a": "The trade-off is more calibres to supply and maintain across the archipelago.",
+        "why": "The trade-off is more calibres to supply and maintain across the archipelago."
       }
     ],
     "addedIn": "2026.12"
@@ -10624,8 +10655,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Missiles, Precision and Drones",
-    "objective": "After this lesson you can describe Indonesia's new ballistic missile, guided munitions and armed drones, and weigh what each adds.",
-    "intro": "From area rockets to guided strike at 280 km.",
+    "objective": "After this lesson you can explain what Indonesia's new missiles, guided rockets and drones add, and why it buys from several countries.",
+    "intro": "Indonesia has added a ballistic missile, guided rockets and armed drones, from home and abroad.",
     "entryIds": [
       "idn-eq-itbm-khan",
       "idn-eq-precision-munitions",
@@ -10638,80 +10669,87 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "idn-eq-itbm-khan",
-        "situation": "Indonesia bases its ITBM-600/KHAN launchers in East Kalimantan.",
+        "situation": "Indonesia bases its new ballistic missile launchers in East Kalimantan, on Borneo.",
         "q": "What does the report say this basing covers?",
         "options": [
-          "Reported: the new capital in Borneo and northern sea approaches such as the Makassar Strait and Sulawesi Sea",
+          "Reported: the new capital and the northern sea approaches",
           "Java's southern coast only",
           "The Malacca Strait air defence zone",
           "The land border in Papua"
         ],
         "answer": 0,
-        "why": "Reported: it is the first modern short-range ballistic missile system in Southeast Asia. Like HIMARS, its launcher fires both guided rockets and ballistic missiles, but with Turkish munitions."
+        "hint": "Where is the new capital, and which seas lie to the north?",
+        "why": "Reported: it is the first modern short-range ballistic missile system in Southeast Asia."
       },
       {
         "type": "match",
         "entryId": "idn-eq-precision-munitions",
-        "q": "Match each munition to its description.",
+        "q": "Match each target to the munition Indonesia would use.",
         "pairs": [
           [
-            "TRG-122",
-            "122mm, INS plus GPS/GLONASS, 13-30 km"
+            "A point about 20 km away",
+            "A satellite-guided 122mm rocket"
           ],
           [
-            "TRLG-230",
-            "Laser-guided rocket, 70 km"
+            "A moving target marked by a drone",
+            "A laser-guided rocket"
           ],
           [
-            "KHAN",
-            "610mm ballistic missile, 80-280 km"
+            "A target up to 280 km away",
+            "A ballistic missile"
           ],
           [
-            "SS-60/SS-80",
-            "Unguided ASTROS II rockets"
+            "Saturating an area",
+            "Unguided area rockets"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Guided rounds cut the number fired per target, and the ammunition shipped between islands."
       },
       {
         "type": "scenario",
         "entryId": "idn-eq-precision-munitions",
         "situation": "An enemy jams GPS over the target area.",
-        "q": "What keeps KHAN usable?",
+        "q": "What keeps the missile usable?",
         "options": [
           "Reported: anti-jamming features and inertial-only fallback guidance",
-          "Laser designation by a forward observer only",
-          "A trajectography radar on the launcher",
-          "Switching to unguided SS-80 rockets"
+          "Laser designation by an observer only",
+          "A tracking radar on the launcher",
+          "Switching to unguided rockets"
         ],
         "answer": 0,
-        "why": "Inertial fallback preserves strike under jamming. Note: no KHAN live firing by Indonesian crews has been disclosed."
+        "hint": "What can a missile measure about its own flight without any outside signal?",
+        "why": "Inertial fallback keeps it usable under jamming; no live missile firing by Indonesian crews has been disclosed."
       },
       {
         "type": "choice",
         "entryId": "idn-pol-cluster",
-        "q": "What is Indonesia's position on the Convention on Cluster Munitions?",
+        "q": "What is Indonesia's position on the treaty that bans cluster munitions?",
         "options": [
-          "It signed but has not ratified; monitors assess it holds undeclared stocks",
-          "It is a State Party and has destroyed its stocks",
-          "It never signed, like the US",
-          "It has declared its submunition types"
+          "It signed but has not ratified; monitors believe it holds undeclared stocks",
+          "It is a full party and has destroyed its stocks",
+          "It never signed",
+          "It has declared its types and numbers"
         ],
         "answer": 0,
-        "why": "The US never signed. Indonesia has neither confirmed nor denied the Cluster Munition Coalition's 2025 assessment."
+        "hint": "Signing and ratifying are two different steps.",
+        "why": "It supports the treaty in diplomacy but has neither confirmed nor denied holding stocks."
       },
       {
         "type": "scenario",
         "entryId": "idn-trn-anka",
-        "situation": "Indonesia needs persistent surveillance and light precision strike over the southern Malacca Strait and North Natuna Sea.",
+        "situation": "Indonesia needs persistent surveillance and light precision strike over its northern and western sea approaches.",
         "q": "Which system fills this role?",
         "options": [
-          "Reported: the ANKA-S MALE UAV, up to 30 hours aloft, comparable to the MQ-9 at a smaller payload",
-          "The Minibe loitering munition",
-          "Elang Hitam, already in squadron service",
-          "The WLR-88 radar"
+          "Reported: an armed long-endurance drone that stays up to 30 hours",
+          "A small loitering munition",
+          "A short-range counter-battery radar",
+          "An 81mm mortar"
         ],
         "answer": 0,
-        "why": "Reported: Navy aviators trained in Ankara from June to November 2026 to form an instructor core. Elang Hitam is still in development."
+        "hint": "Which system can stay over the sea for a day or more?",
+        "why": "Persistent armed drones close maritime surveillance gaps and can cue long-range fires.",
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
@@ -10719,19 +10757,28 @@ export const LESSONS = [
         "situation": "A battalion commander wants to hit an exposed weapon crew 15 km away, beyond mortar range, without firing guided shells.",
         "q": "Which Indonesian system is designed for this?",
         "options": [
-          "Reported: the PT Pindad Minibe loitering munition (25 km, 0.8 kg warhead)",
-          "The KHAN ballistic missile",
-          "The Pindad Mo-3 mortar",
-          "The Kizilelma unmanned fighter"
+          "Reported: a small home-built loitering munition (25 km, 0.8 kg warhead)",
+          "A ballistic missile",
+          "An 81mm mortar",
+          "An unmanned jet fighter"
         ],
         "answer": 0,
-        "why": "Minibe is similar to the US Switchblade 300, but its fielding in TNI-AD battalions is not confirmed."
+        "hint": "What reaches beyond mortar range, cheaply and precisely?",
+        "why": "A domestic loitering munition offers cheap precision beyond mortar range; its fielding is not confirmed."
       },
       {
         "type": "predict",
         "entryId": "idn-eq-ucav",
-        "q": "Why does Indonesia buy armed drones from China and Turkiye while also building its own Elang Hitam?",
-        "a": "Reported: spreading across domestic, Chinese (CH-4) and Turkish (ANKA, Kizilelma) types lowers single-supplier risk and builds local aerospace skills; six of the 12 ANKA are to be assembled locally by PTDI. The cost is more types to train on, support and connect."
+        "q": "Why does Indonesia buy armed drones from several countries while also building its own?",
+        "options": [
+          "It lowers the risk of depending on one supplier and builds local aerospace skills",
+          "Foreign drones are not allowed",
+          "One of each type is cheapest"
+        ],
+        "answer": 0,
+        "hint": "What happens if a single supplier stops delivering?",
+        "a": "Reported: the cost is more types to train on, support and connect.",
+        "why": "Reported: the cost is more types to train on, support and connect."
       }
     ],
     "addedIn": "2026.12"
@@ -10742,8 +10789,8 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "title": "Finding Targets and Directing Fire",
-    "objective": "After this lesson you can trace how Indonesian artillery finds targets, computes firing data and trains its gunners.",
-    "intro": "Observers, drones, radars and fire control computers.",
+    "objective": "After this lesson you can explain how Indonesia finds targets in jungle and islands, and how digital fire control speeds up its fire.",
+    "intro": "Jungle and islands block observers' view. Indonesia adds drones, home-built radars and digital fire control to see and strike faster.",
     "entryIds": [
       "idn-eq-observer-uav",
       "idn-eq-wlr88",
@@ -10755,100 +10802,114 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "idn-eq-observer-uav",
-        "situation": "Jungle and coastal islands block an observer's line of sight. CAESAR can reach 40-45 km.",
+        "situation": "Jungle and coastal islands block an observer's view, yet Indonesia's 155mm guns reach 40–45 km.",
         "q": "What does Indonesia add to see targets at that range?",
         "options": [
-          "Organic target-observer UAVs linked into C4ISR networks",
+          "Its own target-observer drones linked into digital networks",
           "More observation posts on hilltops",
           "Sound-ranging bases",
           "Satellite imagery only"
         ],
         "answer": 0,
-        "why": "Reported: Pussenarmed links its UAVs to AXYS-ISR. This mirrors US FiST use of small UAS, at an earlier stage."
+        "hint": "What can see over jungle canopy and across water?",
+        "why": "Reported: artillery drones feed video straight into command networks."
       },
       {
         "type": "choice",
         "entryId": "idn-eq-wlr88",
-        "q": "How does the WLR-88 prototype compare with other systems?",
+        "q": "Why is Indonesia's home-built counter-battery radar not yet enough?",
         "options": [
-          "Reported: 20 km detection, under half the AN/TPQ-53's reach and half of CAESAR's range",
-          "It outranges the AN/TPQ-53",
-          "It matches the AN/TPQ-53 at 40 km",
-          "It is in serial production across all battalions"
+          "Its 20 km reach is half the range of Indonesia's own 155mm guns, and it is not in production",
+          "It cannot detect mortars",
+          "It is too heavy to move",
+          "It needs foreign approval to use"
         ],
         "answer": 0,
-        "why": "No serial production or battalion issue had been confirmed by November 2026."
+        "hint": "Compare its reach with the guns it should cue.",
+        "why": "Reported: no serial production or issue to battalions had been confirmed."
       },
       {
         "type": "order",
         "entryId": "idn-eq-aldalbak",
         "q": "Put the digital mortar engagement in order.",
         "steps": [
-          "The forward observer (Jaupan) spots the target with digital binoculars or a small UAS",
-          "Target coordinates go to the fire control officer as a digital message",
-          "The command post checks the target on BMS CY-16H and authorises the mission",
-          "SISBAK Mortir computes azimuth and elevation and sends firing orders",
-          "The Mo-3 crew fires",
+          "The forward observer spots the target with digital binoculars or a small drone",
+          "Target coordinates go digitally to the fire control officer",
+          "The command post checks the target and authorises the mission",
+          "The fire control computer works out direction and elevation and sends firing orders",
+          "The mortar crew fires",
           "The observer spots the impacts and sends corrections"
         ],
-        "why": "Reported: SISBAK Mortir computes the solution in seconds, and voice radio is removed from the chain."
+        "why": "Reported: the computer works out the solution in seconds, and voice radio is removed from the chain."
       },
       {
         "type": "match",
         "entryId": "idn-eq-aldalbak",
-        "q": "Match each system to its job.",
+        "q": "Match each need to the tool that meets it.",
         "pairs": [
           [
-            "ALDALBAK",
-            "Field artillery fire control from observer to gun"
+            "Pass targets digitally from observer to gun",
+            "A field artillery fire control system"
           ],
           [
-            "SISBAK Mortir",
-            "Computerised mortar fire direction"
+            "Work out mortar firing data in seconds",
+            "A computerised mortar fire direction system"
           ],
           [
-            "AV-UCF",
-            "Trajectography radar for ASTROS II"
+            "Correct the next salvo of unguided rockets",
+            "A radar that tracks the rockets' flight"
           ],
           [
-            "WLR-88",
-            "Locates hostile guns from projectile tracks"
+            "Locate enemy guns",
+            "A weapon-locating radar"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each tool shortens one part of the chain from sensor to shooter."
       },
       {
         "type": "scenario",
         "entryId": "idn-eq-av-ucf",
-        "situation": "An ASTROS II battery fires unguided SS-80 rockets at long range, and the first salvo lands dispersed.",
+        "situation": "A rocket battery fires unguided rockets at long range, and the first salvo lands spread out.",
         "q": "How does the battery correct the next salvo?",
         "options": [
-          "Reported: the AV-UCF radar tracks the rockets' flight and computes ballistic corrections",
-          "It switches to GPS-guided GMLRS",
+          "Reported: a radar tracks the rockets' flight and computes corrections",
+          "It switches to GPS-guided rockets",
           "An observer must move forward onto the target",
-          "It cannot correct unguided rockets"
+          "Unguided rockets cannot be corrected"
         ],
         "answer": 0,
-        "why": "US HIMARS fires guided rockets, so US batteries need no trajectography vehicle."
+        "hint": "What could measure how far the rockets drifted?",
+        "why": "Radar corrections keep unguided salvos accurate at long range without forward observers."
       },
       {
         "type": "scenario",
         "entryId": "idn-trn-pusdikarmed",
-        "situation": "Akmil wants cadets to practise call-for-fire before range firing, but live ammunition is costly.",
+        "situation": "The military academy wants cadets to practise calling for fire before range firing, but live ammunition is costly.",
         "q": "What does it use?",
         "options": [
-          "Virtual simulation, such as the NA5107 forward-observer scenario",
-          "More live firing at Pusdikarmed",
+          "Virtual simulation of the forward observer's task",
+          "More live firing",
           "Lectures with no practical work",
-          "Courses at Fort Sill"
+          "Courses abroad"
         ],
         "answer": 0,
-        "why": "Links to Kodam training centres for Live-Virtual-Constructive training are planned, limited by budget and instructor digital readiness."
+        "hint": "How can cadets practise without firing real rounds?",
+        "why": "Simulation saves live ammunition and lets cadets practise calls for fire first."
       },
       {
         "type": "predict",
         "entryId": "idn-eq-wlr88",
-        "q": "Why build a domestic counter-battery radar when the 20 km prototype trails foreign radars?",
-        "a": "Reported: a home-built radar avoids foreign export limits and builds local skill. The cost is shorter reach and, so far, no confirmed production or battalion issue, so the counter-fire gap stays open."
+        "q": "Why build a home-made counter-battery radar when the prototype trails foreign radars?",
+        "options": [
+          "It avoids foreign export limits and builds local skill",
+          "It is more accurate than any foreign radar",
+          "It needs no crew"
+        ],
+        "answer": 0,
+        "hint": "What can a foreign supplier refuse to sell?",
+        "a": "Reported: the cost is shorter reach and, so far, no confirmed production, so the gap stays open.",
+        "why": "Reported: the cost is shorter reach and, so far, no confirmed production, so the gap stays open."
       }
     ],
     "addedIn": "2026.12"
@@ -10859,8 +10920,8 @@ export const LESSONS = [
     "level": 1,
     "order": 5,
     "title": "Networks, Protection and Supply",
-    "objective": "After this lesson you can explain how Indonesia links its fires digitally, protects its guns and secures ammunition across the islands.",
-    "intro": "Gateways, air defence and home-made propellant.",
+    "objective": "After this lesson you can explain how Indonesia links equipment from many countries, protects its guns, and keeps ammunition flowing.",
+    "intro": "Indonesia must link equipment from many countries, protect it from drones and cyber attack, and make enough ammunition at home.",
     "entryIds": [
       "idn-eq-axys",
       "idn-eq-bms-taca",
@@ -10873,15 +10934,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "idn-eq-axys",
-        "q": "Why does Indonesia send drone targeting data over a domestic encrypted data link?",
+        "q": "Why does Indonesia send drone targeting data over its own encrypted data link?",
         "options": [
-          "Reported: to protect the drone-to-artillery chain from electronic warfare, interception and foreign software constraints",
-          "Because foreign links cannot carry video",
-          "Because it has longer range than satellite links",
-          "To replace its forward observers entirely"
+          "Reported: to protect the drone-to-gun chain from electronic attack, interception and foreign software limits",
+          "Foreign links cannot carry video",
+          "It reaches further than satellite links",
+          "To replace its forward observers"
         ],
         "answer": 0,
-        "why": "AXYS-ISR fuses drone feeds and shares them with infantry and air defence nodes, a role comparable to US JADC2 gateways."
+        "hint": "Who controls a foreign-made data link?",
+        "why": "Analysis: home-made encryption protects the targeting link from interception and outside control."
       },
       {
         "type": "scenario",
@@ -10889,50 +10951,50 @@ export const LESSONS = [
         "situation": "Artillery and vehicles from several foreign suppliers must share one target picture without replacing their hardware.",
         "q": "Which component is meant to do this?",
         "options": [
-          "Reported: TACA GATEWAY, working with BMS CY-16H",
-          "TACA CENTER",
-          "A NATO STANAG interface built into each system",
-          "SISBAK Mortir"
+          "Reported: a gateway that translates between different weapon systems",
+          "A headquarters planning suite",
+          "An allied standard interface built into each system",
+          "The mortar fire computer"
         ],
         "answer": 0,
-        "why": "TACA CENTER handles headquarters planning. US forces do not face this multi-vendor burden internally."
+        "hint": "What is needed between systems that speak different languages?",
+        "why": "With equipment from many countries, translation software unites targeting without replacing hardware."
       },
       {
         "type": "scenario",
         "entryId": "idn-les-drones-cyber",
-        "situation": "Cheap drones have disabled heavy armour in Ukraine and the Middle East.",
-        "q": "What did TNI-AD leadership conclude?",
+        "situation": "Cheap drones have disabled heavy armour in recent wars.",
+        "q": "What did Indonesia's army leadership conclude?",
         "options": [
-          "Reported: artillery and armour are not obsolete, but must fight in one networked system with air defence and cyber cover",
+          "Reported: artillery and armour are not obsolete, but must fight in one network with air defence and cyber cover",
           "Artillery is obsolete and should give way to drones",
           "Only armour needs protecting",
           "Cyber matters only at national level"
         ],
         "answer": 0,
-        "why": "Reported: the Army created a Cyber Centre (Pusiberad) and added drones and cyber to Akmil, Secapa and Secaba curricula."
+        "hint": "Do drones replace guns, or change how guns must fight?",
+        "why": "Reported: the army added drones and cyber to its officer and NCO schools."
       },
       {
         "type": "match",
         "entryId": "idn-eq-shorad",
-        "q": "Match each air defence system to its description.",
+        "q": "Match each threat to the air defence that meets it.",
         "pairs": [
           [
-            "ForceSHIELD/Starstreak",
-            "Missile over Mach 3, about 7 km, on VAMTAC vehicles"
+            "Fast aircraft and helicopters at short range",
+            "A very fast short-range missile on light vehicles"
           ],
           [
-            "SPS-1 on Maung MV3",
-            "RF drone jammer plus 12.7mm machine gun"
+            "Small drones",
+            "A radio jammer with a heavy machine gun"
           ],
           [
-            "Mistral ATLAS",
-            "Exercised by Yonarhanud 10 at SGS26"
-          ],
-          [
-            "AZP S-60",
-            "Legacy 57mm anti-aircraft gun"
+            "Low-flying targets, cheaply",
+            "Older 57mm anti-aircraft guns"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Wheeled guns and launchers survive by moving fast under layered short-range defence."
       },
       {
         "type": "order",
@@ -10943,27 +11005,37 @@ export const LESSONS = [
           "June 2025: KNDS agreements on local 155mm CAESAR ammunition",
           "July 2026: groundbreaking of the Batulicin plant in South Kalimantan"
         ],
-        "why": "Reported: PT Pindad now makes rounds up to 105mm; the new lines aim at 155mm."
+        "why": "Reported: PT Pindad now makes rounds up to 105mm; the new lines aim at 155mm.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "idn-les-propellant",
-        "situation": "Indonesia can make shell casings at home, but a regional crisis cuts imports of nitrocellulose.",
+        "situation": "Indonesia can make shell casings at home, but a regional crisis cuts imports of propellant cellulose.",
         "q": "What is the problem, and how is Indonesia responding?",
         "options": [
-          "Shells cannot be filled without propellant; Reported: a Pindad-Dahana plant and palm-waste cellulose trials",
-          "There is no problem; casings are enough",
-          "It will switch all artillery to guided missiles",
-          "It will rely on stocks flown in by allies"
+          "Shells cannot be filled without propellant; Reported: a domestic propellant plant and trials using palm waste",
+          "There is no problem: casings are enough",
+          "It will switch all artillery to missiles",
+          "It will buy finished shells instead"
         ],
         "answer": 0,
-        "why": "Reported: the palm-waste pilot targets 50 tonnes a year in 2027 and 1,000 tonnes later across three to four island sites."
+        "hint": "What goes inside a shell casing to fire it?",
+        "why": "Domestic casings are of little use in a long war if propellant must still be imported."
       },
       {
         "type": "predict",
         "entryId": "idn-sus-ammo",
-        "q": "Why build a shell plant in Kalimantan rather than on Java, and why does the multi-calibre fleet make supply harder?",
-        "a": "Reported: Batulicin moves war-reserve production away from Java and closer to the East Kalimantan missile posture. A fleet firing 122, 230, 300 and 610mm rockets plus 105mm and 155mm shells needs many separate stocks moved between islands, so ammunition supply, not launcher numbers, sets real combat power."
+        "q": "Why build a shell plant in Kalimantan rather than on Java, and why does the mixed fleet make supply harder?",
+        "options": [
+          "It spreads war reserves away from Java, and many calibres need many separate stocks moved between islands",
+          "Java has no space",
+          "All calibres share one shell"
+        ],
+        "answer": 0,
+        "hint": "What happens if every factory and store is on one island?",
+        "a": "Reported: ammunition supply, not launcher numbers, sets real combat power across the islands.",
+        "why": "Reported: ammunition supply, not launcher numbers, sets real combat power across the islands."
       }
     ],
     "addedIn": "2026.12"
@@ -10974,8 +11046,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "Organisation and Joint Fires Across Two Theatres",
-    "objective": "After this lesson you can describe how Malaysia organises its artillery across two theatres and how it joins land and air fires.",
-    "intro": "The Royal Artillery Regiment, its observers and the air strikes that fill its precision gap.",
+    "objective": "After this lesson you can explain how Malaysia organises its artillery to defend two theatres split by the sea, and how it gets precision it lacks.",
+    "intro": "Malaysia must defend the Peninsula and East Malaysia, separated by the South China Sea. One artillery regiment covers every role, and the air force supplies precision.",
     "entryIds": [
       "mys-org-overview",
       "mys-org-foo",
@@ -10986,52 +11058,56 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "mys-org-overview",
-        "q": "Match each organisation to its role.",
+        "q": "Match each need to the part of Malaysia's artillery that meets it.",
         "pairs": [
           [
-            "Briged Artileri Roket (BAR)",
-            "ASTROS II rockets and locating (51, 52 and 61 RAD)"
+            "Long-range area fire, and locating enemy guns",
+            "The rocket artillery brigade"
           ],
           [
-            "GAPU",
-            "Ground-based air defence (31 to 35 RAD)"
+            "Protect troops and gun positions from aircraft and drones",
+            "The air defence artillery group"
           ],
           [
-            "1 RAD (Para)",
-            "Airborne close support with 18 LG1 Mk III guns"
+            "Close support for airborne troops",
+            "The parachute light gun regiment"
           ],
           [
-            "PUSARTI",
-            "Artillery training centre and gunnery school"
+            "Train gunners in every artillery trade",
+            "The artillery training centre"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "One regiment for every artillery role keeps common standards in a small army."
       },
       {
         "type": "scenario",
         "entryId": "mys-org-overview",
-        "situation": "A planner maps where Malaysia's rocket, locating and general-support artillery units are garrisoned.",
+        "situation": "A planner maps where Malaysia's rocket, locating and general-support artillery units are based.",
         "q": "What does the order of battle show?",
         "options": [
-          "Almost all are in Peninsular Malaysia rather than Sabah and Sarawak",
-          "They are split evenly between Peninsular and East Malaysia",
+          "Almost all are on the Peninsula rather than in Sabah and Sarawak",
+          "They are split evenly between the two theatres",
           "Almost all are in Sabah and Sarawak",
           "They are held only as reserve batteries"
         ],
         "answer": 0,
-        "why": "Rocket (51, 52 RAD), locating (61 RAD) and most general-support units sit on the Peninsula. East Malaysia relies mainly on 105mm close-support regiments (6 and 8 RAD); 22 RAD at Kota Belud, Sabah is the general-support exception."
+        "hint": "Where are the rocket and locating regiments based?",
+        "why": "East Malaysia relies mainly on 105mm close-support regiments, with one general-support exception."
       },
       {
         "type": "choice",
         "entryId": "mys-org-foo",
-        "q": "How does Malaysia link artillery to manoeuvre brigades, compared with the US?",
+        "q": "How does Malaysia link its artillery to the manoeuvre brigades?",
         "options": [
-          "Officer-led Forward Observation Officers on the Commonwealth model; the US fields Fire Support Teams with 13F specialists and 13A officers",
-          "Permanent enlisted fire support cells in every company, as in the US",
-          "Observers come only from the Air Force",
-          "It has no observers; guns fire only on map data"
+          "Officer-led forward observation teams, with a 105mm regiment paired to each brigade",
+          "Observers come only from the air force",
+          "Guns fire only on map data, with no observers",
+          "Each infantry battalion owns its own guns"
         ],
         "answer": 0,
-        "why": "Malaysia pairs a 105mm close-support regiment with each manoeuvre brigade. Open sources show little evidence of permanent enlisted fire support cells."
+        "hint": "Who goes forward with the infantry to call for fire?",
+        "why": "Malaysia follows the Commonwealth model of forward observation officers."
       },
       {
         "type": "scenario",
@@ -11039,47 +11115,58 @@ export const LESSONS = [
         "situation": "A brigade attacks through plantation and jungle where lines of sight are a few hundred metres.",
         "q": "How does Malaysian doctrine keep close support responsive?",
         "options": [
-          "Attach Forward Observation Officers to the forward units to spot targets, call for fire and adjust rounds",
+          "Attach forward observation officers to the forward units to spot, call for fire and adjust",
           "Fire only pre-planned targets from the gun line",
-          "Wait for weapon locating radar data before every mission",
+          "Wait for radar data before every mission",
           "Replace artillery with air strikes for all close support"
         ],
         "answer": 0,
-        "why": "Dense terrain restricts observation, so observers must be with the forward infantry. Annual LKT firepower demonstrations rehearse brigade fire-unification with mortars and armour."
+        "hint": "Who can actually see the enemy in thick vegetation?",
+        "why": "Dense terrain cuts lines of sight, so observers must be with the forward infantry."
       },
       {
         "type": "scenario",
         "entryId": "mys-ttp-jtac",
-        "situation": "A deep target needs point precision. Malaysian tube and rocket artillery have no confirmed guided rounds.",
+        "situation": "A deep target needs point precision. Malaysia's guns and rockets have no confirmed guided rounds.",
         "q": "What fills the gap?",
         "options": [
-          "RMAF strike aircraft, such as the F/A-18D and Su-30MKM, coordinated with artillery in joint air-land fires",
-          "Guided ASTROS II rockets",
-          "Excalibur shells from G5 Mk III guns",
-          "Army loitering munitions already in service"
+          "Air force strike aircraft, coordinated with the artillery in joint fires",
+          "Guided rockets",
+          "Guided shells",
+          "Loitering munitions"
         ],
         "answer": 0,
-        "why": "At LKT 2026 artillery fire directly preceded RMAF precision strikes. Reported: JTAC capacity sits mainly in specialised units, unlike the large US TACP and ANGLICO structures."
+        "hint": "Which service has precision weapons?",
+        "why": "At the 2026 firepower demonstration, artillery fire led straight into air force precision strikes."
       },
       {
         "type": "scenario",
         "entryId": "mys-les-daulat",
-        "situation": "Armed intruders land in eastern Sabah in 2013. Heavy fires infrastructure there is thin.",
-        "q": "Reported: what did Operation Daulat rely on for fire support?",
+        "situation": "Armed intruders land in eastern Sabah in 2013. Heavy fire support there is thin.",
+        "q": "Reported: what did the operation rely on for fire support?",
         "options": [
-          "RMAF jets on detachment from Peninsular Malaysia, and ground mortars in follow-on clearance",
-          "Pre-staged ASTROS II batteries in Sabah",
-          "CAESAR howitzers flown in by A400M",
+          "Air force jets sent from the Peninsula, and mortars in the follow-on clearance",
+          "Rocket batteries already based in Sabah",
+          "Heavy guns flown in",
           "Naval gunfire only"
         ],
         "answer": 0,
-        "why": "Reported: F/A-18D Hornets with Paveway II bombs and Hawk 208s struck Kampung Tanduo before ground forces advanced. Commentary noted that rotating jets between theatres was hard to sustain."
+        "hint": "What could reach Sabah quickly from the Peninsula?",
+        "why": "Reported: jets struck before troops advanced; rotating aircraft between theatres proved hard to sustain."
       },
       {
         "type": "predict",
         "entryId": "mys-les-daulat",
-        "q": "Malaysia defends two theatres split by the South China Sea, yet most heavy fires sit on the Peninsula. Why station permanent mobile fire units in East Malaysia rather than reinforce from the Peninsula, and what does it cost a small force?",
-        "a": "Reported: Ops Daulat showed cross-sea detachments are hard to sustain in both theatres at once, unlike US pre-staged theatre packages. Permanent units in Sabah and Sarawak cut transit time. The cost is splitting a small number of heavy units, which thins each theatre, so Malaysia favours guns light enough for C-130 and A400M airlift to shift between them."
+        "q": "Most of Malaysia's heavy fire units are on the Peninsula. Why base mobile fire units permanently in East Malaysia, and what does it cost?",
+        "options": [
+          "Sending detachments across the sea is hard to sustain, so local units cut transit time; the cost is thinning a small force",
+          "Sabah has better ranges",
+          "Peninsula bases are full"
+        ],
+        "answer": 0,
+        "hint": "What did 2013 show about reinforcing across the sea?",
+        "a": "Splitting few heavy units thins each theatre, so Malaysia favours guns light enough to airlift between them.",
+        "why": "Splitting few heavy units thins each theatre, so Malaysia favours guns light enough to airlift between them."
       }
     ],
     "addedIn": "2026.12"
@@ -11089,9 +11176,9 @@ export const LESSONS = [
     "topic": "malaysia",
     "level": 1,
     "order": 2,
-    "title": "Light Guns, CAESAR and Mortars",
-    "objective": "After this lesson you can compare Malaysia's 105mm, 155mm and mortar systems and explain why it is moving to wheeled, digital artillery.",
-    "intro": "From 105mm pack howitzers to wheeled 155mm guns and digital mortars.",
+    "title": "Light Guns, Wheeled Guns and Mortars",
+    "objective": "After this lesson you can explain why Malaysia values light, airliftable guns and fast wheeled guns, and how its mortars are organised.",
+    "intro": "Malaysia needs guns that aircraft can carry between theatres and that move before counter-fire arrives.",
     "entryIds": [
       "mys-eq-105mm",
       "mys-eq-155mm",
@@ -11106,27 +11193,29 @@ export const LESSONS = [
         "situation": "A close-support battery must reach a roadless jungle area in Sabah by medium helicopter.",
         "q": "Which gun fits, and why?",
         "options": [
-          "Reported: the LG1 Mk III, 1,650 kg, which can be underslung by medium helicopters or carried four per C-130",
-          "The CAESAR Mk I, under 18 tonnes",
-          "The G5 Mk III, 13,750 kg",
-          "An ASTROS II launcher"
+          "A 1,650 kg light gun that a medium helicopter can carry",
+          "The new wheeled 155mm gun, under 18 tonnes",
+          "The towed 155mm gun, nearly 14 tonnes",
+          "A rocket launcher"
         ],
         "answer": 0,
-        "why": "Reported: the LG1 Mk III reaches 17 km with ERG3 rounds, 6.5 km more than the Mod 56. It fills a role like the US M119A3 and fires US M1 ammunition."
+        "hint": "What can a medium helicopter lift?",
+        "why": "Reported: the light gun can be carried under a helicopter or four to a transport aircraft, and reaches 17 km with extended-range rounds."
       },
       {
         "type": "scenario",
         "entryId": "mys-eq-155mm",
-        "situation": "Indonesia already fields wheeled CAESAR guns. Malaysia chose CAESAR Mk I in June 2026 after trials of six candidates.",
-        "q": "Which factor does the report stress for Malaysia's choice?",
+        "situation": "Malaysia chose a wheeled 155mm gun in June 2026 after trials of six candidates.",
+        "q": "Which factor does the report stress?",
         "options": [
-          "Reported: under 18 tonnes, so RMAF C-130H and A400M aircraft can carry it to reinforce East Malaysia",
-          "It is tracked and armoured like the M109A7",
+          "Reported: under 18 tonnes, so Malaysia's transport aircraft can carry it to East Malaysia",
+          "It is tracked and armoured",
           "It fires guided rockets",
           "It is built entirely in Malaysia"
         ],
         "answer": 0,
-        "why": "Reported: Malaysia's guns have right-hand drive, AS4000 fire control and a 155mm/52 barrel reaching 40-42 km with base bleed. The US fleet uses heavier tracked M109A7 and towed M777A2 guns at 39 calibre."
+        "hint": "How will the guns reach the other theatre in a crisis?",
+        "why": "Light weight keeps airlift between the two theatres possible."
       },
       {
         "type": "order",
@@ -11137,64 +11226,77 @@ export const LESSONS = [
           "2024: a Finance Ministry push for Slovakia's EVA M2 is rejected",
           "16 June 2026: KNDS and ADS are contracted for 18 CAESAR Mk I at Eurosatory"
         ],
-        "why": "Reported: the 2019 Defence White Paper named self-propelled howitzers the primary indirect fire asset, including for coastal defence."
+        "why": "Reported: the 2019 Defence White Paper named self-propelled howitzers the primary indirect fire asset, including for coastal defence.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "mys-les-shoot-scoot",
-        "situation": "Enemy counter-battery radars and persistent drones can bring fire onto a gun position within about two minutes.",
+        "situation": "Enemy counter-battery radars and drones can bring fire onto a gun position within about two minutes.",
         "q": "Which 155mm gun is more likely to survive, and why?",
         "options": [
-          "Reported: CAESAR Mk I, which fires six rounds and leaves its position in under 1 minute 40 seconds",
-          "The towed G5 Mk III, because it has an 8-person crew",
-          "The towed G5 Mk III, because it outranges CAESAR",
+          "Reported: the wheeled gun, which fires six rounds and leaves in under 1 minute 40 seconds",
+          "The towed gun, because it has a crew of eight",
+          "The towed gun, because it outranges the wheeled one",
           "Neither; only armour protects guns"
         ],
         "answer": 0,
-        "why": "Reported: towed G5 guns cannot displace inside modern counter-fire windows. Defence reporting holds that survival now depends on movement speed rather than heavy armour."
+        "hint": "Which gun can be gone before the reply lands?",
+        "why": "Reported: survival now depends on speed of movement rather than heavy armour."
       },
       {
         "type": "match",
         "entryId": "mys-eq-mortars",
-        "q": "Match each mortar system to its description.",
+        "q": "Match each need to the mortar that meets it.",
         "pairs": [
           [
-            "120mm 2R2M",
-            "Rifled mortar on Gempita and Adnan, 13 km with RAP"
+            "Heavy fire that keeps up with armoured vehicles",
+            "A 120mm rifled mortar on armoured carriers"
           ],
           [
-            "Technesis 81mm",
-            "Battalion mortar carried on MT-815, fired dismounted"
+            "The battalion's own fire, moved by truck and fired dismounted",
+            "81mm mortars"
           ],
           [
-            "Expal Talos",
-            "Digital fire control for 81mm platoons"
+            "Fast, error-free mortar fire data",
+            "Digital fire control in the mortar platoons"
           ],
           [
-            "60mm mortar",
-            "Platoon-level indirect fire"
+            "The platoon's own immediate fire",
+            "60mm mortars"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Organic mortars give each level instant fire without waiting for brigade guns."
       },
       {
         "type": "scenario",
         "entryId": "mys-eq-talos",
-        "situation": "A planner wants a battalion's 81mm calls for fire to pass digitally into the RAD artillery network.",
+        "situation": "A planner wants a battalion's 81mm calls for fire to pass digitally into the artillery's fire network.",
         "q": "What do open sources say?",
         "options": [
-          "Not found: whether Expal Talos links into AS4000; 81mm mortars and artillery run on two vendor architectures",
-          "Expal Talos and AS4000 are confirmed as one network",
-          "81mm mortars use AS4000 directly",
-          "Malaysia uses the US AFATDS and MFCS"
+          "Not found: whether the mortars' digital fire control links to the artillery's; they run on two different systems",
+          "The two are confirmed as one network",
+          "The mortars use the artillery's system directly",
+          "Mortar calls can only go by voice"
         ],
         "answer": 0,
-        "why": "Reported: Talos replaced manual plotting boards in 81mm platoons. The US links mortar and artillery fire control in one AFATDS/MFCS network."
+        "hint": "Were the two systems bought from the same maker?",
+        "why": "Reported: digital mortar fire control replaced plotting boards, but its link to the artillery is unconfirmed."
       },
       {
         "type": "predict",
         "entryId": "mys-eq-155mm",
-        "q": "Malaysia has only 18 CAESAR Mk I guns for two theatres, alongside South African G5 and Italian Mod 56 guns. Why choose a light wheeled 155mm over a tracked one, and what problem remains?",
-        "a": "Reported: a light wheeled gun keeps C-130 and A400M airlift, road speed and shoot-and-scoot agility, so a small fleet can move between Peninsular and East Malaysia. It has no heavy armour. Basing is unconfirmed: one report says a new regiment, another says half in Sabah, and splitting 18 guns leaves each theatre thin. AS4000 fire control across 105mm, 120mm and 155mm reduces the cost of mixed suppliers."
+        "q": "With only 18 wheeled 155mm guns for two theatres, why choose a light wheeled gun over a tracked one, and what problem remains?",
+        "options": [
+          "Airlift, road speed and shoot-and-scoot let a small fleet move between theatres; splitting 18 guns leaves each thin",
+          "Tracked guns cannot fire base-bleed shells",
+          "Wheeled guns carry more armour"
+        ],
+        "answer": 0,
+        "hint": "What matters most for a small fleet covering two theatres?",
+        "a": "Reported: basing is unconfirmed, and splitting so few guns leaves each theatre thin.",
+        "why": "Reported: basing is unconfirmed, and splitting so few guns leaves each theatre thin."
       }
     ],
     "addedIn": "2026.12"
@@ -11205,8 +11307,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Rockets, Munitions and Coastal Fires",
-    "objective": "After this lesson you can explain how Malaysia uses unguided saturation rockets for coastal defence and weigh the limits of its munitions.",
-    "intro": "ASTROS II batteries, sea ranges and the precision-guidance gap.",
+    "objective": "After this lesson you can explain why Malaysia relies on unguided rocket saturation against landings, and what that costs.",
+    "intro": "Malaysia's rockets are its longest-range weapons. They are unguided and built to saturate landing beaches and troop concentrations.",
     "entryIds": [
       "mys-org-astros",
       "mys-ttp-coastal-rockets",
@@ -11218,99 +11320,110 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "mys-org-astros",
-        "q": "Match each ASTROS II rocket to its load and range.",
+        "q": "Malaysia's rocket launcher trades the number of rockets for reach. Match each load to its reach.",
         "pairs": [
           [
-            "SS-30 (127mm)",
-            "32 per launcher, 9-30 km"
+            "32 small rockets",
+            "9–30 km"
           ],
           [
-            "SS-40 (180mm)",
-            "16 per launcher, 15-40 km"
+            "16 medium rockets",
+            "15–40 km"
           ],
           [
-            "SS-80 (300mm)",
-            "4 per launcher, 22-90 km"
-          ],
-          [
-            "SS-09TS (70mm)",
-            "40 per launcher, training"
+            "4 large rockets",
+            "22–90 km"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Bigger rockets reach further, but fewer fit on the launcher."
       },
       {
         "type": "scenario",
         "entryId": "mys-ttp-coastal-rockets",
-        "situation": "BAR must rehearse its anti-landing mission, but land ranges in Peninsular Malaysia restrict long-range rocket fire.",
+        "situation": "The rocket brigade must rehearse its anti-landing mission, but land ranges on the Peninsula restrict long-range fire.",
         "q": "How does it train?",
         "options": [
-          "Fire over sea impact zones off Tanjung Hantu, Perak, with the Navy, Air Force and maritime agencies clearing the area",
+          "Fire over the sea, with the navy, air force and maritime agencies clearing the area",
           "Fire only in simulators",
-          "Fire only from East Malaysia",
-          "Fire at reduced charges inside Gemas range"
+          "Fire only in East Malaysia",
+          "Fire at reduced charges on a land range"
         ],
         "answer": 0,
-        "why": "Eksesais Lembing Sakti tests coastal defence fires and stockpiled rocket reliability. In 2024 G5 guns fired base-bleed shells alongside SS-30 and SS-40 rockets."
+        "hint": "Where is there room for 90 km of rocket fire, and where would a landing come from?",
+        "why": "Firing over the sea gets round land range limits and rehearses the anti-landing mission."
       },
       {
         "type": "choice",
         "entryId": "mys-ttp-coastal-rockets",
-        "q": "In July 2025 six ASTROS II launchers fired 256 SS-30 rockets, and one US HIMARS fired two M31A1 rockets. What does this show?",
+        "q": "In a 2025 joint firing, six Malaysian launchers fired 256 unguided rockets while an allied launcher fired two guided ones. What does this show about Malaysia's approach?",
         "options": [
-          "Malaysia relies on unguided area saturation; the US relies on guided point precision",
-          "Both armies fire guided rockets",
-          "HIMARS is shorter-ranged than ASTROS II with SS-30",
-          "ASTROS II fires faster than HIMARS"
+          "It relies on unguided area saturation: many rockets per target",
+          "Its rockets are guided",
+          "Its launchers fire slowly",
+          "It cannot hit targets at sea"
         ],
         "answer": 0,
-        "why": "SS-30 reaches 30 km; the M31A1 reaches 70 km. HIMARS launchers fight alone; ASTROS II launchers fight in radar-directed batteries."
+        "hint": "Compare the number of rockets each side used.",
+        "why": "Without guided rockets, Malaysia covers an area with many rounds."
       },
       {
         "type": "scenario",
         "entryId": "mys-eq-munitions",
-        "situation": "A commander asks a CAESAR Mk I battery to destroy a single bunker 40 km away with one or two rounds.",
+        "situation": "A commander asks a wheeled 155mm battery to destroy a single bunker 40 km away with one or two rounds.",
         "q": "What is the limit?",
         "options": [
-          "CAESAR can fire smart shells, but no Malaysian contract for guided shells or precision fuzes is found",
-          "CAESAR cannot reach 40 km",
-          "Malaysia has Excalibur in stock, so there is no limit",
+          "The gun could fire guided shells, but Malaysia has no confirmed contract for them",
+          "The gun cannot reach 40 km",
+          "Its digital fire control makes every round precise",
           "Base-bleed shells are guided"
         ],
         "answer": 0,
-        "why": "Digital fire control improves first-round accuracy, but unguided rounds cannot achieve point-target precision at 40 km. The US issues PGK fuzes, Excalibur and GMLRS as standard."
+        "hint": "Can unguided shells hit a point at 40 km?",
+        "why": "Digital fire control improves accuracy, but unguided rounds cannot hit a point target at that range."
       },
       {
         "type": "choice",
         "entryId": "mys-pol-cluster",
-        "q": "How does Malaysia's position on the Convention on Cluster Munitions compare with the US and Indonesia?",
+        "q": "What is Malaysia's position on the treaty that bans cluster munitions?",
         "options": [
-          "Malaysia is a State not Party, like the US; Indonesia signed but has not ratified",
-          "Malaysia is a State Party and has destroyed its stocks",
-          "Malaysia and Indonesia are both State Parties",
-          "Malaysia has ratified, but the US has not"
+          "Not a party, and it may hold rockets that carry submunitions",
+          "A full party that has destroyed its stocks",
+          "It has signed but not ratified",
+          "It has declared all its stocks"
         ],
         "answer": 0,
-        "why": "Reported: Malaysia's SS-40 rockets can carry submunitions. Unlike the US, it has published no dud-rate ceiling or transition plan. Malaysia is a State Party to the Anti-Personnel Mine Ban Treaty."
+        "hint": "Has Malaysia joined the treaty at all?",
+        "why": "Keeping submunition rockets preserves area anti-armour and anti-landing effects; Malaysia is a party to the mine ban treaty."
       },
       {
         "type": "scenario",
         "entryId": "mys-trn-keris-strike",
-        "situation": "Malaysia plans a permanent Regional Combat Training Centre and wants to test the idea in the field.",
-        "q": "What did Keris Strike 26 in Sabah use?",
+        "situation": "Malaysia plans a permanent regional combat training centre and wants to test the idea in the field.",
+        "q": "What did the July 2026 exercise in Sabah use?",
         "options": [
-          "US JPMRC exportable instrumentation: data integration, MILES engagement gear and self-assessment tools",
-          "A permanent instrumented training centre already built at Gemas",
+          "Portable instrumentation brought by a partner's training centre: data systems, laser engagement kit and assessment tools",
+          "A permanent instrumented centre already built",
           "Simulation only, with no live fire",
-          "Training at Fort Sill"
+          "Training abroad"
         ],
         "answer": 0,
-        "why": "Keris Strike 26 (14-24 July 2026) joined the 5th Infantry Division with US National Guard units and Australia's 3RAR, including joint artillery live fire and HIMARS demonstrations."
+        "hint": "How can a centre be tested before it is built?",
+        "why": "Keris Strike brought portable instrumentation to Sabah to test the concept."
       },
       {
         "type": "predict",
         "entryId": "mys-org-astros",
-        "q": "Indonesia is adding guided rockets and a ballistic missile. Malaysia keeps unguided ASTROS II rockets, some able to carry submunitions. Why might this suit a small force facing landings, and what does it cost?",
-        "a": "Saturation rockets cover troop concentrations, logistics hubs and amphibious landings out to 90 km, and submunitions add area anti-armour effect without precision shells. The cost: many rockets per target, larger ammunition loads, STRIDE proofing of ageing rockets with a 15-year storage life, and dependence on RMAF aircraft for point targets."
+        "q": "Malaysia keeps unguided rockets, some able to carry submunitions. Why might this suit a small force facing landings, and what does it cost?",
+        "options": [
+          "They saturate landing areas out to 90 km; the cost is many rockets per target and reliance on aircraft for point targets",
+          "They are more precise than guided rockets",
+          "They need no care in storage"
+        ],
+        "answer": 0,
+        "hint": "What does a landing look like as a target?",
+        "a": "The costs: large ammunition loads, proof-firing of ageing rockets, and dependence on the air force for precision.",
+        "why": "The costs: large ammunition loads, proof-firing of ageing rockets, and dependence on the air force for precision."
       }
     ],
     "addedIn": "2026.12"
@@ -11321,8 +11434,8 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "title": "Finding Targets and Directing Fire",
-    "objective": "After this lesson you can trace how Malaysian artillery finds targets, computes firing data and trains its gunners.",
-    "intro": "Radars, drones, weather data and a common fire control system.",
+    "objective": "After this lesson you can explain how Malaysia finds targets and directs fire, and where its sensors and systems still do not join up.",
+    "intro": "Malaysia's radars sit in one regiment, its drones are new, and its fire control comes from many makers.",
     "entryIds": [
       "mys-eq-arthur",
       "mys-eq-uas",
@@ -11336,98 +11449,108 @@ export const LESSONS = [
         "type": "scenario",
         "entryId": "mys-eq-arthur",
         "situation": "Hostile guns shell a position in Sabah. Malaysia needs to locate them for counter-battery fire.",
-        "q": "What constrains its weapon locating radar cover?",
+        "q": "What limits its weapon-locating radar cover?",
         "options": [
-          "The whole ARTHUR fleet sits in one regiment, 61 RAD in Johor, so cover must stretch across two theatres",
-          "Every brigade holds its own radars, as in the US",
-          "ARTHUR cannot locate guns",
-          "Malaysia has replaced ARTHUR with a new radar"
+          "All its locating radars sit in one regiment in Johor, so cover must stretch across two theatres",
+          "Every brigade holds its own radars",
+          "Its radars cannot locate guns",
+          "Its radars have already been replaced"
         ],
         "answer": 0,
-        "why": "Reported: an ARTHUR replacement was listed in the 2025 Mid-Term Review but was unfunded in late 2025. US divisions and brigade combat teams hold organic AN/TPQ-50 and AN/TPQ-53 radars."
+        "hint": "Where is the locating regiment based?",
+        "why": "Reported: a replacement radar is listed but was unfunded in late 2025."
       },
       {
         "type": "scenario",
         "entryId": "mys-eq-uas",
-        "situation": "Tropical canopy limits a ground observer to short distances. The target area is 20 km away and there is no airfield.",
-        "q": "What does the Army use?",
+        "situation": "Jungle canopy limits a ground observer to short distances. The target area is 20 km away and there is no airfield.",
+        "q": "What does the army use?",
         "options": [
-          "Reported: a hand-launched FlyEye mini-UAS, two operators, under 10 minutes to launch, 30 km link and 3 hours endurance",
-          "An ANKA-S launched from the brigade area",
-          "An ARTHUR radar",
+          "Reported: a hand-launched mini-drone with two operators, ready in under 10 minutes, reaching 30 km",
+          "A long-endurance drone from an airbase",
+          "A weapon-locating radar",
           "An observation post on the nearest hill"
         ],
         "answer": 0,
-        "why": "At LKT 2026 FlyEye and Matrice-30 drones gave real-time intelligence and battle damage assessment alongside artillery and air strikes."
+        "hint": "What needs no runway and can see over the trees?",
+        "why": "Small drones gave real-time intelligence and damage assessment at the 2026 firepower demonstration."
       },
       {
         "type": "choice",
         "entryId": "mys-eq-anka",
-        "q": "How does Malaysia's use of the ANKA-S compare with Indonesia and the US?",
+        "q": "What does Malaysia use its long-endurance drones for?",
         "options": [
-          "Malaysia bought three for ISR under the Air Force, with no confirmed weapons or link to Army artillery; Indonesia's is reported for surveillance and light strike; the US arms the MQ-9 routinely",
-          "Malaysia's ANKA-S is armed and assigned to Army artillery regiments",
-          "All three armies use the ANKA-S",
-          "Malaysia's ANKA-S operates from Gemas"
+          "Surveillance over East Malaysia and the sea, with no confirmed weapons or link to army artillery",
+          "Armed strikes for the artillery",
+          "Training pilots",
+          "Air defence"
         ],
         "answer": 0,
-        "why": "Reported: the three drones operate from Labuan, Sabah, covering East Malaysia and the South China Sea. They could later cue joint air and coastal fires."
+        "hint": "What gap did East Malaysia have?",
+        "why": "Reported: they close a surveillance gap and could later cue joint and coastal fires."
       },
       {
         "type": "order",
         "entryId": "mys-ttp-gunnery",
-        "q": "Put the ASTROS II battery's correction of an unguided salvo in order.",
+        "q": "Put the rocket battery's correction of an unguided salvo in order.",
         "steps": [
-          "Mobile weather stations supply upper-air wind, temperature and density data",
+          "Mobile weather stations supply upper-air wind, temperature and density",
           "Launchers fire initial pilot rockets",
-          "The FieldGuard radar on the AV-UCF tracks the rockets in flight",
-          "The AV-UCF sends ballistic corrections to the six launchers",
+          "A radar tracks the rockets in flight",
+          "The fire control vehicle sends corrections to the launchers",
           "The battery fires its saturation salvo"
         ],
-        "why": "Reported: unguided rockets need accurate meteorology and trajectory tracking to tighten dispersion. US batteries firing guided rockets have no radar vehicle in each rocket battery."
+        "why": "Reported: unguided rockets need accurate weather data and trajectory tracking to tighten their spread."
       },
       {
         "type": "match",
         "entryId": "mys-eq-as4000",
-        "q": "Match each fire control system to its use.",
+        "q": "Match each need to the fire control that meets it.",
         "pairs": [
           [
-            "AS4000 IFCS",
-            "LG1 Mk III, 120mm 2R2M, upgraded G5 and CAESAR Mk I"
+            "One system across light guns, heavy mortars and 155mm guns",
+            "A single integrated fire control family"
           ],
           [
-            "AS2000",
-            "Older computer on the G5 before the upgrade"
+            "The battalions' 81mm mortars",
+            "A separate digital mortar fire control"
           ],
           [
-            "Expal Talos",
-            "81mm battalion mortars"
-          ],
-          [
-            "FieldGuard on AV-UCF",
-            "Tracks ASTROS II rockets"
+            "Correcting unguided rocket salvos",
+            "A radar that tracks the rockets"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "One family covers most guns, but rockets and mortars still use their own systems."
       },
       {
         "type": "scenario",
         "entryId": "mys-trn-pusarti",
-        "situation": "RAD is about to convert crews to the CAESAR Mk I, a system new to Malaysia.",
+        "situation": "Malaysia's artillery is about to convert crews to a gun that is new to the country.",
         "q": "Based on past practice, how is it likely to build the course?",
         "options": [
-          "Send PUSARTI instructors abroad for manufacturer conversion training, then set up domestic courses",
+          "Send instructors abroad to train with the maker, then set up courses at home",
           "Train every crew abroad permanently",
-          "Use only the existing G5 course",
-          "Leave training to the manufacturer in Malaysia"
+          "Use only the existing course for the old gun",
+          "Leave all training to the maker"
         ],
         "answer": 0,
-        "why": "Reported: PUSARTI instructors trained in Sao Paulo during ASTROS II induction. The CAESAR syllabus is not found in open sources."
+        "hint": "How did Malaysia bring in its rocket system?",
+        "why": "Reported: instructors trained abroad with the maker when the rockets were introduced."
       },
       {
         "type": "predict",
         "entryId": "mys-eq-as4000",
-        "q": "Malaysia operates Italian, South African, French, Brazilian and Swedish artillery equipment. Why standardise on AS4000 and centralise training at PUSARTI, and what gap remains?",
-        "a": "One fire control family across 105mm, 120mm and 155mm removes proprietary interfaces, simplifies training and keeps common ballistic and safety standards in a small regiment. The gap: ASTROS II (FieldGuard), Expal Talos, ARTHUR and the drones are separate, and open sources do not confirm digital links between them, unlike the US AFATDS network."
+        "q": "Malaysia's artillery equipment comes from five countries. Why standardise on one fire control family and one school, and what gap remains?",
+        "options": [
+          "Common interfaces, training and safety standards; but rockets, mortars, radars and drones still run on separate systems",
+          "It is required by law",
+          "It lets the guns fire each other's ammunition"
+        ],
+        "answer": 0,
+        "hint": "What does a small regiment gain from one standard?",
+        "a": "Open sources do not confirm digital links between the separate systems.",
+        "why": "Open sources do not confirm digital links between the separate systems."
       }
     ],
     "addedIn": "2026.12"
@@ -11438,8 +11561,8 @@ export const LESSONS = [
     "level": 1,
     "order": 5,
     "title": "Drones, Protection and Sustainment",
-    "objective": "After this lesson you can explain how Malaysia protects its artillery and sustains a mixed fleet across two theatres.",
-    "intro": "Loitering munition plans, short-range air defence and local industry.",
+    "objective": "After this lesson you can explain how Malaysia protects its guns from the air, and why it builds skills at home but buys ammunition abroad.",
+    "intro": "Malaysia's air defence is short-range and its counter-drone equipment improvised. Its industry policy builds local skills, but heavy ammunition still comes from abroad.",
     "entryIds": [
       "mys-eq-lm-industry",
       "mys-eq-gapu",
@@ -11451,52 +11574,52 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "mys-eq-lm-industry",
-        "q": "Where does Malaysia stand on loitering munitions, compared with the US?",
+        "q": "Where does Malaysia stand on loitering munitions?",
         "options": [
-          "At policy and prototype stage: a flagship NDIP project and the HDS-NSS 20 km prototype; the US fields Switchblade 600 under production contracts",
-          "It has an operational Army loitering munition unit",
-          "It buys Switchblade from the US",
-          "It has rejected loitering munitions"
+          "At policy and prototype stage, with local production a flagship project",
+          "It has an operational army loitering munition unit",
+          "It imports them in large numbers",
+          "It has rejected them"
         ],
         "answer": 0,
-        "why": "No fielding timelines, quantities or RAD unit allocations are found in open sources."
+        "hint": "Has any unit been equipped yet?",
+        "why": "No fielding dates, numbers or unit allocations are found in open sources."
       },
       {
         "type": "scenario",
         "entryId": "mys-eq-gapu",
-        "situation": "An ASTROS II battery on the Peninsula and a gun regiment in Sabah both need cover against aircraft and drones at the same time.",
-        "q": "What limits GAPU?",
+        "situation": "A rocket battery on the Peninsula and a gun regiment in Sabah both need cover against aircraft and drones at the same time.",
+        "q": "What limits Malaysia's ground air defence?",
         "options": [
-          "SHORAD and VSHORAD only, with a single GM200/ForceSHIELD unit and limited Starstreak batteries",
+          "Short and very short range only, with a single unit of its most modern system",
           "It has no air defence radars",
           "Its medium-range missiles are all in Sabah",
-          "Air defence belongs to a separate branch, as in the US"
+          "Air defence belongs to another service"
         ],
         "answer": 0,
-        "why": "Malaysia has no medium-range SAM or kinetic C-RAM layer. The GM200 radar adds rocket, artillery and mortar warning."
+        "hint": "How many of the modern units are there, and how far do they reach?",
+        "why": "Malaysia has no medium-range missile; one modern unit cannot cover two theatres."
       },
       {
         "type": "match",
         "entryId": "mys-eq-gapu",
-        "q": "Match each air defence unit or system to its description.",
+        "q": "Match each need to the air defence that meets it.",
         "pairs": [
           [
-            "31 RAD",
-            "Oerlikon 35mm twin guns with Skyguard radars"
+            "Low-flying aircraft near a key site",
+            "Twin 35mm guns with fire control radars"
           ],
           [
-            "32 RAD",
-            "ForceSHIELD with GM200 radar and Starstreak"
+            "Fast short-range threats",
+            "A very fast short-range missile system"
           ],
           [
-            "Rapier Jernas",
-            "Towed SHORAD missile, 8 km slant range (Reported)"
-          ],
-          [
-            "GM200",
-            "3D radar, 250 km surveillance, RAM alert"
+            "Warning of incoming rockets and shells",
+            "A 3D radar with rocket, artillery and mortar alert"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Guns, missiles and radar warning form short-range layers; there is no medium-range layer."
       },
       {
         "type": "scenario",
@@ -11504,27 +11627,29 @@ export const LESSONS = [
         "situation": "A small quadcopter is spotted over a 105mm gun position.",
         "q": "Reported: what have Malaysian units practised against this threat?",
         "options": [
-          "Ad hoc fire from GPMGs on anti-drone tripods, 12.7mm guns on VAMTACs and M134D guns on Lipan Bara",
-          "Dedicated electronic jammers in every gun regiment",
+          "Improvised fire from machine guns on anti-drone tripods and vehicle-mounted heavy guns",
+          "Dedicated jammers in every gun regiment",
           "Laser weapons already in service",
-          "Coyote interceptors, as in the US"
+          "Missile interceptors at every gun"
         ],
         "answer": 0,
-        "why": "Fielding of dedicated jammers or radar-directed anti-drone guns is not found. NDIP lists passive radars and laser defence as domestic projects."
+        "hint": "What equipment do the units actually have?",
+        "why": "Dedicated counter-drone equipment is not found in service; lasers and passive radars are national projects."
       },
       {
         "type": "scenario",
         "entryId": "mys-sus-industry",
-        "situation": "The manufacturer's warranty ends on a batch of Malaysian guns bought under NDIP rules.",
+        "situation": "The maker's warranty ends on a batch of guns bought under Malaysia's industry policy.",
         "q": "Who carries out maintenance, repair and overhaul?",
         "options": [
-          "Local firms only; NDIP also requires at least 30 per cent local content in each purchase",
-          "The foreign manufacturer only",
+          "Local firms only; the policy also requires at least 30 per cent local content in each purchase",
+          "The foreign maker only",
           "Any firm chosen by tender, foreign or local",
           "Army units only, with no industry role"
         ],
         "answer": 0,
-        "why": "Reported: ADS in Johor assembled the 18 LG1 Mk III guns, is fitting AS4000 to the G5 and is KNDS's partner for CAESAR and the 36-gun LG1 LOI."
+        "hint": "What does the policy say about post-warranty repair?",
+        "why": "Local assembly and repair build engineering skills at home."
       },
       {
         "type": "scenario",
@@ -11538,13 +11663,22 @@ export const LESSONS = [
           "The US will supply M992A3 ammunition carriers"
         ],
         "answer": 0,
-        "why": "Reported: this adds to 6x6 MAN trucks and URO VAMTAC tractors. Small fleets from many supplier nations make depot maintenance more complex."
+        "why": "Reported: this adds to 6x6 MAN trucks and URO VAMTAC tractors. Small fleets from many supplier nations make depot maintenance more complex.",
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "mys-sus-industry",
-        "q": "Indonesia is building plants for 155mm shells and propellant at home. Malaysia ties contracts to local assembly and MRO but buys heavy rounds and rockets abroad. Why the different path, and what is the risk?",
-        "a": "Small batches, such as 18 guns, limit economies of scale for deep domestic production, so Malaysia builds engineering skill through local assembly and mandatory local MRO. Reported: heavy artillery rounds and rockets come from foreign suppliers, so a crisis could cut ammunition supply, and a mixed fleet spread across two theatres raises maintenance load."
+        "q": "Malaysia ties contracts to local assembly and repair, but buys heavy rounds and rockets abroad. Why, and what is the risk?",
+        "options": [
+          "Batches of 18 guns are too small for deep local production; a crisis could cut ammunition supply",
+          "Ammunition cannot legally be made in Malaysia",
+          "Foreign shells are always cheaper"
+        ],
+        "answer": 0,
+        "hint": "What does a factory need to be worth building?",
+        "a": "Small batches limit economies of scale; a mixed fleet across two theatres also raises the maintenance load.",
+        "why": "Small batches limit economies of scale; a mixed fleet across two theatres also raises the maintenance load."
       }
     ],
     "addedIn": "2026.12"
@@ -12187,8 +12321,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "Organisation and the 155mm Plan",
-    "objective": "After this lesson you can describe how India organises its artillery, how it plans fire with the units it supports, and what the 155mm plan sets out to do.",
-    "intro": "The Regiment of Artillery, fire support with infantry and armour, the FARP, the School of Artillery and Yudh Abhyas 2026.",
+    "objective": "After this lesson you can explain how India's single artillery arm masses fire, and why it is moving every gun to one calibre.",
+    "intro": "India's Regiment of Artillery provides all guns, rockets and target acquisition to every formation. Since 1999 it has been moving to a single 155mm calibre.",
     "entryIds": [
       "ind-org-overview",
       "ind-ttp-integration",
@@ -12200,29 +12334,23 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "ind-org-overview",
-        "q": "Match each part of the Regiment of Artillery to its description.",
+        "q": "Match each need to the part of India's artillery that meets it.",
         "pairs": [
           [
-            "Artillery regiment",
-            "Battalion-sized: typically about 18 guns"
+            "Deep area fire on troops, guns and supply",
+            "Rocket regiments"
           ],
           [
-            "Artillery brigade",
-            "Reported: groups regiments at division level"
+            "Find targets by radar, drone and sound",
+            "Surveillance and target acquisition units"
           ],
           [
-            "Artillery division",
-            "Reported: groups regiments at corps or army level"
-          ],
-          [
-            "Rocket regiments",
-            "Pinaka and Smerch launchers for deep area fire"
-          ],
-          [
-            "SATA units",
-            "Reported: radars, drones and sound-ranging"
+            "Group several regiments to support a division",
+            "An artillery brigade (reported)"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "One arm provides every kind of fire support, so it can be massed where it is needed."
       },
       {
         "type": "scenario",
@@ -12230,13 +12358,14 @@ export const LESSONS = [
         "situation": "A corps commander needs the fire of many regiments to land quickly on one decisive point.",
         "q": "Which feature of Indian organisation supports this?",
         "options": [
-          "One arm, the Regiment of Artillery, provides guns, rockets, surveillance and target acquisition to every formation",
-          "Each infantry brigade owns and trains its own separate artillery",
-          "Rockets and guns sit in two separate services with their own chains of command",
-          "Fire support is held only at army level and never allotted to divisions"
+          "One arm provides guns, rockets, surveillance and target acquisition to every formation",
+          "Each infantry brigade owns and trains its own artillery",
+          "Rockets and guns sit in two separate services",
+          "Fire support is held only at army level, never allotted down"
         ],
         "answer": 0,
-        "why": "One arm controlling all fire support lets India mass fire quickly, as at Kargil in 1999. It resembles the US Field Artillery branch in centralising doctrine and training, but India keeps far more towed regiments. Most regiments still use towed guns, including large numbers of older 105mm, 122mm and 130mm pieces."
+        "hint": "Who controls all the guns and rockets?",
+        "why": "One arm controlling all fire support lets India mass fire quickly, as at Kargil in 1999."
       },
       {
         "type": "scenario",
@@ -12244,69 +12373,83 @@ export const LESSONS = [
         "situation": "An infantry brigade plans an assault. Its commander wants artillery fire to land as the assault goes in, not before or after.",
         "q": "How does the Indian artillery arrange this?",
         "options": [
-          "An artillery officer co-locates with the brigade headquarters and plans fire alongside the manoeuvre plan; digital fire control links observers, command posts and batteries",
-          "The artillery writes its fire plan separately once the manoeuvre plan is issued",
-          "Infantry call for fire by voice only after the assault has started",
-          "The guns fire a fixed bombardment the day before the assault"
+          "An artillery officer works at the brigade headquarters and plans fire with the manoeuvre plan; digital fire control links observers, command posts and batteries",
+          "The artillery writes its plan separately after the manoeuvre plan is issued",
+          "Infantry call for fire by voice only after the assault starts",
+          "The guns fire a fixed bombardment the day before"
         ],
         "answer": 0,
-        "why": "Indian doctrine treats the timing of fire with the assault as decisive. Integrated Battle Groups, brigade-sized combined-arms formations still being introduced, practise this in mountain and desert terrain. The arrangement is similar to US Fire Support Teams and brigade fire support elements."
+        "hint": "When is the fire plan made, and by whom?",
+        "why": "Indian doctrine treats the timing of fire with the assault as decisive, and plans the two together."
       },
       {
         "type": "match",
         "entryId": "ind-doc-farp",
-        "q": "Match each gun or programme to how it fits the FARP.",
+        "q": "India draws its 155mm guns from several sources. Match each need to the source that meets it.",
         "pairs": [
           [
-            "Dhanush and ATAGS",
-            "Indian designs"
+            "Build guns at home from Indian designs",
+            "Indian-designed towed guns"
           ],
           [
-            "K9 Vajra-T",
-            "Licence-built in India"
+            "Get proven tracked guns quickly, made in India",
+            "A foreign design built under licence"
           ],
           [
-            "M777",
-            "Imported"
+            "Light guns for air-mobile mountain use",
+            "Imported ultra-light howitzers"
           ],
           [
-            "Sharang",
-            "Stop-gap: 130mm M-46 guns re-barrelled to 155mm/45"
+            "Upgrade old guns cheaply while new ones arrive",
+            "Re-barrelling old 130mm guns to 155mm"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "One calibre, many sources: home designs, licence-built, imported and upgraded."
       },
       {
         "type": "scenario",
         "entryId": "ind-trn-deolali",
-        "situation": "A new gunnery drill must reach every regiment, and standards must stay the same across the whole Regiment.",
+        "situation": "A new gunnery drill must reach every regiment, and standards must stay the same across the whole artillery.",
         "q": "Which institution does this, and how?",
         "options": [
-          "The School of Artillery at Deolali, with faculties of gunnery and of doctrine and tactics, a trials and technology wing, simulators and field firing ranges",
+          "The School of Artillery, with gunnery and doctrine faculties, a trials wing, simulators and ranges",
           "Each regiment writes and teaches its own drills",
-          "The Field Artillery School at Fort Sill trains all Indian gunners",
-          "The drill is taught only during Exercise Yudh Abhyas"
+          "All gunners are trained abroad",
+          "Only during joint exercises"
         ],
         "answer": 0,
-        "why": "One school keeps gunnery standards uniform and spreads new drills quickly. Deolali also runs the annual Exercise Topchi firepower demonstration and hosts foreign delegations, including Sri Lanka in October 2026 and Singapore for Exercise Agni Warrior. It is India's counterpart to Fort Sill."
+        "hint": "Where does one standard come from?",
+        "why": "One school keeps gunnery standards uniform and spreads new drills quickly."
       },
       {
         "type": "choice",
         "entryId": "ind-trn-yudh-abhyas",
-        "q": "What did the artillery part of Exercise Yudh Abhyas 2026 test?",
+        "q": "What did the artillery part of India's 2026 joint exercise with US airborne troops test?",
         "options": [
-          "How Indian fire control and observer drills fit US airborne fire support procedures, with M777, Dhanush and Pinaka firing live alongside the US 11th Airborne Division",
-          "A table-top exercise with no live firing",
-          "US gunners training on the Swathi radar at Deolali",
-          "Indian gunners firing US HIMARS at Fort Sill"
+          "How Indian fire control and observer drills fit allied procedures, with guns and rockets firing live",
+          "A table-top exercise with no firing",
+          "Allied gunners training on an Indian radar",
+          "Indian gunners firing allied rockets abroad"
         ],
         "answer": 0,
-        "why": "From 15 September 2026, at the Mahajan ranges in Rajasthan and at Auli in Uttarakhand, the troops practised target identification, fire support coordination and Integrated Battle Group tactics in desert and mountain terrain. Reported: Apache attack helicopters were integrated with ground fires."
+        "hint": "What must work between two armies firing together?",
+        "why": "Troops practised target identification and fire support coordination in desert and mountain terrain.",
+        "reviewedP36": true
       },
       {
         "type": "predict",
         "entryId": "ind-doc-farp",
-        "q": "India approved the FARP in 1999 to standardise on 155mm. Most Indian artillery regiments still use towed guns, including large numbers of older 105mm, 122mm and 130mm pieces. What does one calibre give India, and how far has the plan got?",
-        "a": "One calibre simplifies ammunition supply and adds range in both mountains and plains. The plan replaces 105mm, 122mm and 130mm guns with 155mm guns of 39, 45 and 52 calibres, drawn from Indian designs, licence-built guns and imports, with the Sharang as a stop-gap. The change is far from complete: India still runs thousands of 105mm, 122mm and 130mm guns, whereas the US standardised on 155mm decades ago."
+        "q": "Most Indian regiments still use older 105mm, 122mm and 130mm towed guns. What does moving to one 155mm calibre give, and how far has it got?",
+        "options": [
+          "One calibre simplifies ammunition and adds range; the change is far from complete",
+          "It removes the need for rockets",
+          "It is already complete"
+        ],
+        "answer": 0,
+        "hint": "How many ammunition types must a mixed fleet carry?",
+        "a": "India still runs thousands of older guns, so the plan approved in 1999 is far from finished.",
+        "why": "India still runs thousands of older guns, so the plan approved in 1999 is far from finished."
       }
     ],
     "addedIn": "2026.12"
@@ -12317,8 +12460,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Guns, Rockets and Loitering Munitions",
-    "objective": "After this lesson you can tell India's main 155mm guns, rocket launchers and loitering munitions apart and say what each is for.",
-    "intro": "Dhanush, ATAGS and K9 Vajra-T guns, Pinaka and Smerch rockets, and the Shaktibaan and Divyastra loitering munition units.",
+    "objective": "After this lesson you can explain which Indian guns and rockets suit which tasks, and why India gives loitering munitions to its artillery.",
+    "intro": "India fields home-built towed guns, licence-built tracked guns, heavy rocket launchers and, now, loitering munitions inside its artillery.",
     "entryIds": [
       "ind-eq-dhanush",
       "ind-eq-atags",
@@ -12332,29 +12475,31 @@ export const LESSONS = [
         "type": "scenario",
         "entryId": "ind-eq-dhanush",
         "situation": "India must replace old towed guns in large numbers and wants the gun built at home.",
-        "q": "Which gun fits, and what is it?",
+        "q": "Which kind of gun fits?",
         "options": [
-          "Dhanush: an Indian 155mm/45 towed howitzer developed from the Bofors FH-77B and made by AWEIL",
-          "K9 Vajra-T: a tracked self-propelled howitzer",
-          "M777: an imported ultra-light howitzer",
-          "BM-30 Smerch: a Russian rocket launcher"
+          "An Indian-made 155mm/45 towed howitzer developed from an imported design",
+          "A tracked self-propelled howitzer",
+          "An imported ultra-light howitzer",
+          "A rocket launcher"
         ],
         "answer": 0,
-        "why": "Reported: about four regiments have it; in March 2026 the Defence Acquisition Council approved buying the Dhanush gun system, reported as 300 more guns for 15 new regiments. Reported range is about 38 km, more than the original FH-77B. An auxiliary power unit lets it move short distances on its own. It is heavier than the US M777A2, with a longer 45-calibre barrel."
+        "hint": "What is needed in large numbers, and made at home?",
+        "why": "Reported: more guns were approved in 2026; an auxiliary power unit lets it move short distances on its own."
       },
       {
         "type": "scenario",
         "entryId": "ind-eq-atags",
         "situation": "A towed battery must come into action without a survey party, and its unit wants less hydraulic maintenance.",
-        "q": "Which ATAGS features help?",
+        "q": "Which features help?",
         "options": [
-          "All-electric drives lay, load and ram the gun, and AGAPS lets it lay without manual survey",
+          "All-electric drives lay, load and ram the gun, and an automatic positioning system removes the need for survey",
           "Hydraulic rammers and a manual survey party",
           "A tracked chassis that carries its own survey team",
-          "A shorter 39-calibre barrel that needs no laying"
+          "A shorter barrel that needs no laying"
         ],
         "answer": 0,
-        "why": "ATAGS is an Indian 155mm/52 towed gun designed by DRDO and built by Bharat Forge and Tata Advanced Systems; 307 are on order. It links to the Shakti fire control network. Reported: up to 48 km with ERFB-BB ammunition. It outranges the 39-calibre US M777A2 but weighs much more."
+        "hint": "What replaces hydraulics, and what replaces the survey party?",
+        "why": "Reported: this long-barrelled Indian gun reaches up to 48 km, but it is heavy."
       },
       {
         "type": "scenario",
@@ -12362,60 +12507,72 @@ export const LESSONS = [
         "situation": "A mechanised formation needs 155mm fire that can move quickly after firing, in the plains and in high mountain sectors.",
         "q": "Which gun fits, and why?",
         "options": [
-          "K9 Vajra-T: an armoured, tracked 155mm/52 gun, with engine changes on newer guns for high altitude",
-          "Dhanush, a towed gun with an auxiliary power unit",
-          "ATAGS, a towed gun with all-electric drives",
-          "A 105mm Indian Field Gun"
+          "An armoured, tracked 155mm/52 gun, with engine changes on newer guns for high altitude",
+          "A towed gun with an auxiliary power unit",
+          "A towed gun with all-electric drives",
+          "A 105mm field gun"
         ],
         "answer": 0,
-        "why": "Larsen & Toubro builds it in India under licence from Hanwha. The first 100 entered service, and in December 2024 the Ministry of Defence signed a ₹7,629 crore contract for 100 more. On 26 October 2026 the Defence Acquisition Council approved buying more; reports differ between 300 and 335 additional guns. It outranges the 39-calibre US M109A7 Paladin."
+        "hint": "What keeps up with armour and moves off at once after firing?",
+        "why": "It is built in India under licence; more were approved in 2026."
       },
       {
         "type": "scenario",
         "entryId": "ind-eq-pinaka",
         "situation": "Enemy troops and guns are spread over a wide area, and enemy counter-battery fire is expected within minutes.",
-        "q": "How does a Pinaka battery deal with this?",
+        "q": "How does a rocket battery deal with this?",
         "options": [
           "Its six launchers put 72 rockets on the target area in under a minute, then move",
           "One launcher fires single rockets over ten minutes to adjust",
-          "It stays in position to fire a second salvo from the same site",
-          "It fires guided rockets only, one per target"
+          "It stays in place to fire a second salvo",
+          "It fires one guided rocket per target"
         ],
         "answer": 0,
-        "why": "Each 214mm launcher carries 12 rockets and can fire them all in 44 seconds. Pinaka delivers fast, heavy area fire on troops, guns and logistics."
+        "hint": "How fast can a rocket battery empty its launchers?",
+        "why": "Fast, heavy area fire, then an immediate move, beats the enemy's reply."
       },
       {
         "type": "scenario",
         "entryId": "ind-eq-smerch-puls",
-        "situation": "A corps commander wants to strike reserves, command posts and supply hubs beyond the reach of 155mm guns and standard Pinaka.",
-        "q": "Which system does India use for this?",
+        "situation": "A corps commander wants to strike reserves, command posts and supply hubs beyond the reach of 155mm guns and standard rockets.",
+        "q": "What does India use for this?",
         "options": [
-          "The Russian 300mm BM-30 Smerch rocket launcher",
-          "Dhanush towed howitzers",
-          "M777 ultra-light howitzers",
-          "Swathi radars"
+          "A heavy 300mm rocket launcher reaching about 70–90 km (reported)",
+          "Towed 155mm howitzers",
+          "Ultra-light howitzers",
+          "Counter-battery radars"
         ],
         "answer": 0,
-        "why": "Reported: Smerch reaches about 70–90 km, beyond 155mm guns and standard Pinaka. Not confirmed in official sources: the number in service, and reports that India has begun to field the Suryastra, a version of Elbit's PULS. The role matches US M270A2 and HIMARS battalions firing GMLRS and ATACMS."
+        "hint": "Which system reaches furthest?",
+        "why": "Reported: its range goes beyond guns and standard rockets; numbers in service are not confirmed."
       },
       {
         "type": "choice",
         "entryId": "ind-eq-loitering",
-        "q": "How does India's use of loitering munitions differ from the US Army's?",
+        "q": "Where does India put its new loitering munitions?",
         "options": [
-          "The US Army fields them mainly with infantry; India also puts them inside the artillery, in new Shaktibaan regiments and Divyastra batteries",
-          "India gives loitering munitions only to infantry battalions",
-          "The US Army puts loitering munitions only in artillery regiments",
-          "India has not yet signed any loitering munition contract"
+          "Inside the artillery, in new regiments and batteries",
+          "Only with infantry battalions",
+          "Only with the air force",
+          "Nowhere yet: no contracts are signed"
         ],
         "answer": 0,
-        "why": "On 14 August 2026 the Ministry of Defence signed two contracts worth ₹1,577 crore: Tata Advanced Systems will supply 54 launch systems and 540 munitions, and NIBE 30 launch systems and 300 munitions. Artillery commanders gain their own persistent precision strike against valuable and moving targets."
+        "hint": "Which arm gains its own unmanned strike?",
+        "why": "Artillery commanders gain their own persistent precision strike against valuable and moving targets."
       },
       {
         "type": "predict",
         "entryId": "ind-eq-pinaka",
-        "q": "Pinaka comes in Mk1, Mk2, extended-range and guided versions. On 8 July 2026 DRDO flight-tested the long-range guided Pinaka at Chandipur at a minimum range of 60 km. Where does Pinaka sit between area rockets and precision rockets, and what does the guided version add?",
-        "a": "Pinaka's strength is fast, heavy area fire: a six-launcher battery puts 72 rockets on a target area in under a minute and moves. Guided rockets add precision to that area fire. The report places Pinaka between unguided area rockets and US HIMARS with GMLRS."
+        "q": "India's rocket launcher now has guided versions too. Where does it sit between area rockets and precision rockets?",
+        "options": [
+          "Its strength is fast, heavy area fire; guided versions add precision",
+          "It is a pure precision weapon",
+          "It is used only for training"
+        ],
+        "answer": 0,
+        "hint": "What does a battery salvo of 72 rockets do?",
+        "a": "Guided rockets add precision to what remains a fast area-fire system.",
+        "why": "Guided rockets add precision to what remains a fast area-fire system."
       }
     ],
     "addedIn": "2026.12"
@@ -12426,8 +12583,8 @@ export const LESSONS = [
     "level": 2,
     "order": 3,
     "title": "From Radar to Rocket Salvo",
-    "objective": "After this lesson you can trace how India finds a target, passes it through its command network, computes accurate fire and moves before counter-fire arrives.",
-    "intro": "The Swathi radar, the Shakti command and control system, gun computers, common 155mm ammunition and shoot and scoot.",
+    "objective": "After this lesson you can explain how India links radars to rocket and gun batteries, and how new guns speed the first round.",
+    "intro": "India's counter-battery chain runs from its own radars, through a fire control network, to batteries that fire and move at once.",
     "entryIds": [
       "ind-eq-swathi",
       "ind-eq-shakti",
@@ -12441,12 +12598,12 @@ export const LESSONS = [
         "entryId": "ind-eq-shakti",
         "q": "Put an Indian counter-battery rocket mission in order.",
         "steps": [
-          "Swathi locates the enemy weapon that fired",
-          "Shakti passes the target from the sensor to a firing unit",
-          "A Pinaka battery fires 72 rockets in under a minute",
-          "The battery moves straight away to escape counter-battery fire"
+          "A counter-battery radar locates the enemy weapon that fired",
+          "The fire control network passes the target to a firing unit",
+          "A rocket battery fires 72 rockets in under a minute",
+          "The battery moves at once to escape the reply"
         ],
-        "why": "Shakti links sensors and command posts to firing batteries and shortens sensor-to-shooter time. Moving at once matters because counter-battery radars and drones make a gun position that stays put a target."
+        "why": "The network shortens sensor-to-shooter time; moving at once matters because a position that stays put becomes a target."
       },
       {
         "type": "match",
@@ -12469,21 +12626,23 @@ export const LESSONS = [
             "Mountain version",
             "Lighter, on a 6×6 truck"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "ind-eq-swathi",
         "situation": "An Indian battery is firing at a target no observer can see, and its rounds may be falling off target.",
-        "q": "How can Swathi help?",
+        "q": "How can India's counter-battery radar help?",
         "options": [
           "Its second mode tracks India's own rounds so the fall of shot can be corrected",
-          "Its store of 99 weapon locations replaces the need for correction",
-          "Its mountain version adjusts the guns' elevation directly",
-          "It can only locate enemy weapons, so it cannot help"
+          "Its stored weapon locations replace the need for correction",
+          "Its mountain version lays the guns directly",
+          "It can only locate enemy weapons"
         ],
         "answer": 0,
-        "why": "Swathi is an Indian phased-array counter-battery radar designed by DRDO's LRDE and built by BEL. It tracks up to seven targets at once. It does the same job as the US AN/TPQ-53, with a separate mountain version."
+        "hint": "The radar can track shells. Whose shells?",
+        "why": "The same radar that finds enemy guns can watch friendly rounds and correct them."
       },
       {
         "type": "scenario",
@@ -12491,13 +12650,14 @@ export const LESSONS = [
         "situation": "A new Indian howitzer halts in a fresh position. The crew must fire the first round quickly, and each round's exit speed varies slightly.",
         "q": "Which equipment speeds the first round and improves its accuracy?",
         "options": [
-          "AGAPS lays the gun without manual survey, and a muzzle velocity radar measures each round's exit speed to refine the firing solution",
+          "An automatic positioning system lays the gun without survey, and a muzzle velocity radar measures each round's speed",
           "A survey party lays the gun by hand, and the crew fire a ranging round",
           "Thermal sights calculate the firing data",
-          "The Swathi radar lays the gun"
+          "The counter-battery radar lays the gun"
         ],
         "answer": 0,
-        "why": "New guns such as ATAGS and Dhanush carry ballistic computers, muzzle velocity radars and inertial alignment systems. Day and thermal sights allow direct fire and night work. This is like the digital fire control systems on the US M777A2 and M109A7."
+        "hint": "What replaces survey, and what measures each round?",
+        "why": "New guns carry ballistic computers, muzzle velocity radars and inertial alignment."
       },
       {
         "type": "scenario",
@@ -12505,32 +12665,42 @@ export const LESSONS = [
         "situation": "A supplier offers India a new 155mm gun that fires only its own range of shells.",
         "q": "Why would it fail an Indian tender?",
         "options": [
-          "Tenders require new towed and truck-mounted guns to fire all existing 155mm rounds in Army stock",
-          "Indian tenders require 130mm guns",
+          "Tenders require new guns to fire all existing 155mm rounds in army stock",
+          "Tenders require 130mm guns",
           "India buys only guns that fire guided shells",
           "India requires each gun type to have its own ammunition"
         ],
         "answer": 0,
-        "why": "Common ammunition across many gun types reduces supply friction in a long, intense war. Indian ERFB-BB rounds take 52-calibre guns such as ATAGS to about 48 km. India still holds large 105mm, 122mm and 130mm stocks."
+        "hint": "What happens to supply if every gun needs different shells?",
+        "why": "Common ammunition across gun types reduces supply friction in a long war."
       },
       {
         "type": "choice",
         "entryId": "ind-eq-shakti",
-        "q": "What does Shakti do that a single gun's ballistic computer does not?",
+        "q": "What does India's artillery fire control network do that a single gun's computer does not?",
         "options": [
-          "It automates technical and tactical fire control across echelons, manages fire planning, deployment and logistics, and lets commanders mass the fire of several regiments",
+          "It automates fire control across echelons, manages planning and logistics, and lets commanders mass several regiments",
           "It computes firing data for one gun only",
           "It is a radar that locates enemy guns",
-          "It is a US system that India has imported"
+          "It replaces the need for observers"
         ],
         "answer": 0,
-        "why": "Project Shakti, the Artillery Combat Command and Control System (ACCCS), was developed by DRDO and BEL. It is India's counterpart to the US AFATDS."
+        "hint": "Who needs to see all the regiments at once?",
+        "why": "Developed in India, it lets commanders combine the fire of many regiments."
       },
       {
         "type": "predict",
         "entryId": "ind-ttp-shoot-scoot",
-        "q": "Counter-battery radars and drones make a gun position that stays put a target. How do Indian rocket and self-propelled gun units respond?",
-        "a": "They drill firing and moving at once. A Pinaka battery fires its 72 rockets in under a minute and moves straight away. Tracked K9 Vajra-T guns can move off quickly after firing. This matches US survivability moves for HIMARS and Paladin batteries."
+        "q": "Counter-battery radars and drones make a gun position that stays put a target. How do Indian rocket and self-propelled units respond?",
+        "options": [
+          "They drill firing and moving at once",
+          "They dig in deeper after each mission",
+          "They fire only at night"
+        ],
+        "answer": 0,
+        "hint": "What does a rocket battery do straight after its salvo?",
+        "a": "Rocket batteries move straight after firing, and tracked guns move off quickly.",
+        "why": "Rocket batteries move straight after firing, and tracked guns move off quickly."
       }
     ],
     "addedIn": "2026.12"
@@ -12541,8 +12711,8 @@ export const LESSONS = [
     "level": 3,
     "order": 4,
     "title": "Mountains, Calibre and Home Industry",
-    "objective": "After this lesson you can explain why India mixes towed, tracked and ultra-light guns, why it wants one calibre, and why it builds its guns at home.",
-    "intro": "Terrain, the FARP, the trade-offs between ATAGS, K9 Vajra-T and M777, and the move to a mixed public and private industrial base.",
+    "objective": "After this lesson you can explain how India gets guns into high mountains, why it keeps one calibre but many guns, and why it builds at home.",
+    "intro": "India's high borders have few roads, and a long war could cut foreign supply. Both shape the guns India chooses and where they are made.",
     "entryIds": [
       "ind-eq-mountain",
       "ind-doc-farp",
@@ -12557,54 +12727,58 @@ export const LESSONS = [
         "situation": "Troops on a roadless Himalayan ridge need more gun support quickly.",
         "q": "How can India get 155mm guns onto the ridge?",
         "options": [
-          "Move light M777 howitzers by air",
-          "Drive K9 Vajra-T tracked guns up to the ridge",
-          "Tow ATAGS guns up by truck",
-          "Use Smerch launchers from the plains instead"
+          "Move light, air-portable howitzers by air",
+          "Drive tracked guns up to the ridge",
+          "Tow heavy towed guns up by truck",
+          "Use long-range rockets from the plains instead"
         ],
         "answer": 0,
-        "why": "India operates 145 US M777s. The light M777 can be moved by air to reach mountain positions without roads. High borders have few roads, so artillery must be flown or dropped into isolated valleys."
+        "hint": "What can reach a ridge with no road?",
+        "why": "High borders have few roads, so artillery must be flown or dropped into isolated positions."
       },
       {
         "type": "scenario",
         "entryId": "ind-eq-atags",
-        "situation": "A planner must place guns for two tasks: a long-range firing position on the plains, and a roadless ridge that guns can reach only by air.",
-        "q": "Which pairing fits the entries?",
+        "situation": "A planner must place guns for two tasks: a long-range position on the plains, and a roadless ridge reachable only by air.",
+        "q": "Which pairing fits?",
         "options": [
-          "ATAGS on the plains for its 52-calibre range; the light M777 on the ridge, because it can be moved by air and ATAGS weighs much more",
-          "M777 on the plains for its longer range; ATAGS on the ridge",
-          "ATAGS for both, because it is lighter than the M777",
-          "M777 for both, because it outranges ATAGS"
+          "The long-barrelled Indian towed gun on the plains for range; the light air-portable howitzer on the ridge",
+          "The light howitzer on the plains for range; the heavy towed gun on the ridge",
+          "The heavy towed gun for both",
+          "The light howitzer for both"
         ],
         "answer": 0,
-        "why": "Reported: ATAGS reaches up to 48 km with ERFB-BB ammunition and outranges the 39-calibre M777A2, but weighs much more. The light M777 can be moved by air to reach mountain positions without roads."
+        "hint": "Which gun reaches furthest, and which can fly?",
+        "why": "Reported: the long-barrelled gun reaches up to 48 km but weighs much more; the light gun can be flown in."
       },
       {
         "type": "choice",
         "entryId": "ind-eq-mountain",
-        "q": "The FARP aims to move everything to 155mm. Why did the Defence Acquisition Council approve a 105mm/37-calibre gun on 11 April 2025?",
+        "q": "India is moving everything to 155mm. Why did it approve a new 105mm gun in April 2025?",
         "options": [
-          "India needs a paradroppable, truck-mounted gun to reach isolated valleys on high borders with few roads",
+          "It needs a paradroppable, truck-mounted gun to reach isolated valleys on high borders",
           "105mm guns outrange 155mm guns in the mountains",
-          "The FARP was cancelled in 2025",
-          "To replace the Pinaka rocket launcher"
+          "The 155mm plan was cancelled",
+          "To replace its rocket launchers"
         ],
         "answer": 0,
-        "why": "High borders have few roads, so artillery must be flown or dropped into isolated valleys. India and the US both use the M777 for air-mobile forces, but India's main setting is extreme altitude."
+        "hint": "What can be dropped by parachute into a roadless valley?",
+        "why": "Extreme altitude and few roads justify a light gun alongside the 155mm plan."
       },
       {
         "type": "scenario",
         "entryId": "ind-eq-k9-vajra",
-        "situation": "India's tracked K9 Vajra-T guns must now serve on high-altitude northern borders as well as in the desert and plains.",
+        "situation": "India's tracked self-propelled guns must now serve on high-altitude northern borders as well as in the desert and plains.",
         "q": "How have newer guns been adapted?",
         "options": [
           "Newer guns have engine changes for high altitude",
           "They have been converted to towed guns",
-          "Their barrels have been cut to 39 calibres",
-          "They are moved by air like the M777"
+          "Their barrels have been shortened",
+          "They are flown in like the light howitzers"
         ],
         "answer": 0,
-        "why": "Armoured, tracked guns give mechanised formations and mountain sectors fire that can move quickly after firing. The K9 Vajra-T is built in India by Larsen & Toubro under licence from Hanwha."
+        "hint": "What does thin air do to an engine?",
+        "why": "Armoured, tracked guns give mountain sectors fire that can move quickly after firing."
       },
       {
         "type": "scenario",
@@ -12612,13 +12786,14 @@ export const LESSONS = [
         "situation": "In a long war, a foreign supplier cuts off guns and spares.",
         "q": "How is India preparing its industrial base for this?",
         "options": [
-          "Moving from state ordnance factories alone to a mixed public and private base, with firms such as Bharat Forge, Tata Advanced Systems, Larsen & Toubro and NIBE building guns, launchers and loitering munitions",
-          "Buying all new guns abroad from a single supplier",
-          "Keeping production in state ordnance factories only",
+          "Moving from state ordnance factories alone to a mixed public and private base building guns, launchers and loitering munitions",
+          "Buying all new guns abroad from one supplier",
+          "Keeping production in state factories only",
           "Ending artillery production and relying on rockets"
         ],
         "answer": 0,
-        "why": "Home production protects India from foreign supply cuts in a long war. The model resembles the US public-private model, but India's private artillery makers scaled up only recently."
+        "hint": "Who besides state factories can build guns?",
+        "why": "Home production protects India from foreign supply cuts; private makers scaled up only recently."
       },
       {
         "type": "match",
@@ -12641,13 +12816,22 @@ export const LESSONS = [
             "State ordnance factories",
             "India's artillery producers before private firms joined"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "ind-doc-farp",
-        "q": "The FARP standardises on 155mm, yet it covers towed, truck-mounted, ultra-light and tracked guns from Indian, licence-built and imported sources. Why one calibre, but not one gun?",
-        "a": "One calibre simplifies ammunition supply and adds range in mountains and plains. Different settings need different guns: towed Dhanush and ATAGS to replace old towed guns at scale, tracked K9 Vajra-T for mechanised formations and mountain sectors, and the light M777, which can be moved by air to mountain positions without roads. The mix draws on Indian designs, licence-built guns and imports; home-built guns such as ATAGS give range without depending on foreign suppliers. The Sharang, re-barrelling 130mm M-46 guns to 155mm/45, is a stop-gap."
+        "q": "India standardises on 155mm, yet keeps towed, tracked and ultra-light guns from many sources. Why one calibre, but not one gun?",
+        "options": [
+          "One calibre simplifies ammunition; different settings need different guns",
+          "One gun could not be built in India",
+          "Each army region chooses its own"
+        ],
+        "answer": 0,
+        "hint": "Do plains, armour and roadless mountains need the same gun?",
+        "a": "Towed guns replace old ones at scale, tracked guns serve armour and mountains, and light guns fly in where there are no roads.",
+        "why": "Towed guns replace old ones at scale, tracked guns serve armour and mountains, and light guns fly in where there are no roads."
       }
     ],
     "addedIn": "2026.12"
@@ -12658,8 +12842,8 @@ export const LESSONS = [
     "level": 4,
     "order": 5,
     "title": "From Kargil to Drones: Mass and Survivability",
-    "objective": "After this lesson you can explain what Kargil taught India about massed fire and counter-battery, and weigh the analysis behind its 2026 purchases.",
-    "intro": "Kargil 1999, the Swathi radar, more tracked K9 Vajra-T guns and loitering munitions inside the artillery.",
+    "objective": "After this lesson you can explain what Kargil taught India about massed fire, and how it is adding survivability without losing mass.",
+    "intro": "The 1999 Kargil conflict showed that massed artillery decides mountain assaults. Recent wars show that static guns are vulnerable. India is trying to keep both lessons.",
     "entryIds": [
       "ind-les-kargil",
       "ind-eq-swathi",
@@ -12671,29 +12855,31 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "ind-les-kargil",
-        "situation": "Reported: during the 1999 Kargil conflict, up to 120 guns supported single battalion attacks, as at Tololing.",
+        "situation": "Reported: in the 1999 Kargil conflict, up to 120 guns supported single battalion attacks.",
         "q": "What did this show?",
         "options": [
           "Massed 155mm artillery could decide mountain assaults",
-          "Artillery could not be used in mountain terrain",
+          "Artillery could not be used in the mountains",
           "Rockets had replaced guns in the mountains",
-          "Single guns firing precision rounds were enough for each attack"
+          "Single guns with precision rounds were enough"
         ],
         "answer": 0,
-        "why": "Kargil remains India's reference for fire density in the mountains. Its lessons drove the FARP, India's plan to standardise on 155mm."
+        "hint": "What happened when so many guns fired for one attack?",
+        "why": "Kargil remains India's reference for fire density in the mountains, and drove its 155mm plan."
       },
       {
         "type": "choice",
         "entryId": "ind-eq-swathi",
-        "q": "Reported: at Kargil, enemy artillery caused about 80 per cent of Indian casualties. Which gap did this expose, and what did India build to fill it?",
+        "q": "Reported: at Kargil, enemy artillery caused about 80 per cent of Indian casualties. Which gap did this expose, and what did India build?",
         "options": [
-          "India lacked modern weapon-locating radars; it built the Swathi counter-battery radar",
-          "India lacked rocket launchers; it bought Smerch",
-          "India lacked loitering munitions; it raised Shaktibaan regiments",
-          "India lacked 105mm guns; it approved a paradroppable gun"
+          "It lacked modern weapon-locating radars, so it built its own counter-battery radar",
+          "It lacked rocket launchers, so it bought heavy rockets",
+          "It lacked loitering munitions, so it raised new regiments",
+          "It lacked 105mm guns, so it approved a new one"
         ],
         "answer": 0,
-        "why": "Swathi, designed by DRDO's LRDE and built by BEL, locates mortars, guns and rockets and has a lighter mountain version. Kargil remains India's reference for investing in counter-battery."
+        "hint": "To fight back against enemy guns, what must you first do?",
+        "why": "India's own counter-battery radar locates mortars, guns and rockets, with a lighter mountain version."
       },
       {
         "type": "choice",
@@ -12706,21 +12892,23 @@ export const LESSONS = [
           "Both armies moved away from 155mm guns"
         ],
         "answer": 0,
-        "why": "Kargil showed India that fire density decides mountain assaults, and it remains India's reference."
+        "why": "Kargil showed India that fire density decides mountain assaults, and it remains India's reference.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "ind-les-modern",
-        "situation": "Analysis: recent wars show static towed guns are vulnerable to drone-directed counter-fire.",
+        "situation": "Analysis: recent wars show that static towed guns are vulnerable to drone-directed counter-fire.",
         "q": "Which 2026 Indian decisions follow this lesson?",
         "options": [
-          "October 2026 approval for more tracked K9 Vajra-T guns, and August 2026 loitering munition contracts worth ₹1,577 crore",
-          "Cancelling all towed gun orders in 2026",
+          "Approval for more tracked self-propelled guns, and contracts for loitering munitions",
+          "Cancelling all towed gun orders",
           "Moving all guns into fixed, fortified positions",
-          "Ending the Swathi radar programme"
+          "Ending the counter-battery radar programme"
         ],
         "answer": 0,
-        "why": "Analysis: the shift is toward armoured mobility and artillery that owns its own unmanned strike. It parallels the US Army's move since 2022 toward mobile fires and expendable drones."
+        "hint": "What helps a gun survive, and what gives the artillery its own strike?",
+        "why": "Analysis: the shift is toward armoured mobility and artillery that owns its own unmanned strike."
       },
       {
         "type": "scenario",
@@ -12728,42 +12916,49 @@ export const LESSONS = [
         "situation": "An artillery commander needs persistent precision strike against valuable, moving targets, without asking another arm for support.",
         "q": "What is India giving its artillery for this?",
         "options": [
-          "Loitering munitions in new Shaktibaan regiments and Divyastra batteries",
-          "More 105mm Indian Field Guns",
-          "A second Swathi radar mode",
-          "Unguided Smerch rockets"
+          "Loitering munitions in new artillery regiments and batteries",
+          "More 105mm field guns",
+          "A second radar mode",
+          "Unguided heavy rockets"
         ],
         "answer": 0,
-        "why": "Tata Advanced Systems will supply 54 launch systems and 540 munitions, and NIBE 30 launch systems and 300 munitions. The US Army fields loitering munitions mainly with infantry; India also puts them inside artillery regiments."
+        "hint": "What can wait overhead and strike a target that moves?",
+        "why": "In August 2026 India signed contracts for launch systems and hundreds of munitions."
       },
       {
         "type": "match",
         "entryId": "ind-les-modern",
-        "q": "Match each item to the change it shows.",
+        "q": "Match each 2026 decision to the change it shows.",
         "pairs": [
           [
-            "October 2026 K9 Vajra-T approval",
+            "Approval for more tracked self-propelled guns",
             "Mobility and survivability"
           ],
           [
-            "August 2026 loitering munition contracts",
-            "Shaktibaan regiments owning their own unmanned strike"
+            "Loitering munition contracts for the artillery",
+            "Artillery owning its own unmanned strike"
           ],
           [
-            "Newer K9 Vajra-T batches",
-            "Adapted for high altitude on the northern borders"
-          ],
-          [
-            "US Army since 2022",
-            "A move toward mobile fires and expendable drones"
+            "Newer guns adapted for altitude",
+            "Serving on the high northern borders"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "India adds mobility and its own drones while keeping massed fire as its reference."
       },
       {
         "type": "predict",
         "entryId": "ind-les-modern",
-        "q": "Kargil showed that massed 155mm fire can decide mountain assaults. Analysis of recent wars says static towed guns are vulnerable to drone-directed counter-fire. How do India's 2026 choices try to keep mass while improving survivability, and why is the second point marked as analysis?",
-        "a": "India keeps massed 155mm fire as its reference, but adds armoured mobility through more tracked K9 Vajra-T guns, including batches adapted for high altitude, and its own unmanned strike through ₹1,577 crore of loitering munitions for Shaktibaan regiments. The link between recent wars and these purchases is the report's reading of the decisions, so the entry marks it as Analysis."
+        "q": "How do India's 2026 choices try to keep mass while improving survivability, and why is part of this marked as analysis?",
+        "options": [
+          "It keeps massed 155mm fire but adds tracked guns and its own loitering munitions; the link to recent wars is the report's reading",
+          "It gives up massed fire entirely",
+          "It relies on fixed bunkers"
+        ],
+        "answer": 0,
+        "hint": "Which part is a fact, and which is someone's interpretation?",
+        "a": "The purchases are facts; connecting them to recent wars is analysis.",
+        "why": "The purchases are facts; connecting them to recent wars is analysis."
       }
     ],
     "addedIn": "2026.12"

@@ -1,0 +1,589 @@
+{
+  "ind-1-1": {
+    "title": "Organisation and the 155mm Plan",
+    "objective": "After this lesson you can explain how India's single artillery arm masses fire, and why it is moving every gun to one calibre.",
+    "intro": "India's Regiment of Artillery provides all guns, rockets and target acquisition to every formation. Since 1999 it has been moving to a single 155mm calibre.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "ind-org-overview",
+        "q": "Match each need to the part of India's artillery that meets it.",
+        "pairs": [
+          [
+            "Deep area fire on troops, guns and supply",
+            "Rocket regiments"
+          ],
+          [
+            "Find targets by radar, drone and sound",
+            "Surveillance and target acquisition units"
+          ],
+          [
+            "Group several regiments to support a division",
+            "An artillery brigade (reported)"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "One arm provides every kind of fire support, so it can be massed where it is needed."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-org-overview",
+        "situation": "A corps commander needs the fire of many regiments to land quickly on one decisive point.",
+        "q": "Which feature of Indian organisation supports this?",
+        "options": [
+          "One arm provides guns, rockets, surveillance and target acquisition to every formation",
+          "Each infantry brigade owns and trains its own artillery",
+          "Rockets and guns sit in two separate services",
+          "Fire support is held only at army level, never allotted down"
+        ],
+        "answer": 0,
+        "hint": "Who controls all the guns and rockets?",
+        "why": "One arm controlling all fire support lets India mass fire quickly, as at Kargil in 1999."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-ttp-integration",
+        "situation": "An infantry brigade plans an assault. Its commander wants artillery fire to land as the assault goes in, not before or after.",
+        "q": "How does the Indian artillery arrange this?",
+        "options": [
+          "An artillery officer works at the brigade headquarters and plans fire with the manoeuvre plan; digital fire control links observers, command posts and batteries",
+          "The artillery writes its plan separately after the manoeuvre plan is issued",
+          "Infantry call for fire by voice only after the assault starts",
+          "The guns fire a fixed bombardment the day before"
+        ],
+        "answer": 0,
+        "hint": "When is the fire plan made, and by whom?",
+        "why": "Indian doctrine treats the timing of fire with the assault as decisive, and plans the two together."
+      },
+      {
+        "type": "match",
+        "entryId": "ind-doc-farp",
+        "q": "India draws its 155mm guns from several sources. Match each need to the source that meets it.",
+        "pairs": [
+          [
+            "Build guns at home from Indian designs",
+            "Indian-designed towed guns"
+          ],
+          [
+            "Get proven tracked guns quickly, made in India",
+            "A foreign design built under licence"
+          ],
+          [
+            "Light guns for air-mobile mountain use",
+            "Imported ultra-light howitzers"
+          ],
+          [
+            "Upgrade old guns cheaply while new ones arrive",
+            "Re-barrelling old 130mm guns to 155mm"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "One calibre, many sources: home designs, licence-built, imported and upgraded."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-trn-deolali",
+        "situation": "A new gunnery drill must reach every regiment, and standards must stay the same across the whole artillery.",
+        "q": "Which institution does this, and how?",
+        "options": [
+          "The School of Artillery, with gunnery and doctrine faculties, a trials wing, simulators and ranges",
+          "Each regiment writes and teaches its own drills",
+          "All gunners are trained abroad",
+          "Only during joint exercises"
+        ],
+        "answer": 0,
+        "hint": "Where does one standard come from?",
+        "why": "One school keeps gunnery standards uniform and spreads new drills quickly."
+      },
+      {
+        "type": "choice",
+        "entryId": "ind-trn-yudh-abhyas",
+        "q": "What did the artillery part of India's 2026 joint exercise with US airborne troops test?",
+        "options": [
+          "How Indian fire control and observer drills fit allied procedures, with guns and rockets firing live",
+          "A table-top exercise with no firing",
+          "Allied gunners training on an Indian radar",
+          "Indian gunners firing allied rockets abroad"
+        ],
+        "answer": 0,
+        "hint": "What must work between two armies firing together?",
+        "why": "Troops practised target identification and fire support coordination in desert and mountain terrain.",
+        "reviewedP36": true
+      },
+      {
+        "type": "predict",
+        "entryId": "ind-doc-farp",
+        "q": "Most Indian regiments still use older 105mm, 122mm and 130mm towed guns. What does moving to one 155mm calibre give, and how far has it got?",
+        "options": [
+          "One calibre simplifies ammunition and adds range; the change is far from complete",
+          "It removes the need for rockets",
+          "It is already complete"
+        ],
+        "answer": 0,
+        "hint": "How many ammunition types must a mixed fleet carry?",
+        "a": "India still runs thousands of older guns, so the plan approved in 1999 is far from finished.",
+        "why": "India still runs thousands of older guns, so the plan approved in 1999 is far from finished."
+      }
+    ]
+  },
+  "ind-1-2": {
+    "title": "Guns, Rockets and Loitering Munitions",
+    "objective": "After this lesson you can explain which Indian guns and rockets suit which tasks, and why India gives loitering munitions to its artillery.",
+    "intro": "India fields home-built towed guns, licence-built tracked guns, heavy rocket launchers and, now, loitering munitions inside its artillery.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-dhanush",
+        "situation": "India must replace old towed guns in large numbers and wants the gun built at home.",
+        "q": "Which kind of gun fits?",
+        "options": [
+          "An Indian-made 155mm/45 towed howitzer developed from an imported design",
+          "A tracked self-propelled howitzer",
+          "An imported ultra-light howitzer",
+          "A rocket launcher"
+        ],
+        "answer": 0,
+        "hint": "What is needed in large numbers, and made at home?",
+        "why": "Reported: more guns were approved in 2026; an auxiliary power unit lets it move short distances on its own."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-atags",
+        "situation": "A towed battery must come into action without a survey party, and its unit wants less hydraulic maintenance.",
+        "q": "Which features help?",
+        "options": [
+          "All-electric drives lay, load and ram the gun, and an automatic positioning system removes the need for survey",
+          "Hydraulic rammers and a manual survey party",
+          "A tracked chassis that carries its own survey team",
+          "A shorter barrel that needs no laying"
+        ],
+        "answer": 0,
+        "hint": "What replaces hydraulics, and what replaces the survey party?",
+        "why": "Reported: this long-barrelled Indian gun reaches up to 48 km, but it is heavy."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-k9-vajra",
+        "situation": "A mechanised formation needs 155mm fire that can move quickly after firing, in the plains and in high mountain sectors.",
+        "q": "Which gun fits, and why?",
+        "options": [
+          "An armoured, tracked 155mm/52 gun, with engine changes on newer guns for high altitude",
+          "A towed gun with an auxiliary power unit",
+          "A towed gun with all-electric drives",
+          "A 105mm field gun"
+        ],
+        "answer": 0,
+        "hint": "What keeps up with armour and moves off at once after firing?",
+        "why": "It is built in India under licence; more were approved in 2026."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-pinaka",
+        "situation": "Enemy troops and guns are spread over a wide area, and enemy counter-battery fire is expected within minutes.",
+        "q": "How does a rocket battery deal with this?",
+        "options": [
+          "Its six launchers put 72 rockets on the target area in under a minute, then move",
+          "One launcher fires single rockets over ten minutes to adjust",
+          "It stays in place to fire a second salvo",
+          "It fires one guided rocket per target"
+        ],
+        "answer": 0,
+        "hint": "How fast can a rocket battery empty its launchers?",
+        "why": "Fast, heavy area fire, then an immediate move, beats the enemy's reply."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-smerch-puls",
+        "situation": "A corps commander wants to strike reserves, command posts and supply hubs beyond the reach of 155mm guns and standard rockets.",
+        "q": "What does India use for this?",
+        "options": [
+          "A heavy 300mm rocket launcher reaching about 70–90 km (reported)",
+          "Towed 155mm howitzers",
+          "Ultra-light howitzers",
+          "Counter-battery radars"
+        ],
+        "answer": 0,
+        "hint": "Which system reaches furthest?",
+        "why": "Reported: its range goes beyond guns and standard rockets; numbers in service are not confirmed."
+      },
+      {
+        "type": "choice",
+        "entryId": "ind-eq-loitering",
+        "q": "Where does India put its new loitering munitions?",
+        "options": [
+          "Inside the artillery, in new regiments and batteries",
+          "Only with infantry battalions",
+          "Only with the air force",
+          "Nowhere yet: no contracts are signed"
+        ],
+        "answer": 0,
+        "hint": "Which arm gains its own unmanned strike?",
+        "why": "Artillery commanders gain their own persistent precision strike against valuable and moving targets."
+      },
+      {
+        "type": "predict",
+        "entryId": "ind-eq-pinaka",
+        "q": "India's rocket launcher now has guided versions too. Where does it sit between area rockets and precision rockets?",
+        "options": [
+          "Its strength is fast, heavy area fire; guided versions add precision",
+          "It is a pure precision weapon",
+          "It is used only for training"
+        ],
+        "answer": 0,
+        "hint": "What does a battery salvo of 72 rockets do?",
+        "a": "Guided rockets add precision to what remains a fast area-fire system.",
+        "why": "Guided rockets add precision to what remains a fast area-fire system."
+      }
+    ]
+  },
+  "ind-2-1": {
+    "title": "From Radar to Rocket Salvo",
+    "objective": "After this lesson you can explain how India links radars to rocket and gun batteries, and how new guns speed the first round.",
+    "intro": "India's counter-battery chain runs from its own radars, through a fire control network, to batteries that fire and move at once.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "ind-eq-shakti",
+        "q": "Put an Indian counter-battery rocket mission in order.",
+        "steps": [
+          "A counter-battery radar locates the enemy weapon that fired",
+          "The fire control network passes the target to a firing unit",
+          "A rocket battery fires 72 rockets in under a minute",
+          "The battery moves at once to escape the reply"
+        ],
+        "why": "The network shortens sensor-to-shooter time; moving at once matters because a position that stays put becomes a target."
+      },
+      {
+        "type": "match",
+        "entryId": "ind-eq-swathi",
+        "q": "Match each target or version to what Swathi can do.",
+        "pairs": [
+          [
+            "Mortars",
+            "Reported: located at 2–20 km"
+          ],
+          [
+            "Guns",
+            "Reported: located at 2–30 km"
+          ],
+          [
+            "Rockets",
+            "Reported: located at 4–48 km; published rocket figures vary"
+          ],
+          [
+            "Mountain version",
+            "Lighter, on a 6×6 truck"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-swathi",
+        "situation": "An Indian battery is firing at a target no observer can see, and its rounds may be falling off target.",
+        "q": "How can India's counter-battery radar help?",
+        "options": [
+          "Its second mode tracks India's own rounds so the fall of shot can be corrected",
+          "Its stored weapon locations replace the need for correction",
+          "Its mountain version lays the guns directly",
+          "It can only locate enemy weapons"
+        ],
+        "answer": 0,
+        "hint": "The radar can track shells. Whose shells?",
+        "why": "The same radar that finds enemy guns can watch friendly rounds and correct them."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-gun-computers",
+        "situation": "A new Indian howitzer halts in a fresh position. The crew must fire the first round quickly, and each round's exit speed varies slightly.",
+        "q": "Which equipment speeds the first round and improves its accuracy?",
+        "options": [
+          "An automatic positioning system lays the gun without survey, and a muzzle velocity radar measures each round's speed",
+          "A survey party lays the gun by hand, and the crew fire a ranging round",
+          "Thermal sights calculate the firing data",
+          "The counter-battery radar lays the gun"
+        ],
+        "answer": 0,
+        "hint": "What replaces survey, and what measures each round?",
+        "why": "New guns carry ballistic computers, muzzle velocity radars and inertial alignment."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-ammunition",
+        "situation": "A supplier offers India a new 155mm gun that fires only its own range of shells.",
+        "q": "Why would it fail an Indian tender?",
+        "options": [
+          "Tenders require new guns to fire all existing 155mm rounds in army stock",
+          "Tenders require 130mm guns",
+          "India buys only guns that fire guided shells",
+          "India requires each gun type to have its own ammunition"
+        ],
+        "answer": 0,
+        "hint": "What happens to supply if every gun needs different shells?",
+        "why": "Common ammunition across gun types reduces supply friction in a long war."
+      },
+      {
+        "type": "choice",
+        "entryId": "ind-eq-shakti",
+        "q": "What does India's artillery fire control network do that a single gun's computer does not?",
+        "options": [
+          "It automates fire control across echelons, manages planning and logistics, and lets commanders mass several regiments",
+          "It computes firing data for one gun only",
+          "It is a radar that locates enemy guns",
+          "It replaces the need for observers"
+        ],
+        "answer": 0,
+        "hint": "Who needs to see all the regiments at once?",
+        "why": "Developed in India, it lets commanders combine the fire of many regiments."
+      },
+      {
+        "type": "predict",
+        "entryId": "ind-ttp-shoot-scoot",
+        "q": "Counter-battery radars and drones make a gun position that stays put a target. How do Indian rocket and self-propelled units respond?",
+        "options": [
+          "They drill firing and moving at once",
+          "They dig in deeper after each mission",
+          "They fire only at night"
+        ],
+        "answer": 0,
+        "hint": "What does a rocket battery do straight after its salvo?",
+        "a": "Rocket batteries move straight after firing, and tracked guns move off quickly.",
+        "why": "Rocket batteries move straight after firing, and tracked guns move off quickly."
+      }
+    ]
+  },
+  "ind-3-1": {
+    "title": "Mountains, Calibre and Home Industry",
+    "objective": "After this lesson you can explain how India gets guns into high mountains, why it keeps one calibre but many guns, and why it builds at home.",
+    "intro": "India's high borders have few roads, and a long war could cut foreign supply. Both shape the guns India chooses and where they are made.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-mountain",
+        "situation": "Troops on a roadless Himalayan ridge need more gun support quickly.",
+        "q": "How can India get 155mm guns onto the ridge?",
+        "options": [
+          "Move light, air-portable howitzers by air",
+          "Drive tracked guns up to the ridge",
+          "Tow heavy towed guns up by truck",
+          "Use long-range rockets from the plains instead"
+        ],
+        "answer": 0,
+        "hint": "What can reach a ridge with no road?",
+        "why": "High borders have few roads, so artillery must be flown or dropped into isolated positions."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-atags",
+        "situation": "A planner must place guns for two tasks: a long-range position on the plains, and a roadless ridge reachable only by air.",
+        "q": "Which pairing fits?",
+        "options": [
+          "The long-barrelled Indian towed gun on the plains for range; the light air-portable howitzer on the ridge",
+          "The light howitzer on the plains for range; the heavy towed gun on the ridge",
+          "The heavy towed gun for both",
+          "The light howitzer for both"
+        ],
+        "answer": 0,
+        "hint": "Which gun reaches furthest, and which can fly?",
+        "why": "Reported: the long-barrelled gun reaches up to 48 km but weighs much more; the light gun can be flown in."
+      },
+      {
+        "type": "choice",
+        "entryId": "ind-eq-mountain",
+        "q": "India is moving everything to 155mm. Why did it approve a new 105mm gun in April 2025?",
+        "options": [
+          "It needs a paradroppable, truck-mounted gun to reach isolated valleys on high borders",
+          "105mm guns outrange 155mm guns in the mountains",
+          "The 155mm plan was cancelled",
+          "To replace its rocket launchers"
+        ],
+        "answer": 0,
+        "hint": "What can be dropped by parachute into a roadless valley?",
+        "why": "Extreme altitude and few roads justify a light gun alongside the 155mm plan."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-k9-vajra",
+        "situation": "India's tracked self-propelled guns must now serve on high-altitude northern borders as well as in the desert and plains.",
+        "q": "How have newer guns been adapted?",
+        "options": [
+          "Newer guns have engine changes for high altitude",
+          "They have been converted to towed guns",
+          "Their barrels have been shortened",
+          "They are flown in like the light howitzers"
+        ],
+        "answer": 0,
+        "hint": "What does thin air do to an engine?",
+        "why": "Armoured, tracked guns give mountain sectors fire that can move quickly after firing."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-sus-industry",
+        "situation": "In a long war, a foreign supplier cuts off guns and spares.",
+        "q": "How is India preparing its industrial base for this?",
+        "options": [
+          "Moving from state ordnance factories alone to a mixed public and private base building guns, launchers and loitering munitions",
+          "Buying all new guns abroad from one supplier",
+          "Keeping production in state factories only",
+          "Ending artillery production and relying on rockets"
+        ],
+        "answer": 0,
+        "hint": "Who besides state factories can build guns?",
+        "why": "Home production protects India from foreign supply cuts; private makers scaled up only recently."
+      },
+      {
+        "type": "match",
+        "entryId": "ind-sus-industry",
+        "q": "Match each item to its place in India's gun industry.",
+        "pairs": [
+          [
+            "Bharat Forge",
+            "Reported: 60 per cent of ATAGS production"
+          ],
+          [
+            "Tata Advanced Systems",
+            "Reported: 40 per cent of ATAGS production"
+          ],
+          [
+            "New towed gun tenders",
+            "A 20-year service life and a barrel life of 1,500 full-charge rounds"
+          ],
+          [
+            "State ordnance factories",
+            "India's artillery producers before private firms joined"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "predict",
+        "entryId": "ind-doc-farp",
+        "q": "India standardises on 155mm, yet keeps towed, tracked and ultra-light guns from many sources. Why one calibre, but not one gun?",
+        "options": [
+          "One calibre simplifies ammunition; different settings need different guns",
+          "One gun could not be built in India",
+          "Each army region chooses its own"
+        ],
+        "answer": 0,
+        "hint": "Do plains, armour and roadless mountains need the same gun?",
+        "a": "Towed guns replace old ones at scale, tracked guns serve armour and mountains, and light guns fly in where there are no roads.",
+        "why": "Towed guns replace old ones at scale, tracked guns serve armour and mountains, and light guns fly in where there are no roads."
+      }
+    ]
+  },
+  "ind-4-1": {
+    "title": "From Kargil to Drones: Mass and Survivability",
+    "objective": "After this lesson you can explain what Kargil taught India about massed fire, and how it is adding survivability without losing mass.",
+    "intro": "The 1999 Kargil conflict showed that massed artillery decides mountain assaults. Recent wars show that static guns are vulnerable. India is trying to keep both lessons.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "ind-les-kargil",
+        "situation": "Reported: in the 1999 Kargil conflict, up to 120 guns supported single battalion attacks.",
+        "q": "What did this show?",
+        "options": [
+          "Massed 155mm artillery could decide mountain assaults",
+          "Artillery could not be used in the mountains",
+          "Rockets had replaced guns in the mountains",
+          "Single guns with precision rounds were enough"
+        ],
+        "answer": 0,
+        "hint": "What happened when so many guns fired for one attack?",
+        "why": "Kargil remains India's reference for fire density in the mountains, and drove its 155mm plan."
+      },
+      {
+        "type": "choice",
+        "entryId": "ind-eq-swathi",
+        "q": "Reported: at Kargil, enemy artillery caused about 80 per cent of Indian casualties. Which gap did this expose, and what did India build?",
+        "options": [
+          "It lacked modern weapon-locating radars, so it built its own counter-battery radar",
+          "It lacked rocket launchers, so it bought heavy rockets",
+          "It lacked loitering munitions, so it raised new regiments",
+          "It lacked 105mm guns, so it approved a new one"
+        ],
+        "answer": 0,
+        "hint": "To fight back against enemy guns, what must you first do?",
+        "why": "India's own counter-battery radar locates mortars, guns and rockets, with a lighter mountain version."
+      },
+      {
+        "type": "choice",
+        "entryId": "ind-les-kargil",
+        "q": "How did India's path after Kargil differ from the US Army's in the 2000s?",
+        "options": [
+          "The US moved to precision fires for counter-insurgency; India kept massed 155mm fire",
+          "India abandoned massed fire for precision; the US kept massed fire",
+          "Both armies gave up cannon artillery for rockets",
+          "Both armies moved away from 155mm guns"
+        ],
+        "answer": 0,
+        "why": "Kargil showed India that fire density decides mountain assaults, and it remains India's reference.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-les-modern",
+        "situation": "Analysis: recent wars show that static towed guns are vulnerable to drone-directed counter-fire.",
+        "q": "Which 2026 Indian decisions follow this lesson?",
+        "options": [
+          "Approval for more tracked self-propelled guns, and contracts for loitering munitions",
+          "Cancelling all towed gun orders",
+          "Moving all guns into fixed, fortified positions",
+          "Ending the counter-battery radar programme"
+        ],
+        "answer": 0,
+        "hint": "What helps a gun survive, and what gives the artillery its own strike?",
+        "why": "Analysis: the shift is toward armoured mobility and artillery that owns its own unmanned strike."
+      },
+      {
+        "type": "scenario",
+        "entryId": "ind-eq-loitering",
+        "situation": "An artillery commander needs persistent precision strike against valuable, moving targets, without asking another arm for support.",
+        "q": "What is India giving its artillery for this?",
+        "options": [
+          "Loitering munitions in new artillery regiments and batteries",
+          "More 105mm field guns",
+          "A second radar mode",
+          "Unguided heavy rockets"
+        ],
+        "answer": 0,
+        "hint": "What can wait overhead and strike a target that moves?",
+        "why": "In August 2026 India signed contracts for launch systems and hundreds of munitions."
+      },
+      {
+        "type": "match",
+        "entryId": "ind-les-modern",
+        "q": "Match each 2026 decision to the change it shows.",
+        "pairs": [
+          [
+            "Approval for more tracked self-propelled guns",
+            "Mobility and survivability"
+          ],
+          [
+            "Loitering munition contracts for the artillery",
+            "Artillery owning its own unmanned strike"
+          ],
+          [
+            "Newer guns adapted for altitude",
+            "Serving on the high northern borders"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "India adds mobility and its own drones while keeping massed fire as its reference."
+      },
+      {
+        "type": "predict",
+        "entryId": "ind-les-modern",
+        "q": "How do India's 2026 choices try to keep mass while improving survivability, and why is part of this marked as analysis?",
+        "options": [
+          "It keeps massed 155mm fire but adds tracked guns and its own loitering munitions; the link to recent wars is the report's reading",
+          "It gives up massed fire entirely",
+          "It relies on fixed bunkers"
+        ],
+        "answer": 0,
+        "hint": "Which part is a fact, and which is someone's interpretation?",
+        "a": "The purchases are facts; connecting them to recent wars is analysis.",
+        "why": "The purchases are facts; connecting them to recent wars is analysis."
+      }
+    ]
+  }
+}

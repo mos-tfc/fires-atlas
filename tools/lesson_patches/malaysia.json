@@ -1,0 +1,585 @@
+{
+  "mys-1-1": {
+    "title": "Organisation and Joint Fires Across Two Theatres",
+    "objective": "After this lesson you can explain how Malaysia organises its artillery to defend two theatres split by the sea, and how it gets precision it lacks.",
+    "intro": "Malaysia must defend the Peninsula and East Malaysia, separated by the South China Sea. One artillery regiment covers every role, and the air force supplies precision.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "mys-org-overview",
+        "q": "Match each need to the part of Malaysia's artillery that meets it.",
+        "pairs": [
+          [
+            "Long-range area fire, and locating enemy guns",
+            "The rocket artillery brigade"
+          ],
+          [
+            "Protect troops and gun positions from aircraft and drones",
+            "The air defence artillery group"
+          ],
+          [
+            "Close support for airborne troops",
+            "The parachute light gun regiment"
+          ],
+          [
+            "Train gunners in every artillery trade",
+            "The artillery training centre"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "One regiment for every artillery role keeps common standards in a small army."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-org-overview",
+        "situation": "A planner maps where Malaysia's rocket, locating and general-support artillery units are based.",
+        "q": "What does the order of battle show?",
+        "options": [
+          "Almost all are on the Peninsula rather than in Sabah and Sarawak",
+          "They are split evenly between the two theatres",
+          "Almost all are in Sabah and Sarawak",
+          "They are held only as reserve batteries"
+        ],
+        "answer": 0,
+        "hint": "Where are the rocket and locating regiments based?",
+        "why": "East Malaysia relies mainly on 105mm close-support regiments, with one general-support exception."
+      },
+      {
+        "type": "choice",
+        "entryId": "mys-org-foo",
+        "q": "How does Malaysia link its artillery to the manoeuvre brigades?",
+        "options": [
+          "Officer-led forward observation teams, with a 105mm regiment paired to each brigade",
+          "Observers come only from the air force",
+          "Guns fire only on map data, with no observers",
+          "Each infantry battalion owns its own guns"
+        ],
+        "answer": 0,
+        "hint": "Who goes forward with the infantry to call for fire?",
+        "why": "Malaysia follows the Commonwealth model of forward observation officers."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-org-foo",
+        "situation": "A brigade attacks through plantation and jungle where lines of sight are a few hundred metres.",
+        "q": "How does Malaysian doctrine keep close support responsive?",
+        "options": [
+          "Attach forward observation officers to the forward units to spot, call for fire and adjust",
+          "Fire only pre-planned targets from the gun line",
+          "Wait for radar data before every mission",
+          "Replace artillery with air strikes for all close support"
+        ],
+        "answer": 0,
+        "hint": "Who can actually see the enemy in thick vegetation?",
+        "why": "Dense terrain cuts lines of sight, so observers must be with the forward infantry."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-ttp-jtac",
+        "situation": "A deep target needs point precision. Malaysia's guns and rockets have no confirmed guided rounds.",
+        "q": "What fills the gap?",
+        "options": [
+          "Air force strike aircraft, coordinated with the artillery in joint fires",
+          "Guided rockets",
+          "Guided shells",
+          "Loitering munitions"
+        ],
+        "answer": 0,
+        "hint": "Which service has precision weapons?",
+        "why": "At the 2026 firepower demonstration, artillery fire led straight into air force precision strikes."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-les-daulat",
+        "situation": "Armed intruders land in eastern Sabah in 2013. Heavy fire support there is thin.",
+        "q": "Reported: what did the operation rely on for fire support?",
+        "options": [
+          "Air force jets sent from the Peninsula, and mortars in the follow-on clearance",
+          "Rocket batteries already based in Sabah",
+          "Heavy guns flown in",
+          "Naval gunfire only"
+        ],
+        "answer": 0,
+        "hint": "What could reach Sabah quickly from the Peninsula?",
+        "why": "Reported: jets struck before troops advanced; rotating aircraft between theatres proved hard to sustain."
+      },
+      {
+        "type": "predict",
+        "entryId": "mys-les-daulat",
+        "q": "Most of Malaysia's heavy fire units are on the Peninsula. Why base mobile fire units permanently in East Malaysia, and what does it cost?",
+        "options": [
+          "Sending detachments across the sea is hard to sustain, so local units cut transit time; the cost is thinning a small force",
+          "Sabah has better ranges",
+          "Peninsula bases are full"
+        ],
+        "answer": 0,
+        "hint": "What did 2013 show about reinforcing across the sea?",
+        "a": "Splitting few heavy units thins each theatre, so Malaysia favours guns light enough to airlift between them.",
+        "why": "Splitting few heavy units thins each theatre, so Malaysia favours guns light enough to airlift between them."
+      }
+    ]
+  },
+  "mys-1-2": {
+    "title": "Light Guns, Wheeled Guns and Mortars",
+    "objective": "After this lesson you can explain why Malaysia values light, airliftable guns and fast wheeled guns, and how its mortars are organised.",
+    "intro": "Malaysia needs guns that aircraft can carry between theatres and that move before counter-fire arrives.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "mys-eq-105mm",
+        "situation": "A close-support battery must reach a roadless jungle area in Sabah by medium helicopter.",
+        "q": "Which gun fits, and why?",
+        "options": [
+          "A 1,650 kg light gun that a medium helicopter can carry",
+          "The new wheeled 155mm gun, under 18 tonnes",
+          "The towed 155mm gun, nearly 14 tonnes",
+          "A rocket launcher"
+        ],
+        "answer": 0,
+        "hint": "What can a medium helicopter lift?",
+        "why": "Reported: the light gun can be carried under a helicopter or four to a transport aircraft, and reaches 17 km with extended-range rounds."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-eq-155mm",
+        "situation": "Malaysia chose a wheeled 155mm gun in June 2026 after trials of six candidates.",
+        "q": "Which factor does the report stress?",
+        "options": [
+          "Reported: under 18 tonnes, so Malaysia's transport aircraft can carry it to East Malaysia",
+          "It is tracked and armoured",
+          "It fires guided rockets",
+          "It is built entirely in Malaysia"
+        ],
+        "answer": 0,
+        "hint": "How will the guns reach the other theatre in a crisis?",
+        "why": "Light weight keeps airlift between the two theatres possible."
+      },
+      {
+        "type": "order",
+        "entryId": "mys-eq-155mm",
+        "q": "Put Malaysia's path to a self-propelled 155mm howitzer in order.",
+        "steps": [
+          "2019: a US Excess Defense Articles M109 plan is cancelled",
+          "2024: a Finance Ministry push for Slovakia's EVA M2 is rejected",
+          "16 June 2026: KNDS and ADS are contracted for 18 CAESAR Mk I at Eurosatory"
+        ],
+        "why": "Reported: the 2019 Defence White Paper named self-propelled howitzers the primary indirect fire asset, including for coastal defence.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-les-shoot-scoot",
+        "situation": "Enemy counter-battery radars and drones can bring fire onto a gun position within about two minutes.",
+        "q": "Which 155mm gun is more likely to survive, and why?",
+        "options": [
+          "Reported: the wheeled gun, which fires six rounds and leaves in under 1 minute 40 seconds",
+          "The towed gun, because it has a crew of eight",
+          "The towed gun, because it outranges the wheeled one",
+          "Neither; only armour protects guns"
+        ],
+        "answer": 0,
+        "hint": "Which gun can be gone before the reply lands?",
+        "why": "Reported: survival now depends on speed of movement rather than heavy armour."
+      },
+      {
+        "type": "match",
+        "entryId": "mys-eq-mortars",
+        "q": "Match each need to the mortar that meets it.",
+        "pairs": [
+          [
+            "Heavy fire that keeps up with armoured vehicles",
+            "A 120mm rifled mortar on armoured carriers"
+          ],
+          [
+            "The battalion's own fire, moved by truck and fired dismounted",
+            "81mm mortars"
+          ],
+          [
+            "Fast, error-free mortar fire data",
+            "Digital fire control in the mortar platoons"
+          ],
+          [
+            "The platoon's own immediate fire",
+            "60mm mortars"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Organic mortars give each level instant fire without waiting for brigade guns."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-eq-talos",
+        "situation": "A planner wants a battalion's 81mm calls for fire to pass digitally into the artillery's fire network.",
+        "q": "What do open sources say?",
+        "options": [
+          "Not found: whether the mortars' digital fire control links to the artillery's; they run on two different systems",
+          "The two are confirmed as one network",
+          "The mortars use the artillery's system directly",
+          "Mortar calls can only go by voice"
+        ],
+        "answer": 0,
+        "hint": "Were the two systems bought from the same maker?",
+        "why": "Reported: digital mortar fire control replaced plotting boards, but its link to the artillery is unconfirmed."
+      },
+      {
+        "type": "predict",
+        "entryId": "mys-eq-155mm",
+        "q": "With only 18 wheeled 155mm guns for two theatres, why choose a light wheeled gun over a tracked one, and what problem remains?",
+        "options": [
+          "Airlift, road speed and shoot-and-scoot let a small fleet move between theatres; splitting 18 guns leaves each thin",
+          "Tracked guns cannot fire base-bleed shells",
+          "Wheeled guns carry more armour"
+        ],
+        "answer": 0,
+        "hint": "What matters most for a small fleet covering two theatres?",
+        "a": "Reported: basing is unconfirmed, and splitting so few guns leaves each theatre thin.",
+        "why": "Reported: basing is unconfirmed, and splitting so few guns leaves each theatre thin."
+      }
+    ]
+  },
+  "mys-1-3": {
+    "title": "Rockets, Munitions and Coastal Fires",
+    "objective": "After this lesson you can explain why Malaysia relies on unguided rocket saturation against landings, and what that costs.",
+    "intro": "Malaysia's rockets are its longest-range weapons. They are unguided and built to saturate landing beaches and troop concentrations.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "mys-org-astros",
+        "q": "Malaysia's rocket launcher trades the number of rockets for reach. Match each load to its reach.",
+        "pairs": [
+          [
+            "32 small rockets",
+            "9–30 km"
+          ],
+          [
+            "16 medium rockets",
+            "15–40 km"
+          ],
+          [
+            "4 large rockets",
+            "22–90 km"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Bigger rockets reach further, but fewer fit on the launcher."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-ttp-coastal-rockets",
+        "situation": "The rocket brigade must rehearse its anti-landing mission, but land ranges on the Peninsula restrict long-range fire.",
+        "q": "How does it train?",
+        "options": [
+          "Fire over the sea, with the navy, air force and maritime agencies clearing the area",
+          "Fire only in simulators",
+          "Fire only in East Malaysia",
+          "Fire at reduced charges on a land range"
+        ],
+        "answer": 0,
+        "hint": "Where is there room for 90 km of rocket fire, and where would a landing come from?",
+        "why": "Firing over the sea gets round land range limits and rehearses the anti-landing mission."
+      },
+      {
+        "type": "choice",
+        "entryId": "mys-ttp-coastal-rockets",
+        "q": "In a 2025 joint firing, six Malaysian launchers fired 256 unguided rockets while an allied launcher fired two guided ones. What does this show about Malaysia's approach?",
+        "options": [
+          "It relies on unguided area saturation: many rockets per target",
+          "Its rockets are guided",
+          "Its launchers fire slowly",
+          "It cannot hit targets at sea"
+        ],
+        "answer": 0,
+        "hint": "Compare the number of rockets each side used.",
+        "why": "Without guided rockets, Malaysia covers an area with many rounds."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-eq-munitions",
+        "situation": "A commander asks a wheeled 155mm battery to destroy a single bunker 40 km away with one or two rounds.",
+        "q": "What is the limit?",
+        "options": [
+          "The gun could fire guided shells, but Malaysia has no confirmed contract for them",
+          "The gun cannot reach 40 km",
+          "Its digital fire control makes every round precise",
+          "Base-bleed shells are guided"
+        ],
+        "answer": 0,
+        "hint": "Can unguided shells hit a point at 40 km?",
+        "why": "Digital fire control improves accuracy, but unguided rounds cannot hit a point target at that range."
+      },
+      {
+        "type": "choice",
+        "entryId": "mys-pol-cluster",
+        "q": "What is Malaysia's position on the treaty that bans cluster munitions?",
+        "options": [
+          "Not a party, and it may hold rockets that carry submunitions",
+          "A full party that has destroyed its stocks",
+          "It has signed but not ratified",
+          "It has declared all its stocks"
+        ],
+        "answer": 0,
+        "hint": "Has Malaysia joined the treaty at all?",
+        "why": "Keeping submunition rockets preserves area anti-armour and anti-landing effects; Malaysia is a party to the mine ban treaty."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-trn-keris-strike",
+        "situation": "Malaysia plans a permanent regional combat training centre and wants to test the idea in the field.",
+        "q": "What did the July 2026 exercise in Sabah use?",
+        "options": [
+          "Portable instrumentation brought by a partner's training centre: data systems, laser engagement kit and assessment tools",
+          "A permanent instrumented centre already built",
+          "Simulation only, with no live fire",
+          "Training abroad"
+        ],
+        "answer": 0,
+        "hint": "How can a centre be tested before it is built?",
+        "why": "Keris Strike brought portable instrumentation to Sabah to test the concept."
+      },
+      {
+        "type": "predict",
+        "entryId": "mys-org-astros",
+        "q": "Malaysia keeps unguided rockets, some able to carry submunitions. Why might this suit a small force facing landings, and what does it cost?",
+        "options": [
+          "They saturate landing areas out to 90 km; the cost is many rockets per target and reliance on aircraft for point targets",
+          "They are more precise than guided rockets",
+          "They need no care in storage"
+        ],
+        "answer": 0,
+        "hint": "What does a landing look like as a target?",
+        "a": "The costs: large ammunition loads, proof-firing of ageing rockets, and dependence on the air force for precision.",
+        "why": "The costs: large ammunition loads, proof-firing of ageing rockets, and dependence on the air force for precision."
+      }
+    ]
+  },
+  "mys-1-4": {
+    "title": "Finding Targets and Directing Fire",
+    "objective": "After this lesson you can explain how Malaysia finds targets and directs fire, and where its sensors and systems still do not join up.",
+    "intro": "Malaysia's radars sit in one regiment, its drones are new, and its fire control comes from many makers.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "mys-eq-arthur",
+        "situation": "Hostile guns shell a position in Sabah. Malaysia needs to locate them for counter-battery fire.",
+        "q": "What limits its weapon-locating radar cover?",
+        "options": [
+          "All its locating radars sit in one regiment in Johor, so cover must stretch across two theatres",
+          "Every brigade holds its own radars",
+          "Its radars cannot locate guns",
+          "Its radars have already been replaced"
+        ],
+        "answer": 0,
+        "hint": "Where is the locating regiment based?",
+        "why": "Reported: a replacement radar is listed but was unfunded in late 2025."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-eq-uas",
+        "situation": "Jungle canopy limits a ground observer to short distances. The target area is 20 km away and there is no airfield.",
+        "q": "What does the army use?",
+        "options": [
+          "Reported: a hand-launched mini-drone with two operators, ready in under 10 minutes, reaching 30 km",
+          "A long-endurance drone from an airbase",
+          "A weapon-locating radar",
+          "An observation post on the nearest hill"
+        ],
+        "answer": 0,
+        "hint": "What needs no runway and can see over the trees?",
+        "why": "Small drones gave real-time intelligence and damage assessment at the 2026 firepower demonstration."
+      },
+      {
+        "type": "choice",
+        "entryId": "mys-eq-anka",
+        "q": "What does Malaysia use its long-endurance drones for?",
+        "options": [
+          "Surveillance over East Malaysia and the sea, with no confirmed weapons or link to army artillery",
+          "Armed strikes for the artillery",
+          "Training pilots",
+          "Air defence"
+        ],
+        "answer": 0,
+        "hint": "What gap did East Malaysia have?",
+        "why": "Reported: they close a surveillance gap and could later cue joint and coastal fires."
+      },
+      {
+        "type": "order",
+        "entryId": "mys-ttp-gunnery",
+        "q": "Put the rocket battery's correction of an unguided salvo in order.",
+        "steps": [
+          "Mobile weather stations supply upper-air wind, temperature and density",
+          "Launchers fire initial pilot rockets",
+          "A radar tracks the rockets in flight",
+          "The fire control vehicle sends corrections to the launchers",
+          "The battery fires its saturation salvo"
+        ],
+        "why": "Reported: unguided rockets need accurate weather data and trajectory tracking to tighten their spread."
+      },
+      {
+        "type": "match",
+        "entryId": "mys-eq-as4000",
+        "q": "Match each need to the fire control that meets it.",
+        "pairs": [
+          [
+            "One system across light guns, heavy mortars and 155mm guns",
+            "A single integrated fire control family"
+          ],
+          [
+            "The battalions' 81mm mortars",
+            "A separate digital mortar fire control"
+          ],
+          [
+            "Correcting unguided rocket salvos",
+            "A radar that tracks the rockets"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "One family covers most guns, but rockets and mortars still use their own systems."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-trn-pusarti",
+        "situation": "Malaysia's artillery is about to convert crews to a gun that is new to the country.",
+        "q": "Based on past practice, how is it likely to build the course?",
+        "options": [
+          "Send instructors abroad to train with the maker, then set up courses at home",
+          "Train every crew abroad permanently",
+          "Use only the existing course for the old gun",
+          "Leave all training to the maker"
+        ],
+        "answer": 0,
+        "hint": "How did Malaysia bring in its rocket system?",
+        "why": "Reported: instructors trained abroad with the maker when the rockets were introduced."
+      },
+      {
+        "type": "predict",
+        "entryId": "mys-eq-as4000",
+        "q": "Malaysia's artillery equipment comes from five countries. Why standardise on one fire control family and one school, and what gap remains?",
+        "options": [
+          "Common interfaces, training and safety standards; but rockets, mortars, radars and drones still run on separate systems",
+          "It is required by law",
+          "It lets the guns fire each other's ammunition"
+        ],
+        "answer": 0,
+        "hint": "What does a small regiment gain from one standard?",
+        "a": "Open sources do not confirm digital links between the separate systems.",
+        "why": "Open sources do not confirm digital links between the separate systems."
+      }
+    ]
+  },
+  "mys-1-5": {
+    "title": "Drones, Protection and Sustainment",
+    "objective": "After this lesson you can explain how Malaysia protects its guns from the air, and why it builds skills at home but buys ammunition abroad.",
+    "intro": "Malaysia's air defence is short-range and its counter-drone equipment improvised. Its industry policy builds local skills, but heavy ammunition still comes from abroad.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "mys-eq-lm-industry",
+        "q": "Where does Malaysia stand on loitering munitions?",
+        "options": [
+          "At policy and prototype stage, with local production a flagship project",
+          "It has an operational army loitering munition unit",
+          "It imports them in large numbers",
+          "It has rejected them"
+        ],
+        "answer": 0,
+        "hint": "Has any unit been equipped yet?",
+        "why": "No fielding dates, numbers or unit allocations are found in open sources."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-eq-gapu",
+        "situation": "A rocket battery on the Peninsula and a gun regiment in Sabah both need cover against aircraft and drones at the same time.",
+        "q": "What limits Malaysia's ground air defence?",
+        "options": [
+          "Short and very short range only, with a single unit of its most modern system",
+          "It has no air defence radars",
+          "Its medium-range missiles are all in Sabah",
+          "Air defence belongs to another service"
+        ],
+        "answer": 0,
+        "hint": "How many of the modern units are there, and how far do they reach?",
+        "why": "Malaysia has no medium-range missile; one modern unit cannot cover two theatres."
+      },
+      {
+        "type": "match",
+        "entryId": "mys-eq-gapu",
+        "q": "Match each need to the air defence that meets it.",
+        "pairs": [
+          [
+            "Low-flying aircraft near a key site",
+            "Twin 35mm guns with fire control radars"
+          ],
+          [
+            "Fast short-range threats",
+            "A very fast short-range missile system"
+          ],
+          [
+            "Warning of incoming rockets and shells",
+            "A 3D radar with rocket, artillery and mortar alert"
+          ]
+        ],
+        "reviewed": "P35",
+        "why": "Guns, missiles and radar warning form short-range layers; there is no medium-range layer."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-les-cuas",
+        "situation": "A small quadcopter is spotted over a 105mm gun position.",
+        "q": "Reported: what have Malaysian units practised against this threat?",
+        "options": [
+          "Improvised fire from machine guns on anti-drone tripods and vehicle-mounted heavy guns",
+          "Dedicated jammers in every gun regiment",
+          "Laser weapons already in service",
+          "Missile interceptors at every gun"
+        ],
+        "answer": 0,
+        "hint": "What equipment do the units actually have?",
+        "why": "Dedicated counter-drone equipment is not found in service; lasers and passive radars are national projects."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-sus-industry",
+        "situation": "The maker's warranty ends on a batch of guns bought under Malaysia's industry policy.",
+        "q": "Who carries out maintenance, repair and overhaul?",
+        "options": [
+          "Local firms only; the policy also requires at least 30 per cent local content in each purchase",
+          "The foreign maker only",
+          "Any firm chosen by tender, foreign or local",
+          "Army units only, with no industry role"
+        ],
+        "answer": 0,
+        "hint": "What does the policy say about post-warranty repair?",
+        "why": "Local assembly and repair build engineering skills at home."
+      },
+      {
+        "type": "scenario",
+        "entryId": "mys-sus-maintenance",
+        "situation": "Malaysia has contracted 18 CAESAR guns. A regiment also needs ammunition resupply and command vehicles.",
+        "q": "What did Janes report in October 2026?",
+        "options": [
+          "Thailand's Chaiseri will supply 34 support vehicles for the CAESAR fleet",
+          "Malaysia will reuse ASTROS II resupply trucks",
+          "No support vehicles are planned",
+          "The US will supply M992A3 ammunition carriers"
+        ],
+        "answer": 0,
+        "why": "Reported: this adds to 6x6 MAN trucks and URO VAMTAC tractors. Small fleets from many supplier nations make depot maintenance more complex.",
+        "retired": true
+      },
+      {
+        "type": "predict",
+        "entryId": "mys-sus-industry",
+        "q": "Malaysia ties contracts to local assembly and repair, but buys heavy rounds and rockets abroad. Why, and what is the risk?",
+        "options": [
+          "Batches of 18 guns are too small for deep local production; a crisis could cut ammunition supply",
+          "Ammunition cannot legally be made in Malaysia",
+          "Foreign shells are always cheaper"
+        ],
+        "answer": 0,
+        "hint": "What does a factory need to be worth building?",
+        "a": "Small batches limit economies of scale; a mixed fleet across two theatres also raises the maintenance load.",
+        "why": "Small batches limit economies of scale; a mixed fleet across two theatres also raises the maintenance load."
+      }
+    ]
+  }
+}
