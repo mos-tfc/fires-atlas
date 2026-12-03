@@ -2303,7 +2303,25 @@ function reviewItem(key) {
   return ex && !ex.retired ? { key, lesson, ex } : null;
 }
 
-function ReviewView() {
+// Review holds what the learner comes back to: missed questions, and saved entries with notes (owner, 3 Dec 2026).
+function ReviewView({ start }) {
+  const { t, state } = useApp();
+  const [sec, setSec] = useRemembered('review.sec', start || 'Questions');
+  const saved = uniq(state.bookmarks.concat(Object.keys(state.notes).filter((id) => state.notes[id]))).filter((id) => ENTRY_BY_ID[id]).length;
+  const due = dueReviews(state).length;
+  return (
+    <div className="space-y-4">
+      <h1 className="text-2xl font-bold">Review</h1>
+      <div className="flex gap-2" role="group" aria-label="Show">
+        <Chip on={sec === 'Questions'} onClick={() => setSec('Questions')}>Questions{due ? ' (' + due + ' due)' : ''}</Chip>
+        <Chip on={sec === 'Saved'} onClick={() => setSec('Saved')}>Saved{saved ? ' (' + saved + ')' : ''}</Chip>
+      </div>
+      {sec === 'Saved' ? <SavedView /> : <ReviewQuestions />}
+    </div>
+  );
+}
+
+function ReviewQuestions() {
   const { t, state, update, go } = useApp();
   const [queue, setQueue] = useState(() => dueReviews(state).filter(reviewItem));
   const [pos, setPos] = useState(0);
@@ -2328,7 +2346,6 @@ function ReviewView() {
     const days = nextDue ? Math.max(0, Math.ceil((nextDue - Date.now()) / DAY)) : null;
     return (
       <div className="space-y-4">
-        <h1 className="text-2xl font-bold">Review</h1>
         <Card>
           <div className="text-lg font-bold">{queue.length > 0 ? 'Review complete' : 'Nothing is due'}</div>
           <p className={`mt-1 ${t.muted}`}>
@@ -3323,7 +3340,6 @@ function SavedView() {
     show === 'All' || (show === 'Saved' ? state.bookmarks.includes(id) : noted.includes(id)));
   return (
     <div className="space-y-4">
-      <h1 className="text-2xl font-bold">Saved</h1>
       <div className="flex gap-2 overflow-x-auto pb-1">
         {['All', 'Saved', 'With notes'].map((x) => <Chip key={x} on={show === x} onClick={() => setShow(x)}>{x}</Chip>)}
       </div>
@@ -3768,7 +3784,6 @@ function MoreView() {
       <Card>
         <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
           <NavRow icon={<Star size={20} />} label="What's new" hint={'Content version ' + CONTENT.version + ', released ' + CONTENT.released} onClick={() => go('news')} />
-          <NavRow icon={<Bookmark size={20} />} label="Saved" hint={state.bookmarks.length + ' saved entries, with your notes'} onClick={() => go('saved')} />
           <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
           <NavRow icon={<MessageSquare size={20} />} label="Feedback" hint="Report an error or suggest an improvement" onClick={() => go('feedback')} />
@@ -4052,7 +4067,7 @@ const TABS = [
   { view: 'more', label: 'More', Icon: Settings }
 ];
 // The tab that stays lit while a deeper page is open.
-const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'more', more: 'more', world: 'world', conflict: 'world', news: 'more', developments: 'world', dev: 'world', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'library' };
+const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'review', more: 'more', world: 'world', conflict: 'world', news: 'more', developments: 'world', dev: 'world', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'library' };
 
 // Counts the visit once per page load, whichever page the reader lands on (not only the welcome page):
 // unique visitors once per browser, ever; visits once per browser per day (Singapore date).
@@ -4111,7 +4126,7 @@ export default function App() {
   else if (cur.view === 'library') page = <Library />;
   else if (cur.view === 'entry') page = <EntryView key={paramKey} id={cur.param} />;
   else if (cur.view === 'review') page = <ReviewView />;
-  else if (cur.view === 'saved') page = <SavedView />;
+  else if (cur.view === 'saved') { VIEW_MEMORY['review.sec'] = 'Saved'; page = <ReviewView key="saved" start="Saved" />; }
   else if (cur.view === 'world') page = <WorldView />;
   else if (cur.view === 'conflict') page = <ConflictView key={paramKey} id={cur.param} />;
   else if (cur.view === 'news') page = <NewsView />;
