@@ -1,0 +1,150 @@
+1. Australian Army, The Cove (cove.army.gov.au), "The Future Ready RAA | Part 2: Artillery Close Support", January 2023
+
+Status: FOUND (word for word)
+
+Exact sentence as it appears on the page:
+"It has a reach out to 50km and impacts at a radial 'miss distance' of less than two metres from a target."
+
+Surrounding context on the page:
+"United States of America: Raytheon Technologies. Raytheon is known for its extended-range, precision munition named Excalibur. This projectile provides accurate first-round effects at all ranges in all weather conditions. It has a reach out to 50km and impacts at a radial 'miss distance' of less than two metres from a target. US Army analysis has shown it can require at least 10 conventional munitions to accomplish what one Excalibur round can."
+Note: The 50km figure appears in a survey of international munition technologies under "United States of America: Raytheon Technologies" describing Raytheon's Excalibur projectile in general, rather than stating an Australian-specific range from Australia's 39-calibre M777 howitzer.
+
+Page title: The Future Ready RAA | Part 2: Artillery Close Support
+Publisher: Australian Army, The Cove (Australian Army Research Centre / cove.army.gov.au)
+Date / Year: 27 January 2023 (2023) (authors: Jeffrey McFarlane and Nick Floyd)
+Direct page URL: Not returned by the web search tool (only redirect links were returned).
+Source links returned by the search tool:
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTOTJGGDFksfhlZs7GeTeSAnwXx4VYBYjNE5ef306fBdZKoNtwYgyYt-h3OM2slR3NlvGHMp8VA8nB93GJiw7zuOBTskrdx1o0CtbVghLC7fK8Z_amoWpspusUTV1JEbL6bUOQ6es9LHiFO3hdeWoDHcCsXJTOEWUqcf47nVUY3PKdjlySoQ==
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc_mUkY_temiEXI0KgrIcXNpfy8NUTwONEls-YRaMvKPAgExtZwCYmdg9D3vb9cZf4b7igwtXM9dwveeyOg1ybQCxmTCdiHzQA1VMMnuSnn6shKHFJr2pzMJSFnmt6cJxUkX9z809cXUe-D93aNvgUE6x9lb1RvoTG_evo4ggfWFEQvHJ14A==
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzJVcYzNCDeMzoAvu4-8sedy-Q1biNVgM27dOCdNQhL9SfdRXkPjG5aGwbLA-rtGuK1F635YaKtbEJBg4hNoB4JKu0UGi_B_JwksS3If75vH-rnMciEqsVPMheGBWT6fqA8mBYUgCtA7bdtffu6WK7wfMuRiW5ouNbt_8NHjda1ybAY38OgA==
+
+Other official Australian Army, Department of Defence, or Australian Parliament pages giving a range for Excalibur as used by Australia:
+Status: NOT FOUND
+
+Findings across official domains:
+- Australian Army (army.gov.au):
+  1) The official M777 specification page lists only conventional and improved round ranges ("24 km for conventional rounds" and "30 km for improved rounds") and does not state a range for Excalibur.
+     Page title: M777 155mm lightweight towed howitzer (as described in search result)
+     Publisher: Australian Army (army.gov.au)
+     Year: Not shown in search result
+     Direct page URL: Not returned by the web search tool.
+     Source link returned by the search tool: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHlauGuS639esuaPwBj5jTHYOJBjfC4CQ9b9rhuw28v0IH1QXJ6uO1WhhVxIAEMVQjd7d11rbaziYrvV9NsUsasI93P7x4FixMVaM_6CUZgigfq3jO16Lb5wPx91B6gBj0K6fbbcO1Q88tcDYsQWse4OXULzH5wfgkEJKyXLjg_yGaQ-UA4lM=
+  2) The Australian Army's Decisive Action Training Environment (DATE) database lists an Excalibur range for the foreign 52-calibre ATMOS 2000 howitzer ("Effective Range: 41 km (ERFB), up to 60 km (Excalibur)"), which is not an Australian-operated system and does not give a range for Excalibur as used by Australia.
+     Page title: ATMOS 2000 (Decisive Action Training Environment database)
+     Publisher: Australian Army (army.gov.au)
+     Year: Not shown in search result
+     Direct page URL: Not returned by the web search tool.
+     Source link returned by the search tool: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1CXOMOwAZyJSyKpPBb-irmVKP9zYXKjRWQEOGE9PvXoo9cpgAoj2Jd67EHvEu1xirvbO06znK7tRDVY6UjC8zKPQwfRqSL0pljb3vCQoPJFNvWzMcyyKK8lcx9OVczSCtkps=
+- Department of Defence (defence.gov.au / minister.defence.gov.au):
+  No indexed page was found giving a range for the M982 Excalibur projectile as used by Australia. Indexed pages on defence.gov.au containing "Excalibur" instead refer to the UK's "Excalibur" Extra Large Unmanned Underwater Vehicle (XLUUV) in AUKUS Pillar II trials and a DARPA "Excalibur" laser program referenced by Defence Science and Technology Group (DST Group).
+  Source links returned by the search tool:
+  - AUKUS / Excalibur XLUUV page (Publisher: Department of Defence / defence.gov.au, year not shown in search result): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf4Tkd3WyehKcsvVPFkgbl_vtD2opWAPs2xn9CW3wJz457rHQn_kwSdzYuhJpTBYs1i1ebQwk1Qi9crsKijku3vaqIIuyv-PE90D5JmAzIQMSUn7QQoieXe9AObjXhDleYzPgCt_SZW0YX40P8egtj374HVg2jfGdWW2Ti1pwY--Ejw5_H0-C5hmIU1F65XiCK-hffDfm9OLqXW2a02Mww2mhshek71W-C5GW5CiUFvAiY_FkEEwKu
+  - DST Group Directed Energy / DARPA Excalibur document (Publisher: Department of Defence / defence.gov.au, year not shown in search result): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_wmoS6oMk6K52FCPWsRUFtRlRAk3y_-5ZTBz2SF6bk9EcZ_CXGr_M6ogXKMsYJW9e-91oj_XftkB8swtaPfyfxcMYZo4g0uAKzQsyrsG_Hwz_J2mfsGpUAXpM24F8wiyRr_aTfi1doNLVOSbzl-y8NCiYlb2F_w9iqmWkiCO2D9iYFlEJmH0ihks5l_rKsY0kjK6aTi7VihEaI-Iywi_g1EnFhDrRhxPo
+- Australian Parliament (aph.gov.au and parlinfo.aph.gov.au):
+  Targeted searches on aph.gov.au and parlinfo.aph.gov.au for "Excalibur" with "km", "kilometres", "kilometers", "range", "M777", "155mm", "M982", "XM982", "howitzer", or "artillery" returned no matching records giving an Excalibur range.
+
+
+2. Royal Thai Army Ordnance Department (rta.mi.th), procurement notice dated 27 November 2025 (2568) about repairing "ปนร.52 ขนาด 155 มม. อัตราจร CAESAR"
+
+Status: FOUND (word for word)
+
+Exact sentence/heading as it appears on the page:
+ประกาศกองวิทยาการ กรมสรรพาวุธทหารบก ขอเชิญชวนเสนอข้อมูลรายละเอียดประกอบการจ้างซ่อม สาย สพ. ของ สพ.ทบ. ของ การจ้างซ่อม ปนร.52 ขนาด 155 มม. อัตราจร CAESAR
+Note: The quoted string «การจ้างซ่อม ปนร.52 ขนาด 155 มม. อัตราจร CAESAR» appears word for word in the notice title/subject. (One search summary rendered parentheses around "(CAESAR)", whereas multiple direct title results returned it without parentheses as "การจ้างซ่อม ปนร.52 ขนาด 155 มม. อัตราจร CAESAR".)
+
+Page title: ประกาศกองวิทยาการ กรมสรรพาวุธทหารบก ขอเชิญชวนเสนอข้อมูลรายละเอียดประกอบการจ้างซ่อม สาย สพ. ของ สพ.ทบ. ของ การจ้างซ่อม ปนร.52 ขนาด 155 มม. อัตราจร CAESAR
+Publisher: กองวิทยาการ กรมสรรพาวุธทหารบก (Technical Division, Ordnance Department, Royal Thai Army / rta.mi.th)
+Date / Year: 27 November 2025 (27 พฤศจิกายน พ.ศ. 2568)
+Direct page URL (as returned in the search tool summary):
+https://rta.mi.th/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3-%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AA%E0%B8%A3%E0%B8%A3%E0%B8%9E%E0%B8%B2%E0%B8%A7%E0%B8%B8%E0%B8%98%E0%B8%97-156/
+Source links returned by the search tool:
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz8QzvdhVxb9VGhv0Kiq8Qs5EcMaxHqxCow_Vd0IIYjB8B0k6rd5CCbFALk2v2AUwL8sY7tno6mLixClBRNDcEpb_zdT6KR5iYi2iLwE4=
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo3AgXPo1gFGbTu8MjTtJJqKP13vw5XywmjpzUuoNgE1LG2IpYf_VfWo_QggR4QkaYjjcLQG2zoX4GeH5b_-slB-0012xZFrx_VCjqtQE=
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF-bLnTSBPvmPLkA_j-qRc3Rjp5rK45srbYFQ6wDgadXCZ0_vJBESxRYJjNYDckpWtv5mPSZ8fFbPCYb_zv3O_B1FvH7mdBULNtprXtqE=
+
+Other Royal Thai Army or Thai Ministry of Defence pages using the designation ปนร.52 for CAESAR:
+Status: NOT FOUND
+
+Findings across official domains:
+- Royal Thai Army (rta.mi.th): Searches for "ปนร.52" excluding 2568 / พฤศจิกายน / ขอเชิญชวน / จ้างซ่อม, as well as searches for "ปนร. 52" and "ปนร.๕๒" across years 2560–2567, did not surface any other indexed rta.mi.th page using the designation "ปนร.52". Other rta.mi.th pages mentioning CAESAR use descriptive designations such as "ปืนใหญ่อัตราจร ขนาด 155 มม./52 คาลิเบอร์ แบบ CAESAR" or "ปืนใหญ่อัตตาจรซีซาร์ / CAESAR":
+  1) Ordnance Department notice inviting technical information on spare parts ("ประกาศเชิญชวนเสนอข้อมูลทางเทคนิค สิ่งอุปกรณ์ชิ้นส่วนซ่อมสายสรรพาวุธ ของปืนใหญ่อัตราจร ขนาด 155 มม./52 คาลิเบอร์ แบบ CAESAR", Publisher: กองวิทยาการ กรมสรรพาวุธทหารบก / rta.mi.th, year not shown in search result).
+     Direct page URL: Not returned by the web search tool.
+     Source link returned by the search tool: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFURJoQKWbCoQzNJqdQUuy6ka_IigSCbuoYt-qlBmCfwiwQ2Bs4jpHuCDt8gJ4i6jIsgLohXSQakctNCEOZ8q9DMYPS6_TuGlzXBn6Zfos=
+  2) Royal Thai Army equipment / cooperation pages referring to CAESAR (Publisher: Royal Thai Army / rta.mi.th, year not shown in search result).
+     Direct page URL: Not returned by the web search tool.
+     Source link returned by the search tool: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwRZG6VBzBgDm5Ds7L3z_7AoXcEj5_5TIb8qly8L14QLc6ES0SvtOkck75XQCvY48qy3r4-vOAlPijmPWvFVNVjiL7BctvyDJ4nGZrJLLai0FYQNpVAoeckInOUI4wVKKXDrhe0po4f-zz2CGjq_kXiHgV3hZ50UTDIjIgH5SmMzuhFVMKkem-TkOU6ndWfwKpX7d2nVQ5BB4K33YSz2Of75dLHyVGuWfrg0uZJsIzp25SammbebH9UCLfAMZBDTBvuanKn8tuF6Kj0fLceou2hXfFvxJGL53WQQ6iL1Msonn7dHCqIe01j664WYrzEOhZ0CiysCK-q_ZcWHwngCSW4Wc=
+- Thai Ministry of Defence (mod.go.th): Searches on mod.go.th for "ปนร.52", "CAESAR", and "ซีซาร์" returned no matching pages. (Outside official military domains, "ปนร.52" appears on unofficial sites such as Wikipedia and Thai military blogs, not on other indexed rta.mi.th or mod.go.th pages.)
+
+
+3. Ukraine, range of the M777 with M795 standard shells
+
+(a) Ukrinform "Зброя перемоги: гаубиці M777", 17 May 2022
+
+Status: FOUND (word for word)
+
+Exact text as it appears on the page:
+"звичайними снарядами (М795) – 24,7 км"
+(Listed in the range breakdown alongside "спеціальними снарядами (М549) – 30+ км" and "високоточними снарядами M982 Excalibur – 40 км".)
+
+Page title: Зброя перемоги: гаубиці M777
+Publisher: Ukrinform (Укрінформ / ukrinform.ua)
+Date / Year: 17 May 2022 (17 травня 2022 року)
+Direct page URL: Not returned by the web search tool (only redirect links were returned).
+Source links returned by the search tool:
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqiT-fsc0acOZ-p-drgkdzCqC1EgRsYMyDfMNTonVNRSEqt0Npo5eBcmohTCi7KwYAPPPOGJkx2M5BUUI6SibtFo9uUuEUkB-h5VRfbFte-K21YANcP54dBnLaAi6cbBzcLnSuuvyZQJL2kuVUU8Pm_DkceRUpWGdFVCPf4zcYWBY3lzmQXfDS2A==
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM6Ui75RIr3TWl3PCa-Ci-tumhfVq6bzzjKeZaQVLdSr3uwcaFu8hC93SUrOkzF-Btejie4Ozw2VTN0kGVtdk4WgXvjNssrBqMFXc9Mu4hmZFSCRRpsyWWgqMCIGZNNk5kZvYYsYngDZ9d8f910fvx8oCROjmZs8avlK35zKK3kWWLGrsbhlYnsw==
+
+(b) ArmyInform (armyinform.com.ua), "Гаубиці М777: легкокеровані, маневрені та влучно б'ють по окупантах", 27 May 2022
+
+Status: FOUND (word for word)
+
+Exact sentence as it appears on the page:
+«Дальність стрільби — на одних снарядах до 22 кілометрів, на інших — до 30. На відміну від радянського „Гіацинту“, тут все легше виставляється, простіше. Продумано краще»
+Note: The quoted substring «на одних снарядах до 22 кілометрів» appears verbatim inside this quote from Ukrainian artillerymen; the article does not identify M795 by designation in this passage.
+
+Page title: Гаубиці М777: легкокеровані, маневрені та влучно б'ють по окупантах
+Publisher: ArmyInform (Інформаційне агентство Міністерства оборони України «АрміяInform» / armyinform.com.ua)
+Date / Year: 27 May 2022 (27 травня 2022 року)
+Direct page URL: Not returned by the web search tool (only redirect links were returned).
+Source links returned by the search tool:
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOxWmqtAEHPcOuDXq4sjF_V3tYthoKXse9tmaYcRamextT7qmX0nFOR85sEgYQsYU4RMNJTl5IVw3_w22kKQRKBl9IjugPfZiGMy8DEqshSldrEWnxrLJv1kz0oVfwlm69Drj9I6quisaDLGU75XR2URE0N6F47EBJPpzdb9UR72KU4xixeJAl1vLOpRMMEXpwjO3X_50m_Ti-bt37
+- https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzUR6B0Rpa1X-HeiO_3ad5cVf58sKdKOn5xyFccxHtJfCkg3dLIAekivZvt-QZZW8J2ip2gKtCulyWbjmt9GLW_Bq2ENZgNlL-6EtiqaL7ZdwK5cP4rB55oSy_3iWqRw5Y58D7bS_0oRSn1smd8wy84rxuYvhFYlAAyPolyQQfSn_uty4TvAJbLmz3gh2D31ZaPPi2P5c-kHdNpwjM
+
+(c) Does the Ukrainian Ministry of Defence, General Staff, or Armed Forces of Ukraine give any figure for M777 range with standard (unassisted / M795) shells?
+
+Summary:
+- Official Ministry of Defence website (mod.gov.ua / mil.gov.ua), Armed Forces of Ukraine website (zsu.gov.ua), and General Staff of the Armed Forces of Ukraine: NOT FOUND.
+  Pages on mod.gov.ua and zsu.gov.ua cover M777 international assistance, codification, repairs/logistics, and combat reporting, but searches found no indexed pages on mod.gov.ua, mil.gov.ua, or zsu.gov.ua giving a firing range in kilometres for M777 with standard/unassisted or M795 shells, nor any indexed official General Staff page stating one.
+  Example source links returned by the search tool (general M777 coverage without range figures):
+  - Ministry of Defence of Ukraine (mod.gov.ua): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfNTBxODOwADxu5WrU-kbS1d0TDn_RNYPF0unF7cRKAe1U8aF1VEGCYdDC_SycTiJ8kM3ekG7IUnzp7i5amL7Z9ZiUQ0nMHkgcQLj0Lb6ES2xFRWydMDooADEqazZCwBzynIlvKusBfyJFcAqzg4QsCmugINAnspTzoinZVff1Z7A_hGkk1otYUVhYZjMX1o4SfZo67FMwTq3O9LnPxg==
+  - Armed Forces of Ukraine (zsu.gov.ua): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8FAUdRX078Tiq9IDOA9DZlv0nAjNr9oNEFSXv1Qm3FesL0s7eKcUDM7AwZ6xjEi2OgjalXAPkPXIhLCMzA_iB_Cspm0vQ1evKEY9bOSJl9ktFLF4YLM-my4z5iaE7NeXof-77WndiC4jbcmm96GPqJpP9W3vKiCUVF9jds2d2BpnlcEolqDlyedosqlPSamVTDvpNb5hQj8U2l674q0Yq
+
+- ArmyInform (armyinform.com.ua — the official Information Agency of the Ministry of Defence of Ukraine): FOUND (multiple articles, with differing figures).
+  In addition to the 27 May 2022 article in (b) above ("на одних снарядах до 22 кілометрів, на інших — до 30"), two other ArmyInform articles give explicit figures:
+
+  1) Standard shells ("звичайними снарядами") — up to 24.7 km (does not name M795):
+     Status: FOUND
+     Exact sentence as it appears on the page:
+     «Далекобійність М777 становить звичайними снарядами до 24,7 кілометра, а спеціальними снарядами типу Excalibur взагалі до 40 кілометрів».
+     Page title: «Сокирний» фейк про американські гаубиці
+     Publisher: ArmyInform (Інформаційне агентство Міністерства оборони України «АрміяInform» / armyinform.com.ua)
+     Date / Year: 16 May 2022 (16 травня 2022 року)
+     Direct page URL: Not returned by the web search tool.
+     Source links returned by the search tool:
+     - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3WSBhwHDnTKZ8J8f1ibBw1mEcnuVNNrR8-Cnsmpir45zuCfbyLWxfeXoWNrG6S9pIJMNdmuRb27w6a2X0fbsVHPlwEcTiEWwPYNcsG4PSZNCGR9k6CCzlyGz9pJPIjKDeEp3NphMj9VXZJyoSX3dN441BIXk8wxKh4p0gA85-svi1
+     - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj1bPLt07BOy-VaiVuIaaG5eZGkwT_3Brewsi3GhIbjTcOFOtiTwEFFnm-5-5Tm9zg9UZ5FpdxelXW4KZoWecIi3ni4qx9KMdY4X4CjmqYkKKg3utWx9vqWYvzEG2Hd9xmXX9vsz_O4QGmmYNnb_vOfiT43eH93RbATE2NYk_OcxjQ
+
+  2) Standard M107 shells up to 24 km, and M795 shells reported as up to 37 km (different figure on the page):
+     Status: FOUND (gives different figures)
+     Exact figures reported on the page:
+     - звичайними снарядами M107 — до 24 км
+     - снарядами з покращеною аеродинамікою ERFB — до 30 км
+     - новітніми американськими М795 — до 37 км
+     - високоточними Excalibur — до 40 км
+     Page title: Топ-10 перевірених у бою зразків західного озброєння, яке ефективно нищить рашистів
+     Publisher: ArmyInform (Інформаційне агентство Міністерства оборони України «АрміяInform» / armyinform.com.ua)
+     Date / Year: 22 February 2023 (22 лютого 2023 року)
+     Direct page URL: Not returned by the web search tool.
+     Source links returned by the search tool:
+     - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJNe4GiAihe5uFO1RMawPY1VolrYG1cmYgBUTVQPnggpVL5CDNI0iE52KDUXcYv2PMoPUE51xIUhN7rL1_p7-mhLm3oU7JyW3FBnmOWim_4rx-6t_7RdAJYUH-E9trzTko39w5WCIIk3uj1KcHAsxCSW1XROnPEXMigleR0dXv-WqtFI3z4mLHAovMws5Gx2bOJvYzej3oTFGfbwJOQR1G9p2GLkBbK685odzaBWtBG6nyJi4=
+     - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpSbobJawHJaHL0_1ywOVhRX6Q5ADRgFQn4Y0oKjyhkDMRyvYefKyK9Lz_kDAeZ4ebGZs0VQYjMHayQcaaYl-ZwPld8Qk8zio3pN_q66NF51vt-jXBEj8XrQ0=
