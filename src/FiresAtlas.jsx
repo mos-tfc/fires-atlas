@@ -1714,10 +1714,38 @@ const loadGlobe = () => {
 const ARMY_OF_OUTLINE = (() => { const m = {}; Object.keys(ARMY_POINTS).forEach((c) => { m[OUTLINE_NAMES[c] || c] = c; }); return m; })();
 const reducedMotion = () => { try { return window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
 
-// Label beside each dot; a few sit elsewhere so close neighbours do not overlap (Malaysia and Singapore).
-const LABEL_SIDE = { Malaysia: 'left', Singapore: 'below', 'North Korea': 'left', Ukraine: 'below' };
-const labelAt = (c, x, y) => (LABEL_SIDE[c] === 'left' ? { x: x - 9, y: y + 4, textAnchor: 'end' }
-  : LABEL_SIDE[c] === 'below' ? { x, y: y + 20, textAnchor: 'middle' } : { x: x + 9, y: y + 4 });
+// Names on the globe never overlap (owner, 3 Dec 2026): each name tries beside its dot first, then further out
+// (right, left, above, below, then the diagonals), with a thin leader line back to the dot when it had to move.
+const placeLabels = (items, S) => {
+  const boxes = [], out = [];
+  const hit = (b) => boxes.some((o) => b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0);
+  const dots = items.map((it) => ({ x0: it.x - 7, x1: it.x + 7, y0: it.y - 7, y1: it.y + 7 }));
+  const dirs = [[1, 0], [-1, 0], [0, -1], [0, 1], [1, -1], [-1, -1], [1, 1], [-1, 1]];
+  // Crowded dots first, so they get the near spots.
+  const crowd = (it) => items.filter((o) => Math.hypot(o.x - it.x, o.y - it.y) < 60).length;
+  items.slice().sort((a, b) => crowd(b) - crowd(a)).forEach((it) => {
+    const w = it.size * 0.62 * it.name.length + 4, h = it.size + 4;
+    let best = null;
+    for (const d of [10, 26, 44, 64]) {
+      for (const [dx, dy] of dirs) {
+        const ax = it.x + dx * d, ay = it.y + dy * d;
+        const x0 = dx > 0 ? ax : dx < 0 ? ax - w : ax - w / 2;
+        const y0 = dy > 0 ? ay : dy < 0 ? ay - h : ay - h / 2;
+        const b = { x0, x1: x0 + w, y0, y1: y0 + h };
+        if (b.x0 < 2 || b.x1 > S - 2 || b.y0 < 2 || b.y1 > S - 2) continue;
+        if (hit(b) || dots.some((o, k) => items[k] !== it && b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0)) continue;
+        best = { b, d, ax, ay, dx, dy }; break;
+      }
+      if (best) break;
+    }
+    if (!best) return; // no room this frame: the name returns as the globe turns
+    boxes.push(best.b);
+    out.push({ c: it.c, size: it.size, bold: it.bold, x: best.dx > 0 ? best.b.x0 + 2 : best.dx < 0 ? best.b.x1 - 2 : (best.b.x0 + best.b.x1) / 2,
+      y: best.b.y1 - 4, anchor: best.dx > 0 ? 'start' : best.dx < 0 ? 'end' : 'middle',
+      line: best.d > 10 ? { x1: it.x, y1: it.y, x2: best.dx > 0 ? best.b.x0 : best.dx < 0 ? best.b.x1 : (best.b.x0 + best.b.x1) / 2, y2: best.dy > 0 ? best.b.y0 : best.dy < 0 ? best.b.y1 : (best.b.y0 + best.b.y1) / 2 } : null });
+  });
+  return out;
+};
 
 function WorldGlobe({ region, onArmy }) {
   const { t } = useApp();
@@ -1785,6 +1813,20 @@ function WorldGlobe({ region, onArmy }) {
           return <path key={i} d={d} fill={army ? countryColour(army) : landC} fillOpacity={army ? (inRegion(army) ? 0.9 : 0.35) : 1}
             stroke={edge} strokeWidth="0.5" onClick={army ? () => tap(army) : undefined} style={army ? { cursor: 'pointer' } : undefined} />;
         })}
+        {(() => {
+          // Names for the armies facing the reader (not those squeezed at the rim); the chosen region's are larger.
+          const items = Object.entries(ARMY_POINTS).filter(([c, p]) => ALL_COUNTRIES.includes(c) && geo.geoDistance(p, centre) < 1.25)
+            .map(([c, p]) => { const [x, y] = proj(p); const on = region ? inRegion(c) : true; return { c, x, y, name: c, size: region && on ? 13 : 11, bold: !region || on, dim: region && !on }; })
+            .filter((it) => !it.dim);
+          const ink = t.dark ? '#f1f5f9' : '#0f172a', halo = t.dark ? '#0f172a' : '#ffffff';
+          return placeLabels(items, S).map((l) => (
+            <g key={'l' + l.c} pointerEvents="none">
+              {l.line && <line x1={l.line.x1} y1={l.line.y1} x2={l.line.x2} y2={l.line.y2} stroke={ink} strokeWidth="1" opacity="0.6" />}
+              <text x={l.x} y={l.y} textAnchor={l.anchor} fontFamily="system-ui, -apple-system, sans-serif" fontSize={l.size} fontWeight={l.bold ? 700 : 500}
+                fill={ink} stroke={halo} strokeWidth="3" paintOrder="stroke">{l.c}</text>
+            </g>
+          ));
+        })()}
         {Object.entries(ARMY_POINTS).filter(([c]) => ALL_COUNTRIES.includes(c)).map(([c, p]) => {
           if (geo.geoDistance(p, centre) > Math.PI / 2 - 0.08) return null;
           const [x, y] = proj(p); const on = inRegion(c);
@@ -1792,7 +1834,6 @@ function WorldGlobe({ region, onArmy }) {
             <g key={c} onClick={() => tap(c)} style={{ cursor: 'pointer' }} role="button" aria-label={'Open ' + c}>
               <circle cx={x} cy={y} r="14" fill="transparent" />
               <circle cx={x} cy={y} r={on ? 6 : 4} fill={countryColour(c)} stroke="#fff" strokeWidth="1.5" opacity={on ? 1 : 0.6} />
-              {region && on && <text {...labelAt(c, x, y)} fontFamily="system-ui, -apple-system, sans-serif" fontSize="12" fontWeight="700" fill={t.dark ? '#f1f5f9' : '#0f172a'} stroke={t.dark ? '#0f172a' : '#fff'} strokeWidth="3" paintOrder="stroke">{c}</text>}
             </g>
           );
         })}
