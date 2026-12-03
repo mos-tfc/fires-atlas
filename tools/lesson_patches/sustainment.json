@@ -1,0 +1,596 @@
+{
+  "sus-us-1-1": {
+    "objective": "After this lesson you can explain how supply and repair are layered behind the guns, who decides which battery gets ammunition first, and why fuel and medical care must be close.",
+    "intro": "Guns are useless without ammunition, fuel, repairs and medical care. Support is layered: some sits with each battery, more with the battalion, and the most further back at brigade. The US Army is the worked example.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "usa-org-sus-echelons",
+        "q": "Support is layered behind the guns. Match each layer to what it handles.",
+        "pairs": [
+          [
+            "Within the battery",
+            "Immediate supply and small repairs"
+          ],
+          [
+            "The battalion's attached support company",
+            "Delivering ammunition and fuel, and field repairs"
+          ],
+          [
+            "The brigade's support battalion, further back",
+            "Holding ammunition stocks and major throughput"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-org-sus-amm-roles",
+        "q": "When ammunition is short, what decides which battery gets it first?",
+        "options": [
+          "The commander's priority of fires",
+          "The order in which batteries ask",
+          "The truck drivers' schedule",
+          "Whichever battery is closest"
+        ],
+        "answer": 0,
+        "hint": "Who decides which fight matters most?",
+        "why": "The commander's priority of fires becomes the priority of ammunition among the batteries."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-org-sus-maint-levels",
+        "situation": "A gun needs a barrel change, which needs special lifting and calibration tools. Its fire control unit has also failed, and the battery is under threat.",
+        "q": "How should the two repairs be handled?",
+        "options": [
+          "Swap the fire control unit forward; send the barrel change back to a rear workshop",
+          "Send both back to the rear",
+          "Repair both at the battery with improvised tools",
+          "Wait for a specialist team to come forward"
+        ],
+        "answer": 0,
+        "hint": "Which job is a quick swap, and which needs a workshop?",
+        "why": "Forward mechanics swap whole components rather than attempt complex repairs under threat; major work goes back to the rear."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-org-sus-med-fuel",
+        "situation": "A battery is hit by enemy counter-battery fire and has wounded.",
+        "q": "Where should medical care be placed?",
+        "options": [
+          "Basic care close to the guns, and surgical care further back",
+          "All care right at the gun line",
+          "All care far in the rear",
+          "Medical care only after the battle"
+        ],
+        "answer": 0,
+        "hint": "Close enough to treat quickly, but would you put the surgeons in the same place the enemy is shelling?",
+        "why": "Basic care sits close enough to treat quickly; surgical care sits further back, so it is not hit in the same barrage."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-org-sus-med-fuel",
+        "q": "Why does running out of fuel endanger a gun battery?",
+        "options": [
+          "Without fuel it cannot move away after firing, so it stays under counter-battery fire",
+          "Guns need fuel to fire",
+          "Fuel keeps the ammunition cool"
+        ],
+        "answer": 0,
+        "hint": "What does a battery do after it fires, to survive?",
+        "a": "Without fuel it cannot make a survivability move, so it stays in place while the enemy fires back.",
+        "why": "Without fuel it cannot make a survivability move, so it stays in place while the enemy fires back."
+      }
+    ]
+  },
+  "sus-us-1-2": {
+    "objective": "After this lesson you can trace ammunition from the factory to the gun, and explain packed loads and the gap between what is needed and what can be supplied.",
+    "intro": "A shell travels a long way from the factory to the gun. Planners also face a constant gap between how much ammunition a mission needs and how much can actually be delivered. The US Army is the worked example.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "usa-ttp-sus-chain",
+        "q": "Put the journey of ammunition from factory to gun in order.",
+        "steps": [
+          "Made in a national factory and packed in large loads",
+          "Shipped to a depot in the theatre of war",
+          "Broken down into loads for each mission",
+          "Held briefly near the brigade",
+          "Delivered to the batteries"
+        ],
+        "why": "Each stop breaks big loads into smaller ones closer to the guns, and limits how long explosives sit near the front."
+      },
+      {
+        "type": "match",
+        "entryId": "joint-ttp-sus-rsr-csr",
+        "q": "Planners use two ammunition rates. Match each to what it means.",
+        "pairs": [
+          [
+            "The rate the mission needs",
+            "How much the plan would fire, with no limits"
+          ],
+          [
+            "The rate that can be supplied",
+            "How much the supply chain can deliver and is allowed"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "scenario",
+        "entryId": "joint-ttp-sus-rsr-csr",
+        "situation": "An attack needs far more ammunition than the supply chain can deliver.",
+        "q": "What does the commander have to do?",
+        "options": [
+          "Rank the targets and protect the ammunition each unit carries",
+          "Fire as planned anyway",
+          "Cancel the attack",
+          "Take ammunition from another war zone"
+        ],
+        "answer": 0,
+        "hint": "If you cannot have everything, what must you decide?",
+        "why": "The supply limit stops units using up reserves early and forces commanders to prioritise targets."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-sus-loads",
+        "q": "Ammunition is packed in the rear on racks with the right mix of shells, fuzes and charges. What does that save the gun crews?",
+        "options": [
+          "Sorting and matching parts under fire",
+          "Doing the firing calculations",
+          "Fuel",
+          "Barrel wear"
+        ],
+        "answer": 0,
+        "hint": "Picture tired crews at night with a pile of loose parts.",
+        "why": "Each rack arrives as a complete, usable package instead of loose parts to sort under fire."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-eq-atlas",
+        "q": "Why are the big ammunition forklifts kept at secure depots, not at the gun line?",
+        "options": [
+          "They are unarmoured, so they work only where it is safe",
+          "They are too slow to drive forward",
+          "Gun crews are not allowed to use them"
+        ],
+        "answer": 0,
+        "hint": "How well protected is a forklift?",
+        "a": "The forklift is unarmoured, so it works at secured supply points, loading racks and containers.",
+        "why": "The forklift is unarmoured, so it works at secured supply points, loading racks and containers."
+      }
+    ]
+  },
+  "sus-us-2-1": {
+    "objective": "After this lesson you can weigh different ways of resupplying guns, explain why rockets and shells are reloaded differently, and why trucks fill up on weight first.",
+    "intro": "The last few kilometres to the guns are the most dangerous. This lesson compares ways of resupplying, and why rockets and shells are handled differently.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "usa-ttp-sus-resupply",
+        "situation": "The enemy is good at hitting gun positions, and the next fire plan is not urgent.",
+        "q": "Which way of resupplying protects the trucks?",
+        "options": [
+          "Pull the guns back to a hidden reload point",
+          "Drive the truck to each gun in turn",
+          "Send a daylight convoy to the gun line",
+          "Leave the trucks parked with the battery"
+        ],
+        "answer": 0,
+        "hint": "Where are the supply trucks safest?",
+        "why": "A hidden reload point protects the trucks but takes guns out of the fight for a time; dropping at each gun is faster but exposes the trucks."
+      },
+      {
+        "type": "match",
+        "entryId": "joint-ttp-sus-rocket-cannon",
+        "q": "Match each weapon to how it is reloaded.",
+        "pairs": [
+          [
+            "Gun",
+            "Shells, fuzes and charges handled separately"
+          ],
+          [
+            "Rocket launcher",
+            "A whole pre-packed pod lifted in by the launcher's own crane"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-eq-m992a3",
+        "q": "How many complete 155mm rounds does the M992A3 carry?",
+        "options": [
+          "95",
+          "39",
+          "150",
+          "60"
+        ],
+        "answer": 0,
+        "why": "It passes them to the howitzer by conveyor.",
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-eq-sus-trucks",
+        "q": "What usually limits an ammunition truck first?",
+        "options": [
+          "Weight: it reaches its weight limit before it is full",
+          "Space",
+          "Fuel",
+          "The number of crew"
+        ],
+        "answer": 0,
+        "hint": "Ammunition is very dense.",
+        "why": "A truck usually reaches its weight limit before it fills its space, because ammunition is dense."
+      },
+      {
+        "type": "predict",
+        "entryId": "joint-ttp-sus-dispersal",
+        "q": "Why replace convoys with drone deliveries where possible?",
+        "options": [
+          "Convoys attract drone-guided strikes; drones expose fewer people and avoid roadside bombs",
+          "Drones carry more than trucks",
+          "Convoys are not allowed near the front"
+        ],
+        "answer": 0,
+        "hint": "What does a long line of trucks look like to an enemy drone?",
+        "a": "Convoys attract drone-directed artillery. Unmanned delivery exposes fewer people, avoids roadside bombs and allows small, continuous loads without a large signature.",
+        "why": "Convoys attract drone-directed artillery. Unmanned delivery exposes fewer people, avoids roadside bombs and allows small, continuous loads without a large signature."
+      }
+    ]
+  },
+  "sus-us-2-2": {
+    "objective": "After this lesson you can explain how barrel wear is tracked, why guns break down, why shared parts help, and why a broken-down gun must be recovered fast.",
+    "intro": "Firing wears guns out. This lesson covers barrel life, common breakdowns, shared spare parts and getting a disabled gun out of danger. The entry on remote maintenance is analysis, not confirmed.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-sus-efc",
+        "q": "Where are US large-calibre cannon barrels made?",
+        "options": [
+          "Watervliet Arsenal",
+          "Scranton Army Ammunition Plant",
+          "Fort Sill",
+          "Fort Gregg-Adams"
+        ],
+        "answer": 0,
+        "why": "It is the only government facility that makes them.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-ttp-sus-efc",
+        "situation": "A barrel's firing log shows it near its limit, and an inspection shows the bore has widened.",
+        "q": "What happens?",
+        "options": [
+          "It is condemned and replaced",
+          "The crew keeps firing with smaller charges",
+          "A correction is added and firing carries on",
+          "The battery repairs it in the field"
+        ],
+        "answer": 0,
+        "hint": "What can a worn barrel do to the shot, and to the crew?",
+        "why": "A worn barrel shoots short and can fail dangerously, so it is replaced."
+      },
+      {
+        "type": "match",
+        "entryId": "usa-eq-sus-recovery",
+        "q": "Match each vehicle to what it recovers.",
+        "pairs": [
+          [
+            "M88A2 HERCULES",
+            "M109A7 and FAASV"
+          ],
+          [
+            "M1089 wrecker",
+            "M777, M119 and wheeled trucks"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-sus-parts",
+        "q": "A new US howitzer was built with the same engine, gearbox and tracks as an infantry vehicle in the same brigade. Why?",
+        "options": [
+          "Fewer different parts to carry, and mechanics already know them",
+          "It made the gun faster",
+          "The old engines were banned",
+          "It let the gun fire further"
+        ],
+        "answer": 0,
+        "hint": "What does the supply unit have to carry for many different vehicles?",
+        "why": "Shared parts mean a smaller load for the support battalion, simpler supply, and mechanics who already know the drivetrain."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-ttp-sus-availability",
+        "q": "Why do guns develop hydraulic and sensor faults?",
+        "options": [
+          "Firing shocks the system, shaking sensors and loosening seals",
+          "They are built from weak materials",
+          "Crews are not allowed to service them"
+        ],
+        "answer": 0,
+        "hint": "What happens to a machine that is jolted hard every time it fires?",
+        "a": "Firing shocks the system, shaking sensors and loosening seals. Daily crew checks and field mechanics keep them working.",
+        "why": "Firing shocks the system, shaking sensors and loosening seals. Daily crew checks and field mechanics keep them working."
+      }
+    ]
+  },
+  "sus-us-3-1": {
+    "objective": "After this lesson you can explain why forces spread small supply caches, why stocks are stored overseas, and what happens when supply records do not match.",
+    "intro": "Islands, overseas depots and computer records that do not agree. This lesson covers three ways supply can be made to survive, or fail.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "usmc-org-sus-distributed",
+        "q": "US Marine units spread across islands keep many small supply caches instead of one big dump. Why?",
+        "options": [
+          "A big dump is an easy target for long-range strikes; small caches are harder to find",
+          "Small caches are cheaper to build",
+          "Islands have no room for dumps",
+          "Big dumps break the law"
+        ],
+        "answer": 0,
+        "hint": "What does a long-range missile look for?",
+        "why": "Large central dumps are vulnerable to precision strikes; small, mobile caches let forces stay without presenting a big target."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-org-sus-aps",
+        "q": "Which prepositioned stock supports Europe?",
+        "options": [
+          "APS-2",
+          "APS-3",
+          "APS-5",
+          "APS-1"
+        ],
+        "answer": 0,
+        "why": "APS-3 is afloat.",
+        "retired": true
+      },
+      {
+        "type": "match",
+        "entryId": "usa-eq-sus-systems",
+        "q": "Supply records are kept in three separate computer systems that often do not agree. Match each problem to its effect.",
+        "pairs": [
+          [
+            "One system closes a record while another still holds it",
+            "Items show as missing when they are not"
+          ],
+          [
+            "The links fail under jamming",
+            "Staff fall back on spreadsheets"
+          ],
+          [
+            "Records cannot be trusted",
+            "Units run out of ammunition at the worst moment"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-sus-ctc",
+        "situation": "Jamming cuts the logistics staff's link to the ammunition systems during an exercise.",
+        "q": "What do the training centres find usually happens?",
+        "options": [
+          "Staff fall back on spreadsheets, lose track of stocks, and batteries run dry",
+          "The systems resynchronise by themselves",
+          "Nothing changes",
+          "Higher headquarters takes over all the accounting"
+        ],
+        "answer": 0,
+        "hint": "How well have staff practised working without the systems?",
+        "why": "Staff untrained in manual work lose accountability, and units run out at critical moments."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-org-sus-aps",
+        "q": "Why store whole sets of equipment and ammunition overseas in advance?",
+        "options": [
+          "Flying heavy armour and ammunition across the world is too slow; only the soldiers need to fly",
+          "It is cheaper to buy equipment abroad",
+          "Allies require it"
+        ],
+        "answer": 0,
+        "hint": "How long would it take to ship a brigade's tanks and shells from home?",
+        "a": "Flying armour and thousands of tons of ammunition from home is too slow. Only the people fly, which cuts response from weeks to days.",
+        "why": "Flying armour and thousands of tons of ammunition from home is too slow. Only the people fly, which cuts response from weeks to days."
+      }
+    ]
+  },
+  "sus-us-3-2": {
+    "objective": "After this lesson you can explain why ammunition production cannot grow quickly, and what supplying Ukraine revealed.",
+    "intro": "Behind the guns stands a factory base. This lesson covers why it struggles to grow fast. The Ukraine entry is reported, not confirmed.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "joint-eq-sus-production",
+        "q": "What is the stated monthly target for 155mm projectiles?",
+        "options": [
+          "100,000",
+          "40,000",
+          "14,400",
+          "250,000"
+        ],
+        "answer": 0,
+        "why": "It was originally due by October 2025 and was delayed by metal parts.",
+        "retired": true
+      },
+      {
+        "type": "match",
+        "entryId": "joint-eq-sus-bottlenecks",
+        "q": "Match each production bottleneck to its cause.",
+        "pairs": [
+          [
+            "Shell bodies",
+            "New production lines were delayed"
+          ],
+          [
+            "Explosives",
+            "Key chemicals depend on fragile foreign supply"
+          ],
+          [
+            "Gun barrels",
+            "Only one government factory makes them"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "choice",
+        "entryId": "les-sus-stocks",
+        "q": "How much has the Army invested to expand the industrial base?",
+        "options": [
+          "Over $4.5 billion",
+          "About $450 million",
+          "Over $45 billion",
+          "About $1 billion"
+        ],
+        "answer": 0,
+        "why": "Transfers to Ukraine created a shortfall.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "joint-eq-sus-bottlenecks",
+        "situation": "Money for more shell production arrives this year.",
+        "q": "Why do the shells not follow at once?",
+        "options": [
+          "Heavy production lines, chemical supply and skilled machinists take years to build up",
+          "Contracts forbid faster production",
+          "Barrels must be made first",
+          "Every shell must be tested for years"
+        ],
+        "answer": 0,
+        "hint": "Can money alone build a factory and train its workers overnight?",
+        "why": "Decades of consolidation left the base brittle; restarting heavy lines, securing chemicals and training machinists takes years."
+      },
+      {
+        "type": "predict",
+        "entryId": "les-sus-stocks",
+        "q": "What did sending large amounts of ammunition to Ukraine expose?",
+        "options": [
+          "A factory base built for peacetime efficiency, not for a wartime surge",
+          "That the shells were faulty",
+          "That allies had too much ammunition"
+        ],
+        "answer": 0,
+        "hint": "Was the industry designed for a long, large war?",
+        "a": "It exposed an industrial base built for peacetime efficiency rather than wartime surge, and short-term risk to US readiness.",
+        "why": "It exposed an industrial base built for peacetime efficiency rather than wartime surge, and short-term risk to US readiness."
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-sus-ukraine",
+        "situation": "Guided comparison. US doctrine moves ammunition through a chain of depots and convoys. In Ukraine, reports say fixed depots were destroyed by long-range missiles and convoys were hunted by drones.",
+        "q": "What lesson does this hold for any army's supply chain?",
+        "options": [
+          "Any concentrated supply point will be targeted, so stocks must be spread out and moved often",
+          "Depots are only at risk from aircraft",
+          "Convoys are safe at night",
+          "Supply chains no longer matter"
+        ],
+        "answer": 0,
+        "hint": "What do long-range missiles and drones look for?",
+        "why": "Reported: any concentrated logistic node will be targeted, which is why forces are shifting to small, dispersed and moving stocks."
+      }
+    ]
+  },
+  "sus-us-3-3": {
+    "objective": "After this lesson you can explain why supply must be trained under real conditions, and what goes wrong when it is not.",
+    "intro": "Supply soldiers are trained and tested too. This lesson covers why training must use real weight and real distances. The critique entry is analysis, not confirmed.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "usa-trn-sus-schools",
+        "q": "Match each specialty to its course.",
+        "pairs": [
+          [
+            "89B Ammunition Specialist",
+            "About 7 to 8 weeks, Ordnance School"
+          ],
+          [
+            "91F Small Arms/Artillery Repairer",
+            "16 weeks, Ordnance School"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-trn-sus-schools",
+        "q": "Where is the Ordnance School?",
+        "options": [
+          "Fort Gregg-Adams, Virginia",
+          "Fort Sill, Oklahoma",
+          "Watervliet, New York",
+          "Fort Irwin, California"
+        ],
+        "answer": 0,
+        "why": "It was formerly Fort Lee.",
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-trn-sus-ctc",
+        "q": "At training centres, ammunition is often represented by heavy blocks or blank rounds of the same weight. Why?",
+        "options": [
+          "So supply units must move real weight and feel the real strain",
+          "To save money on targets",
+          "Because live ammunition is banned",
+          "To train gun crews to fire"
+        ],
+        "answer": 0,
+        "hint": "What does weight do to trucks, routes and timings?",
+        "why": "Logisticians must move real weight so that gaps in readiness, routes and timings show up in training."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-trn-sus-ctc",
+        "situation": "A brigade proposes to treat its resupply in training as simple computer 'admin moves'.",
+        "q": "What is the risk?",
+        "options": [
+          "Commanders get a false idea of how fast supply can really move",
+          "Units use too much fuel",
+          "The radars fail",
+          "Gun crews lose their skills"
+        ],
+        "answer": 0,
+        "hint": "Does a computer entry show how long a heavy convoy really takes?",
+        "why": "Real weight over real ground exposes problems that admin moves hide."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-trn-sus-ctc",
+        "q": "What does making support units run real supply and recovery missions in training expose?",
+        "options": [
+          "Weak vehicle readiness, poor route planning and wrong time and distance estimates",
+          "That the guns are inaccurate",
+          "That soldiers need more rest"
+        ],
+        "answer": 0,
+        "hint": "What would a real convoy reveal that a spreadsheet would not?",
+        "a": "Shortfalls in fleet readiness, route planning and time-distance calculations.",
+        "why": "Shortfalls in fleet readiness, route planning and time-distance calculations."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-trn-sus-critique",
+        "q": "Some units place ammunition at firing points before an evaluation, instead of making their supply teams deliver it. What does that hide?",
+        "options": [
+          "Whether the supply chain can keep the guns firing under pressure",
+          "Whether the guns are accurate",
+          "Whether the crews are fit",
+          "Whether the radios work"
+        ],
+        "answer": 0,
+        "hint": "What part of the system is never tested if the ammunition is already there?",
+        "why": "Analysis: pressure for high scores leads units to remove variables, so firing is proficient while supply stays untested."
+      }
+    ]
+  }
+}

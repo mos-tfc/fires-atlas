@@ -1,0 +1,694 @@
+{
+  "tfd-us-1-1": {
+    "objective": "After this lesson you can explain what a fire direction centre does, why aiming is split into two jobs, and why weather and survey data come from one source.",
+    "intro": "Artillery usually cannot see its target. A small team, the fire direction centre, turns a target's location into aiming data for each gun. The US Army is the worked example.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "usa-org-fdc",
+        "q": "Aiming is split into two jobs. Match each part of the work to where it is done.",
+        "pairs": [
+          [
+            "Deciding which unit fires, and checking the target and airspace",
+            "Higher up, at battalion"
+          ],
+          [
+            "Working out the exact aim for each gun",
+            "At the battery"
+          ],
+          [
+            "Firing",
+            "At the guns, on the data they receive"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-org-fdc",
+        "q": "What does aiming data tell a gun?",
+        "options": [
+          "Which direction to point, how high to raise the barrel, and when the fuze should burst",
+          "Where the enemy is and what it is",
+          "The weather at the target",
+          "Which ammunition lot to load"
+        ],
+        "answer": 0,
+        "hint": "A gun needs to know where to point, how far up, and when the round should go off.",
+        "why": "Fire direction gives each gun a direction, a barrel elevation and a fuze time."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-org-fdc-autonomous",
+        "situation": "A battery spreads its guns kilometres apart to survive counter-fire. Each gun has its own fire control computer and navigation.",
+        "q": "What does the fire direction centre send each gun?",
+        "options": [
+          "The target and the order to fire; the gun works out its own aim",
+          "Aim worked out for the centre gun, adjusted for the others",
+          "Weather data only",
+          "Nothing: the observer talks to the gun directly"
+        ],
+        "answer": 0,
+        "hint": "If the gun knows exactly where it is, who can work out its aim?",
+        "why": "When guns are dispersed, each gun's computer works out its own aim from its own position and direction."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-org-met-survey-support",
+        "q": "Why do weather and survey data come from one central source for a whole division?",
+        "options": [
+          "So every battery uses the same grid and the same weather, and their rounds can land together",
+          "Because batteries have no radios",
+          "To save staff",
+          "Because weather hardly affects unguided fire"
+        ],
+        "answer": 0,
+        "hint": "What happens if two battalions aim with different weather readings?",
+        "why": "With conflicting local data, rounds from different battalions fly different paths and cannot be massed on one target."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-org-fdc-autonomous",
+        "q": "What does a battery give up when its guns aim themselves?",
+        "options": [
+          "It relies more on digital links, and each gun's crew chief has more checking to do",
+          "Its guns become less accurate",
+          "Nothing: it is better in every way"
+        ],
+        "answer": 0,
+        "hint": "Spread-out guns are safer. What new burdens appear?",
+        "a": "It depends more on digital communications, and the gun's crew chief must now check data the fire direction officer used to check.",
+        "why": "It depends more on digital communications, and the gun's crew chief must now check data the fire direction officer used to check."
+      }
+    ]
+  },
+  "tfd-us-1-2": {
+    "objective": "After this lesson you can explain what must be known for the first rounds to hit, what happens when it is not, and the checks that stop an unsafe round.",
+    "intro": "To hit with the first rounds, without firing test shots, gunners must know five things well: where the target is, where the guns are, how the weapon and ammunition behave, what the weather is doing, and how to compute. A fixed set of checks then stops an unsafe round leaving the guns.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "usa-ttp-fdc-mission",
+        "q": "Put the steps for turning a target into a safe fire command in order.",
+        "steps": [
+          "Decide which ammunition, fuze and method to use",
+          "Work out the data twice, separately",
+          "Check it against the safety limits",
+          "Compare the two results, then send the command"
+        ],
+        "why": "Safety and accuracy come before speed: nothing reaches the guns until both results agree and the limits have been checked."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-fdc-mission",
+        "q": "What tolerances apply when the FDO compares primary and backup data?",
+        "options": [
+          "±3 mils in deflection and ±30 metres in range",
+          "±10 mils in deflection and ±100 metres in range",
+          "±1 mil in deflection and ±5 metres in range",
+          "±30 mils in deflection and ±3 metres in range"
+        ],
+        "answer": 0,
+        "why": "Within ±3 mils deflection and ±30 metres range, the FDO issues the fire command.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-ttp-five-requirements",
+        "situation": "A battery cannot meet the requirements for accurate fire, so it fires single rounds and the observer sends corrections.",
+        "q": "What does this cost?",
+        "options": [
+          "The enemy is warned and takes cover, ammunition is wasted, and enemy radar can find the guns",
+          "Only a short delay",
+          "The weather data must be thrown away",
+          "The battery must switch to rockets"
+        ],
+        "answer": 0,
+        "hint": "What does the enemy do after the first shell lands nearby?",
+        "why": "Adjusting fire gives up surprise, lets the enemy take cover, wastes ammunition and exposes the guns to counter-battery radar."
+      },
+      {
+        "type": "match",
+        "entryId": "usa-ttp-fdc-safety",
+        "q": "Match each form to its use.",
+        "pairs": [
+          [
+            "DA Form 5859 (Safety T)",
+            "Sets quadrant elevation and deflection limits"
+          ],
+          [
+            "DA Form 4513",
+            "Record of missions fired: charges, fuzes, expenditure"
+          ],
+          [
+            "Safety diagram",
+            "Built from range control limits when no Safety T is issued"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-ttp-fdc-mission",
+        "q": "Why is every fire mission worked out twice, independently?",
+        "options": [
+          "So a software fault, a typing error or bad weather data does not reach the guns",
+          "Because computers may not fire on their own by law",
+          "To train new operators"
+        ],
+        "answer": 0,
+        "hint": "What could go wrong with only one calculation?",
+        "a": "So that a software fault, a data entry error or corrupted weather data does not reach the guns. The fire direction officer compares the two results as the final human check.",
+        "why": "So that a software fault, a data entry error or corrupted weather data does not reach the guns. The fire direction officer compares the two results as the final human check."
+      }
+    ]
+  },
+  "tfd-us-2-1": {
+    "objective": "After this lesson you can explain why guns must know where they are and which way they point, why weather data goes stale, and how barrel wear is corrected.",
+    "intro": "Three inputs drive accuracy: where the gun is and which way it points, what the air will do to the round, and how fast the round leaves the barrel. The US Army is the worked example.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "usa-ttp-survey-lay",
+        "q": "Put the manual laying steps in order.",
+        "steps": [
+          "Set up the Aiming Circle over a Survey Control Point and orient it to true north",
+          "Aiming Circle operator sights on the howitzer’s panoramic telescope",
+          "Gunner sights back on the Aiming Circle",
+          "Transfer the gun’s reference to a collimator"
+        ],
+        "why": "The Aiming Circle is oriented first. Operator and gunner then sight on each other, and the reference is transferred to a collimator.",
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-met",
+        "q": "Why is the weather data used for aiming updated every few hours?",
+        "options": [
+          "Wind and air density change, and old data makes rounds miss",
+          "Rules require one update a day",
+          "The radios lose the data",
+          "It only matters for rockets"
+        ],
+        "answer": 0,
+        "hint": "Does the weather stay the same all day?",
+        "why": "Old weather data causes large range errors, so it is refreshed every 2 to 4 hours, or sooner when the weather changes fast."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-ttp-mv",
+        "situation": "Gun 1 has a badly worn barrel. Gun 2 has a new one. Both must hit the same target.",
+        "q": "How is this handled?",
+        "options": [
+          "A separate muzzle-speed correction is applied to each gun",
+          "Gun 1 is left out of the mission",
+          "Both guns fire with the most powerful charge",
+          "One average correction is used for the battery"
+        ],
+        "answer": 0,
+        "hint": "Do the two barrels throw the round at the same speed?",
+        "why": "From each barrel's firing history and speed measurements, a correction is applied per gun, so both can hit the same target."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-mv",
+        "q": "What happens to a round fired from a worn barrel if nothing is corrected?",
+        "options": [
+          "It falls short",
+          "It lands long",
+          "It drifts left",
+          "Nothing changes"
+        ],
+        "answer": 0,
+        "hint": "In a worn barrel, gas escapes around the shell. Does it leave faster or slower?",
+        "why": "Gas escapes around the shell, the round leaves more slowly, and it falls short."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-ttp-survey-lay",
+        "q": "Why must every gun in a battery be pointed exactly parallel?",
+        "options": [
+          "So an ordered direction turns every gun to the same angle and the rounds land together",
+          "So the guns look tidy in position",
+          "So each gun can choose its own target"
+        ],
+        "answer": 0,
+        "hint": "If the guns are not parallel, where do their rounds land?",
+        "a": "So that an ordered direction turns every gun to the same angle. Without it the rounds spread unpredictably and do not mass.",
+        "why": "So that an ordered direction turns every gun to the same angle. Without it the rounds spread unpredictably and do not mass."
+      }
+    ]
+  },
+  "tfd-us-2-2": {
+    "objective": "After this lesson you can explain what registration is for, why some missions need special care, and how a battery fires when its computers fail.",
+    "intro": "Not every mission is standard, and not every day has working computers. This lesson covers correcting fire when data is poor, special cases, and working out the aim by hand.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-registration-massing",
+        "q": "Weather or survey data is poor. What do a few registration rounds achieve?",
+        "options": [
+          "They give corrections that restore accurate fire",
+          "They save ammunition",
+          "They jam enemy radios",
+          "They replace the aiming instruments"
+        ],
+        "answer": 0,
+        "hint": "If you cannot trust your data, how do you find out how far off you are?",
+        "why": "Registration re-establishes a baseline for accurate fire when not all the requirements can be met."
+      },
+      {
+        "type": "match",
+        "entryId": "usa-ttp-special-missions",
+        "q": "Match each special case to the problem it solves or creates.",
+        "pairs": [
+          [
+            "Firing at a steep, high angle",
+            "Reaching over tall buildings and mountains"
+          ],
+          [
+            "Danger-close procedures",
+            "Avoiding hitting friendly troops nearby"
+          ],
+          [
+            "Guided shells",
+            "Precision, but extra handling of codes slows the process"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-ttp-manual-gunnery",
+        "situation": "Electronic warfare knocks out the battery's fire control computer. A fire mission arrives.",
+        "q": "How is the aiming data worked out?",
+        "options": [
+          "By hand, with charts, firing tables and a protractor",
+          "By waiting for the network to come back",
+          "By asking the observer to work it out",
+          "By re-firing the last mission's data"
+        ],
+        "answer": 0,
+        "hint": "What did gunners use before computers?",
+        "why": "Manual gunnery keeps the battery firing. It is slower and more open to arithmetic error."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-manual-gunnery",
+        "q": "What must manual computation factor in by hand?",
+        "options": [
+          "Spin drift and met corrections",
+          "Airspace control measures",
+          "The Attack Guidance Matrix",
+          "Radar zones"
+        ],
+        "answer": 0,
+        "why": "The curve caused by the projectile’s spin and the met corrections are both applied manually.",
+        "retired": true
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-ttp-manual-gunnery",
+        "q": "What are the two weaknesses of working out the aim by hand?",
+        "options": [
+          "It is much slower, and easy to get wrong under stress",
+          "It is always less accurate than a computer",
+          "It needs more soldiers than a battery has"
+        ],
+        "answer": 0,
+        "hint": "Think about speed, and about mistakes.",
+        "a": "It is much slower than the computer, and highly vulnerable to arithmetic error under stress.",
+        "why": "It is much slower than the computer, and highly vulnerable to arithmetic error under stress."
+      }
+    ]
+  },
+  "tfd-us-2-3": {
+    "objective": "After this lesson you can explain why allies share one ballistic calculation, and why guns, rockets and mortars work out their aim in different places.",
+    "intro": "The same physics sits under every system. NATO countries share one ballistic calculation, and different weapons work out their aim in different places.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "joint-eq-nabk",
+        "q": "Why do NATO countries share the same ballistic calculation software?",
+        "options": [
+          "So different national systems work out the same path for the same target",
+          "To make ammunition cheaper",
+          "To replace observers",
+          "To encrypt fire missions"
+        ],
+        "answer": 0,
+        "hint": "Before sharing, what happened when two countries fired at the same coordinates?",
+        "why": "Before the shared software, different national models gave different impacts for the same target coordinates."
+      },
+      {
+        "type": "match",
+        "entryId": "usa-eq-ballistic-compare",
+        "q": "Match each weapon to where its aim is usually worked out.",
+        "pairs": [
+          [
+            "Gun",
+            "At the battery's fire direction centre"
+          ],
+          [
+            "Rocket or missile",
+            "On board the launcher"
+          ],
+          [
+            "Mortar",
+            "With simpler methods, sometimes by hand"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "match",
+        "entryId": "usa-eq-survey-met-devices",
+        "q": "Match each input to the kind of equipment that measures it.",
+        "pairs": [
+          [
+            "Where the gun is",
+            "Satellite and inertial navigation"
+          ],
+          [
+            "Which way the gun points",
+            "An optical aiming instrument"
+          ],
+          [
+            "How fast the round leaves the barrel",
+            "A small radar over the barrel"
+          ],
+          [
+            "What the air is doing",
+            "Weather balloons and profilers"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-eq-ballistic-compare",
+        "situation": "A mortar section fires at short range without any weather data.",
+        "q": "Why is that often acceptable for mortars but not for guns?",
+        "options": [
+          "Mortar rounds fly slower and shorter, so simpler calculations are enough",
+          "Mortar rounds are guided",
+          "Mortars use more complex maths",
+          "Guns never use weather data either"
+        ],
+        "answer": 0,
+        "hint": "Over a short, slow flight, how much can the wind move a round?",
+        "why": "Guns need full weather data through every layer of air; mortars often fire without it because their ranges are short."
+      },
+      {
+        "type": "predict",
+        "entryId": "joint-eq-nabk",
+        "q": "A US observer calls for fire from a German battery. What two things make that work?",
+        "options": [
+          "Shared ballistic maths, and a link between the two countries' fire control systems",
+          "Using the same model of gun",
+          "Speaking the same language on the radio"
+        ],
+        "answer": 0,
+        "hint": "Two things: the same calculation, and a connection.",
+        "a": "The shared ballistic maths, so both systems compute the same path, and an interface that links the national systems.",
+        "why": "The shared ballistic maths, so both systems compute the same path, and an interface that links the national systems."
+      }
+    ]
+  },
+  "tfd-us-3-1": {
+    "objective": "After this lesson you can explain how fire direction crews are certified, and why working by hand stays in their training.",
+    "intro": "Training in fire direction is built around one risk: a wrong number reaching a gun.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "usa-trn-fabolc",
+        "q": "What must a FABOLC student achieve to be certified as a battery FDO?",
+        "options": [
+          "Pass a 200-point Fire Control Exam and average at least 80% across all blocks",
+          "Complete one live-fire mission",
+          "Average at least 60% across all blocks",
+          "Pass Artillery Table XVIII"
+        ],
+        "answer": 0,
+        "why": "The course runs 18 weeks and 4 days at Fort Sill. Both the exam and the 80% average are required.",
+        "retired": true
+      },
+      {
+        "type": "match",
+        "entryId": "usa-trn-artillery-tables",
+        "q": "Match each Artillery Table to its level.",
+        "pairs": [
+          [
+            "Table VI",
+            "Section"
+          ],
+          [
+            "Table XII",
+            "Battery"
+          ],
+          [
+            "Table XVIII",
+            "Battalion"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-trn-artillery-tables",
+        "situation": "A fire direction team is about to be cleared to fire live rounds.",
+        "q": "What must it show first?",
+        "options": [
+          "That it can communicate, use weather data, compute accurately and pass independent safety checks",
+          "That it fires faster than any other team",
+          "That all its operators are officers",
+          "That it no longer needs manual charts"
+        ],
+        "answer": 0,
+        "hint": "What must be proven before real rounds are fired?",
+        "why": "Certification prevents complacency and friendly fire, and includes switching to manual backup charts."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-trn-fdc-enlisted",
+        "q": "Why are fire control operators taught both computer and hand methods?",
+        "options": [
+          "So they can run the software and still understand the maths if it crashes",
+          "Because the computers are being withdrawn",
+          "Because hand methods are faster",
+          "So they can also work as observers"
+        ],
+        "answer": 0,
+        "hint": "What if the computer crashes in the middle of a fight?",
+        "why": "Operators must manage the software normally, and understand the underlying maths if the system fails."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-trn-fabolc",
+        "q": "Why do officers train so hard at working out the aim by hand?",
+        "options": [
+          "The officer answers for every round, and hand methods help spot gross errors from people or software",
+          "Hand methods are faster than computers",
+          "Computers may not be used in battle"
+        ],
+        "answer": 0,
+        "hint": "Who is accountable if a round goes wrong?",
+        "a": "The fire direction officer holds final responsibility for every round. Working by hand lets the officer picture the trajectory and catch gross errors before a round is cleared.",
+        "why": "The fire direction officer holds final responsibility for every round. Working by hand lets the officer picture the trajectory and catch gross errors before a round is cleared."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-trn-manual-skill-debate",
+        "q": "Critics say crews now rely too much on computers in training. What is the risk?",
+        "options": [
+          "If jamming or an attack cuts the network, crews cannot keep firing by hand",
+          "Computers make rounds less accurate",
+          "Training takes too long",
+          "Paper charts cost too much"
+        ],
+        "answer": 0,
+        "hint": "What happens when the network goes down?",
+        "why": "Reported: units are left vulnerable if enemy electronic warfare cuts the network or destroys command posts."
+      }
+    ]
+  },
+  "tfd-us-4-1": {
+    "objective": "After this lesson you can explain how jamming, drones and network problems are changing fire direction.",
+    "intro": "Recent wars and training rotations expose the same weak points. Several entries here are reported or analysis, not confirmed.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "les-tfd-fdc-survive",
+        "q": "What is replacing the large, fixed tent command post?",
+        "options": [
+          "Fire direction teams in mobile vehicles that keep their emissions low",
+          "Larger tents with more aerials",
+          "Fire direction moved back to division",
+          "Open sites with no protection"
+        ],
+        "answer": 0,
+        "hint": "What survives against drones and signal detection?",
+        "why": "Fire direction teams move into mobile vehicles, cut their emissions, use directional aerials and move quickly."
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-tfd-ctc",
+        "situation": "At a training rotation, the fire control computer will not connect to the network.",
+        "q": "What do trainers usually find is the cause?",
+        "options": [
+          "Network address or gateway set-up errors",
+          "A fault in the ballistic maths",
+          "Worn barrels",
+          "A missing safety diagram"
+        ],
+        "answer": 0,
+        "hint": "Is it the gunnery, or the networking?",
+        "why": "Teams struggle with network configuration and spend more time fixing communications than doing fire direction."
+      },
+      {
+        "type": "choice",
+        "entryId": "les-tfd-ctc",
+        "q": "Which two routine tasks do teams often skip, making unguided fire less accurate?",
+        "options": [
+          "Tracking ammunition lots and updating weather data",
+          "Pointing the guns and issuing fire orders",
+          "Clearing airspace and checking targets",
+          "Encrypting radios and moving the command post"
+        ],
+        "answer": 0,
+        "hint": "Think about ammunition, and about the weather.",
+        "why": "Both failures feed errors straight into the aiming data."
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-tfd-fdc-survive",
+        "situation": "A fire direction team stays in one place and transmits all the time.",
+        "q": "What is likely to happen against a capable enemy?",
+        "options": [
+          "It is found by its signals and attacked within minutes",
+          "It gains accuracy from a stable position",
+          "It is safe as long as it is camouflaged",
+          "It can only be found by radar"
+        ],
+        "answer": 0,
+        "hint": "What does a signal that never stops tell the enemy?",
+        "why": "Fixed, constantly transmitting teams are found by signals intelligence and hit by counter-battery fire or drones within minutes."
+      },
+      {
+        "type": "predict",
+        "entryId": "les-tfd-ctc",
+        "q": "What happens when the network fails and hand skills are weak?",
+        "options": [
+          "Firing grinds to a halt, because crews cannot fall back on hand methods",
+          "Rounds become more accurate",
+          "Nothing changes"
+        ],
+        "answer": 0,
+        "hint": "What is left when the computers stop?",
+        "a": "The fires process comes to a halt: the team has spent its time on communications, not on basic gunnery.",
+        "why": "The fires process comes to a halt: the team has spent its time on communications, not on basic gunnery."
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-tfd-gps-jamming",
+        "situation": "Guided comparison. GPS-guided shells correct their own flight using satellites. In Ukraine, Russian jamming sharply cut their accuracy.",
+        "q": "What did that push gunners back to?",
+        "options": [
+          "Unguided massed fire, which again depends on accurate weather, survey and barrel data",
+          "Firing only at night",
+          "Stopping artillery fire",
+          "Using only mortars"
+        ],
+        "answer": 0,
+        "hint": "If the shell cannot correct itself, what must be right before it is fired?",
+        "why": "Reported: jamming forced a return to unguided massed fire, which puts a premium on the five requirements for accurate fire."
+      }
+    ]
+  },
+  "tfd-cmp-4-2": {
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "ukr-ttp-met",
+        "situation": "Guided comparison. A Ukrainian brigade fires both NATO-pattern howitzers and Soviet-pattern guns, using the same weather measurements.",
+        "q": "What problem must its weather team solve?",
+        "options": [
+          "The two kinds of guns expect weather messages in different formats, so the data must be converted",
+          "None: all guns use the same message",
+          "Soviet-pattern guns need no weather data",
+          "Weather data only matters for rockets"
+        ],
+        "answer": 0,
+        "hint": "Two families of fire control, built to different standards...",
+        "why": "NATO and Soviet-pattern fire control expect different weather message formats, based on different standard atmospheres, so messages must be converted."
+      },
+      {
+        "type": "match",
+        "entryId": "chn-eq-met",
+        "q": "Match each army to how it gets weather data, as described in the entries.",
+        "pairs": [
+          [
+            "Ukraine",
+            "Met teams launch radiosonde balloons up to about 40 km"
+          ],
+          [
+            "India",
+            "Own soundings plus NCMRWF forecasts through the Anuman app"
+          ],
+          [
+            "China",
+            "Type 702D met radar; a met vehicle in each PCH191 rocket battalion"
+          ],
+          [
+            "Indonesia",
+            "An AV-MET weather vehicle in each ASTROS II battery"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "ukr-ttp-positions",
+        "situation": "Russian jamming blocks GPS across a Ukrainian sector.",
+        "q": "What keeps Ukrainian guns accurate, according to the entry?",
+        "options": [
+          "Inertial navigation that keeps working when GPS is jammed",
+          "Waiting for GPS to return",
+          "Firing only at night",
+          "Doubling the number of rounds"
+        ],
+        "answer": 0,
+        "hint": "Is there a way to know your position without satellites?",
+        "why": "Inertial navigation keeps working without satellites; Ukraine's fire control combines it with automated laying."
+      },
+      {
+        "type": "choice",
+        "entryId": "kor-eq-positioning",
+        "q": "South Korea now builds its guns' inertial navigators at home under licence, and India plans to. Why does this matter to both?",
+        "options": [
+          "A gun that can fix its own position is critical, and home production protects supply",
+          "Inertial navigators are cheaper than GPS",
+          "They replace all other fire control",
+          "Foreign navigators cannot be fitted to guns"
+        ],
+        "answer": 0,
+        "hint": "What happens to supply if a foreign maker stops delivering in a war?",
+        "why": "A gun that knows where it is and which way it points can fire seconds after stopping, and home production protects supply."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-ttp-five-requirements",
+        "q": "Drones and guided rounds are spreading. Will weather and position data matter less in future, or more?",
+        "options": [
+          "Both still matter: most rounds are unguided and drift with the weather, and jamming makes self-contained positioning more important",
+          "They will stop mattering once all rounds are guided",
+          "Only weather will still matter"
+        ],
+        "answer": 0,
+        "hint": "Are most rounds guided? Can satellites be jammed?",
+        "a": "Both still matter. Most rounds and rockets are unguided and drift with the weather, and jamming makes self-contained positioning more important, not less.",
+        "why": "Both still matter. Most rounds and rockets are unguided and drift with the weather, and jamming makes self-contained positioning more important, not less."
+      }
+    ]
+  }
+}
