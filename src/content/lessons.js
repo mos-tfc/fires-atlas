@@ -10802,8 +10802,8 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "title": "Organisation and the Sense-Strike Network",
-    "objective": "After this lesson you can describe how Singapore organises its artillery and how it links sensors, intelligence and shooters.",
-    "intro": "Singapore Artillery, HQ Sense and Strike, STORM teams and the digital network that joins them.",
+    "objective": "After this lesson you can explain how Singapore organises its artillery, and why it links sensors, intelligence and shooters in one network.",
+    "intro": "Singapore Artillery, the headquarters that joins finding and striking targets, the forward STORM teams, and the digital network that links them.",
     "entryIds": [
       "sgp-org-overview",
       "sgp-org-storm",
@@ -10815,100 +10815,110 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "sgp-org-overview",
-        "q": "Match each organisation to its role.",
+        "q": "Match each of Singapore's constraints to how its artillery answers it.",
         "pairs": [
           [
-            "HQ Singapore Artillery (HQ SA)",
-            "Doctrine, training and force generation under the Chief Artillery Officer"
+            "A small population and limited manpower",
+            "Networked sensors and automated weapons"
           ],
           [
-            "HQ 6 Div / HQ SS",
-            "Army-level target acquisition, intelligence and precision strike"
+            "No large live-firing areas at home",
+            "Major live firing overseas"
           ],
           [
-            "FATA units",
-            "Weapon locating radars and the Field Artillery Meteorological System"
-          ],
-          [
-            "Artillery Institute",
-            "Vocational and specialist gunnery training at Khatib Camp"
+            "Artillery and air strikes must be joined up forward",
+            "One forward team plans both"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
         "entryId": "sgp-org-overview",
-        "situation": "An analyst asks why Singapore's fire support doctrine relies on networked sensors, automated weapons and joint air-land liaison teams.",
-        "q": "Which constraints does the report give?",
+        "situation": "Singapore's fire support relies on networked sensors, automated weapons and joint liaison teams.",
+        "q": "Which constraints shape this?",
         "options": [
-          "A small national population and limited domestic manoeuvre space",
-          "Two theatres separated by sea",
-          "A shortage of foreign equipment suppliers",
-          "A ban on reserve soldiers serving in artillery units"
+          "A small population and little room to train at home",
+          "Long land borders to defend",
+          "Too few equipment suppliers",
+          "A rule against reservists serving in the artillery"
         ],
         "answer": 0,
-        "why": "Singapore also lacks large domestic impact areas, so major live firing takes place in Australia, New Zealand and the United States. Reserve NSmen battalions serve alongside active battalions."
+        "hint": "Think about people and space.",
+        "why": "The entry gives a small population and little room to train at home as the reasons for networking and automation."
       },
       {
         "type": "choice",
         "entryId": "sgp-org-storm",
-        "q": "How does a Singapore STORM team compare with forward observation in the US and Malaysia?",
+        "q": "What is special about a Singapore STORM team?",
         "options": [
-          "One team plans and directs both land artillery and air strikes, like a US FiST paired with a USAF TACP; Malaysia uses officer-led Forward Observation Officers, with JTAC capacity mainly in specialised units (Reported)",
-          "STORM teams direct only air strikes; artillery uses separate observers",
-          "STORM teams sit only at division headquarters and never deploy forward",
-          "Singapore has no forward observers and fires only on radar data"
+          "One forward team plans and directs both artillery and air strikes",
+          "It directs air strikes only, while artillery uses separate observers",
+          "It stays at division headquarters and never goes forward",
+          "It fires its own guns"
         ],
         "answer": 0,
-        "why": "Combining air and land fire direction in one forward team speeds engagement and reduces fratricide risk. STORM teams train with US FiSTs on Exercise Tiger Balm, most recently concluded on 16 May 2026."
+        "hint": "Its name is Strike Observer Mission: which strikes does it observe?",
+        "why": "Joining air and land fire direction in one forward team speeds engagement and reduces the risk of hitting friendly forces."
       },
       {
         "type": "scenario",
         "entryId": "sgp-org-storm",
-        "situation": "An armoured formation finds a high-value target. Artillery is ready to fire and RSAF aircraft are operating in the same airspace.",
-        "q": "What does the embedded STORM team do?",
+        "situation": "An armoured formation finds a high-value target. Artillery is ready to fire, and air force aircraft are flying in the same airspace.",
+        "q": "What does the STORM team with the formation do?",
         "options": [
-          "Fix precise target coordinates, deconflict ground fires with the RSAF aircraft, and send a digital call for fire",
-          "Pass a voice report to division and wait for orders",
-          "Hold all fires until the aircraft leave the area",
-          "Direct the aircraft only and leave artillery to its own observers"
+          "Fix the target's exact location, keep the artillery clear of the aircraft, and send a digital call for fire",
+          "Send a voice report to division and wait",
+          "Hold all fire until the aircraft leave",
+          "Direct the aircraft only and leave the artillery to others"
         ],
         "answer": 0,
-        "why": "STORM teams deploy with infantry, guards or armour, coordinate airspace with RSAF assets and transmit digital calls for fire to artillery command posts or joint strike headquarters."
+        "hint": "Both kinds of fire, one forward team: what must it do to use both safely?",
+        "why": "STORM teams fix precise coordinates, deconflict ground fires with the air force, and send digital calls for fire."
       },
       {
         "type": "scenario",
         "entryId": "sgp-org-hqss",
-        "situation": "A UAV, a weapon locating radar and a reconnaissance unit all report targets at once. Mortars, artillery and joint air assets are available.",
-        "q": "What does HQ 6 Div / HQ SS do?",
+        "situation": "A drone, a weapon-locating radar and a reconnaissance unit all report targets at the same time. Mortars, artillery and air support are available.",
+        "q": "What does Singapore's sense-and-strike headquarters do?",
         "options": [
-          "Fuse the target data and assign each target to the most suitable shooter",
-          "Pass every target to HIMARS by default",
-          "Leave each sensor to task its own shooter",
-          "Forward all targets to the RSAF for air strikes"
+          "Combine the target reports and give each target to the most suitable weapon",
+          "Send every target to the rocket launchers",
+          "Let each sensor task its own weapon",
+          "Pass every target to the air force"
         ],
         "answer": 0,
-        "why": "Combining sensing and striking under one headquarters compresses the cycle from detection to engagement. The report compares it to a US DIVARTY combined with elements of an MDTF intelligence and fires cell."
+        "hint": "One headquarters sees all the sensors and all the weapons. What can it do that each sensor cannot?",
+        "why": "Putting sensing and striking under one headquarters shortens the time from detection to engagement."
       },
       {
         "type": "scenario",
         "entryId": "sgp-ttp-ops-int",
-        "situation": "Enemy jamming degrades the network. A sensor reports a possible high-value target, and precision munitions are limited.",
-        "q": "How does Singapore check the target before precision munitions are used?",
+        "situation": "Enemy jamming is degrading the network. A sensor reports a possible high-value target, and precision munitions are limited.",
+        "q": "How is the target checked before precision munitions are used?",
         "options": [
-          "DIS analysts embedded in the sense-strike ecosystem validate it from multi-source intelligence and feed the assessment into CCIS",
-          "The nearest launcher fires on first detection",
-          "Targets are passed to US forces for validation",
-          "Precision fire is suspended until jamming stops"
+          "Intelligence analysts inside the strike system check it against several sources first",
+          "The nearest launcher fires as soon as it is detected",
+          "Precision fire stops until the jamming ends",
+          "The first sensor's report is accepted without checking"
         ],
         "answer": 0,
-        "why": "Ops-Int integration aims to spend precision munitions only on verified, high-priority targets, even under jamming. DIS is a separate fourth service; in the US, intelligence and cyber sit across several services and combatant commands."
+        "hint": "With few precision rounds, what must be true before one is used?",
+        "why": "Analysts check high-value targets in real time from several sources, so precision rounds go only to verified, high-priority targets."
       },
       {
         "type": "predict",
         "entryId": "sgp-eq-ccis-bms",
-        "q": "Malaysia runs separate fire control systems (AS4000, FieldGuard, Expal Talos) with no confirmed digital links between them. Singapore links DIS analysts, RSAF UAVs and Army radars to HIMARS, howitzers and mortar carriers through CCIS and BMS, with automated modules recommending shooters. Why does this suit a small conscript force, and what does it depend on?",
-        "a": "Digital fusion removes voice-radio transcription errors and shortens the sensor-to-shooter timeline, and automated shooter recommendation helps fewer operators handle more sensors and weapons. The report compares it to US AFATDS and JADC2, but in a smaller, unified joint architecture. It depends on the network: DSTA and RSAF's RAiD unit support in-theatre software changes, and DIS supports resilience against electronic warfare."
+        "q": "Singapore links analysts, drones and radars to its weapons through one digital network that recommends a weapon. Why does this suit a small conscript force?",
+        "options": [
+          "Fewer people can handle more sensors and weapons, with fewer errors and faster strikes",
+          "It removes the need for soldiers altogether",
+          "It lets each weapon choose its own targets"
+        ],
+        "answer": 0,
+        "hint": "What is scarce in a small conscript force?",
+        "a": "Digital fusion removes voice-radio errors and shortens the time from sensor to shooter, and the automated aids help fewer operators handle more sensors and weapons. It depends on the network staying up.",
+        "why": "Digital fusion removes voice-radio errors and shortens the time from sensor to shooter, and the automated aids help fewer operators handle more sensors and weapons. It depends on the network staying up."
       }
     ],
     "addedIn": "2026.12"
@@ -10919,8 +10929,8 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "title": "Automated Guns, Mortars and Shoot-and-Scoot",
-    "objective": "After this lesson you can compare Singapore's 155mm guns and 120mm mortars and explain why it is moving to automated wheeled platforms.",
-    "intro": "From the Primus and Pegasus to the Truck Mounted Gun, automated mortars and 155mm ammunition.",
+    "objective": "After this lesson you can explain why Singapore is moving to automated guns and mortars, and how they help a small force survive.",
+    "intro": "From the tracked Primus and the helicopter-portable Pegasus to the new Truck Mounted Gun and automated mortars.",
     "entryIds": [
       "sgp-eq-tmg",
       "sgp-eq-ssph",
@@ -10933,96 +10943,110 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "sgp-eq-tmg",
-        "situation": "Singapore must replace both the tracked SSPH Primus and the towed FH-2000 while drawing on a limited pool of conscripts.",
-        "q": "What does the Truck Mounted Gun offer?",
+        "situation": "Singapore must replace both a tracked gun and a towed gun, with a limited pool of conscripts.",
+        "q": "What does the new Truck Mounted Gun offer?",
         "options": [
-          "Reported: automatic selection and loading of projectile, propellant and fuze and automatic laying, so a smaller crew, and one fleet in place of two",
-          "A tracked armoured chassis to keep pace with armour",
-          "A lighter 39-calibre barrel for helicopter lift",
-          "Manual loading by a larger crew for a higher rate of fire"
+          "Automated loading and laying, so a smaller crew can fire it, and one fleet in place of two",
+          "A tracked armoured chassis to keep up with tanks",
+          "A lighter barrel so a helicopter can lift it",
+          "Manual loading by a larger crew for a faster rate of fire"
         ],
         "answer": 0,
-        "why": "MINDEF unveiled the TMG in October 2026. Reported: defence press note its resemblance to Elbit's SIGMA 155mm/52; MINDEF has not named the maker."
+        "hint": "Which resource is scarce: people, or guns?",
+        "why": "Reported: it loads projectile, propellant and fuze and lays the gun automatically, so a smaller crew fires it; one gun replaces two older fleets."
       },
       {
         "type": "choice",
         "entryId": "sgp-eq-tmg",
-        "q": "How does Singapore's 155mm modernisation compare with the US and Malaysia?",
+        "q": "Why is Singapore replacing two different 155mm guns with one automated wheeled gun?",
         "options": [
-          "Singapore has begun fielding a fully automated wheeled 155mm/52 gun; the US still relies on the tracked M109A7 and towed M777A2 while evaluating wheeled guns; Malaysia contracted 18 wheeled CAESAR Mk I in June 2026",
-          "All three armies have standardised on tracked 155mm guns",
-          "Singapore is keeping the FH-2000 as its main gun",
-          "The US fielded wheeled automated guns before Singapore"
+          "Automation cuts crew size, and one fleet is simpler to supply",
+          "Wheeled guns always fire further than tracked guns",
+          "Tracked guns are no longer made anywhere",
+          "It allows cheaper ammunition"
         ],
         "answer": 0,
-        "why": "Singapore stresses automation to cut crew size. Reported: Malaysia stresses a gun light enough for C-130 and A400M airlift between its two theatres."
+        "hint": "Two fleets or one: which is easier to supply and crew?",
+        "why": "Full automation cuts crew size for a conscript force and speeds response; one gun replacing two fleets simplifies supply."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-ssph",
-        "situation": "In the 1990s Singapore needed protected 155mm fire that could keep pace with armour over regional terrain and bridges.",
-        "q": "Why did it develop the SSPH Primus locally?",
+        "situation": "In the 1990s, Singapore needed protected 155mm guns that could keep up with its armour over regional roads and bridges.",
+        "q": "Why did it develop the SSPH Primus at home?",
         "options": [
-          "Existing foreign tracked howitzers were too heavy or wide for regional terrain and bridges",
-          "No foreign maker offered a 155mm gun",
+          "Existing tracked howitzers were too heavy or wide for regional roads and bridges",
+          "No 155mm guns were for sale at all",
           "It wanted a wheeled gun for road speed",
-          "It needed a gun light enough to sling under a helicopter"
+          "It needed a gun light enough to lift under a helicopter"
         ],
         "answer": 0,
-        "why": "Primus, commissioned in 2003, is a tracked gun with a four-person crew, designed for regional roads and bridges. It is lighter than the US M109A7 and has a smaller crew."
+        "hint": "Think about the roads and bridges the gun had to cross.",
+        "why": "Foreign tracked howitzers of the time were too heavy or wide for regional roads and bridges, so Primus was designed for them."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-slwh",
-        "situation": "A heli-borne force must put 155mm guns on a position with no heavy prime movers, then shift them a short distance after landing.",
+        "situation": "A force landed by helicopter must put 155mm guns on a position with no heavy tractors, then move them a short way after landing.",
         "q": "Which gun fits, and why?",
         "options": [
-          "SLWH Pegasus: 5.4 tonnes, underslung by heavy-lift helicopters or carried by C-130, with an auxiliary engine for self-propulsion",
-          "SSPH Primus, a tracked self-propelled gun",
+          "The Pegasus: light enough to lift under a helicopter, with its own small engine to move itself",
+          "The tracked Primus",
           "The Truck Mounted Gun",
-          "The BELREX PCSV (Mortar)"
+          "The vehicle-mounted mortar"
         ],
         "answer": 0,
-        "why": "Pegasus fills a role like the US M777A2 but adds an onboard auxiliary engine. The FH-2000 also has an auxiliary engine but is a heavier 52-calibre towed gun."
+        "hint": "Which gun can a helicopter carry, and move itself without a tractor?",
+        "why": "Pegasus can be carried under heavy-lift helicopters or in a C-130, and its own engine moves it into and out of position."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-belrex-mortar",
-        "situation": "A motorised battalion's towed 120mm mortars are slow into action, need large crews and leave crews exposed to counter-fire.",
-        "q": "What does the BELREX PCSV (Mortar) change?",
+        "situation": "A battalion's towed 120mm mortars are slow into action, need large crews and leave the crews exposed.",
+        "q": "What does the vehicle-mounted automated mortar change?",
         "options": [
-          "It deploys 80% faster, fires 67% faster, needs 50% fewer crew and protects crews against small arms and mine blasts",
-          "It adds range by replacing the mortar with a 155mm gun",
-          "It removes fire control so crews lay by hand",
+          "It comes into action faster, fires faster, needs fewer crew, and protects them",
+          "It replaces the mortar with a 155mm gun for more range",
+          "It removes the fire control so crews lay it by hand",
           "It must be towed by a separate truck"
         ],
         "answer": 0,
-        "why": "The 120mm Advanced Mortar System has automated fire control. The report compares it to the US Stryker M1129 with more loading and laying automation. Armoured formations use SRAMS on the tracked Bronco."
+        "hint": "Compare a towed mortar with an automated one on a protected vehicle.",
+        "why": "It deploys 80% faster, fires 67% faster, halves the crew and protects them from small arms and mines."
       },
       {
         "type": "match",
         "entryId": "sgp-eq-ammo",
-        "q": "Match each item to its role in Singapore's 155mm ammunition.",
+        "q": "Match each kind of 155mm round to what it gives Singapore's guns.",
         "pairs": [
           [
-            "M107 HE from a 39-calibre gun",
-            "Out to 19 km"
+            "Standard high-explosive shell",
+            "The basic round, with shorter reach"
           ],
           [
-            "ERFB BB from a 39-calibre gun",
-            "Out to 30 km"
+            "Base-bleed shell",
+            "Reaches further from the same gun"
           ],
           [
-            "NATO type-classified rounds",
-            "Interoperability with allies on overseas exercises"
+            "NATO-standard ammunition",
+            "Can be shared with partners on overseas exercises"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
         "entryId": "sgp-ttp-shoot-scoot",
-        "q": "Modern weapon locating radars can pinpoint a battery within seconds. Singapore pairs automation with rapid movement on HIMARS, TMG, Primus and BELREX mortars. Why does this suit a force with limited manpower, and what does a wheeled platform give up?",
-        "a": "Automated fire control and loading cut time into action (under 20 seconds for HIMARS; BELREX 80% faster than towed mortars), so a small crew fires a short burst and leaves before counter-fire arrives. The report treats mobility as the primary defence. It pairs movement with armour only on Primus and BELREX, so the wheeled TMG relies on speed of movement to survive."
+        "q": "Modern radars can find a firing battery within seconds. Why does Singapore pair automation with moving quickly?",
+        "options": [
+          "Automated weapons fire a quick burst and leave before return fire arrives, so a small crew survives",
+          "Moving makes the guns more accurate",
+          "Automation means the guns never need to move"
+        ],
+        "answer": 0,
+        "hint": "How long can a battery stay where it fired?",
+        "a": "Automated fire control and loading cut the time into action, so a small crew fires a short burst and moves before counter-fire arrives. Moving is the main defence.",
+        "why": "Automated fire control and loading cut the time into action, so a small crew fires a short burst and moves before counter-fire arrives. Moving is the main defence."
       }
     ],
     "addedIn": "2026.12"
@@ -11033,8 +11057,8 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "title": "Rockets, Precision Strike and Drones",
-    "objective": "After this lesson you can explain how Singapore uses guided rockets, a new precision launcher and small drones, and compare its approach with its neighbours.",
-    "intro": "HIMARS and GMLRS, the Precision Land Shooter, loitering munitions and the DROID unit.",
+    "objective": "After this lesson you can explain how Singapore uses guided rockets and small drones, and why precision suits a small, built-up country.",
+    "intro": "HIMARS and its guided rockets, the new Precision Land Shooter, and the DROID unit that brings in small drones.",
     "entryIds": [
       "sgp-eq-himars",
       "sgp-eq-gmlrs",
@@ -11048,53 +11072,56 @@ export const LESSONS = [
         "entryId": "sgp-eq-himars",
         "q": "Put a Singapore HIMARS fire mission in order.",
         "steps": [
-          "Receives digital target coordinates through the BMS",
-          "Prepares to fire in less than 20 seconds",
-          "Launches a full pod of six rockets within 45 seconds",
-          "Relocates at road speeds up to 94 km/h to evade counter-battery fire"
+          "Receive the target's coordinates digitally",
+          "Get ready to fire within seconds",
+          "Fire the rockets",
+          "Drive away quickly to avoid return fire"
         ],
-        "why": "HIMARS is the Army's primary long-range precision surface-to-surface system, striking targets reported at up to 70 km away with M31 rockets."
+        "why": "The launcher fires and moves on before enemy counter-battery fire can arrive."
       },
       {
         "type": "choice",
         "entryId": "sgp-eq-himars",
-        "q": "How does Singapore's HIMARS fleet compare with the US Army's?",
+        "q": "Why does a HIMARS launcher drive off quickly after firing?",
         "options": [
-          "Same M142 launcher and M31 unitary rockets; open sources do not confirm Singaporean ATACMS or PrSM",
-          "Singapore fires only unguided rockets from its HIMARS",
-          "Singapore has confirmed PrSM in service",
-          "Singapore uses a locally built launcher"
+          "To avoid the enemy's return fire",
+          "To reload at a depot after every rocket",
+          "Because it cannot fire twice from one place",
+          "To let the launcher cool down"
         ],
         "answer": 0,
-        "why": "HIMARS lets the Army strike deep targets in all weather without relying only on airpower."
+        "hint": "Once it has fired, the enemy knows roughly where it is.",
+        "why": "It moves off at up to 94 km/h to avoid counter-battery fire."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-gmlrs",
-        "situation": "A hostile command post sits among buildings in a built-up area. Malaysia's unguided ASTROS II rockets would saturate an area to hit such a target.",
-        "q": "What does Singapore's M31 rocket offer instead?",
+        "situation": "A hostile command post sits among buildings in a built-up area.",
+        "q": "Why does a guided rocket with a single warhead suit this target?",
         "options": [
-          "A single HE warhead with GPS-aided inertial guidance, for a point target with reduced collateral damage",
-          "Submunitions that cover a wide area",
-          "Longer range than any rocket in the region",
-          "Unguided fire at lower cost per rocket"
+          "It hits one point, with less damage to the buildings around it",
+          "It spreads small bomblets over a wide area",
+          "It is cheaper than any shell",
+          "It needs no target location"
         ],
         "answer": 0,
-        "why": "The report states unguided area rockets would cause unacceptable collateral damage in built-up or sensitive areas. Singapore uses the same M31 family as the US Army."
+        "hint": "In a built-up area, what must be avoided around the target?",
+        "why": "A single precise warhead lets the Army strike in built-up or sensitive areas where area weapons would cause too much damage."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-pls",
-        "situation": "In urbanised terrain a point target must be hit quickly with low collateral damage, and tube artillery responds too slowly.",
-        "q": "Which system did Singapore unveil for this role in October 2026?",
+        "situation": "In a built-up area, a point target must be hit quickly, with little damage around it, and tube artillery would respond too slowly.",
+        "q": "Why does Singapore want a precision strike system for this?",
         "options": [
-          "The Precision Land Shooter, a truck-mounted precision strike system with shorter response times than tube artillery",
-          "The SLWH Pegasus",
-          "The BELREX PCSV (Mortar)",
-          "The SAFARI radar"
+          "Urban targets need quick, precise strikes with little damage around them",
+          "Built-up areas have no room for any artillery",
+          "Tube artillery cannot fire near cities at all",
+          "To replace its rocket launchers"
         ],
         "answer": 0,
-        "why": "Reported: the PLS carries nine launch canisters in a three-by-three layout on an unarmoured SAF utility truck. MINDEF has not disclosed the maker or munition. It operates alongside the TMG within 6th Division's sense-strike ecosystem."
+        "hint": "What do urban targets demand that ordinary shells cannot give quickly?",
+        "why": "Urban terrain needs low-collateral weapons that hit point targets quickly, which is the role MINDEF gives the Precision Land Shooter."
       },
       {
         "type": "scenario",
@@ -11108,27 +11135,37 @@ export const LESSONS = [
           "Singapore has rejected loitering munitions"
         ],
         "answer": 0,
-        "why": "No loitering munition in Army service is officially confirmed, and analysts disagree on what the PLS fires. The US, by contrast, publicly details its Switchblade and LASSO programmes."
+        "why": "No loitering munition in Army service is officially confirmed, and analysts disagree on what the PLS fires. The US, by contrast, publicly details its Switchblade and LASSO programmes.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "sgp-org-droid",
-        "situation": "Small commercial drones evolve faster than normal procurement and tactics cycles.",
+        "situation": "Small commercial drones change faster than normal buying and training cycles.",
         "q": "How has the SAF responded?",
         "options": [
-          "The DROID unit under the UWTC rapidly tests and fields small UAS and synchronises them with manned aircraft and land shooters, as on Exercise Forging Sabre",
+          "A dedicated unit tests and fields small drones quickly and joins them up with aircraft and ground weapons",
           "Each battalion buys and develops its own drones",
-          "It waits for allied forces to field drones first",
-          "It relies only on the Heron 1"
+          "It buys only large drones",
+          "It relies on one long-range drone alone"
         ],
         "answer": 0,
-        "why": "A dedicated unit shortens procurement and tactics development. The report compares it to US rapid-fielding initiatives, but organised centrally within the SAF's joint strike ecosystem."
+        "hint": "How do you keep up with technology that changes every few months?",
+        "why": "A dedicated unit shortens buying and tactics cycles, and links drones with manned aircraft and land shooters in strike exercises."
       },
       {
         "type": "predict",
         "entryId": "sgp-eq-himars",
-        "q": "Indonesia is adding guided rockets and a ballistic missile. Malaysia keeps unguided ASTROS II saturation rockets. Singapore relies on guided M31 rockets and the new Precision Land Shooter. Why does precision suit Singapore's small, urbanised territory, and what limits its reach?",
-        "a": "Built-up areas call for low-collateral point strikes, and guided rockets can neutralise a deep target with few rounds and fire without relying only on airpower. HIMARS fires six rockets and moves at up to 94 km/h, which limits exposure. Its reach is 70 km in MINDEF's figure, and open sources do not confirm ATACMS or PrSM, so Singapore has no confirmed longer-range missile of the kind Indonesia is adding."
+        "q": "Why do precise weapons suit Singapore's small, built-up territory?",
+        "options": [
+          "Built-up areas call for strikes on single points with little damage around them, using few rounds",
+          "Precise rockets are always cheaper than shells",
+          "Singapore has no room for guns"
+        ],
+        "answer": 0,
+        "hint": "In a crowded area, what matters more: volume of fire, or hitting exactly the right place?",
+        "a": "Built-up areas call for low-collateral point strikes, and guided rockets can hit a deep target with few rounds.",
+        "why": "Built-up areas call for low-collateral point strikes, and guided rockets can hit a deep target with few rounds."
       }
     ],
     "addedIn": "2026.12"
@@ -11139,8 +11176,8 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "title": "Finding Targets and Technical Gunnery",
-    "objective": "After this lesson you can trace how Singapore locates hostile fire, finds targets with drones and prepares accurate firing data.",
-    "intro": "Weapon locating radars, drones, meteorology and the lessons of Afghanistan.",
+    "objective": "After this lesson you can explain how Singapore finds hostile fire and targets, and prepares accurate firing data.",
+    "intro": "Weapon-locating radars, drones, weather and survey data, and what Singapore learned running radars under fire in Afghanistan.",
     "entryIds": [
       "sgp-les-counterfire",
       "sgp-eq-tpq53",
@@ -11152,43 +11189,46 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "sgp-les-counterfire",
-        "situation": "From 2007 to 2013 Singapore Artillery deployed 492 personnel and weapon locating radars to Afghanistan, where insurgent rockets and mortars came from any direction.",
-        "q": "What did the radar teams do for coalition bases?",
+        "situation": "From 2007 to 2013, Singapore Artillery deployed weapon-locating radar teams to Afghanistan, where rockets and mortars came from any direction.",
+        "q": "What did the radar teams do for the bases they protected?",
         "options": [
-          "Warned of incoming rockets and mortars and calculated their firing points",
-          "Fired counter-battery missions with Singapore guns",
-          "Ran air strikes against insurgent positions",
+          "Warned of incoming rockets and mortars and worked out where they were fired from",
+          "Fired back with Singapore guns",
+          "Directed air strikes",
           "Guarded convoys between bases"
         ],
         "answer": 0,
-        "why": "They ran weapon-locating radars under real fire, warning bases and giving firing points for the coalition response."
+        "hint": "What does a weapon-locating radar do when a rocket is fired?",
+        "why": "They ran the radars under real fire, warning bases and calculating firing points for the response."
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-tpq53",
-        "situation": "A TPQ-53 is in staring mode covering a fixed sector. Mortar rounds begin to arrive from the flank.",
+        "situation": "A radar is watching one fixed sector. Mortar rounds start arriving from the side.",
         "q": "What should the operators do?",
         "options": [
-          "Switch to 360-degree rotating mode to cover fire from any direction",
-          "Stay in staring mode, as it is the only mode that locates mortars",
+          "Switch to watching all the way round, to cover fire from any direction",
+          "Keep watching the fixed sector",
           "Shut the radar down and rely on observers",
-          "Move the radar to a new fixed sector and wait"
+          "Move to a new fixed sector and wait"
         ],
         "answer": 0,
-        "why": "Staring mode reaches 60 km over a fixed sector. The radar tracks projectiles to compute firing positions and impact points, then sends coordinates digitally for counter-fire. It needs about 30% less manpower than earlier radars."
+        "hint": "Which mode sees fire coming from the side?",
+        "why": "Watching a fixed sector reaches furthest, out to 60 km; rotating all the way round covers fire from any direction."
       },
       {
         "type": "choice",
         "entryId": "sgp-eq-safari-arthur",
-        "q": "How does Singapore's weapon locating radar fleet compare with the US and Malaysia?",
+        "q": "Why does Singapore keep a mix of tracked and wheeled weapon-locating radars?",
         "options": [
-          "Singapore fields a mix of US (TPQ-36/37/53), Swedish (ARTHUR) and Israeli-derived (SAFARI) radars; the US relies mainly on TPQ-50 and TPQ-53; Malaysia holds its whole ARTHUR fleet in one regiment, 61 RAD",
-          "All three armies use only US radars",
-          "Singapore relies on ARTHUR alone",
-          "Singapore has retired all US radars"
+          "To keep counter-fire cover for armoured, motorised and static forces alike",
+          "Because one radar can never see shells on its own",
+          "To confuse enemy intelligence",
+          "Because older radars cannot be retired"
         ],
         "answer": 0,
-        "why": "The report gives the reason for Singapore's mix: tracked and wheeled radars give continuous counter-fire cover across armoured, motorised and static defensive deployments."
+        "hint": "Different forces move in different ways. Which radar can keep up with each?",
+        "why": "A mix of tracked and wheeled radars keeps counter-fire coverage for armoured, motorised and static forces."
       },
       {
         "type": "match",
@@ -11211,39 +11251,49 @@ export const LESSONS = [
             "Bronco All-Terrain Tracked Carrier",
             "Reported: tracked chassis for SAFARI"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "sgp-eq-uav",
-        "situation": "A battalion commander needs eyes beyond line of sight now. The RSAF Heron 1 is tasked elsewhere.",
+        "situation": "A battalion commander needs to see beyond the next hill now. The air force's larger drone is busy elsewhere.",
         "q": "What can the battalion use?",
         "options": [
-          "The VELOCE 15 mini-UAV, set up in under 10 minutes from confined spaces, streaming live video to a Mobile Video Receiver",
-          "A TPQ-53 radar",
-          "The Precision Land Shooter",
-          "Nothing until the Heron 1 is free"
+          "Its own small drone, set up in minutes, sending live video",
+          "A weapon-locating radar",
+          "The precision strike launcher",
+          "Nothing until the larger drone is free"
         ],
         "answer": 0,
-        "why": "Organic drones spare commanders a wait for theatre assets. The Heron 1 feeds targets into CCIS for artillery and air strikes. The report compares the V15 with the US RQ-11 Raven or RQ-20 Puma and the Heron 1 with the MQ-1C Gray Eagle."
+        "hint": "What does the battalion carry for itself?",
+        "why": "Its own small drones give commanders eyes beyond line of sight without waiting for air force assets."
       },
       {
         "type": "order",
         "entryId": "sgp-ttp-fams",
         "q": "Put Singapore's preparation for accurate unguided fire in order.",
         "steps": [
-          "Recce and Survey troops reconnoitre deployment grounds and establish survey control",
-          "FAMS measures wind, temperature and pressure",
-          "FAMS distributes meteorological data to firing batteries",
-          "Gun command posts apply the corrections to improve first-round accuracy"
+          "Recce and survey troops find safe gun positions and fix their location",
+          "The weather system measures wind, temperature and pressure",
+          "The weather data is sent to the batteries",
+          "The gun command posts apply the corrections"
         ],
-        "why": "Accurate survey and weather data support first-round-for-effect fire, saving ammunition and time on target. FAMS does the job of the US Profiler / Meteorological Measuring Set."
+        "why": "Accurate position and weather data let unguided rounds hit with the first shots, saving ammunition and time."
       },
       {
         "type": "predict",
         "entryId": "sgp-eq-tpq53",
-        "q": "Malaysia's whole ARTHUR fleet sits in one regiment, stretched across two theatres. Singapore's TPQ-53 covers 360 degrees out to 60 km, sends coordinates digitally for counter-fire and needs about 30% less manpower than earlier radars. Why does this radar suit Singapore's manpower limits, and what does it add to counter-fire?",
-        "a": "Automation lets fewer soldiers run each radar, which matters in a conscript force. Rotating 360-degree cover protects against fire from any direction. Digital transmission of enemy firing positions to friendly artillery speeds counter-fire, in the same system the US Army uses as its main medium-range counter-fire radar."
+        "q": "Why does a weapon-locating radar that needs fewer people suit Singapore?",
+        "options": [
+          "A conscript force has limited manpower, so fewer soldiers can run each radar",
+          "Fewer people make the radar more accurate",
+          "The radar needs no training"
+        ],
+        "answer": 0,
+        "hint": "What is in short supply in a small conscript army?",
+        "a": "Automation lets fewer soldiers run each radar, which matters in a conscript force; all-round cover and digital links also speed counter-fire.",
+        "why": "Automation lets fewer soldiers run each radar, which matters in a conscript force; all-round cover and digital links also speed counter-fire."
       }
     ],
     "addedIn": "2026.12"
@@ -11254,8 +11304,8 @@ export const LESSONS = [
     "level": 1,
     "order": 5,
     "title": "Safety, Sustainment and Overseas Training",
-    "objective": "After this lesson you can explain how Singapore keeps automated guns safe, sustains its artillery and trains it at full range overseas.",
-    "intro": "Gun safety after 2019, ammunition and field support, overseas live firing and simulation.",
+    "objective": "After this lesson you can explain how Singapore keeps automated guns safe, how it supports its artillery, and why it trains overseas.",
+    "intro": "Gun safety after the 2019 accident, ammunition and field support, live firing overseas, and simulation at home.",
     "entryIds": [
       "sgp-ttp-fire-control",
       "sgp-sus-ammo",
@@ -11266,43 +11316,46 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "sgp-ttp-fire-control",
-        "situation": "A maintenance technician is inside an SSPH Primus turret while the crew prepare to lower the barrel.",
-        "q": "What do the post-2019 SOPs require?",
+        "situation": "A maintenance technician is inside a gun turret while the crew prepare to lower the barrel.",
+        "q": "What do the safety rules require?",
         "options": [
-          "The technician stays in a demarcated safe area, and the Gun Commander warns \"clear away\" and \"standby\" before any barrel movement",
-          "Technicians are exempt from crew drills",
+          "The technician stays in a marked safe area, and the gun commander calls warnings before any barrel movement",
+          "Technicians are exempt from the crew's drills",
           "The barrel may move once the crew can see the technician",
-          "Barrel movement is controlled only by the driver"
+          "Only the driver controls barrel movement"
         ],
         "answer": 0,
-        "why": "The SAF tightened barrel-movement SOPs and Training Safety Regulations after a Committee of Inquiry into a fatal 2019 Primus accident in New Zealand. Automated turrets carry pinch and recoil hazards during firing and maintenance."
+        "hint": "Who must be protected, and how will they know the barrel is about to move?",
+        "why": "After a fatal 2019 accident, the SAF marked safe areas in the turret and made warnings compulsory before any barrel movement, for crews and technicians alike."
       },
       {
         "type": "choice",
         "entryId": "sgp-ttp-fire-control",
-        "q": "How do Singapore's turret safety drills compare with the US Army's?",
+        "q": "Why do automated gun turrets need strict drills before the barrel moves?",
         "options": [
-          "Both enforce turret-clearance drills; Singapore's 2019 COI led to formal, publicly documented turret zones for crews and technicians",
-          "The US has no turret safety drills",
-          "Singapore applies its drills to crews only",
-          "Singapore stopped live firing in New Zealand after 2019"
+          "Moving barrels and recoil can crush people inside the turret",
+          "The drills make the gun fire faster",
+          "The drills are only paperwork",
+          "Automation removes all risk"
         ],
         "answer": 0,
-        "why": "Compliance reviews are part of quarterly Army Safety Seminars. Exercise Thunder Warrior continues annually at Waiouru, New Zealand, including 2025 and 2026."
+        "hint": "Heavy machinery moving by itself, with people nearby...",
+        "why": "Highly automated turrets bring pinch and recoil hazards in firing and maintenance, so crews need strict discipline."
       },
       {
         "type": "scenario",
         "entryId": "sgp-sus-ammo",
-        "situation": "An artillery battalion deploys to Shoalwater Bay for Exercise Wallaby 2026. It needs port handling, transport and vehicle maintenance, as well as ammunition.",
-        "q": "How is it sustained?",
+        "situation": "An artillery battalion deploys overseas for a major exercise. It needs port handling, transport and repairs, as well as ammunition.",
+        "q": "How is it supported?",
         "options": [
-          "A Forward Support Group under Combat Service Support Command runs field logistics and maintenance; SAF Ammunition Command manages ammunition storage, safety and distribution centrally",
-          "The battalion carries all its own supplies with no support unit",
-          "Australian forces provide all logistics",
-          "Each battery manages its own ammunition stockpile"
+          "A forward support group runs transport, supply and repair, while one central command manages ammunition",
+          "The battalion carries everything itself, with no support unit",
+          "Each gun crew arranges its own supplies",
+          "Each battery keeps its own ammunition stock"
         ],
         "answer": 0,
-        "why": "Automated hydraulic and electronic guns need specialist maintenance, carried out by Army technicians in forward maintenance bays. The report compares the FSG to a US Brigade Support Battalion, adapted for overseas training."
+        "hint": "Who handles the heavy, specialist work so the gunners can fire?",
+        "why": "Ammunition is managed centrally, and forward support groups run field transport, supply and repair on big deployments."
       },
       {
         "type": "match",
@@ -11325,41 +11378,52 @@ export const LESSONS = [
             "Fort Sill and NTC",
             "Where the US Army does most division-level live firing at home"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "sgp-trn-overseas",
-        "situation": "Malaysia rehearses long-range rocket fire over sea impact zones off Tanjung Hantu, Perak. Singapore has no domestic long-range impact areas.",
-        "q": "How does Singapore train at full range?",
+        "situation": "Singapore has no long-range live-firing areas at home.",
+        "q": "How does it train at full range?",
         "options": [
-          "It projects entire artillery units by sea and air to Australia, New Zealand and the United States",
-          "It fires at reduced charges on home ranges only",
-          "It fires over sea zones off its own coast",
+          "It sends whole artillery units overseas to fire at full range",
+          "It fires reduced charges on home ranges only",
+          "It fires out over the sea off its own coast",
           "It relies on simulation alone"
         ],
         "answer": 0,
-        "why": "Realistic long-range live firing and large-scale manoeuvre cannot be replicated on Singapore's small island territory."
+        "hint": "Where can a long-range gun fire safely if not at home?",
+        "why": "Full-range live fire and large-scale manoeuvre cannot be done on a small island, so whole units train overseas."
       },
       {
         "type": "scenario",
         "entryId": "sgp-trn-ai",
-        "situation": "Conscripts serve a two-year National Service cycle, and ammunition and domestic land are limited.",
-        "q": "How does the Artillery Institute get more training repetitions?",
+        "situation": "National Service lasts two years, and ammunition and training land are limited.",
+        "q": "How does the Artillery Institute give gunners more practice?",
         "options": [
-          "SAF-wide plans for simulators to replace a further 20% of live training, combined virtual exercises, and battlefield effects simulators such as at SAFTI City",
-          "A longer, four-year training course",
+          "More simulators and combined virtual exercises, so less live firing is needed",
+          "A longer, four-year course",
           "More live firing on home ranges",
-          "Training all gunners at Fort Sill"
+          "Sending every gunner abroad for training"
         ],
         "answer": 0,
-        "why": "The Institute at Khatib Camp trains NSFs and regulars in Field Artillery, FATA and Liaison. The report compares it to the US Field Artillery School, tailored to a shorter conscript pipeline."
+        "hint": "How can you practise more without more shells or land?",
+        "why": "Simulation gives more repetitions within a two-year national service and saves ammunition and land."
       },
       {
         "type": "predict",
         "entryId": "sgp-trn-overseas",
-        "q": "Singapore fires its artillery at full range only overseas, through Thunder Warrior, Forging Sabre and Wallaby. What does this approach give a small state, and what does it cost compared with the US Army?",
-        "a": "It gives ranges large enough for full-range 155mm and HIMARS fire and for joint sense-strike chains with UAVs, fighters and DIS, across an area more than 20 times Singapore's size, alongside partner forces. The cost is moving entire artillery units by sea and air each cycle, whereas US units fire at home installations such as Fort Sill and NTC."
+        "q": "What does training overseas give Singapore's artillery, and what does it cost?",
+        "options": [
+          "Ranges big enough for full-range fire and joint drills, at the cost of moving whole units abroad",
+          "Cheaper ammunition, at no extra cost",
+          "Training without needing any partners"
+        ],
+        "answer": 0,
+        "hint": "Think about space gained, and the effort of getting there.",
+        "a": "It gives ranges far larger than Singapore itself, for full-range live fire and joint sense-and-strike drills; the cost is moving whole units by sea and air each time.",
+        "why": "It gives ranges far larger than Singapore itself, for full-range live fire and joint sense-and-strike drills; the cost is moving whole units by sea and air each time."
       }
     ],
     "addedIn": "2026.12"
