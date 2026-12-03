@@ -91,7 +91,7 @@ if (exIn.length) p(`The reference already records ${country} taking part in: ${e
 p('Then list alliances, partnerships and standing defence arrangements that shape its fire support (for example co-production, training agreements), each with a source.', '');
 
 p('PART F: GLOSSARY',
-  'List 10 to 20 terms, abbreviations and system names a reader needs for this army. For each: Term; Full form; Plain meaning (one sentence); Context (the force or programme it belongs to). Flag any abbreviation that means something different in the US Army.', '');
+  'List 10 to 20 terms, abbreviations and system names a reader needs for this army. For each: Term; Full form; Plain meaning (one sentence); Context (the force or programme it belongs to); Used by (this army only, or every army if it is a general term used the same way everywhere). Flag any abbreviation that means something different in the US Army.', '');
 
 p('PART G: RECENT DEVELOPMENTS',
   'List up to 6 notable fire support developments from the last six months: contracts, deliveries, unit changes, exercises, tests, combat use. For each: date (day, month and year; never the year alone), headline, What (1 or 2 sentences), So What for fire support (1 sentence), Confidence, and the source with full URL.', '');

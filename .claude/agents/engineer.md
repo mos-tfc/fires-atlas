@@ -26,7 +26,8 @@ Weekly:
 3. **Size.** Record the size of `public/app.js` in your log. Flag a growth of more than 10% in a month, and propose splitting or lazy-loading before load time suffers.
 4. **Dependencies.** Keep the versions pinned. Propose an upgrade only with a reason, and test it on a branch first.
 5. **New army wiring.** When an army is added, check:
-   - `COUNTRY_COLOUR`, `MAIN_ARMY` and `FORCE_ALIASES` in `src/FiresAtlas.jsx`.
+   - `COUNTRY_COLOUR`, `MAIN_ARMY` and `FORCE_ALIASES` in `src/FiresAtlas.jsx`. A new colour must pass 3:1 on white and on the dark cards (#1e293b) and must not repeat another army's hue.
+   - The army's flag in `src/content/flags.js`, copied from flag-icons `flags/4x3/<iso code>.svg` (check.mjs fails without it).
    - One force name per army (L22).
    - `byCountry` order (L24).
    - Its date and region in `ops/research/LAST_UPDATED.json`.

@@ -125,6 +125,49 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const name of dataNames) if (!cov[name]) fail(`Data set ${name} is not in ops/research/PROMPT_COVERAGE.json: add a part to tools/new_country_prompt.mjs that asks for it, then list it there`);
 }
 
+// L35: one glossary entry per thing. A plural (CABs), a spelled-out form (Loitering munition for LM) or another
+// spelling of an existing term must be an alias of that entry, never a second entry.
+{
+  const norm = (x) => String(x || '').toLowerCase().replace(/\(.*?\)/g, '').replace(/[’']/g, '').replace(/[^a-z0-9\u0e00-\u0e7f\u0400-\u04ff]+/g, '');
+  // A plural is an acronym with a lower-case s (CABs, PGMs) or an ordinary word ending in s; MLRS and TAIS are not plurals.
+  const sing = (x) => { const s = String(x || '').trim(); const n = norm(s); return (/^[A-Z0-9/-]{2,}s$/.test(s) || /[a-z]{3,}s$/.test(s)) && !/ss$/.test(n) ? n.slice(0, -1) : n; };
+  const owner = new Map();
+  const claim = (key, g, how) => {
+    if (!key) return;
+    const prev = owner.get(key);
+    if (prev && prev.term !== g.term) fail(`Glossary duplicate: "${g.term}" (${how}) is the same as "${prev.term}"; make one an alias of the other (L35)`);
+    else owner.set(key, g);
+  };
+  for (const g of D.GLOSSARY) { claim(sing(g.term), g, 'term'); for (const a of g.aliases || []) claim(sing(a), g, 'alias ' + a); }
+  for (const g of D.GLOSSARY) {
+    const f = sing(g.full);
+    if (f && f !== sing(g.term) && owner.has(f) && owner.get(f).term !== g.term) fail(`Glossary duplicate: "${g.term}" spells out as "${g.full}", which is already the entry "${owner.get(f).term}" (L35)`);
+  }
+}
+
+// L36: a spelled-out form is a name, so every main word starts with a capital (Combined Arms Brigade, Precision-Guided
+// Munition). Small words (and, of, for, the) stay lower case; text in brackets explains rather than names and is left alone.
+{
+  const SMALL = new Set(['a', 'an', 'and', 'as', 'at', 'by', 'for', 'from', 'in', 'into', 'of', 'on', 'or', 'per', 'the', 'to', 'via', 'with', 'dan', 'di', 'ke', 'dari', 'untuk', 'für', 'die', 'der', 'und', 'von', 'de', 'da', 'do', 'la', 'le']);
+  for (const g of D.GLOSSARY) {
+    if (!g.full || g.full.toLowerCase() === String(g.term).toLowerCase()) continue;
+    const words = g.full.replace(/\([^)]*\)/g, ' ').split(/[\s/]+/).flatMap((w) => w.split('-')).map((w) => w.replace(/^[^\p{L}\d]+|[^\p{L}\d]+$/gu, '')).filter(Boolean);
+    const bad = words.filter((w, i) => /^\p{Ll}/u.test(w) && !(i > 0 && SMALL.has(w)));
+    if (bad.length) fail(`Glossary ${g.term}: spelled-out form "${g.full}" needs capitals on ${bad.join(', ')} (L36)`);
+  }
+}
+
+// Glossary terms name the armies that use them (empty list = a general term); country topics need a flag.
+{
+  const armies = new Set((src.match(/const COUNTRY_COLOUR = \{([^}]*)\}/) || ['', ''])[1].match(/'[^']+'|[A-Z][a-z]+(?=:)/g).map((x) => x.replace(/'/g, '')));
+  for (const g of D.GLOSSARY) {
+    if (!Array.isArray(g.armies)) fail(`Glossary ${g.term}: no armies list (use [] for a general term)`);
+    else for (const a of g.armies) if (!armies.has(a)) fail(`Glossary ${g.term}: unknown army "${a}"`);
+  }
+  const { FLAG_SVG } = await import('../src/content/flags.js');
+  for (const tp of D.TOPICS) if (tp.country && !FLAG_SVG[tp.country]) fail(`Topic ${tp.key}: no flag for ${tp.country} in src/content/flags.js`);
+}
+
 // L34: armies that train together should have linked entries (Map > Linked Entries), so a learner can compare them.
 {
   const byId = new Map(D.APP_DATA.map((e) => [e.id, e]));
