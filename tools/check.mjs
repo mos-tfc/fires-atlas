@@ -199,6 +199,14 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   }
   // P5: country descriptions stay one short sentence, like China's.
   for (const tp of D.TOPICS) if (tp.country && String(tp.description || '').length > 260) fail(`Topic ${tp.key}: description is ${tp.description.length} characters; keep it to one sentence of about 250 (P5)`);
+  // P38: an army's own figures for a shared system cite that army's own entry.
+  const byId = new Map(D.APP_DATA.map((e) => [e.id, e]));
+  for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) for (const [army, set] of Object.entries(sp.byArmy || {})) {
+    const src = byId.get(set.src);
+    if (!src) fail(`Specs ${n} / ${army}: source entry ${set.src} not found (P38)`);
+    else if (src.country !== army) fail(`Specs ${n} / ${army}: source entry ${set.src} belongs to ${src.country}, not ${army} (P38)`);
+    if (!Array.isArray(set.r) || !set.r.length) fail(`Specs ${n} / ${army}: no figures (P38)`);
+  }
   // P27: every Ranges row is in a group the view shows.
   for (const r of D.RANGE_DATA) if (!['Guns', 'Mortars', 'Rockets and Missiles'].includes(r.k)) fail(`Range ${r.n}: group "${r.k}" is not shown; use Guns, Mortars, or Rockets and Missiles (P27)`);
   // P6: systems with neither an official photo nor an approved video.
@@ -252,6 +260,17 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   // Fewer, better questions are fine (owner, 3 Dec 2026); a lesson still needs at least one, and usually two or three.
   for (const l of D.LESSONS) { const live = (l.exercises || []).filter((e) => !e.retired).length; if (!live) fail(`${l.id}: no live questions (P35)`); else if (live < 2) warn(`${l.id}: only one live question (P35)`); }
   for (const [k, r] of Object.entries(todo)) if (r.typed || r.nohint) warn(`Lessons ${k}: ${r.typed} 'why' questions still typed, ${r.nohint} multiple-choice questions without a hint (LESSON_STANDARD)`);
+  // P36: a country module stays about its own army, in the question, the options and the explanation.
+  const other = {};
+  for (const l of D.LESSONS) {
+    const tp = D.TOPICS.find((x) => x.key === l.topic);
+    if (!tp || !tp.country) continue;
+    (l.exercises || []).filter((e) => !e.retired && !e.reviewedP36).forEach((e) => {
+      const txt = [e.situation, e.q, JSON.stringify(e.options || e.pairs || e.steps || ''), e.why, e.a].join(' ');
+      if (Object.entries(ARMY_WORDS).some(([army, re]) => army !== tp.country && re.test(txt))) other[l.topic] = (other[l.topic] || 0) + 1;
+    });
+  }
+  for (const [k, n] of Object.entries(other)) warn(`Lessons ${k}: ${n} questions bring in another army (P36)`);
   for (const [k, r] of Object.entries(byTopic)) if (r.trivia || r.long || r.compare)
     warn(`Lessons ${k}: ${r.trivia} with trivia codes, ${r.long} over 30 words, ${r.compare} naming another army at Level 1-2 (LESSON_STANDARD, L37)`);
 }
