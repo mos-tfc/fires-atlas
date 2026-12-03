@@ -2692,6 +2692,25 @@ const kindCounts = (items) => Object.keys(CHANGE_KINDS)
   .map((k) => ({ k, n: items.filter((c) => c.kind === k).length }))
   .filter((x) => x.n > 0);
 
+// One card per dated update, newest first. A release with an `updates` list splits into one card per date
+// (its changes matched by date); a release without one is a single card on its release date.
+const NEWS_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const newsDate = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || ''); return m ? (+m[3]) + ' ' + NEWS_MONTHS[+m[2] - 1] + ' ' + m[1] : (d || ''); };
+const datedUpdates = () => {
+  const out = [];
+  CHANGELOG.forEach((r) => {
+    const changes = asList(r.changes);
+    const ups = asList(r.updates);
+    if (!ups.length) { out.push({ version: r.version, date: r.date, note: r.summary, changes }); return; }
+    const dates = new Set(ups.map((u) => u.date));
+    ups.forEach((u) => out.push({ version: r.version, date: u.date, note: u.note, changes: changes.filter((c) => (c.date || r.date) === u.date) }));
+    const loose = {};
+    changes.filter((c) => !dates.has(c.date || r.date)).forEach((c) => { const d = c.date || r.date; (loose[d] = loose[d] || []).push(c); });
+    Object.keys(loose).forEach((d) => out.push({ version: r.version, date: d, note: '', changes: loose[d] }));
+  });
+  return out.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (a.version < b.version ? 1 : -1)));
+};
+
 function ChangeItem({ c }) {
   const { t, go } = useApp();
   const kind = CHANGE_KINDS[c.kind] || { label: c.kind || 'Change', tone: 'info' };
@@ -2712,16 +2731,17 @@ function ChangeItem({ c }) {
 function NewsView() {
   const { t, state, update } = useApp();
   const unread = isNewer(CONTENT.version, state.seenVersion);
-  const records = CHANGELOG.slice().sort((a, b) => (a.version < b.version ? 1 : -1));
-  // Newest release open, older ones closed; every topic group starts closed.
-  const [openVer, setOpenVer] = useRemembered('news.ver', records[0] ? [records[0].version] : []);
+  const records = datedUpdates();
+  const keyOf = (r) => r.version + '@' + r.date;
+  // Newest update open, older ones closed; every topic group starts closed.
+  const [openVer, setOpenVer] = useRemembered('news.open', records[0] ? [keyOf(records[0])] : []);
   const [openGroup, setOpenGroup] = useRemembered('news.group', []);
   const flip = (list, set, k) => set(list.includes(k) ? list.filter((x) => x !== k) : list.concat(k));
   return (
     <div className="space-y-4">
       <div>
         <h1 className="text-2xl font-bold">What's New</h1>
-        <p className={`mt-1 ${t.muted}`}>Content version {CONTENT.version}, released {CONTENT.released}. Content is reviewed against open sources. Tap a release or a topic to open it.</p>
+        <p className={`mt-1 ${t.muted}`}>Content version {CONTENT.version}, released {CONTENT.released}. Content is reviewed against open sources. Tap a date or a topic to open it.</p>
       </div>
       <UpdateDue />
       {unread && (
@@ -2734,32 +2754,33 @@ function NewsView() {
         </Card>
       )}
       {records.map((r) => {
-        const isOpen = openVer.includes(r.version);
-        const changes = asList(r.changes);
+        const rk = keyOf(r);
+        const isOpen = openVer.includes(rk);
+        const changes = r.changes;
         const groups = groupChanges(changes);
         return (
-          <div key={r.version} className={`rounded-xl border ${t.card}`}>
-            <button type="button" onClick={() => flip(openVer, setOpenVer, r.version)} aria-expanded={isOpen}
+          <div key={rk} className={`rounded-xl border ${t.card}`}>
+            <button type="button" onClick={() => flip(openVer, setOpenVer, rk)} aria-expanded={isOpen}
               className="w-full text-left p-4 flex items-start gap-2">
               <span className="min-w-0 flex-1">
                 <span className="flex flex-wrap items-center gap-2">
-                  <span className="text-lg font-bold">Version {r.version}</span>
-                  <span className={`text-sm ${t.muted}`}>{r.date}</span>
+                  <span className="text-lg font-bold">{newsDate(r.date)}</span>
+                  <Tag>Version {r.version}</Tag>
                   {isNewer(r.version, state.seenVersion) && <Tag tone="info"><Star size={12} /> New for you</Tag>}
                 </span>
                 <span className={`block mt-0.5 text-sm ${t.muted}`}>
-                  {changes.length ? changes.length + (changes.length === 1 ? ' change' : ' changes') + ' across ' + groups.length + (groups.length === 1 ? ' topic' : ' topics') : 'No changes to individual entries'}
+                  {changes.length ? changes.length + (changes.length === 1 ? ' entry change' : ' entry changes') + ' across ' + groups.length + (groups.length === 1 ? ' topic' : ' topics') : 'No new or changed entries on this date'}
                 </span>
               </span>
               <ChevronDown size={20} aria-hidden="true" className={`shrink-0 mt-1 transition-transform ${t.muted} ${isOpen ? 'rotate-180' : ''}`} />
             </button>
             {isOpen && (
               <div className="px-4 pb-4 -mt-1 space-y-3">
-                {r.summary && <p className="text-base leading-relaxed max-w-[70ch]">{r.summary}</p>}
+                {r.note && <p className="text-base leading-relaxed max-w-[70ch]">{r.note}</p>}
                 {groups.length > 0 && (
                   <div className="space-y-2">
                     {groups.map((g) => {
-                      const gk = r.version + '|' + g.key;
+                      const gk = rk + '|' + g.key;
                       const gOpen = openGroup.includes(gk);
                       return (
                         <div key={g.key} className={`rounded-lg border ${t.card}`}>

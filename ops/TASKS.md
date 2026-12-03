@@ -61,6 +61,8 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 ### Engineer
 - 2026-12-02 · tools/check.mjs now fails when public/app.js is out of date (L33) · Done
 ### Herald
+- 2026-12-03 · What's New dated (P44, owner order): 2026.12 split into 11 dated updates (19 Nov to 3 Dec) from the git history, each with a note; all 588 change rows dated; page shows one dropdown per date with its version, then topics. Branch news-dropdown, preview first · Waiting on owner (push to live)
+- 2026-12-03 · OPEN (standing, P44): add a dated `updates` row and dated `changes` rows in the same push as every live change; check.mjs warns when a live day has no row · Open
 - 2026-11-21 · What's New summary: nine other armies including Malaysia; front-page counts update themselves · Done
 - 2026-11-20 · Front page counts and What's New summary updated for Indonesia (nine armies) · Done
 ### Sentry
@@ -81,6 +83,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-11-21 · Malaysia: 25 new systems with specs and country data, 7 matched to existing cards (Malaysia added to their armies), 23 clips pending review; no clip for 11 systems · Waiting on owner (?review)
 - 2026-11-20 · Indonesia: specs, photos and country data for 24 systems; 36 YouTube clips (oEmbed-checked) added as pending; no clip yet for AV-UCF, Pindad Mo-3, Minibe, AXYS-ISR · Waiting on owner (review clips at ?review)
 ### Commander (owner backlog, 3 Dec 2026 — do when free, each as a preview first)
+- What's New tracking (P44, owner order 3 Dec 2026): each sweep and before each release, confirm check.mjs shows no What's New failure or warning; if it does, task Herald and track to live · Open (standing)
 - More, theme: replace Dark Theme switch + "Follow My Device Setting" with one choice: Theme: Device · Light · Dark · Open
 - My Learning page: progress by part and topic, course % complete, questions due, recent lessons, World armies explored (top of Review or a card on Learn) · Open
 - Core course certificate: finishing Parts 1–4 shows a simple "Fires Atlas Core Course completed" page to screenshot · Open

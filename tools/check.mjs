@@ -302,6 +302,31 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const cf of D.CONFLICTS) { const gone = cf.entries.filter((id) => !ids.has(id)); if (gone.length) warn(`World conflict ${cf.id}: entries not found: ${gone.join(', ')}`); }
 }
 
+// P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,
+// and the newest commit on the branch should not be later than the newest dated update (Herald adds it; Commander tracks).
+{
+  const dated = D.CHANGELOG.filter((r) => asList(r.updates).length);
+  if (!dated.length) fail("What's New: no release has a dated `updates` list (P44) - Herald");
+  for (const r of dated) {
+    const days = new Set(r.updates.map((u) => u.date));
+    for (const u of r.updates) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(u.date || '')) fail(`What's New ${r.version}: update date '${u.date}' is not YYYY-MM-DD (P44)`);
+      if (!u.note) fail(`What's New ${r.version} ${u.date}: update has no note (P44) - Herald`);
+    }
+    const sorted = r.updates.map((u) => u.date).join() === r.updates.map((u) => u.date).sort().reverse().join();
+    if (!sorted) fail(`What's New ${r.version}: updates must be newest first (P44)`);
+    const undated = asList(r.changes).filter((c) => !c.date).length;
+    if (undated) fail(`What's New ${r.version}: ${undated} change row(s) without a date (P44) - Herald`);
+    const orphan = [...new Set(asList(r.changes).filter((c) => c.date && !days.has(c.date)).map((c) => c.date))];
+    if (orphan.length) fail(`What's New ${r.version}: change dates with no update row: ${orphan.join(', ')} (P44) - Herald`);
+  }
+  const newest = dated.flatMap((r) => r.updates.map((u) => u.date)).sort().pop();
+  const { spawnSync } = await import('node:child_process');
+  const g = spawnSync('git', ['log', '-1', '--format=%cd', '--date=short', '--', 'src', 'public'], { cwd: new URL('..', import.meta.url).pathname, encoding: 'utf8' });
+  const last = (g.stdout || '').trim();
+  if (last && newest && last > newest) warn(`What's New: app changed on ${last} but the newest dated update is ${newest} (P44) - Herald adds a row before going live; Commander tracks`);
+}
+
 // L33: the site serves the committed public/app.js, so it must match a fresh build of src/.
 {
   const { spawnSync } = await import('node:child_process');

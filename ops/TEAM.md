@@ -43,7 +43,7 @@ Owner (decides: clips, new armies, Key Insights, merges of new features, rules)
 | World map: globe, regions, army dots and names, Conflicts | `world.js`, `public/world-110m.json` | Cartographer | With each new army or conflict entry; monthly | check.mjs Globe/World failure; army not on the globe; names overlapping; conflict id missing |
 | Map and exercises | `exercises.js` | Liaison | Monthly | army with no exercise links; partial participant list |
 | Compare | `MAIN_ARMY`, `FORCE_ALIASES` in `FiresAtlas.jsx` | Engineer | With each new army | army missing from Compare |
-| Front page, What's New, README | `WelcomeView`, `changelog.js`, `README.md` | Herald | After any learner-facing change | counts or features out of date |
+| Front page, What's New, README | `WelcomeView`, `changelog.js`, `README.md` | Herald (Commander tracks What's New, P44) | After any learner-facing change; dated What's New row with every live push | counts or features out of date; check.mjs What's New failure or warning (live day with no dated row) |
 | Research queue and Desk | `ops/RESEARCH_QUEUE.md`, `ops/research/DESK.json` | Signaller | Weekly | returned prompt still open; Desk out of date |
 | Learner feedback | KV `FEEDBACK` via `/admin/feedback` | Observer | Weekly | unread items |
 | Site, build, Worker, speed | `src/FiresAtlas.jsx`, `public/`, `worker/`, `wrangler.jsonc` | Engineer | Weekly, and after code changes | failed build; stale bundle; console error; bundle +10% |
