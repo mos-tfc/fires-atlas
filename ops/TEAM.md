@@ -35,7 +35,7 @@ Owner (decides: clips, new armies, Key Insights, merges of new features, rules)
 | Developments: News | `developments.js` items | Recce | End of month | `updated` older than 35 days |
 | Developments: Key Insights | `developments.js` insights | Recce, owner approves | End of month (rule 13) | no card for last month |
 | Learn: lessons and exercises | `lessons.js`, `levels.js` | Instructor | Fortnightly, and after each load | new entries not in any lesson; recall-only lessons |
-| Glossary | `glossary.js` | Instructor | With each load | term used in text but not defined |
+| Glossary and tappable acronyms (P47) | `glossary.js`, `ops/ACRONYM_BACKLOG.json` | Instructor (Designer checks, Commander ensures) | With each load; backlog weekly | check.mjs acronym failure; backlog not shrinking |
 | Artillery in Context | `context.js` | Instructor (content), Herald (wording) | Quarterly | dead video or source; empty Did You Know slot |
 | Equipment cards and specs | `equipment_links.js`, `equipment_specs.js` | Armourer | Weekly | system with no specs; unlinked system (check.mjs warning) |
 | Videos | `video_links.js`, `video_meta.js` | Armourer, owner approves | Weekly | system with no clip; clip fails oEmbed; clips waiting at `?review` |

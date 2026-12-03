@@ -302,6 +302,36 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   for (const cf of D.CONFLICTS) { const gone = cf.entries.filter((id) => !ids.has(id)); if (gone.length) warn(`World conflict ${cf.id}: entries not found: ${gone.join(', ')}`); }
 }
 
+// P47: every acronym in learner text is tappable. Letter-only acronyms (2+ capitals) must be a glossary term or alias,
+// or an equipment name. Designations with digits (M109A6, PRC-152) are names, not acronyms. ops/ACRONYM_BACKLOG.json
+// lists the ones already in the app on 3 Dec 2026 that still need a definition (Instructor works it down);
+// any acronym not in it fails, so new content must add its glossary term in the same change (Designer checks, Commander ensures).
+{
+  const known = new Set(); D.GLOSSARY.forEach((g) => [g.term, ...(g.aliases || [])].forEach((k) => known.add(k)));
+  const kitWords = new Set();
+  const addKit = (n) => { kitWords.add(n); String(n).split(/[ /()]+/).forEach((w) => kitWords.add(w)); };
+  Object.keys(D.EQUIPMENT_SPECS).forEach(addKit);
+  Object.values(D.EQUIPMENT_LINKS).forEach((l) => l.forEach((k) => { addKit(k.n); (k.a || []).forEach(addKit); }));
+  const NOT_TERMS = new Set(['US', 'UK', 'USA', 'EU', 'UN', 'SECRET', 'IMMEDIATE', 'FLASH', 'NEWS', 'OK', 'ID', 'OR', 'LAND', 'FIELD', 'CENTER', 'GROUP', 'GATEWAY', 'RED', 'MAX', 'SIMPLE', 'AUDIBLE', 'ROGUE', 'PIONEER', 'EYES', 'SHIELD', 'EUR', 'USD', 'KRW', 'IST', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVIII']);
+  const backlog = new Set(JSON.parse(fs.readFileSync(new URL('../ops/ACRONYM_BACKLOG.json', import.meta.url), 'utf8')).acronyms);
+  const texts = [];
+  for (const e of D.APP_DATA) texts.push([e.id, [e.title, ...asList(e.what), ...asList(e.how), ...asList(e.why)].join(' ')]);
+  for (const c of D.CONFLICTS) texts.push(['conflict ' + c.id, [c.blurb, ...Object.values(c.study || {}).flat().map((r) => (r.h || '') + ' ' + r.t)].join(' ')]);
+  for (const d of D.DEVELOPMENTS.items) texts.push([d.id, [d.headline, ...asList(d.what), ...asList(d.soWhat)].join(' ')]);
+  const unexplained = {};
+  for (const [where, txt] of texts) for (const m of txt.matchAll(/\b[A-Z][A-Z]+(?:-[A-Z]+)*s?\b/g)) {
+    const a = m[0], base = a.replace(/s$/, '');
+    const after = txt.slice(m.index + a.length, m.index + a.length + 2), before = txt[m.index - 1] || '';
+    if (/^[- ]?\d/.test(after) || before === '/' || before === '-') continue; // part of a designation (AN/TPQ-53, PHL-16, M1 HE)
+    if (/\d/.test(a) || known.has(a) || known.has(base) || kitWords.has(a) || kitWords.has(base) || NOT_TERMS.has(a) || NOT_TERMS.has(base)) continue;
+    if (backlog.has(base) || backlog.has(a)) continue;
+    (unexplained[base] = unexplained[base] || []).push(where);
+  }
+  for (const [a, w] of Object.entries(unexplained)) fail(`Acronym "${a}" is not in the glossary (P47): add a glossary term in the same change - Instructor; Designer checks (${w.slice(0, 3).join(', ')})`);
+  for (const a of backlog) if (known.has(a)) warn(`ACRONYM_BACKLOG: "${a}" is now in the glossary; remove it from ops/ACRONYM_BACKLOG.json`);
+  if (backlog.size) warn(`${backlog.size} older acronyms still need glossary terms (ops/ACRONYM_BACKLOG.json) - Instructor`);
+}
+
 // P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,
 // and the newest commit on the branch should not be later than the newest dated update (Herald adds it; Commander tracks).
 {

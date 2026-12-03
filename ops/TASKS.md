@@ -86,6 +86,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-11-21 · Malaysia: 25 new systems with specs and country data, 7 matched to existing cards (Malaysia added to their armies), 23 clips pending review; no clip for 11 systems · Waiting on owner (?review)
 - 2026-11-20 · Indonesia: specs, photos and country data for 24 systems; 36 YouTube clips (oEmbed-checked) added as pending; no clip yet for AV-UCF, Pindad Mo-3, Minibe, AXYS-ISR · Waiting on owner (review clips at ?review)
 ### Commander (owner backlog, 3 Dec 2026 — do when free, each as a preview first)
+- Acronyms tappable (P47, owner order 3 Dec 2026): check.mjs fails on any new unexplained acronym; Instructor works the backlog down weekly; Designer checks before preview; Commander ensures · Open (standing)
 - Look and behaviour (P46, owner order 3 Dec 2026): Designer reviews every learner-facing change before preview and the app weekly; Commander ensures · Open (standing)
 - What's New tracking (P44, owner order 3 Dec 2026): each sweep and before each release, confirm check.mjs shows no What's New failure or warning; if it does, task Herald and track to live · Open (standing)
 - More, theme: replace Dark Theme switch + "Follow My Device Setting" with one choice: Theme: Device · Light · Dark · Open
@@ -100,6 +101,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-12-03 · CONFLICTS: added Israel–Hezbollah and Israel–Iran Missile Exchanges; every conflict carries a case study (`study`); conflict cards show flags only for armies with their own entries · Done (on research-dec3)
 - 2026-12-03 · Created on the owner's order to keep the World map current. Placed all 13 armies (regions, dots, name sides, outlines; Singapore dot only), 8 conflicts. Next: Finland (Europe) with its load · Open
 ### Instructor
+- 2026-12-03 · OPEN (P47, owner order): define the 240 older acronyms in ops/ACRONYM_BACKLOG.json, at least 10 a week, most used first (PLA, NATO, HE, USMC, FM, DA, NCO, EW, HQ, KNDS, MINDEF, SAF, UHF, RAM, GSDF, ITBM, COP, FO, HF, JJOC…); remove each from the list as it is added. Some are not acronyms (Korean place codes, words in capitals): add them to NOT_TERMS in tools/check.mjs instead · Open
 - 2026-12-03 · Lessons batch 1 (Target Acquisition, Digital Fires) LIVE (b0813af). Batch 2 PAUSED: a safety filter stopped the rewrite of the Loitering Munitions lessons. Not retried; waiting on the owner's decision. Technical Fire Direction not started · Waiting on owner
 - 2026-11-25 · Fortnightly review: 7 recall exercises rewritten as scenarios (usa-org-bcd, joint-eq-hades, usa-trn-jfo, les-nk-2020, joint-ttp-rkt-reload, usa-org-sus-maint-levels; Gaza scenario on les-gaza-2023); 153 reciprocal relatedIds added (Singapore back-links removed by Sentry, L18); glossary NALE and MARLE added; entry counts reported (US 312, others 12 to 27); proposals for owner in PR · Waiting on owner (PR)
 - 2026-11-21 · Singapore: 5 lessons, 35 exercises; corrected after Sentry (Primus weight, ST Engineering, Afghanistan question, unit numbers) · Done

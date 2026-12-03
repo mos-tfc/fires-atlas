@@ -31,5 +31,6 @@ Open a pull request listing what you placed or changed, then log it under Cartog
 
 ## Owner preferences you own
 - **P42** (map parts) World is Armies (globe + region chips + tiles), Conflicts, Developments, Key Insights, in that order.
+- **P47** New text you add (entries, news, notes, conflicts) brings its acronyms' glossary terms with it, or asks Instructor in the same change; check.mjs fails otherwise.
 - **P45** Case-study sources: full numbered list under each part; advocacy, blog, opinion, state-media and user-upload sources allowed in case studies only, each labelled; party-to-the-conflict official sources labelled. Entries stay strict.
 - **P43** The globe: drag to spin; under All it keeps spinning (zooming does not stop it; it resumes 1.5 s after a drag); a region turns and zooms to it and shows only its armies; names always shown for armies facing the reader, never overlapping, each on its map side next to its dot, with a leader line if moved; + and − buttons and pinch to zoom; borders simplified, no position implied. Every new army or update reaches the map (Commander ensures).

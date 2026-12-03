@@ -18,6 +18,7 @@ Run checks (exercise answers in range, entry ids valid), open a pull request exp
 
 ## Owner preferences you own
 From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P47** Every acronym in learner text has a glossary term (plain definition, armies, context). Add terms for any new acronym in the same change; each week define at least 10 from ops/ACRONYM_BACKLOG.json (most used first) and remove them from the list.
 - **P13** Every term names the armies that use it (`armies`). It is General (`[]`) only if every army uses it the same way.
 - **P15** One entry per thing. Plurals, spelled-out forms and other spellings are aliases. An abbreviation that means different things in different armies gets one entry giving each meaning.
 - **P16** Spelled-out forms are written as names, in title case (Combined Arms Brigade). Plain-word terms show no repeated line.
