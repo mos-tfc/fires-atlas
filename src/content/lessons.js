@@ -32,21 +32,22 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-org-jfo-tacp",
-        "q": "In the US Army, two different people handle air strikes for a company. Match each to what they may do.",
+        "q": "Match each problem with air strikes to how it is solved.",
         "pairs": [
           [
-            "Joint fires observer (an Army artilleryman)",
-            "Gives the target's location and marks it with a laser"
+            "Clearing an aircraft to attack needs frequent practice with real aircraft",
+            "Specialist controllers do it, not every observer"
           ],
           [
-            "Joint terminal attack controller (an Air Force specialist)",
-            "Clears the aircraft to attack"
+            "The controller may not be with the company",
+            "The observer passes the target's location and laser mark to the controller"
           ],
           [
-            "Company fire support team",
-            "Finds targets and asks for artillery and mortar fire"
+            "A company may be cut off from its battalion",
+            "It carries its own controller, as the US Marines do"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
@@ -112,21 +113,22 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usmc-org-fscc",
-        "q": "Each level has its own fire support team. Match each to its main job.",
+        "q": "Match each problem to how fire support is organised to solve it.",
         "pairs": [
           [
-            "Company fire support team",
-            "Finds targets and asks for fire"
+            "A company needs fire quickly",
+            "Its own team finds targets and asks for fire"
           ],
           [
-            "Battalion fires cell",
-            "Merges the battalion's requests and checks they are safe"
+            "Requests from several companies may clash or be unsafe",
+            "The battalion's fires team merges them and checks them"
           ],
           [
-            "Brigade fires cell",
-            "Plans fire for the whole brigade with the commander of its artillery"
+            "The brigade's fire plan must fit where the guns are",
+            "The commander of the guns also leads fire planning"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -295,22 +297,23 @@ export const LESSONS = [
     "exercises": [
       {
         "type": "match",
-        "entryId": "usa-org-tfc",
-        "q": "Match each US headquarters to what it does.",
+        "entryId": "usa-org-corps-fab",
+        "q": "Match each problem to how long-range fire is handled.",
         "pairs": [
           [
-            "Field artillery brigade",
-            "Fires the corps's long-range rockets"
+            "A target is beyond the division's own guns",
+            "Ask corps, whose rockets can reach it"
           ],
           [
-            "Theatre fires command",
-            "Plans fire support for a whole theatre of war"
+            "The main effort shifts across a wide front",
+            "Rockets held centrally switch to it without moving"
           ],
           [
-            "Multi-domain task force",
-            "Combines long-range missiles with cyber, electronic warfare and space effects"
+            "Enemy command centres sit deep behind the front",
+            "Long-range missiles strike them"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
@@ -392,21 +395,23 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "joint-org-gld",
-        "q": "Match each liaison team to its job.",
+        "q": "Match each problem to how liaison solves it.",
         "pairs": [
           [
-            "Army team in the air operations centre",
-            "Argues for army targets in the air plan"
+            "Army targets must get into the air force's plan",
+            "An army team argues for them inside the air operations centre"
           ],
           [
-            "Army team at an air force wing",
-            "Briefs pilots on the ground situation"
+            "Pilots need to understand the ground situation",
+            "A team briefs them in person at their base"
           ],
           [
-            "Navy and Marine teams in the air operations centre",
-            "Speak for ships and amphibious forces"
+            "Ships and amphibious forces need a voice in the air plan",
+            "Navy and Marine teams sit in the air operations centre too"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "predict",
@@ -557,16 +562,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-ttp-clearance",
-        "q": "Some map measures restrict fire to protect people or places. Which of these does that?",
+        "q": "A hospital lies near an area where the artillery may need to fire. Which measure protects it?",
         "options": [
-          "No-Fire Area",
-          "Coordinated Fire Line",
-          "Fire Support Coordination Line",
-          "Free Fire Area"
+          "Declare a no-fire area around it",
+          "Draw a coordinated fire line beyond it",
+          "Declare a free fire area around it",
+          "Move the guns closer to it"
         ],
         "answer": 0,
-        "why": "A No-Fire Area forbids fire into it. The other three free up fire.",
-        "hint": "Read each name: which one limits fire, rather than freeing it?"
+        "hint": "You want to forbid fire into one place. Which measure does that?",
+        "why": "A no-fire area forbids fire into it. The other measures free up fire rather than restrict it."
       },
       {
         "type": "predict",
@@ -646,21 +651,22 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-ttp-radar",
-        "q": "Match each item to its purpose.",
+        "q": "Match each situation to what the radar should be told to do.",
         "pairs": [
           [
-            "Critical Friendly Zone",
-            "Protects key friendly troops and command posts first"
+            "Key command posts must be protected first",
+            "Give attacks on them the highest priority"
           ],
           [
-            "Call for Fire Zone",
-            "Covers places where enemy guns are expected"
+            "Enemy guns are expected in one area",
+            "Fire back at once on any firing point found there"
           ],
           [
-            "Weapon-locating radar",
-            "Spots incoming shells and works out where they were fired from"
+            "The radar detects incoming shells",
+            "Work out where they were fired from"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
@@ -731,7 +737,8 @@ export const LESSONS = [
           "Plan the strikes",
           "Check the results"
         ],
-        "why": "Each step depends on the one before: no ranking without an aim, no plan without a decision."
+        "why": "Each step depends on the one before: no ranking without an aim, no plan without a decision.",
+        "retired": true
       },
       {
         "type": "choice",
@@ -812,7 +819,8 @@ export const LESSONS = [
             "Observers pass a joint course and stay current",
             "Pilots can trust their target locations"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "predict",
@@ -1072,9 +1080,9 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "addedIn": "2026.12",
-    "title": "Army Radar Platoons and the Sections That Process Targets",
-    "objective": "After this lesson you can name the Army units that hold the radars, say what a Target Processing Section does, and match each specialty to its job.",
-    "intro": "A radar gives a point on a map. People turn it into a target. This lesson covers who holds the radars in the US Army, who processes what they find, and who controls them.",
+    "title": "Who Holds the Radars and Who Checks Their Targets",
+    "objective": "After this lesson you can explain what a weapon-locating radar unit does, why a separate team checks its targets, and how the radars are controlled.",
+    "intro": "A weapon-locating radar spots enemy shells in flight and works out where they were fired from. That gives a point on a map, but people must turn it into a target worth hitting. The US Army is the worked example.",
     "entryIds": [
       "usa-org-tap",
       "usa-org-tps",
@@ -1085,71 +1093,80 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-org-tap",
-        "q": "Under the 2015 baseline, what does the TAP of a BCT direct support field artillery battalion hold?",
+        "q": "What does an artillery target acquisition platoon hold?",
         "options": [
-          "Two AN/TPQ-53 sections and four AN/TPQ-50 teams",
-          "Two AN/TPQ-53 sections and two AN/TPQ-50 teams",
-          "Four AN/TPQ-53 sections and two AN/TPQ-50 teams",
-          "One AN/TPS-80 G/ATOR detachment"
+          "The weapon-locating radars that find enemy guns",
+          "The guns that fire back at enemy artillery",
+          "The drones that carry out strikes",
+          "The trucks that bring up ammunition"
         ],
         "answer": 0,
-        "why": "The battalion TAP has two AN/TPQ-53 sections and four AN/TPQ-50 teams. Two and two is the TAP of a DIVARTY or a Field Artillery Brigade."
+        "hint": "Target acquisition means finding targets. What finds enemy guns?",
+        "why": "The platoon holds the weapon-locating radars. Firing on what they find is the job of the guns."
       },
       {
         "type": "match",
-        "entryId": "usa-org-ta-mos",
-        "q": "Match each Army specialty to its role.",
+        "entryId": "usa-org-tps",
+        "q": "Match each problem to how it is solved.",
         "pairs": [
           [
-            "13R",
-            "Operates and maintains the AN/TPQ-53 and AN/TPQ-50"
+            "Too many radar reports for the guns to act on",
+            "A processing team passes on only checked targets"
           ],
           [
-            "131A",
-            "Warrant officer: TAP Leader and targeting officer"
+            "Several radars must watch one area without gaps",
+            "Each gets an order fixing its site and sector"
           ],
           [
-            "13F",
-            "Forms the Fire Support Teams with manoeuvre units"
-          ],
-          [
-            "13J",
-            "Operates AFATDS in fires cells and FDCs"
+            "Radars spread across brigades lost skill at large-scale fires",
+            "They were brought back under division control"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
         "entryId": "usa-org-tps",
-        "situation": "A DIVARTY radar reports many acquisitions in one hour. Someone must check them against the commander’s priorities and pass on only vetted targets.",
-        "q": "Which element does this?",
+        "situation": "A division's radars report many enemy firing points in one hour.",
+        "q": "Why should someone check radar reports before passing them to the guns?",
         "options": [
-          "The Target Processing Section in the DIVARTY TOC",
-          "The radar section leader alone",
-          "The company Fire Support Team",
-          "The Battlefield Coordination Detachment"
+          "So fire is spent only on real targets that matter to the commander",
+          "So the radar can rest between reports",
+          "Because radars never make mistakes",
+          "To slow the guns down on purpose"
         ],
         "answer": 0,
-        "why": "The Target Processing Section integrates the sensors, keeps the order-of-battle and target files, and passes vetted counterfire targets to the fires cell or delivery units."
+        "hint": "Radars report every firing point they see. Do all of them matter?",
+        "why": "A processing team checks each report against the commander's priorities and passes on only vetted targets, so fire is not wasted."
       },
       {
         "type": "choice",
         "entryId": "usa-org-wlr-control",
-        "q": "Through which order is a radar positioned and given its sector?",
+        "q": "Why does each radar receive a written order setting where it goes and which sector it watches?",
         "options": [
-          "A Radar Deployment Order (RDO)",
-          "An Air Tasking Order",
-          "A Call for Fire",
-          "A Combat Readiness Evaluation"
+          "So the radars together cover every sector without gaps",
+          "So each radar can choose its own targets",
+          "So the radars can transmit all the time",
+          "So the enemy cannot jam them"
         ],
         "answer": 0,
-        "why": "Under ATP 3-09.12, radar missions are executed through Radar Deployment Orders, which coordinate positioning and continuous sector coverage."
+        "hint": "Several radars, one area to watch. What could go wrong without a plan?",
+        "why": "These orders coordinate where each radar sits and which sector it searches, so coverage stays continuous.",
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "usa-org-wlr-control",
-        "q": "Why did the Army begin reactivating DIVARTYs in 2014?",
-        "a": "It recognised that a decade of counterinsurgency had eroded operational-level fires competencies. Modularity, from around 2004, had inactivated the DIVARTYs and left radars spread across BCTs and Fires Brigades."
+        "q": "Why did the US Army bring its radars back under division artillery headquarters from 2014?",
+        "options": [
+          "Years of fighting insurgents had eroded its skill at large-scale fires, and the radars had been spread across brigades",
+          "Brigades had stopped using radars",
+          "Divisions needed the radars for air defence"
+        ],
+        "answer": 0,
+        "hint": "What had the Army been fighting for a decade, and which skills fell away?",
+        "a": "A decade of fighting insurgents had eroded the Army's skill at fires above brigade level, and the radars had been spread across brigades. Division artillery headquarters bring them back under one control.",
+        "why": "A decade of fighting insurgents had eroded the Army's skill at fires above brigade level, and the radars had been spread across brigades. Division artillery headquarters bring them back under one control."
       }
     ]
   },
@@ -1159,95 +1176,101 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "addedIn": "2026.12",
-    "title": "Marine Corps Target Acquisition",
-    "objective": "After this lesson you can say where the Marine Corps keeps its radar personnel, who uses each G/ATOR block, and what an ANGLICO is for.",
-    "intro": "The Marine Corps organises the same task differently: radar people sit at the regiment, and the main radar is shared with the aviation side.",
+    "title": "Another Way to Organise: The US Marine Corps",
+    "objective": "After this lesson you can explain why an army might keep its radar crews in one place and send them out as needed, and why one radar may serve two users.",
+    "intro": "The US Marine Corps does the same job differently. It keeps its radar crews together at the artillery regiment and sends detachments where they are needed, and its main radar is shared with the aviation side.",
     "entryIds": [
       "usmc-org-tap",
       "usmc-org-gator-split",
       "usmc-org-anglico",
       "usmc-org-ta-mos",
-      "usmc-org-mlr"
+      "usmc-org-mlr",
+      "usmc-eq-gator"
     ],
     "exercises": [
       {
         "type": "choice",
         "entryId": "usmc-org-tap",
-        "q": "Where do Marine radar operators (0842) and sensor support Marines (0847) belong?",
+        "q": "The US Marine Corps keeps its radar crews together in one platoon. What does that make easier?",
         "options": [
-          "The Target Acquisition Platoon in the Headquarters Battery of the artillery regiment",
-          "A radar section in each artillery battalion",
-          "The Marine Air Control Squadron",
-          "The rifle company FiST"
+          "Sending out a detachment sized for each task",
+          "Keeping a radar with every battalion at all times",
+          "Avoiding any travel for the crews",
+          "Training each crew separately"
         ],
         "answer": 0,
-        "why": "The Marine Corps centralises radar and sensor personnel at the artillery regiment, in the Target Acquisition Platoon of the Headquarters Battery."
+        "hint": "Central crews can be sent where they are needed.",
+        "why": "The regiment's platoon sends tailored detachments to battalions and task forces as each needs them."
       },
       {
         "type": "scenario",
         "entryId": "usmc-org-tap",
-        "situation": "A Marine Expeditionary Unit is about to deploy and needs a counterfire radar.",
+        "situation": "A small Marine force is about to deploy overseas and needs a radar to find enemy guns.",
         "q": "How does the Marine Corps provide it?",
         "options": [
-          "The regimental Target Acquisition Platoon sends a tailored radar detachment",
-          "The MEU draws on its own permanent radar platoon",
-          "An Army Target Acquisition Battery is attached",
-          "An ANGLICO team brings the radar"
+          "The regiment's platoon sends a radar detachment tailored to the task",
+          "The force uses its own permanent radar platoon",
+          "The Army lends a radar battery",
+          "A liaison team brings a radar"
         ],
         "answer": 0,
-        "why": "The regimental platoon sends tailored radar detachments to artillery battalions, MEUs and independent task forces."
+        "hint": "Where are the radar crews kept, and how do they reach units that need them?",
+        "why": "Because the crews are kept centrally, the regiment can send a detachment sized for each battalion or task force."
       },
       {
         "type": "match",
-        "entryId": "usmc-org-gator-split",
-        "q": "Match each item to its place in the Marine system.",
+        "entryId": "usmc-eq-gator",
+        "q": "One radar design serves both air defence and counter-battery fire. Match each point to what it means.",
         "pairs": [
           [
-            "G/ATOR Block 1",
-            "Marine Air Control Squadrons: air defence and air surveillance"
+            "One design replaces several older radars",
+            "Fewer different radars to field and train on"
           ],
           [
-            "G/ATOR Block 2",
-            "Artillery regiments: weapons locating and counterfire"
+            "The counter-battery version is slow to pack up and set up",
+            "A problem for crews who must move often"
           ],
           [
-            "FSCC",
-            "Where battalion or regimental target reporting ends"
-          ],
-          [
-            "FECC",
-            "Fires coordination at the MAGTF headquarters"
+            "The same design also watches for aircraft",
+            "Air defence and artillery share one radar family"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "match",
         "entryId": "usmc-org-ta-mos",
-        "q": "Match each Marine specialty to its role.",
+        "q": "Match each radar task to why it matters.",
         "pairs": [
           [
-            "0842",
-            "Radar operator"
+            "Surveying the radar onto the same grid as the guns",
+            "Its locations match the guns' map"
           ],
           [
-            "0847",
-            "Meteorology, survey and registration observation"
+            "Working out weather corrections",
+            "Rounds land where they are aimed"
           ],
           [
-            "0803",
-            "Warrant officer who supervises target acquisition sensors"
-          ],
-          [
-            "0861",
-            "Forward observation and calls for fire"
+            "Planning the radar's position",
+            "It sees incoming rounds without being exposed"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "predict",
         "entryId": "usmc-org-anglico",
-        "q": "What is an ANGLICO for, and how big is it?",
-        "a": "Joint or coalition formations that are not Marine tie into Marine and joint fires through it. It is a company of roughly 150 people, with Brigade Platoons, Supporting Arms Liaison Teams of 18 to 20 and Firepower Control Teams of four to seven."
+        "q": "Why does the US Marine Corps keep a special liaison company (ANGLICO)?",
+        "options": [
+          "So units that are not Marines can call on Marine and joint fire support",
+          "To train new Marine radar operators",
+          "To command the Marine artillery regiments"
+        ],
+        "answer": 0,
+        "hint": "Who needs a link into Marine fire support but has none of their own?",
+        "a": "Army and allied formations that are not Marines tie into Marine and joint fires through its liaison and fire control teams.",
+        "why": "Army and allied formations that are not Marines tie into Marine and joint fires through its liaison and fire control teams."
       }
     ]
   },
@@ -1258,8 +1281,8 @@ export const LESSONS = [
     "order": 3,
     "addedIn": "2026.12",
     "title": "The Radars and Other Sensors",
-    "objective": "After this lesson you can describe the AN/TPQ-53 and the AN/TPQ-50, and say which to use for a given threat.",
-    "intro": "Two radars do most of the Army’s weapon locating. One reaches far in one direction or less far all round. The other is small and watches all round at short range.",
+    "objective": "After this lesson you can explain the difference between a large radar that sees far and a small radar that watches all round at short range, and when each fits.",
+    "intro": "Two kinds of radar do most of the work of finding enemy guns. A large one sees far in one direction, or less far all round. A small one watches all round at short range. Other sensors listen instead. The US is the worked example.",
     "entryIds": [
       "usa-eq-tpq53",
       "usa-eq-tpq50",
@@ -1271,61 +1294,73 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-eq-tpq53",
-        "q": "What crew and vehicles does an AN/TPQ-53 need?",
+        "q": "A large weapon-locating radar sees much further than a small one. What does it need in return?",
         "options": [
-          "A crew of 5 and two FMTV trucks",
-          "Two MTVRs and one HMMWV",
-          "One operator and a tripod",
-          "A crew of 12 and four trucks"
+          "A larger crew and two trucks",
+          "Nothing more than a small radar needs",
+          "A satellite link for every detection",
+          "An aircraft to carry it each day"
         ],
         "answer": 0,
-        "why": "The AN/TPQ-53 has a crew of 5 on two FMTV trucks. Two MTVRs and a HMMWV carry the Marine G/ATOR."
+        "hint": "Think about size. What comes with a bigger radar?",
+        "why": "The large AN/TPQ-53 needs a crew of five and two trucks; the small AN/TPQ-50 can be set on a tripod by a light team."
       },
       {
         "type": "choice",
         "entryId": "usa-eq-tpq50",
-        "q": "Which description fits the AN/TPQ-50?",
+        "q": "What is a small radar that watches all round, such as the AN/TPQ-50, best for?",
         "options": [
-          "L-band, 360 degrees, out to 10 km",
-          "X-band, 90-degree sector, out to 24 km",
-          "90 or 360 degrees, out to 100 km against rockets",
-          "Acoustic, no emissions, 10 × 20 km sector"
+          "Mortar and short-range rocket fire from any direction",
+          "Heavy rockets fired from 100 km away",
+          "Tracking aircraft at high altitude",
+          "Finding enemy radios"
         ],
         "answer": 0,
-        "why": "The AN/TPQ-50 works in the L-band, scans 360 degrees and reaches 10 km."
+        "hint": "Small and all-round: think close, and from any side.",
+        "why": "It watches all the way round out to about 10 km, so it suits close mortar and rocket threats, but it is of little use against long-range guns."
       },
       {
         "type": "scenario",
         "entryId": "usa-eq-tpq53",
-        "situation": "Heavy rockets are expected from one known direction at long range.",
-        "q": "How should the AN/TPQ-53 section search?",
+        "situation": "Heavy rockets are expected from one known direction, a long way off.",
+        "q": "How should the large radar search?",
         "options": [
-          "A 90-degree sector, which reaches far further than 360-degree mode",
-          "A full 360 degrees, which reaches furthest",
-          "Hand the task to an AN/TPQ-50",
-          "Friendly Mode"
+          "Watch one narrow sector, which reaches much further than watching all round",
+          "Watch all round, which reaches furthest",
+          "Hand the task to the small all-round radar",
+          "Stay switched off until the rockets land"
         ],
         "answer": 0,
-        "why": "In 90-degree mode the radar is demonstrated to 100 km against rockets. In 360-degree mode the demonstrated ranges stop at 15 to 20 km."
+        "hint": "Focusing on one direction, or spreading out: which reaches further?",
+        "why": "Watching one sector, the radar has been shown to reach 100 km against rockets; watching all round, only about 15 to 20 km."
       },
       {
         "type": "choice",
-        "entryId": "usa-eq-tpq53",
-        "q": "How many AN/TPQ-53 systems are in the programme of record?",
+        "entryId": "usa-eq-acoustic",
+        "q": "Some sensors find guns by sound instead of radar. What is their big advantage?",
         "options": [
-          "189",
-          "45",
-          "57",
-          "115"
+          "They give off no signal, so the enemy cannot find them by it",
+          "They work best in strong wind",
+          "They see further than any radar",
+          "They locate every kind of round perfectly"
         ],
         "answer": 0,
-        "why": "The programme of record is 189 systems. 45, cut from 57, is the G/ATOR plan."
+        "hint": "A radar transmits. What does a microphone do?",
+        "why": "Acoustic sensors only listen, so they suit strict radio silence. Wind and weather have always limited their accuracy."
       },
       {
         "type": "predict",
-        "entryId": "usa-eq-tpq53",
-        "q": "The FY2014 operational test found the AN/TPQ-53 suitable. What did it find the radar was not, and why?",
-        "a": "Not operationally effective, and not survivable against persistent cyber threats. DOT&E cited reliability shortfalls, excessive false target rates and suspected radar-to-radar interference."
+        "entryId": "usa-eq-radar-cuas",
+        "q": "Artillery radars are now also used to watch for drones and aircraft. Why do analysts favour upgrading these radars instead of buying separate drone radars?",
+        "options": [
+          "Upgrading radars that already do several jobs is a better path than adding single-purpose ones",
+          "Drones are easier to find than shells",
+          "Air forces no longer have radars of their own"
+        ],
+        "answer": 0,
+        "hint": "Which is easier to field: a new radar for every job, or one radar doing more jobs?",
+        "a": "A 2021 analysis argues that software upgrades to radars that already do several jobs are a better path than fielding separate single-purpose drone radars.",
+        "why": "A 2021 analysis argues that software upgrades to radars that already do several jobs are a better path than fielding separate single-purpose drone radars."
       }
     ]
   },
@@ -1335,9 +1370,9 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "addedIn": "2026.12",
-    "title": "The Army Restructures, and Outside Sensors Join In",
-    "objective": "After this lesson you can say what ARSTRUC 2025–2029 removed from brigades, what Transformation in Contact added, and where outside sensors join the artillery picture.",
-    "intro": "The Army is moving target acquisition back towards the division. Its own radars only see rounds in flight, so the rest of the picture comes from joint and intelligence sources.",
+    "title": "Where the Sensors Sit Now",
+    "objective": "After this lesson you can explain why the US Army moved artillery and sensors from brigades up to divisions, what brigades received instead, and where outside sensors join in.",
+    "intro": "Armies keep deciding at which level to hold their sensors and guns. The US Army has recently moved them up to the division and given brigades small drones instead. Radars only see rounds in flight, so other sensors fill in the rest of the picture.",
     "entryIds": [
       "usa-org-arstruc-tic",
       "usa-org-tab-1cd",
@@ -1349,71 +1384,80 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-org-arstruc-tic",
-        "q": "What do manoeuvre brigades lose under ARSTRUC 2025–2029?",
+        "q": "Why did US manoeuvre brigades lose their own artillery battalions and drones in the latest restructure?",
         "options": [
-          "Organic field artillery battalions, cavalry squadrons, military intelligence companies, and Shadow and Raven",
-          "Their fires cells and Fire Support Teams",
-          "Their AN/TPQ-50 radars only",
-          "Their mortars and anti-tank weapons"
+          "The division became the main fighting formation, so those units moved up to it",
+          "Brigades no longer fight",
+          "Drones were banned",
+          "Artillery was replaced by aircraft"
         ],
         "answer": 0,
-        "why": "Divisions become the principal warfighting formation. Brigades lose organic field artillery battalions, cavalry squadrons, brigade military intelligence companies, and Shadow and Raven UAS."
+        "hint": "Which level did the Army make its main fighting formation?",
+        "why": "Under the 2025–2029 restructure, divisions replace brigades as the main warfighting formation, so artillery, cavalry, intelligence and drones move up."
       },
       {
         "type": "predict",
         "entryId": "usa-org-arstruc-tic",
-        "q": "What did Transformation in Contact brigades field to cover the gap, and who synchronises the LASSO strikes?",
-        "a": "Battalion-level LUS platoons, brigade UAS platoons, Recon and Strike Companies and LASSO loitering munition teams. Field Artillery Targeting Officers (131A) synchronise LASSO deep strikes through the brigade fires cell."
+        "q": "What did the Army give some brigades to make up for what they lost?",
+        "options": [
+          "Platoons of low-cost drones, strike companies and loitering munition teams",
+          "More towed guns and larger radars",
+          "Extra aircraft from the air force"
+        ],
+        "answer": 0,
+        "hint": "Think small and cheap, able both to find and to strike.",
+        "a": "Platoons of low-cost drones, reconnaissance and strike companies, and loitering munition teams, linked into the brigade fires cell.",
+        "why": "Platoons of low-cost drones, reconnaissance and strike companies, and loitering munition teams, linked into the brigade fires cell."
       },
       {
         "type": "choice",
         "entryId": "usa-org-mdc",
-        "q": "How was Multi-Domain Command Europe formed on 11 July 2025?",
+        "q": "What do the new US multi-domain commands combine?",
         "options": [
-          "By merging the 56th Artillery Command with the 2nd MDTF",
-          "By renaming the 7th Infantry Division",
-          "By activating the 4th MDTF at Fort Carson",
-          "By reactivating the 1st Cavalry Division Artillery"
+          "Long-range missile units with cyber and surveillance specialists",
+          "Infantry and tank battalions",
+          "Helicopter and transport squadrons",
+          "Medical and engineer units"
         ],
         "answer": 0,
-        "why": "The Army merged the reactivated 56th Artillery Command with the 2nd MDTF. The 7th Infantry Division is Multi-Domain Command Pacific."
+        "hint": "Multi-domain means more than one kind of effect.",
+        "why": "They combine long-range fires battalions with cyber and surveillance personnel to strike deep targets.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "joint-org-ta-external",
-        "situation": "A division headquarters must clear a joint fire quickly. Fires, airspace, intelligence and the Air Force all have a say.",
-        "q": "Which element brings them together in one place?",
+        "situation": "A division must clear a joint strike quickly. Fires, airspace, intelligence and the air force all have a say.",
+        "q": "Why put fires, airspace, intelligence and air force staff together in one cell at division?",
         "options": [
-          "The JAGIC",
-          "The Battlefield Coordination Detachment",
-          "A Tactical Air Control Party",
-          "The Target Acquisition Platoon"
+          "So a joint strike can be cleared quickly in one place",
+          "To save space in the headquarters",
+          "So each can block the others",
+          "Because the air force commands the division"
         ],
         "answer": 0,
-        "why": "The Joint Air-Ground Integration Center puts fires, airspace, intelligence and the Air Force ASOC in one place at division, to clear joint fires and fuse air and ground target streams."
+        "hint": "How many separate places would a strike need clearing in otherwise?",
+        "why": "Putting them in one place lets the division clear joint fires quickly and combine air and ground target reports."
       },
       {
         "type": "match",
         "entryId": "joint-org-ta-external",
-        "q": "Match each element to where it works.",
+        "q": "Match each problem to how it is solved.",
         "pairs": [
           [
-            "JAGIC",
-            "Division headquarters"
+            "Radars only see rounds in flight",
+            "Outside sensors fill in deep targets"
           ],
           [
-            "TACP",
-            "With manoeuvre units below division"
+            "Fewer air force controllers are forward",
+            "Army observers and clearance at division fill the gap"
           ],
           [
-            "BCD",
-            "Inside the Air Force Air Operations Center"
-          ],
-          [
-            "GLD and RLD",
-            "At flying and ISR wings"
+            "Air and ground target reports arrive separately",
+            "A joint cell at division combines them"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       }
     ]
   },
@@ -1424,8 +1468,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Putting a Radar to Work",
-    "objective": "After this lesson you can explain the three radar modes, choose a radar site, and put the cueing sequence in order.",
-    "intro": "A radar that transmits can be found. This lesson follows a radar from the choice of site to the moment it switches off again.",
+    "objective": "After this lesson you can explain the three things a radar can look for, how its site is chosen, and why it only transmits when told.",
+    "intro": "A radar that transmits can be found and hit. This lesson follows a radar from choosing its site to switching off again. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-radar-modes",
       "usa-ttp-radar-site",
@@ -1438,38 +1482,48 @@ export const LESSONS = [
         "q": "Match each radar mode to what it does.",
         "pairs": [
           [
-            "Hostile Mode",
-            "Finds the enemy point of origin and predicts the point of impact"
+            "Hostile mode",
+            "Finds where enemy rounds were fired from and where they will land"
           ],
           [
-            "Friendly Mode",
-            "Tracks outgoing rounds for registration"
+            "Friendly mode",
+            "Tracks your own rounds to check your guns' aim"
           ],
           [
-            "Sense and Warn",
-            "Warns friendly forces of incoming rounds"
+            "Sense and warn",
+            "Warns friendly troops that rounds are coming in"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "order",
         "entryId": "usa-ttp-cueing",
-        "q": "Put the cueing sequence in order.",
+        "q": "Put the steps of switching a radar on and off in order.",
         "steps": [
-          "The cueing criteria are met",
-          "The cueing agent orders the radar section to radiate",
-          "The operator activates the transmitter in the assigned sector",
-          "The radar acquires the incoming rounds",
-          "The operator computes the point of origin and sends it to the fires cell",
-          "The radar ceases emissions"
+          "The conditions for switching on are met",
+          "The cueing agent orders the radar to transmit",
+          "The operator transmits in the assigned sector",
+          "The radar picks up the incoming rounds",
+          "The operator works out the firing point and sends it to the fires cell",
+          "The radar stops transmitting"
         ],
-        "why": "The radar transmits only when a cueing agent orders it, and stops as soon as the target data has gone to the fires cell."
+        "why": "The radar transmits only when ordered, and stops as soon as the target data has gone to the fires cell.",
+        "retired": true
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-cueing",
         "q": "Why does a radar not transmit all the time?",
-        "a": "Continuous transmission invites signals intelligence direction finding and counterfire. Cueing keeps the radar silent until there is something to find."
+        "options": [
+          "A transmitting radar can be found by the enemy and fired on",
+          "Transmitting wears the radar out within hours",
+          "Radars may only transmit at night"
+        ],
+        "answer": 0,
+        "hint": "What can the enemy do with a signal it detects?",
+        "a": "Continuous transmission lets the enemy find the radar by its signal and fire on it. Cueing keeps it silent until there is something to find.",
+        "why": "Continuous transmission lets the enemy find the radar by its signal and fire on it. Cueing keeps it silent until there is something to find."
       },
       {
         "type": "scenario",
@@ -1477,25 +1531,27 @@ export const LESSONS = [
         "situation": "A section leader finds a position behind a high ridge. The ridge hides the radar from every enemy observer.",
         "q": "What must the section leader check before accepting it?",
         "options": [
-          "That the crest does not create an excessive masking angle that blocks incoming rounds from early detection",
+          "That the ridge does not block the radar's view of incoming rounds",
           "That the ridge is high enough to stop all radar energy",
-          "That the position is at least 1 km from any road",
-          "That the radar can see the friendly gun line"
+          "That the position is close to a road",
+          "That the radar can see the friendly guns"
         ],
         "answer": 0,
-        "why": "Terrain should mask the emitter from ground observation and line-of-sight jamming, but an excessive masking angle blocks incoming projectile arcs from early detection."
+        "hint": "A ridge can hide the radar, but what else might it hide?",
+        "why": "Terrain should hide the radar from the enemy, but a ridge that is too high blocks the incoming rounds from early detection."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-radar-site",
-        "q": "Why is the radar surveyed onto a common grid with the firing batteries?",
+        "q": "Why must the radar and the guns use exactly the same map grid?",
         "options": [
-          "It is an essential prerequisite for accurate massed counterfire",
-          "It lets the radar transmit continuously",
-          "It removes the need for radar zones",
-          "It hides the radar from jamming"
+          "So the location the radar reports is the place the guns hit",
+          "So the radar can transmit all the time",
+          "So radar zones are not needed",
+          "So the radar cannot be jammed"
         ],
         "answer": 0,
+        "hint": "If two maps disagree by 100 metres, where do the shells land?",
         "why": "If the radar and the guns are not on the same grid, the location the radar gives is not the location the guns fire at."
       }
     ]
@@ -1507,8 +1563,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Zones, Coverage and Jamming",
-    "objective": "After this lesson you can choose the right radar zone for a task, explain why radars work in pairs, and recognise the signs of jamming.",
-    "intro": "A radar sees more than anyone can act on. Zones tell it what matters. Pairs of radars keep the watch unbroken.",
+    "objective": "After this lesson you can choose the right radar zone for a task, explain why radars work in pairs, and recognise signs of jamming.",
+    "intro": "A radar sees more than anyone can act on. Zones set in its computer tell it what matters most, and radars work in pairs so the watch never breaks. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-radar-zones",
       "usa-ttp-multi-radar",
@@ -1518,29 +1574,26 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-ttp-radar-zones",
-        "q": "Match each zone or boundary to its function.",
+        "q": "Match each situation to what the radar should be told to do.",
         "pairs": [
           [
-            "CFZ",
-            "Friendly area needing priority protection"
+            "Your own guns keep showing up as targets",
+            "Ignore that area"
           ],
           [
-            "CFFZ",
-            "Enemy area from which acquisitions call for immediate counterfire"
+            "You want to learn the enemy's habits without firing",
+            "Watch and record only"
           ],
           [
-            "ATIZ",
-            "Enemy area watched mainly for intelligence"
+            "A friendly area must be protected first",
+            "Give attacks on it top priority"
           ],
           [
-            "CZ",
-            "Area from which the radar is prohibited from reporting"
-          ],
-          [
-            "CSB",
-            "Boundary that sets search responsibility between sensors"
+            "Two radars cover the same ground",
+            "Split who searches where"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
@@ -1548,45 +1601,56 @@ export const LESSONS = [
         "situation": "A friendly battery fires often, and the radar keeps reporting it as a target.",
         "q": "Which zone solves this?",
         "options": [
-          "A Censor Zone over the battery",
+          "A censor zone over the battery",
           "A Critical Friendly Zone over the battery",
           "A Call for Fire Zone over the battery",
-          "An Artillery Target Intelligence Zone over the battery"
+          "A target intelligence zone over the battery"
         ],
         "answer": 0,
-        "why": "A Censor Zone prohibits the radar from reporting acquisitions from that area. It suppresses friendly clutter and false targets."
+        "hint": "Your own guns keep showing up. Which zone tells the radar to ignore an area?",
+        "why": "A censor zone stops the radar reporting from that area, which removes false targets from friendly guns."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-multi-radar",
-        "q": "What does automated RAM Warn require under ATP 3-09.12?",
+        "q": "Why do radars overlap their search sectors?",
         "options": [
-          "Two or more sensors acquiring the same incoming round at the same time",
-          "One AN/TPQ-53 in 360-degree mode",
-          "A Critical Friendly Zone and a Censor Zone",
-          "Visual confirmation by a drone"
+          "To remove blind spots behind hills and allow automatic warnings",
+          "To use less power",
+          "To confuse the enemy about which radar is real",
+          "So each radar can switch off for good"
         ],
         "answer": 0,
-        "why": "Two or more sensors must acquire the same round at the same time before the alert goes out through FAAD, the ADAM element and AMDWS."
+        "hint": "What can one radar not see that two could?",
+        "why": "Overlapping sectors remove dead space behind hills, and automatic incoming-fire warnings need two sensors to see the same round."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-multi-radar",
-        "q": "Why do paired radars stagger their radiation and displacement?",
-        "a": "So one radar keeps watch on the sector while the second relocates, cools or is maintained. Coverage stays unbroken while each radar still moves to survive."
+        "q": "Why do paired radars take turns to transmit and to move?",
+        "options": [
+          "So one radar keeps watching while the other moves, cools or is repaired",
+          "So both can move at the same moment and confuse the enemy",
+          "So the enemy thinks there is only one radar"
+        ],
+        "answer": 0,
+        "hint": "If both moved at once, what would happen to the watch?",
+        "a": "One radar keeps watch on the sector while the other relocates, cools or is maintained, so coverage never breaks while each still moves to survive.",
+        "why": "One radar keeps watch on the sector while the other relocates, cools or is maintained, so coverage never breaks while each still moves to survive."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-jamming-signs",
-        "q": "Which is an indication of jamming listed in ATP 3-09.12?",
+        "q": "Which of these on the radar screen suggests the radar is being jammed?",
         "options": [
-          "A vertical azimuth strobe line on the operator screen",
+          "A strobe line and many short-lived false tracks",
           "A slow fall in generator output",
           "A single long track that does not end",
           "Loss of the GPS position"
         ],
         "answer": 0,
-        "why": "The indications are a vertical azimuth strobe line, jam strobe printouts, the interference indicator lighting up, and multiple short-duration phantom tracks."
+        "hint": "Jamming fills the screen with things that are not real.",
+        "why": "The signs listed are a strobe line, jam printouts, the interference light, and many short phantom tracks."
       }
     ]
   },
@@ -1597,8 +1661,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Training the People",
-    "objective": "After this lesson you can state how long the confirmed courses last and how radar crews stay certified.",
-    "intro": "Sensors are only as good as the crews. Both services train at Fort Sill and then keep crews current through tables and timed events.",
+    "objective": "After this lesson you can explain how radar crews stay ready, and weigh what is hard to train in sensor specialists.",
+    "intro": "Sensors are only as good as their crews. The US trains both its Army and Marine Corps artillery at one school, then keeps crews current with regular tests. Some weaknesses remain.",
     "entryIds": [
       "usa-trn-ta-pipelines",
       "usa-trn-radar-cert",
@@ -1609,54 +1673,66 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-trn-ta-pipelines",
-        "q": "Match each course to its length.",
+        "q": "Match each US training choice to what it gives.",
         "pairs": [
           [
-            "131A Warrant Officer Basic Course",
-            "30 weeks"
+            "One school for Army and Marine artillery",
+            "A shared standard in gunnery and sensors"
           ],
           [
-            "Joint Fires Observer course",
-            "2 weeks"
+            "Marine radar skills refreshed every three months",
+            "Crews stay current before readiness checks"
           ],
           [
-            "USMC TACP course",
-            "5 weeks"
+            "Weekly digital readiness tracking",
+            "Shows how fast each team really works"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
         "entryId": "usa-trn-ta-pipelines",
-        "q": "Where does target acquisition training for both services centre?",
+        "q": "Why train both services' artillery at the same school?",
         "options": [
-          "Fort Sill, Oklahoma",
-          "Nellis AFB, Nevada",
-          "Camp Lejeune, North Carolina",
-          "Fort Leavenworth, Kansas"
+          "It gives both a common standard in gunnery and sensors",
+          "Ammunition is cheaper there",
+          "Only one place has radars",
+          "It removes the need for unit training"
         ],
         "answer": 0,
-        "why": "Fort Sill is the home of the Fires Center of Excellence. Nellis, Coronado and Camp Lejeune add joint fires and expeditionary schools."
+        "hint": "What do two services gain from learning the same way?",
+        "why": "Training Army and Marine artillery in one place gives both services a common technical baseline."
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-radar-cert",
-        "situation": "A Marine radar operator last performed the required radar events five months ago. The unit’s Combat Readiness Evaluation is next month.",
+        "situation": "A Marine radar operator last practised the required radar skills five months ago. The unit's readiness check is next month.",
         "q": "What is the problem?",
         "options": [
-          "The events must be sustained every three months, so the operator is out of currency",
-          "Nothing: the events are annual",
+          "The skills must be refreshed every three months, so the operator is out of date",
+          "Nothing: the skills are refreshed once a year",
           "The operator must repeat the whole basic course",
-          "Only the regiment’s warrant officer needs to be current"
+          "Only the officer needs to be current"
         ],
         "answer": 0,
-        "why": "NAVMC 3500.7 events are sustained on a strict three-month interval before unit Combat Readiness Evaluations."
+        "hint": "How often must these skills be practised?",
+        "why": "Marine radar skills must be practised every three months before a unit readiness check.",
+        "retired": true
       },
       {
         "type": "predict",
-        "entryId": "usa-trn-radar-cert",
-        "q": "Under which publication do Army 13R radar sections qualify, and up to which table?",
-        "a": "Chapter 5 of TC 3-09.8, progressing to Radar Table IV (Radar Operations)."
+        "entryId": "usa-trn-ta-critiques",
+        "q": "Soldiers can learn to fly a drone in days. Why is that not enough to make them good at finding targets?",
+        "options": [
+          "Judging what a sensor shows takes years of experience to build",
+          "Drones are too difficult to fly",
+          "Targets are always easy to recognise"
+        ],
+        "answer": 0,
+        "hint": "Flying is one skill. What is the other?",
+        "a": "Basic drone flight is quick to learn, but tactical judgement about what a sensor shows has taken three to seven years of experience to build, and cannot easily be compressed.",
+        "why": "Basic drone flight is quick to learn, but tactical judgement about what a sensor shows has taken three to seven years of experience to build, and cannot easily be compressed."
       }
     ]
   },
@@ -1667,8 +1743,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Trade-Offs: Accuracy, Survival and Mobility",
-    "objective": "After this lesson you can compare radar accuracy in the two search modes and explain why moving quickly matters more for a counterfire radar than for an air-defence radar.",
-    "intro": "No radar does everything. Wide coverage costs accuracy, transmitting costs safety, and a radar that does many jobs may be slow to move.",
+    "objective": "After this lesson you can weigh radar accuracy against coverage, explain when a drone must confirm a radar's target, and why moving fast matters most for counter-battery radars.",
+    "intro": "No radar does everything. Watching all round costs accuracy, transmitting costs safety, and a radar that does many jobs may be slow to move. The US radars are the worked example.",
     "entryIds": [
       "usa-ttp-poi-accuracy",
       "usa-ttp-crosscue",
@@ -1680,54 +1756,73 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-ttp-poi-accuracy",
-        "q": "What is the demonstrated point-of-origin accuracy of the AN/TPQ-53 in 90-degree mode?",
+        "q": "A radar's location error is stated as a share of the range. What does that mean for a firing point 30 km away?",
         "options": [
-          "20–30 m, or 0.2–0.3% of range",
-          "50–75 m, or 0.5–1.0% of range",
-          "0–6 m",
-          "About 200 m"
+          "The error is larger than for one 10 km away",
+          "The error is the same at any range",
+          "The error shrinks with distance",
+          "Range has no effect on accuracy"
         ],
         "answer": 0,
-        "why": "20–30 m or 0.2–0.3% of range. The wider figure belongs to 360-degree mode, and 0–6 m is TLE Category I."
+        "hint": "If the error is a percentage of the range, what happens as the range grows?",
+        "why": "Radar error grows with range: at 30 km, even 0.2% of the range is 60 metres."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-poi-accuracy",
-        "q": "What happens to AN/TPQ-53 accuracy when it changes from a 90-degree sector to 360 degrees?",
-        "a": "It gets worse: from 20–30 m (0.2–0.3% of range) to 50–75 m (0.5–1.0% of range)."
+        "q": "What does a radar give up when it watches all round instead of one sector?",
+        "options": [
+          "Accuracy and reach, in return for seeing every direction",
+          "Nothing: watching all round is better in every way",
+          "The ability to see mortar rounds"
+        ],
+        "answer": 0,
+        "hint": "Spreading attention wider has a price.",
+        "a": "It gives up accuracy and reach. The AN/TPQ-53's error grows from 20–30 metres to 50–75 metres when it watches all round.",
+        "why": "It gives up accuracy and reach. The AN/TPQ-53's error grows from 20–30 metres to 50–75 metres when it watches all round."
       },
       {
         "type": "scenario",
         "entryId": "usmc-eq-gator",
-        "situation": "A Marine artillery counterfire section with G/ATOR Block 2 expects to move many times a day.",
-        "q": "Which test finding matters most to this section?",
+        "situation": "A Marine counter-battery radar section expects to move many times a day.",
+        "q": "Which test finding matters most to it?",
         "options": [
-          "Block 2 failed its displacement and emplacement time requirements",
-          "Block 1 could not track aircraft",
-          "The radar needs a crew of 5 and two FMTV trucks",
-          "It can only search a 90-degree sector"
+          "The ground version failed its time limits for moving and setting up",
+          "The air version could not track aircraft",
+          "It needs two trucks and a utility vehicle",
+          "It can only watch one sector"
         ],
         "answer": 0,
-        "why": "DOT&E reported that Block 2 failed its displace and emplace time requirements in the FY18 operational assessment. The radar also needs two MTVRs and a HMMWV."
+        "hint": "What does a section that moves often care about most?",
+        "why": "Testing found the counter-battery version too slow to pack up and set up, a serious limit for a section that must move often."
       },
       {
         "type": "choice",
-        "entryId": "usmc-eq-gator",
-        "q": "How many G/ATOR systems are planned?",
+        "entryId": "usa-ttp-crosscue",
+        "q": "When should a drone check a radar's location before firing?",
         "options": [
-          "45, cut from 57",
-          "189",
-          "57, raised from 45",
-          "115"
+          "When the target is a gun that moves quickly, a hardened launcher or possibly a decoy",
+          "Never, because radar locations are exact",
+          "Only when firing at night",
+          "Only for mortar fire"
         ],
         "answer": 0,
-        "why": "45 systems are planned, cut from 57. 189 is the AN/TPQ-53 programme of record."
+        "hint": "Area fire on a large target, or a precise strike on something that may move or be fake?",
+        "why": "Raw radar locations are good enough for area fire, but guns that move fast, hardened launchers and decoys need visual confirmation."
       },
       {
         "type": "predict",
         "entryId": "usmc-eq-gator",
-        "q": "Why is a slow displace and emplace time a more serious limit for artillery than for air defence?",
-        "a": "Artillery counterfire sections must move far more often than air-defence sites."
+        "q": "Why is slowness in packing up and setting up worse for a counter-battery radar than for an air defence radar?",
+        "options": [
+          "Counter-battery radars must move far more often than air defence radars",
+          "Air defence radars never move",
+          "Counter-battery radars are heavier"
+        ],
+        "answer": 0,
+        "hint": "Which radar is hunted by enemy guns after every detection?",
+        "a": "Counter-battery radar sections must move far more often than air defence sites.",
+        "why": "Counter-battery radar sections must move far more often than air defence sites, so every minute spent packing up or setting up matters more."
       }
     ]
   },
@@ -1738,8 +1833,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "What the Wars Showed",
-    "objective": "After this lesson you can describe what Iraq and Afghanistan changed in US radar equipment and manning, and how Ukraine and Nagorno-Karabakh differ from that experience.",
-    "intro": "Two decades of base defence shaped the equipment. The wars since 2020 changed the problem: the gun has moved before the reply arrives.",
+    "objective": "After this lesson you can explain how defending fixed bases shaped US radars, and why recent wars made firing back after the enemy fires too slow.",
+    "intro": "Two decades of defending fixed bases shaped US radars. The wars since 2020 changed the problem: the enemy gun has often moved before the reply lands.",
     "entryIds": [
       "les-ta-iraq-afghanistan",
       "les-ta-ukraine",
@@ -1749,48 +1844,60 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "les-ta-iraq-afghanistan",
-        "q": "When was the EQ-36, later the AN/TPQ-53, urgently fielded to Iraq and Afghanistan?",
+        "q": "What kind of threat shaped US radar equipment in Iraq and Afghanistan?",
         "options": [
-          "October 2010",
-          "September 2011",
-          "December 2015",
-          "October 2026"
+          "Mortar and rocket fire on fixed bases, and sniper ambushes",
+          "Large tank armies",
+          "Long-range ballistic missiles",
+          "Enemy aircraft"
         ],
         "answer": 0,
-        "why": "It was fielded in October 2010 as a Quick Reaction Capability. The formal designation came in September 2011 and Full-Rate Production in December 2015."
+        "hint": "The troops lived in bases. What was fired at them?",
+        "why": "The campaigns drove new equipment against indirect fire on static bases and sniper ambushes."
       },
       {
         "type": "choice",
         "entryId": "les-ta-iraq-afghanistan",
-        "q": "What did the Marine Corps do with its 0842 radar operator specialty between 2002 and 2007?",
+        "q": "Which kind of sensor did US forces add to find snipers?",
         "options": [
-          "Doubled it",
-          "Halved it",
-          "Merged it with 0847",
-          "Moved it to the aviation element"
+          "Acoustic shooter locators",
+          "Long-range air surveillance radars",
+          "Weather balloons",
+          "Satellite cameras"
         ],
         "answer": 0,
-        "why": "The Marine Corps was temporarily forced to double its 0842 specialty."
+        "hint": "A shot makes a sound. What could listen for it?",
+        "why": "Acoustic shooter locators such as Boomerang were introduced in Iraq and Afghanistan.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "les-ta-iraq-afghanistan",
-        "situation": "A static base is hit by mortars fired from close range and from any direction.",
-        "q": "Which equipment did the campaigns expand for this problem?",
+        "situation": "A fixed base is hit by mortars fired from close range and from any direction.",
+        "q": "Which kind of radar did the campaigns add for this?",
         "options": [
-          "Man-portable AN/TPQ-48 and AN/TPQ-50 counter-mortar radars",
-          "The AN/TPQ-37 long-range radar",
-          "Sound-ranging sets",
-          "The AN/MPQ-4A mortar locator"
+          "Small, portable radars that watch all round",
+          "A long-range radar that watches one sector",
+          "Weather radars",
+          "Older mortar locators from the Cold War"
         ],
         "answer": 0,
-        "why": "The campaigns expanded the man-portable AN/TPQ-48 and AN/TPQ-50 Lightweight Counter Mortar Radars."
+        "hint": "Close range, any direction: which radar fits?",
+        "why": "The campaigns expanded the small, portable all-round counter-mortar radars."
       },
       {
         "type": "predict",
-        "entryId": "les-ta-iraq-afghanistan",
-        "q": "What kind of threat drove the equipment changes in Iraq and Afghanistan?",
-        "a": "Static indirect fire and sniper ambushes. The report sets this against the present, which it describes as rapid, EW-contested reconnaissance-strike duels."
+        "entryId": "les-ta-ukraine",
+        "q": "Why is firing back at an enemy gun after it has fired often too slow in Ukraine?",
+        "options": [
+          "Guns move within one or two minutes, so the reply lands on an empty position or a decoy",
+          "Radars in Ukraine cannot detect shells",
+          "Firing back at guns is not allowed there"
+        ],
+        "answer": 0,
+        "hint": "How long does an enemy gun stay where it fired?",
+        "a": "Guns fire from surveyed positions and move within one or two minutes, so the slow chain of detecting, checking and firing back hits empty berms or decoys.",
+        "why": "Guns fire from surveyed positions and move within one or two minutes, so the slow chain of detecting, checking and firing back hits empty berms or decoys."
       }
     ]
   },
@@ -1801,8 +1908,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Adaptation, Open Debates and Recurring Weaknesses",
-    "objective": "After this lesson you can list how the US adapted across doctrine, structure, materiel and training, and name the weaknesses that keep appearing at Warfighter Exercises.",
-    "intro": "Change on paper is not yet change in practice. The same weaknesses return at exercises, and four debates remain open.",
+    "objective": "After this lesson you can describe how the US adapted after 2020, the weaknesses that keep showing at exercises, and one open debate.",
+    "intro": "Change on paper is not yet change in practice. The same weaknesses return at exercises, and several debates remain open.",
     "entryIds": [
       "les-ta-adaptations",
       "les-ta-debates",
@@ -1812,58 +1919,69 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "les-ta-adaptations",
-        "q": "Match each area to one adaptation.",
+        "q": "Match each area of change to one US example.",
         "pairs": [
           [
             "Doctrine",
-            "FM 3-09 (2020), ATP 3-09.12 (2021), FM 3-60 (2023), MCWP 3-31 (2024)"
+            "New manuals aimed at large-scale war"
           ],
           [
-            "Structure",
-            "Fires re-centred at division and theatre"
+            "Organisation",
+            "Fires moved back up to division and theatre"
           ],
           [
-            "Materiel",
-            "189 AN/TPQ-53 fielded, AN/TPQ-37 divested"
+            "Equipment",
+            "New radars fielded and the oldest retired"
           ],
           [
             "Training",
-            "EW-contested gunnery progressions"
+            "Gunnery practised under electronic jamming"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "les-ta-ctc-weak",
-        "q": "In which phase of D3A do division staffs at Warfighter Exercises perform weakly?",
+        "q": "Targeting runs in four steps: decide, detect, deliver, assess. Where do US division staffs keep falling short at exercises?",
         "options": [
-          "Assess",
-          "Decide",
-          "Detect",
-          "Deliver"
+          "Assessing the results",
+          "Deciding the targets",
+          "Detecting the targets",
+          "Delivering the fire"
         ],
         "answer": 0,
-        "why": "The confirmed finding is weak assessment during the Assess phase of D3A."
+        "hint": "Which step comes after the shells land?",
+        "why": "Exercise reports confirm weak assessment: staffs do not judge well what their fire achieved."
       },
       {
         "type": "scenario",
         "entryId": "les-ta-ctc-weak",
-        "situation": "A division staff at a Warfighter Exercise spreads its artillery evenly across all brigades and cannot say which fight is deep, close or security.",
-        "q": "How does this compare with the trend reports?",
+        "situation": "At an exercise, a division staff spreads its artillery evenly across all its brigades and cannot say which fight is deep, close or in the rear.",
+        "q": "How does this compare with the exercise reports?",
         "options": [
-          "It repeats two confirmed weaknesses: not weighting the main effort and not delineating the fires fights",
-          "It is a new problem not seen before",
-          "It is a brigade-level weakness only",
-          "It matches recommended practice"
+          "It repeats two known weaknesses: not giving the main effort more artillery, and not separating the deep, close and rear fights",
+          "It is a new problem never seen before",
+          "It only happens at brigade level",
+          "It is the recommended practice"
         ],
         "answer": 0,
-        "why": "Division and DIVARTY staffs repeatedly struggle to delineate the deep, close and security fires fights and fail to weight the main effort with artillery."
+        "hint": "Spreading fire evenly: is that a strength?",
+        "why": "Division staffs repeatedly fail to weight the main effort with artillery and to separate the deep, close and security fights."
       },
       {
         "type": "predict",
-        "entryId": "les-ta-ctc-weak",
-        "q": "Name the confirmed weaknesses of division and DIVARTY staffs at Warfighter Exercises.",
-        "a": "They struggle to delineate the deep, close and security fires fights; fail to weight the main effort with artillery; plan shallowly; and assess weakly in the Assess phase of D3A."
+        "entryId": "les-ta-debates",
+        "q": "Some planners want drones to watch enemy routes and firing points all the time. Why?",
+        "options": [
+          "So the artillery can strike enemy guns before they fire, instead of reacting afterwards",
+          "So no artillery is needed at all",
+          "So radars are never needed again"
+        ],
+        "answer": 0,
+        "hint": "Reacting after the enemy fires has proved too slow.",
+        "a": "Keeping continuous watch on routes, assembly areas and firing points lets the artillery strike guns before they fire, rather than reacting after.",
+        "why": "Keeping continuous watch on routes, assembly areas and firing points lets the artillery strike guns before they fire, rather than reacting after."
       }
     ]
   },
@@ -1874,8 +1992,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Who Does What in Digital Fires",
-    "objective": "After this lesson you can separate the fire support chain from the fire direction chain and name who operates the software in each service.",
-    "intro": "A digital fire mission crosses from the people who ask for fires to the people who deliver them. This lesson covers both sides.",
+    "objective": "After this lesson you can explain the two chains a fire mission passes through, the one that asks for fire and the one that delivers it, and who works in each.",
+    "intro": "A digital fire mission crosses from the people who ask for fire to the people who deliver it. Computers pass it between them as data, without anyone reading it out. The US Army and US Marine Corps are the worked example.",
     "entryIds": [
       "joint-org-c2-two-chains",
       "usa-org-c2-specialties",
@@ -1886,71 +2004,80 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "joint-org-c2-two-chains",
-        "q": "What does the fire support chain do?",
+        "q": "What does the fire support side of a fire mission do?",
         "options": [
-          "Requests, prioritises and clears effects alongside the manoeuvre commander",
-          "Allocates shooters and solves the engagement",
+          "Asks for, ranks and clears fire alongside the commander it supports",
+          "Chooses which guns fire and works out their aim",
           "Maintains the radars",
-          "Publishes the Airspace Control Order"
+          "Writes the air force's airspace orders"
         ],
         "answer": 0,
-        "why": "The fire support chain sits with the supported commander. The fire direction and target acquisition chains, inside the artillery, allocate shooters and solve the engagement."
+        "hint": "This side sits with the infantry or tank commander, not with the guns.",
+        "why": "The fire support chain sits with the supported commander. The artillery's own chain chooses the shooters and works out the engagement."
       },
       {
         "type": "match",
-        "entryId": "usa-org-c2-specialties",
-        "q": "Match each Army specialty to its part in digital fires.",
+        "entryId": "joint-org-c2-two-chains",
+        "q": "Match each part of a fire mission to who does it.",
         "pairs": [
           [
-            "13F",
-            "Observer in the Fire Support Team"
+            "Asking for fire and clearing it",
+            "The side that sits with the commander being supported"
           ],
           [
-            "13J",
-            "Operates the AFATDS terminals"
+            "Choosing the guns and working out the aim",
+            "The artillery's own side"
           ],
           [
-            "131A",
-            "Anchors targeting integration from battalion to corps"
-          ],
-          [
-            "13A",
-            "Officer serving as Fire Support Officer"
+            "Passing the mission between the two",
+            "Computers, as data, without voice"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "choice",
-        "entryId": "usa-org-c2-specialties",
-        "q": "How was the 13J specialty created?",
+        "entryId": "usaf-org-tacp-cuts",
+        "q": "Reports say the US Air Force plans fewer forward air controllers. How does the Army cope?",
         "options": [
-          "By merging 13D and 13P in 2013",
-          "By renaming 13F in 2020",
-          "By splitting 13R in 2015",
-          "By merging 13A and 131A in 2013"
+          "It relies more on its own trained observers and on clearance at division",
+          "It stops using air support",
+          "It lets every soldier clear aircraft",
+          "It asks the navy to clear all air strikes"
         ],
         "answer": 0,
-        "why": "13J Fire Control Specialist came from the 2013 merger of the cannon (13D) and rocket and missile (13P) fire direction specialties."
+        "hint": "If fewer air force controllers are forward, who fills the gap?",
+        "why": "The Army relies more on its own joint fires observers and on centralised clearance at the division's joint air-ground cell."
       },
       {
         "type": "scenario",
         "entryId": "usmc-org-c2-agencies",
-        "situation": "A Marine battalion needs immediate air support. The request leaves the ground fire support agencies.",
-        "q": "Which agency coordinates it on the aviation side?",
+        "situation": "A US Marine battalion needs an air strike now, while its artillery is also firing.",
+        "q": "What must happen so the air strike and the artillery do not clash?",
         "options": [
-          "The Direct Air Support Center (DASC)",
-          "The Target Processing Section",
-          "The Battlefield Coordination Detachment",
-          "The JAGIC"
+          "The air support centre coordinates it directly with the ground fire support team",
+          "The artillery stops for the rest of the day",
+          "The pilot decides alone",
+          "The battalion waits for the next day's air plan"
         ],
         "answer": 0,
-        "why": "The DASC, part of the Marine Air Command and Control System, coordinates immediate air support and works directly with ground fire support."
+        "hint": "Two kinds of fire, one piece of sky: who must talk to whom?",
+        "why": "The Marines' air support centre coordinates immediate air support directly with ground fire support, so strikes and shells fit one plan."
       },
       {
         "type": "predict",
         "entryId": "joint-org-c2-two-chains",
         "q": "Why keep two chains instead of one?",
-        "a": "One chain sits with the manoeuvre commander to request, prioritise and clear effects. The other sits in the artillery to allocate shooters and solve the engagement. Digital links pass the mission between them without voice."
+        "options": [
+          "One side asks for and clears fire with the commander; the other chooses the guns and works out the aim",
+          "Two chains mean twice the radios in case one fails",
+          "The army and the air force each need their own chain"
+        ],
+        "answer": 0,
+        "hint": "Who knows what the commander wants, and who knows what the guns can do?",
+        "a": "One chain sits with the commander to ask for, rank and clear fire. The other sits in the artillery to choose the shooters and work out the engagement. Digital links pass the mission between them without voice.",
+        "why": "One chain sits with the commander to ask for, rank and clear fire. The other sits in the artillery to choose the shooters and work out the engagement. Digital links pass the mission between them without voice."
       }
     ]
   },
@@ -1960,9 +2087,9 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "addedIn": "2026.12",
-    "title": "The Doctrine, and the Link to the Air Component",
-    "objective": "After this lesson you can name the current baseline publications and state what the BCD does for digital fires and airspace.",
-    "intro": "Software follows doctrine. This lesson shows which editions are in force and who carries the Army’s fires and airspace needs to the air component.",
+    "title": "The Link Between Army Fires and the Air Force",
+    "objective": "After this lesson you can explain what the army's team inside the air force's operations centre does for fires and airspace, and why practice is running ahead of the manuals.",
+    "intro": "Rockets, guided shells and aircraft share the same sky, so the army needs a team inside the air force's operations centre. Meanwhile new practice, such as flying many drones, is moving faster than the written rules.",
     "entryIds": [
       "joint-doc-c2-publications",
       "joint-doc-c2-governance",
@@ -1971,72 +2098,81 @@ export const LESSONS = [
     "exercises": [
       {
         "type": "match",
-        "entryId": "joint-doc-c2-publications",
-        "q": "Match each publication to its edition date.",
+        "entryId": "usa-org-bcd-airspace",
+        "q": "Match each task to what the army's team in the air force's operations centre does about it.",
         "pairs": [
           [
-            "FM 3-09",
-            "30 April 2020"
+            "Army requests for air support",
+            "Argues for them in the air plan"
           ],
           [
-            "FM 3-60",
-            "11 August 2023"
+            "The army's airspace plan",
+            "Submits it for the airspace order"
           ],
           [
-            "MCWP 3-31",
-            "17 May 2024"
-          ],
-          [
-            "ATP 3-09.12",
-            "26 October 2021"
+            "Rockets and shells crossing air force airspace",
+            "Runs quick clearance drills"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
-        "entryId": "joint-doc-c2-governance",
-        "q": "Under CJCSI 5127.01B, who is Lead Agent for core fires doctrine?",
+        "entryId": "joint-doc-c2-publications",
+        "q": "Which practices are ahead of the published manuals?",
         "options": [
-          "Joint Staff J-6",
-          "The ALSSA Center",
-          "The Fires Center of Excellence",
-          "PEO C3T"
+          "Layering airspace for brigade loitering munitions, and supervising targeting by machines",
+          "Calling for fire by voice",
+          "Clearing fires with lines on a map",
+          "Using radars to find enemy guns"
         ],
         "answer": 0,
-        "why": "CJCSI 5127.01B names Joint Staff J-6 as Lead Agent and Doctrine Sponsor."
+        "hint": "Look for the newest practices: drones and computers that choose targets.",
+        "why": "Concepts in 2025 and 2026 have outpaced the manuals: airspace layers for loitering munitions and supervising autonomous targeting are not yet in doctrine."
       },
       {
         "type": "scenario",
         "entryId": "usa-org-bcd-airspace",
-        "situation": "A GMLRS mission will pass through airspace controlled by the air component.",
-        "q": "Who runs the immediate clearance drill inside the Air Operations Center?",
+        "situation": "A rocket mission will fly through airspace controlled by the air force.",
+        "q": "What must happen before the rockets fly?",
         "options": [
-          "The Battlefield Coordination Detachment",
-          "The brigade Fires Cell",
-          "The Direct Air Support Center",
-          "The Target Acquisition Platoon"
+          "They are cleared against the aircraft using that airspace",
+          "Nothing: rockets always fly above aircraft",
+          "The air force fires them instead",
+          "The pilots are told afterwards"
         ],
         "answer": 0,
-        "why": "The BCD runs immediate clearance drills when ATACMS, GMLRS or Excalibur trajectories cross the air component’s airspace."
+        "hint": "Who else is using that sky?",
+        "why": "Rocket and guided-shell paths cross air force airspace, so they are cleared against the aircraft there first."
       },
       {
         "type": "predict",
-        "entryId": "joint-doc-c2-publications",
-        "q": "Name one practice of 2025–2026 that is ahead of published doctrine.",
-        "a": "Layering airspace for brigade loitering munitions, and supervising autonomous targeting."
+        "entryId": "usa-org-bcd-airspace",
+        "q": "Why does the army need a team inside the air force's operations centre at all?",
+        "options": [
+          "To link all land forces to the air commander for air support and airspace",
+          "To fly the army's helicopters",
+          "To command air force squadrons"
+        ],
+        "answer": 0,
+        "hint": "Who decides what flies where in the theatre's sky?",
+        "a": "It bridges all land forces to the air component commander: it argues for army air support requests, submits the army's airspace plan and runs clearance when army rounds cross air force airspace.",
+        "why": "It bridges all land forces to the air component commander: it argues for army air support requests, submits the army's airspace plan and runs clearance when army rounds cross air force airspace."
       },
       {
         "type": "choice",
         "entryId": "usa-org-bcd-airspace",
-        "q": "What is a Form 1972?",
+        "q": "Why must army rocket and guided-shell missions be cleared with the air force?",
         "options": [
-          "An Army Air Support Request",
-          "A Radar Deployment Order",
-          "A fire mission message",
-          "An airspace control order"
+          "They pass through airspace the air force controls, where aircraft fly",
+          "The air force owns all rockets",
+          "The air force must approve every army target",
+          "Shells cannot fly without air force radar"
         ],
         "answer": 0,
-        "why": "The BCD advocates Army Air Support Requests, which are Form 1972s."
+        "hint": "Who else is in that sky?",
+        "why": "Army rocket and guided-shell paths cross the air component's airspace, so clearance drills are run there.",
+        "retired": true
       }
     ]
   },
@@ -2046,9 +2182,9 @@ export const LESSONS = [
     "level": 1,
     "order": 3,
     "addedIn": "2026.12",
-    "title": "AFATDS and the Systems Around It",
-    "objective": "After this lesson you can describe what AFATDS does, why it is being broken up, and what CAC2S translates.",
-    "intro": "One piece of software has run US artillery for thirty years. It is now being rebuilt, and the Marine Corps adds a translator to reach the aircraft.",
+    "title": "The Fire Control Computer and Its Translators",
+    "objective": "After this lesson you can explain what a fire control computer does, why old software is being rebuilt, and why translators are needed between ground and air networks.",
+    "intro": "One piece of software, AFATDS, has run US artillery fire control for about thirty years. It plans and orders missions for guns, rockets, ships and aircraft. It is now being rebuilt, and the Marine Corps adds a translator to reach the aircraft.",
     "entryIds": [
       "usa-eq-afatds-arch",
       "usa-eq-axs",
@@ -2059,67 +2195,80 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-eq-afatds-arch",
-        "q": "How many battlefield systems does AFATDS integrate?",
+        "q": "What does a fire control computer such as AFATDS do?",
         "options": [
-          "More than 80",
-          "About 12",
-          "Exactly 28",
-          "More than 500"
+          "Plans, ranks and orders fire missions for guns, rockets, ships and aircraft",
+          "Flies the drones",
+          "Repairs the guns",
+          "Replaces the observers"
         ],
         "answer": 0,
-        "why": "AFATDS integrates more than 80 battlefield systems. 28 is the number of nations at the ASCA exercises."
+        "hint": "It sits between the people asking for fire and those delivering it.",
+        "why": "AFATDS plans, prioritises and executes cannon, mortar, rocket, missile, naval gunfire and air support missions."
       },
       {
         "type": "predict",
         "entryId": "usa-eq-afatds-arch",
-        "q": "Why is AFATDS being broken into three microservices?",
-        "a": "It was architected in 1995 and has thirty years of monolithic code. The project manager called it “spaghetti code” that is difficult to update whenever new munitions or sensors arrive."
+        "q": "Why is the US fire control software being broken into smaller parts?",
+        "options": [
+          "Its 30-year-old code is hard to update whenever new weapons or sensors arrive",
+          "It was built for the navy",
+          "It cannot run on any computer today"
+        ],
+        "answer": 0,
+        "hint": "Think about adding new things to very old software.",
+        "a": "It was designed in 1995. Its project manager called the old code 'spaghetti code' that is hard to update whenever new munitions or sensors arrive.",
+        "why": "It was designed in 1995. Its project manager called the old code 'spaghetti code' that is hard to update whenever new munitions or sensors arrive."
       },
       {
         "type": "scenario",
         "entryId": "usmc-eq-cac2s",
-        "situation": "A ground AFATDS message in VMF must reach an aircraft that uses Link 16.",
-        "q": "Which Marine system translates between them at the DASC?",
+        "situation": "A ground fire control message must reach an aircraft that uses a different data network.",
+        "q": "What is needed?",
         "options": [
-          "CAC2S",
-          "The Effects Management Tool",
-          "JETS",
-          "TBMCS"
+          "A translator system between the ground and air networks",
+          "Nothing: all networks use the same messages",
+          "A voice radio only",
+          "A different aircraft"
         ],
         "answer": 0,
-        "why": "CAC2S fuses ground VMF K-series traffic with Link 16, Link 11, JREAP and Integrated Broadcast Service feeds."
+        "hint": "Two networks, two message languages.",
+        "why": "Ground and aviation networks use different message formats, so a system such as the Marines' CAC2S translates between them."
       },
       {
         "type": "match",
         "entryId": "usmc-eq-cac2s",
-        "q": "Match each data link to its message family.",
+        "q": "Match each problem to its fix.",
         "pairs": [
           [
-            "VMF",
-            "K-series"
+            "Ground and air networks use different message formats",
+            "A translator system joins them"
           ],
           [
-            "Link 16",
-            "J-series, 75-bit"
+            "Old fire control code is hard to update",
+            "Break it into smaller parts"
           ],
           [
-            "Link 11",
-            "M-series, 48-bit"
+            "Overlays are re-typed into the target lists",
+            "A tool loads them straight in"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "usmc-eq-afatds-emt",
-        "q": "What does the Effects Management Tool do?",
+        "q": "What does the Marines' Effects Management Tool save operators from doing?",
         "options": [
-          "Takes situation overlays straight into the AFATDS target databases",
-          "Translates VMF to Link 16",
-          "Designates targets with a laser",
-          "Computes the radar point of origin"
+          "Re-typing situation overlays into the fire control computer's target lists",
+          "Calling for fire",
+          "Laying the guns",
+          "Choosing targets"
         ],
         "answer": 0,
-        "why": "The EMT ingests TCO and JTCW situation overlays into the AFATDS target databases."
+        "hint": "Think about moving information between two systems.",
+        "why": "The tool takes situation overlays straight into the fire control computer's target databases."
       }
     ]
   },
@@ -2129,9 +2278,9 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "addedIn": "2026.12",
-    "title": "The Observer’s Tools",
-    "objective": "After this lesson you can name the software and devices an observer uses to send a digital call for fire.",
-    "intro": "The chain starts with one person and a device. This lesson covers what that device is in each service.",
+    "title": "The Observer's Tools",
+    "objective": "After this lesson you can explain what an observer's devices do to send a digital call for fire, and why connecting them to other systems is hard.",
+    "intro": "The chain starts with one person and a device. A laser measures where the target is, and an app on a tablet or phone sends the request. The US is the worked example.",
     "entryIds": [
       "usa-eq-pfd-pfm",
       "usa-eq-jets",
@@ -2140,64 +2289,81 @@ export const LESSONS = [
     "exercises": [
       {
         "type": "match",
-        "entryId": "usa-eq-pfd-pfm",
-        "q": "Match each application to where it runs.",
+        "entryId": "usa-eq-jets",
+        "q": "Match each observer device to its job.",
         "pairs": [
           [
-            "PF-D",
-            "Android, on the Nett Warrior End User Device"
+            "Laser target locator",
+            "Measures where the target is"
           ],
           [
-            "PF-M",
-            "Mounted Family of Computer Systems vehicle computers"
+            "Laser designator",
+            "Marks a target for laser-guided weapons"
+          ],
+          [
+            "Observer app on a tablet or phone",
+            "Sends the digital call for fire"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
         "entryId": "usa-eq-jets",
-        "q": "How many JETS does an infantry company hold?",
+        "q": "What is a laser designator for?",
         "options": [
-          "Four: one per platoon and one for the Fire Support Team",
-          "One, with the company commander",
-          "Two, both with the Fire Support Team",
-          "Nine: one per squad"
+          "Marking a target so a laser-guided weapon can home on it",
+          "Measuring the weather",
+          "Jamming enemy radios",
+          "Lighting the battlefield at night"
         ],
         "answer": 0,
-        "why": "The scale is four per infantry company: one per platoon plus one for the Fire Support Team."
+        "hint": "Some bombs and shells follow a spot of laser light.",
+        "why": "The designator marks stationary and moving targets for laser-guided munitions."
       },
       {
         "type": "scenario",
         "entryId": "joint-eq-observer-apps",
-        "situation": "A Marine observer needs to send a call for naval gunfire as data, directly into AFATDS.",
-        "q": "Which terminal does this?",
+        "situation": "A US Marine observer needs fire from a ship on a target ashore.",
+        "q": "Why send a request for naval gunfire as data instead of by voice?",
         "options": [
-          "THS V.2",
-          "StrikeLink",
-          "PF-M",
-          "CAC2S"
+          "It goes straight into the fire control computer without being read out and re-typed",
+          "Ships cannot hear voice radio",
+          "Data is slower but always safer",
+          "Voice is not allowed at sea"
         ],
         "answer": 0,
-        "why": "THS V.2, fielded from 2017, replaced StrikeLink. It sends VMF K-series calls for close air support, artillery and naval gunfire into AFATDS."
+        "hint": "Every time a message is read out and typed again, what can go wrong?",
+        "why": "The observer's tablet sends the request straight into the fire control computer, so nothing is read out or re-typed."
       },
       {
         "type": "predict",
         "entryId": "joint-eq-observer-apps",
-        "q": "What problem do Army units report with ATAK and WinTAK?",
-        "a": "Barriers linking SBU-E AFATDS to WinTAK, ATAK and Mounted Mission Command."
+        "q": "Common apps such as ATAK run on phones across all US services. What problem do Army units report?",
+        "options": [
+          "Linking them to the fire control computer and other command systems is difficult",
+          "The apps cannot show maps",
+          "The phones cannot use GPS"
+        ],
+        "answer": 0,
+        "hint": "The app works; what about connecting it to everything else?",
+        "a": "Army units report barriers linking their encrypted unclassified fire control computers to the ATAK and WinTAK apps and to mounted command systems.",
+        "why": "Army units report barriers linking their encrypted unclassified fire control computers to the ATAK and WinTAK apps and to mounted command systems."
       },
       {
         "type": "choice",
         "entryId": "usa-eq-jets",
-        "q": "What are the two modules of the LLDR?",
+        "q": "Why does a laser target locator help an observer send accurate requests?",
         "options": [
-          "A Target Locator Module and a Laser Designator Module",
-          "A radar module and a radio module",
-          "A tablet and a video downlink receiver",
-          "A transmitter and a receiver"
+          "It measures the target's position instead of the observer estimating it from a map",
+          "It fires the first round",
+          "It talks directly to the aircraft",
+          "It jams the target's radio"
         ],
         "answer": 0,
-        "why": "The LLDR has a Target Locator Module and a Laser Designator Module."
+        "hint": "Measuring, or guessing?",
+        "why": "The target locator measures the target's location, which the observer's app then sends into the fire control computer.",
+        "retired": true
       }
     ]
   },
@@ -2208,8 +2374,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "The Rules the Software Follows",
-    "objective": "After this lesson you can explain how AFATDS ranks and clears a mission, and when a mission may go straight from sensor to shooter.",
-    "intro": "AFATDS does what the staff tells it. This lesson shows what the staff must enter, what the software checks, and where a human still decides.",
+    "objective": "After this lesson you can explain how a fire control computer ranks and clears missions from the commander's guidance, and where a person still decides.",
+    "intro": "The fire control computer does what the staff tells it. This lesson shows what the staff must enter, what the computer checks, and where a person must still approve. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-d3a-matrices",
       "usa-ttp-afatds-arbitration",
@@ -2220,62 +2386,74 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-ttp-afatds-arbitration",
-        "q": "Which is one of the four variables AFATDS scores for mission priority?",
+        "q": "The computer ranks fire missions using several things the staff enters. Which of these is one?",
         "options": [
-          "Priority of Fire",
+          "Priority of fire",
           "Time of day",
           "Ammunition cost",
-          "Observer rank"
+          "The observer's rank"
         ],
         "answer": 0,
-        "why": "The four are target type, Priority of Fire, Target Area of Interest precedence and On-Call Target precedence."
+        "hint": "The commander decides which units get fire first.",
+        "why": "The computer scores priority on target type, priority of fire, target area precedence and on-call target precedence."
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-afatds-arbitration",
-        "situation": "A staff marks its third- and fourth-priority High-Payoff Targets as “Immediate” on the Attack Guidance Matrix.",
+        "situation": "A staff marks its third- and fourth-priority targets as 'immediate' in the attack guidance.",
         "q": "What happens?",
         "options": [
-          "The AFATDS mission queues are distorted",
+          "The computer's mission queues are distorted",
           "Those targets are ignored",
-          "AFATDS rejects the matrix",
+          "The computer rejects the guidance",
           "Clearance becomes faster"
         ],
         "answer": 0,
-        "why": "Fire Support Officers note this as a frequent error. It distorts the AFATDS arbitration queues."
+        "hint": "What happens to a queue when too many things are marked urgent?",
+        "why": "Fire support officers note this as a frequent error: marking lower-priority targets 'immediate' distorts the queues."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-afatds-arbitration",
         "q": "What is an intervention point?",
-        "a": "A place set by the commander where a human, such as the Fire Support Officer or the JAGIC battle captain, must approve a digital mission before it moves on to a firing unit."
+        "options": [
+          "A point set by the commander where a person must approve a mission before it goes to the guns",
+          "The moment the guns stop firing",
+          "The place on the map where the observer stands"
+        ],
+        "answer": 0,
+        "hint": "Where does automation stop and a human decide?",
+        "a": "A place set by the commander where a person, such as the fire support officer, must approve a digital mission before it moves on to a firing unit.",
+        "why": "A place set by the commander where a person, such as the fire support officer, must approve a digital mission before it moves on to a firing unit."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-afatds-clearance",
-        "q": "Where do the airspace control measures in AFATDS clearance come from?",
+        "q": "Before firing, the computer checks the mission against airspace measures. Where do they come from?",
         "options": [
-          "The Airspace Control Order, through TAIS",
-          "The radar section",
-          "The observer’s tablet",
-          "The Attack Guidance Matrix"
+          "The air force's airspace control order, passed through the army's airspace system",
+          "The radar crew",
+          "The observer's tablet",
+          "The gun crews"
         ],
         "answer": 0,
-        "why": "They are imported from the Airspace Control Order through TAIS and shown on CPCE."
+        "hint": "Who controls the airspace for the whole force?",
+        "why": "Airspace measures are imported from the airspace control order through the army's airspace planning system."
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-direct-s2s",
-        "situation": "A brigade flies short-range reconnaissance drones and loitering munitions in the same area and wants to stop clearing each flight by voice.",
-        "q": "What do Transformation in Contact brigades do?",
+        "situation": "A brigade flies small reconnaissance drones and loitering munitions in the same area, and wants to stop clearing each flight by radio.",
+        "q": "What do some US brigades do?",
         "options": [
-          "Set standing Free-Fly Restricted Operating Zones with separate altitude layers",
+          "Set standing flight zones at separate heights for each",
           "Ground the reconnaissance drones during strikes",
-          "Send every launch to the JAGIC for clearance",
-          "Fly both at the same altitude"
+          "Send every launch to division for clearance",
+          "Fly both at the same height"
         ],
         "answer": 0,
-        "why": "Example: 0–500 ft above ground for short-range reconnaissance drones and 500–1,200 ft for loitering munitions."
+        "hint": "How could two kinds of drone share the sky without asking each time?",
+        "why": "For example, 0 to 500 feet for reconnaissance drones and 500 to 1,200 feet for loitering munitions."
       }
     ]
   },
@@ -2286,8 +2464,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Message Formats",
-    "objective": "After this lesson you can tell the four message standards apart and say why none of them replaces the others.",
-    "intro": "Four standards carry fires data. Each was built for a different network, and translating between them costs something.",
+    "objective": "After this lesson you can explain why several message formats exist for fires data, and why translating between them loses information.",
+    "intro": "Several message formats carry fires data. Each was built for a different network: some are tiny to fit narrow radio links, others carry more detail. Translating between them costs something.",
     "entryIds": [
       "joint-eq-vmf",
       "joint-eq-link16-jreap",
@@ -2298,77 +2476,86 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "joint-eq-vmf",
-        "q": "Match each standard to its form.",
+        "q": "Match each kind of network to the message style it needs.",
         "pairs": [
           [
-            "VMF",
-            "Variable binary, on ground tactical radios"
+            "Narrow combat radio",
+            "Tiny, compact messages"
           ],
           [
-            "Link 16",
-            "Fixed 75-bit words in time slots"
+            "Fast network for phones and tablets",
+            "Detailed messages"
           ],
           [
-            "Cursor on Target",
-            "Verbose XML over IP"
-          ],
-          [
-            "USMTF",
-            "Formatted ASCII text"
+            "Daily air and airspace orders",
+            "Formatted text"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
         "entryId": "joint-eq-vmf",
-        "q": "Which VMF message is the Fire Mission?",
+        "q": "Why are ground fire messages sent as tiny binary codes?",
         "options": [
-          "K02.4",
-          "K02.33",
-          "J12.0",
-          "J3.5"
+          "They fit the narrow bandwidth of combat radios",
+          "They are easier for people to read",
+          "They need no receipts",
+          "They work only over satellite"
         ],
         "answer": 0,
-        "why": "K02.4 is the Fire Mission. K02.33 is the close air support 9-line. The J-series belongs to Link 16."
+        "hint": "Ground combat radios carry very little data at a time.",
+        "why": "Compact binary messages fit the narrow bandwidth of combat net radios."
       },
       {
         "type": "match",
         "entryId": "joint-eq-link16-jreap",
-        "q": "Match each JREAP type to its carrier.",
+        "q": "Match each problem to its fix.",
         "pairs": [
           [
-            "JREAP-A",
-            "Satellite"
+            "Aircraft data links reach only within line of sight",
+            "Carry them further over satellite or networks"
           ],
           [
-            "JREAP-B",
-            "Point to point"
+            "Narrow radios carry little data",
+            "Send compact binary messages"
           ],
           [
-            "JREAP-C",
-            "TCP/IP"
+            "Translating between formats",
+            "Expect some detail to be lost"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "joint-eq-cot-usmtf",
-        "situation": "A target marked in ATAK must be passed to a Link 16 network through a translator.",
+        "situation": "A target marked in a phone app must reach aircraft on Link 16 through a translator.",
         "q": "What should the operator expect?",
         "options": [
-          "Some information is lost in translation",
+          "Some detail is lost in translation",
           "The message arrives unchanged",
-          "The message is converted to ASCII text",
-          "Link 16 cannot receive ground targets at all"
+          "It is turned into plain text",
+          "Aircraft cannot receive ground targets"
         ],
         "answer": 0,
-        "why": "Mapping between Cursor on Target and the bit-packed Link 16 or VMF is lossy in both directions."
+        "hint": "Can a long, detailed message fit into a short, fixed word?",
+        "why": "Translating between the detailed phone format and the bit-packed aircraft or ground formats loses information in both directions."
       },
       {
         "type": "predict",
         "entryId": "joint-eq-cot-usmtf",
-        "q": "Why has no single message standard replaced the others?",
-        "a": "Each trades bandwidth against detail differently. Compact binary fits narrow radio links; XML carries more detail but is heavy on bandwidth."
+        "q": "Why has no single message format replaced the others?",
+        "options": [
+          "Each trades bandwidth against detail differently, so each suits a different network",
+          "The services refuse to share",
+          "Newer formats are always worse"
+        ],
+        "answer": 0,
+        "hint": "Narrow radios on one side, fast networks on the other.",
+        "a": "Each trades bandwidth against detail differently. Compact binary fits narrow radio links; detailed formats carry more but need far more bandwidth.",
+        "why": "Each trades bandwidth against detail differently. Compact binary fits narrow radio links; detailed formats carry more but need far more bandwidth."
       }
     ]
   },
@@ -2379,8 +2566,8 @@ export const LESSONS = [
     "order": 3,
     "addedIn": "2026.12",
     "title": "Networks, Fallbacks and Jamming",
-    "objective": "After this lesson you can lay out a PACE plan for fires, list the five countermeasures when a radar is jammed, and describe a command post that survives.",
-    "intro": "Training centres now treat broken communications as normal. This lesson covers what the network is, what to fall back on, and how to stay alive while using it.",
+    "objective": "After this lesson you can put a fallback plan for fires communications in order, explain what a jammed radar crew does, and how a command post survives.",
+    "intro": "Training centres now treat broken communications as normal. This lesson covers the fallback plan, what a jammed radar crew does, and how command posts stay alive while they transmit. The US Army is the worked example.",
     "entryIds": [
       "usa-eq-itn-sbue",
       "usa-ttp-fires-pace",
@@ -2391,60 +2578,71 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "usa-ttp-fires-pace",
-        "q": "Put a representative fires PACE plan in order, from Primary to Emergency.",
+        "q": "A fallback plan lists four ways to pass fires data, best first. Put them in order.",
         "steps": [
-          "IP Upper Tactical Internet or SBU-E network",
-          "MUOS satellite or mobile mesh waveform",
-          "SINCGARS VHF FM or HF",
-          "Voice call for fire"
+          "A fast internet-style network",
+          "Satellite or mesh radio",
+          "Ordinary line-of-sight radio",
+          "A voice call for fire"
         ],
-        "why": "Primary, Alternate, Contingency, Emergency. Voice is the last resort, not the first."
+        "why": "Primary, alternate, contingency, emergency: voice is the last resort, not the first."
       },
       {
         "type": "order",
         "entryId": "usa-ttp-radar-eccm",
-        "q": "Put the five countermeasures to radar jamming in order.",
+        "q": "A radar is being jammed. Put the crew's five countermeasures in order.",
         "steps": [
-          "Activate ECCM: jam strobe and pulsed interference rejection",
-          "Avoid the jammer’s sector by terrain masking",
-          "Step frequencies upward",
-          "Temporarily cease radiation",
-          "Relocate"
+          "Switch on the radar's anti-jamming features",
+          "Use terrain to hide from the jammer",
+          "Change frequency",
+          "Stop transmitting for a while",
+          "Move"
         ],
-        "why": "Crews carry out the five in sequence after seeing vertical azimuth strobes, jam-strobe printouts or phantom tracks."
+        "why": "Crews try the least disruptive measure first and move only as a last step.",
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "usa-eq-itn-sbue",
-        "q": "What limit did SINCGARS place on lower-echelon fires data?",
+        "q": "Why are newer radios and networks being added for fires data?",
         "options": [
-          "16 kbps, strictly line of sight",
-          "75-bit words only",
-          "No encryption",
-          "Voice only"
+          "Older combat radios carried little data, and only within line of sight",
+          "Older radios were too heavy to carry",
+          "The enemy could not hear the old radios",
+          "Voice calls are no longer allowed"
         ],
         "answer": 0,
-        "why": "SINCGARS combat net radios were capped at 16 kbps over strict line of sight."
+        "hint": "Think about how much data, and how far.",
+        "why": "Older combat radios were capped at 16 kbps and strictly line of sight; newer radios, mesh networks and satellite links carry more, further."
       },
       {
         "type": "scenario",
         "entryId": "usa-eq-itn-sbue",
-        "situation": "A unit’s AFATDS sits on SBU-E. The division’s systems sit on SIPR.",
-        "q": "What does the unit need before the two can connect?",
+        "situation": "A unit's fire control computer is on an encrypted unclassified network. The division's systems are on a secret network.",
+        "q": "What is needed before the two can connect?",
         "options": [
-          "Cross-domain policy relief or a custom bridge",
+          "Special approval for a link between networks, or a custom bridge",
           "A second generator",
           "A Link 16 terminal",
           "Nothing: they connect directly"
         ],
         "answer": 0,
-        "why": "SBU-E AFATDS cannot connect across SIPR without cross-domain policy relief or a custom bridge, such as the 101st Airborne Division’s Automated Data Processing Gateway."
+        "hint": "Two networks at different security levels.",
+        "why": "Networks at different security levels cannot connect without approval for a cross-domain link or a custom bridge."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-cp-survive",
-        "q": "What four things does 2026 survivability guidance combine?",
-        "a": "Disciplined low-power or intermittent emissions, dispersion, terrain masking, and rapid battle-drill clearance."
+        "q": "How does a command post survive against drones and precision strikes?",
+        "options": [
+          "Low or short emissions, spreading out, using terrain to hide, and fast drills",
+          "Bigger tents and more radios",
+          "Staying in one well-defended place"
+        ],
+        "answer": 0,
+        "hint": "What would make a command post hard to find and quick to move?",
+        "a": "2026 US guidance combines disciplined low-power or intermittent emissions, dispersion, terrain masking and fast battle drills.",
+        "why": "2026 US guidance combines disciplined low-power or intermittent emissions, dispersion, terrain masking and fast battle drills."
       }
     ]
   },
@@ -2455,8 +2653,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Joint and Allied Connections",
-    "objective": "After this lesson you can explain why joint airspace data and allied fire missions still need manual work, and how allies rehearse the set-up.",
-    "intro": "The hardest links are those between services and between nations. This lesson shows where they break and why.",
+    "objective": "After this lesson you can explain why links between services and between allies still need manual work, and why allies rehearse the set-up.",
+    "intro": "The hardest links are those between services and between nations. Systems built at different times, to different standards and security levels, do not always talk to each other.",
     "entryIds": [
       "joint-eq-jadocs-tais",
       "joint-eq-asca",
@@ -2466,71 +2664,84 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "joint-eq-jadocs-tais",
-        "q": "What did the 2021 Kill Box test find about TBMCS?",
+        "q": "A 2021 test found the air force's air tasking system still used a 2004 message standard. Why does that matter?",
         "options": [
-          "It was frozen at the USMTF 2004 message standard",
-          "It had been replaced in 2007",
-          "It could not read any Army data",
-          "It ran only on SBU-E"
+          "Newer systems struggle to synchronise fires and airspace with it automatically",
+          "It makes the air force faster",
+          "It means no air strikes can be planned",
+          "It only affects training"
         ],
         "answer": 0,
-        "why": "The Air Force decided in 2007 to replace TBMCS. It then received no upgrades and no successor was fielded by 2022."
+        "hint": "What happens when one system in a chain is stuck in the past?",
+        "why": "The frozen standard complicates automatic synchronisation of fire support and airspace measures between the services' systems."
       },
       {
         "type": "scenario",
         "entryId": "joint-eq-asca",
-        "situation": "In a multinational task force, the US has ASCA version 7.02. Most allies have 5.4.1.1.",
-        "q": "What must the task force do?",
+        "situation": "In a multinational force, the US uses a newer version of the allied fire mission software. Most allies use an older one.",
+        "q": "What must the force do?",
         "options": [
-          "Drop to the lowest common version, because the two are not backward compatible",
-          "Run both versions together",
-          "Use Link 16 instead",
+          "Drop to the oldest common version, because the two cannot work together",
+          "Run both versions side by side",
+          "Switch to aircraft data links instead",
           "Wait for the allies to upgrade during the exercise"
         ],
         "answer": 0,
-        "why": "The two baselines are not backward compatible, so the task force is forced down to the lowest common software version."
+        "hint": "Can the new version talk to the old one?",
+        "why": "The two versions are not backward compatible, so the force is forced down to the lowest common version."
       },
       {
         "type": "predict",
         "entryId": "joint-eq-asca",
-        "q": "What is “swivel chair” re-entry and why is it a risk?",
-        "a": "An operator re-types a mission from one terminal into another because the networks sit at different classifications and no accredited cross-domain solution exists. It adds delay and raises the risk of fratricide."
+        "q": "What is 'swivel chair' re-entry, and why is it a risk?",
+        "options": [
+          "An operator re-types a mission from one screen into another; it adds delay and risks errors, including hitting friendly troops",
+          "A chair used in command posts",
+          "An automatic link between allied systems"
+        ],
+        "answer": 0,
+        "hint": "Picture someone turning between two screens.",
+        "a": "An operator re-types a mission from one terminal into another because the networks sit at different security levels. It adds delay and raises the risk of hitting friendly forces.",
+        "why": "An operator re-types a mission from one terminal into another because the networks sit at different security levels. It adds delay and raises the risk of hitting friendly forces."
       },
       {
         "type": "choice",
         "entryId": "joint-trn-asca-univ",
-        "q": "What is ASCA University?",
+        "q": "Why do allies rehearse setting up their digital links before an exercise?",
         "options": [
-          "A recommended six-day closed-network event before Dynamic Front",
-          "A 30-week course at Fort Sill",
-          "A Warfighter Exercise for corps staffs",
-          "An online course on Link 16"
+          "Multinational digital fires fail on set-up errors, such as wrong unit codes",
+          "To practise firing live ammunition",
+          "Because the software must be bought new each time",
+          "To choose the exercise commander"
         ],
         "answer": 0,
-        "why": "Allies build and check databases and Unit Reference Numbers and run the ASCA 040 validation tests."
+        "hint": "Where do the links usually break?",
+        "why": "Multinational digital fires fail on set-up errors, so allies build and check their databases and unit codes beforehand."
       },
       {
         "type": "match",
-        "entryId": "joint-eq-jadocs-tais",
-        "q": "Match each system to its job.",
+        "entryId": "joint-eq-asca",
+        "q": "Match each problem between services or allies to what it causes.",
         "pairs": [
           [
-            "JADOCS",
-            "Joint targeting coordination between services"
+            "Systems sit at different security levels",
+            "Missions are re-typed by hand between screens"
           ],
           [
-            "TAIS",
-            "Army airspace planning"
+            "Allies use older software versions",
+            "Everyone drops to the oldest version"
           ],
           [
-            "CPCE",
-            "Several feeds on one command post map"
+            "An air tasking system is stuck on a 2004 standard",
+            "Airspace is hard to synchronise automatically"
           ],
           [
-            "TBMCS",
-            "Air Force air tasking"
+            "Allied unit codes are entered wrongly",
+            "Missions go to the wrong place until fixed"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "retired": true
       }
     ]
   },
@@ -2541,80 +2752,109 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Speed, and How Units Keep It",
-    "objective": "After this lesson you can explain how a unit measures fire mission time and why digital skills are trained every three weeks, not once a year.",
-    "intro": "There is no published US time standard for a whole fire mission. Units measure themselves. This lesson shows how, and how they train to keep the time down.",
+    "objective": "After this lesson you can explain how a unit measures fire mission time, why it times each section, and why digital skills are practised every few weeks.",
+    "intro": "There is no published US time standard for a whole fire mission, so units measure themselves. This lesson shows how, and how they train to keep the time down.",
     "entryIds": [
       "usa-ttp-mission-latency",
       "usa-ttp-proactive-counterfire",
       "usa-trn-odst",
       "usa-trn-c2-schools",
-      "joint-trn-c2-simulators"
+      "joint-trn-c2-simulators",
+      "les-c2-ukraine-stack"
     ],
     "exercises": [
       {
         "type": "choice",
         "entryId": "usa-ttp-mission-latency",
-        "q": "Is there a published service-wide end-to-end time standard for a US fire mission?",
+        "q": "Is there one published US standard for how long a whole fire mission should take?",
         "options": [
-          "No. Open official sources hold none",
+          "No: units measure their own times instead",
           "Yes: under 30 seconds",
           "Yes: 2 to 3 minutes",
           "Yes: 7 to 10 minutes"
         ],
         "answer": 0,
-        "why": "What is verified is how units measure their own delay, not a service-wide standard."
+        "hint": "The entry says what is verified: how units measure themselves.",
+        "why": "Open official sources hold no service-wide standard; what is verified is how units measure their own delay.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-odst",
-        "situation": "A battalion certifies its digital fire mission chain once a year. By mid-year, missions go by voice because the links do not work.",
-        "q": "What does the 1-37 Field Artillery model do differently?",
+        "situation": "A battalion certifies its digital fire mission chain once a year. By mid-year, missions go by voice because the links no longer work.",
+        "q": "What does the US 1-37 Field Artillery model do differently?",
         "options": [
-          "Every battery and three rotating Fire Support Teams prove the digital chain in three-week cycles, with no voice",
+          "Every battery and several observer teams prove the digital chain every three weeks, with no voice",
           "It certifies twice a year",
-          "It trains only the Fire Direction Centers",
-          "It replaces digital missions with voice"
+          "It trains only the fire direction centres",
+          "It switches to voice missions"
         ],
         "answer": 0,
-        "why": "ODST runs in continuous three-week cycles with zero voice or manual workarounds, and tracks section-level delay."
+        "hint": "How often must a skill be used to stay sharp?",
+        "why": "The battalion runs continuous three-week cycles with no voice or manual workarounds, and tracks each section's delay."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-mission-latency",
-        "q": "Why time each section and not only the whole mission?",
-        "a": "Section-level timing isolates whether a delay comes from an operator, a procedure or hardware."
+        "q": "Why time each section, and not only the whole mission?",
+        "options": [
+          "It shows whether a delay comes from a person, a procedure or the equipment",
+          "It makes each section faster automatically",
+          "It replaces the need for training"
+        ],
+        "answer": 0,
+        "hint": "If the whole mission is slow, how do you find the slow part?",
+        "a": "Section-level timing isolates whether a delay comes from an operator, a procedure or hardware.",
+        "why": "Section-level timing isolates whether a delay comes from an operator, a procedure or hardware."
       },
       {
         "type": "choice",
-        "entryId": "usa-trn-c2-schools",
-        "q": "Which organisation trains joint and Marine personnel on GCCS-J, TBMCS, AFATDS, JADOCS and JTCW?",
+        "entryId": "usa-trn-odst",
+        "q": "Why did some US units move from yearly to frequent digital fires training?",
         "options": [
-          "Expeditionary Warfare Training Group-Pacific",
-          "The Joint Multinational Readiness Center",
-          "PEO C3T",
-          "The ALSSA Center"
+          "The skill fades quickly and does not last a year",
+          "Yearly training was too expensive",
+          "The software changes every month",
+          "Commanders wanted less training"
         ],
         "answer": 0,
-        "why": "Expeditionary Warfare Training Group-Pacific runs this systems training."
+        "hint": "What happens to a skill you use once a year?",
+        "why": "Digital fires skills fade quickly without continuous practice, so once-a-year certification does not last."
       },
       {
         "type": "match",
         "entryId": "usa-ttp-mission-latency",
-        "q": "Match each pathway to its description.",
+        "q": "Match each path a fire mission can take to its route.",
         "pairs": [
           [
-            "Radar pathway",
-            "Radar → brigade FSE → battalion FDC → battery FDC → gun line"
+            "Radar path",
+            "Radar, brigade, battalion, battery, guns"
           ],
           [
-            "Standard observer pathway",
-            "Fire Support Team → battalion FDC → battery FDC → gun line"
+            "Normal observer path",
+            "Observer, battalion, battery, guns"
           ],
           [
-            "Direct pathway",
-            "Fire Support Team → battery FDC → gun line"
+            "Direct path",
+            "Observer, battery, guns"
           ]
-        ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-c2-ukraine-stack",
+        "situation": "Guided comparison. US missions often pass through several headquarters on their way to the guns. Ukraine linked drone feeds, artillery tablets and maps so that requests skipped layers of approval, and reportedly cut the time from about 30 minutes in 2022 to under a minute by 2024 in good conditions.",
+        "q": "What made the biggest difference, according to the reports?",
+        "options": [
+          "Skipping layers of approval through linked apps",
+          "Bigger guns",
+          "More radars",
+          "Longer-range shells"
+        ],
+        "answer": 0,
+        "hint": "Count the stops a mission makes on its way to the guns.",
+        "why": "Reported: linking separate apps and bypassing multi-tier approvals cut the time from seeing a target to firing on it sharply."
       }
     ]
   },
@@ -2625,8 +2865,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "AI Targeting and the Seams It Exposes",
-    "objective": "After this lesson you can describe what TITAN and Maven do and name the three hand-overs that remain manual.",
-    "intro": "Finding targets by machine is now fast. Passing them to the guns is not. This lesson separates what is confirmed from what is claimed.",
+    "objective": "After this lesson you can explain why finding targets by machine is now fast while passing them to the guns is still slow, and what stays manual.",
+    "intro": "Computers can now find and rank targets in seconds. Passing them to the guns is not yet as fast. This lesson separates what is confirmed from what is claimed.",
     "entryIds": [
       "joint-eq-maven",
       "usa-eq-titan-production",
@@ -2637,48 +2877,60 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-eq-titan-production",
-        "q": "What did the September 2026 TITAN award cover?",
+        "q": "Why combine data from space and ground sensors in one ground station?",
         "options": [
-          "$192 million for eight production ground stations",
-          "$339 million for four per infantry company",
-          "$1.275 billion for 100,000 users",
-          "Nine operational prototypes"
+          "To find targets faster by joining what many sensors see",
+          "To fire missiles from space",
+          "To train new observers",
+          "To jam enemy radios"
         ],
         "answer": 0,
-        "why": "The Army awarded Palantir and Anduril $192 million for eight production TITAN ground stations, after nine prototypes."
+        "hint": "One sensor sees part of the picture. What do many together give?",
+        "why": "Fusing space and ground sensors in one station speeds up finding targets and passing them on."
       },
       {
         "type": "scenario",
         "entryId": "les-c2-cjadc2-seams",
-        "situation": "An AI system finds and ranks a target in seconds. The fire mission still takes many minutes to reach the guns.",
-        "q": "Which is a cause named in the experiments?",
+        "situation": "A computer system finds and ranks a target in seconds. The fire mission still takes many minutes to reach the guns.",
+        "q": "Which cause did the experiments find?",
         "options": [
-          "The mission must pass by hand through a cross-domain solution into AFATDS",
-          "The AI system must be restarted for each target",
+          "The mission must be passed by hand between networks of different security levels",
+          "The system must restart for each target",
           "The guns have no digital link",
-          "The target must be confirmed by radar"
+          "Each target must be confirmed by radar"
         ],
         "answer": 0,
-        "why": "The three manual hand-overs are: the cross-domain solution into SBU-E or SIPR AFATDS, incompatible ASCA versions, and TBMCS frozen at the 2004 standard."
+        "hint": "Where do networks at different security levels meet?",
+        "why": "Three hand-overs stay manual: between networks of different security levels, between allied software versions, and with an outdated air tasking system."
       },
       {
         "type": "predict",
         "entryId": "les-c2-cjadc2-seams",
         "q": "Why does fast detection not give a fast fire mission?",
-        "a": "Manual “swivel chair” steps between systems cancel the speed gained in detection."
+        "options": [
+          "Manual steps between systems cancel out the speed gained in detection",
+          "The guns fire more slowly than before",
+          "Computers find too many targets to fire at"
+        ],
+        "answer": 0,
+        "hint": "Fast at the start, slow in the middle...",
+        "a": "Manual 'swivel chair' steps between systems cancel the speed gained in detection.",
+        "why": "Manual 'swivel chair' steps between systems cancel the speed gained in detection."
       },
       {
         "type": "choice",
         "entryId": "les-c2-cjadc2-seams",
-        "q": "Which is NOT one of the three manual hand-overs named?",
+        "q": "Which of these is NOT one of the three manual hand-overs found?",
         "options": [
           "Loading the gun",
-          "Passing through a cross-domain solution into AFATDS",
-          "Bridging incompatible ASCA versions",
-          "Synchronising airspace through TBMCS"
+          "Passing the mission between networks of different security levels",
+          "Bridging allied software versions",
+          "Synchronising airspace with the old air tasking system"
         ],
         "answer": 0,
-        "why": "The three named are the cross-domain solution, the ASCA versions and TBMCS."
+        "hint": "Three of these are about passing data between systems.",
+        "why": "The three named are the link between security levels, the allied software versions and the old air tasking system.",
+        "retired": true
       }
     ]
   },
@@ -2689,7 +2941,7 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "What the Field Shows",
-    "objective": "After this lesson you can describe how digital links fail in practice and name the self-inflicted causes of delayed fire missions.",
+    "objective": "After this lesson you can describe how digital links fail in the field, name the self-inflicted causes of slow fire missions, and draw one lesson from Ukraine.",
     "intro": "Ukraine showed how fast tablets can make artillery, and how fast jamming takes it back. US field reports show failures much closer to home.",
     "entryIds": [
       "les-c2-ukraine-stack",
@@ -2701,62 +2953,90 @@ export const LESSONS = [
       {
         "type": "scenario",
         "entryId": "les-c2-sbue-fragility",
-        "situation": "A command post runs AFATDS, Mounted Mission Command, the unclassified network and internet telephony from one generator. The generator fails.",
-        "q": "What did the May 2025 field report record in this case?",
+        "situation": "A command post runs its fire control computer, its command systems, its unclassified network and its phones from one generator. The generator fails.",
+        "q": "What did a 2025 US field report record in this case?",
         "options": [
           "All four were cut at the same moment",
-          "AFATDS stayed up on battery for an hour",
-          "Only the telephony failed",
-          "The PACE plan changed over automatically"
+          "The fire control computer stayed up on battery for an hour",
+          "Only the phones failed",
+          "The fallback plan switched over automatically"
         ],
         "answer": 0,
-        "why": "A generator failure instantly cut all four. The generator was a single point of failure."
+        "hint": "What did all four systems share?",
+        "why": "One generator was a single point of failure for every digital system at once."
       },
       {
         "type": "choice",
         "entryId": "les-c2-sbue-fragility",
-        "q": "Why did using commercial MiFi devices cause concern?",
+        "q": "Units used commercial mobile Wi-Fi devices to restore their unclassified network. Why was that a concern?",
         "options": [
-          "It severely degraded the command post’s emissions discipline",
-          "It slowed AFATDS",
-          "It broke the encryption keys",
-          "It was too expensive"
+          "It badly weakened the command post's control of its emissions",
+          "It slowed the fire control computer",
+          "It broke the encryption",
+          "It cost too much"
         ],
         "answer": 0,
-        "why": "Units used them to restore the unclassified network, at the cost of emissions discipline."
+        "hint": "What can an enemy detect from a Wi-Fi signal?",
+        "why": "The commercial devices restored the network but severely degraded the command post's emissions discipline."
       },
       {
         "type": "predict",
         "entryId": "les-c2-ctc-trends",
-        "q": "Name the self-inflicted causes of delayed digital fire missions at the training centres.",
-        "a": "SBU-E single-gateway errors, key custody split between the S6 and Fires sections for MUOS radios, generators as single points of failure, and PACE changeovers that were never practised."
+        "q": "What are the self-inflicted causes of slow digital fire missions at US training centres?",
+        "options": [
+          "Network set-up errors, split custody of radio keys, single generators, and fallback plans never practised",
+          "Enemy hacking of every system",
+          "Old guns that cannot use digital data"
+        ],
+        "answer": 0,
+        "hint": "Look inside the unit, not at the enemy.",
+        "a": "Network gateway errors, encryption keys held by the wrong section, generators as single points of failure, and fallback changeovers that were never practised.",
+        "why": "Network gateway errors, encryption keys held by the wrong section, generators as single points of failure, and fallback changeovers that were never practised."
       },
       {
         "type": "choice",
         "entryId": "les-c2-ctc-trends",
-        "q": "What do rotating units at the Joint Multinational Readiness Center routinely fall back on?",
+        "q": "What do units at one US training centre routinely fall back on?",
         "options": [
-          "Large tented command posts and undisciplined commercial emissions",
+          "Large tents for command posts, and careless Wi-Fi and radio use",
           "Voice-only fire missions",
-          "Dispersed vehicle-mounted nodes",
-          "Paper maps"
+          "Small, spread-out vehicle posts",
+          "Paper maps only"
         ],
         "answer": 0,
-        "why": "They fall back on counterinsurgency-era tented command posts and undisciplined Wi-Fi and radio emissions, which invite enemy electronic warfare and indirect fire."
+        "hint": "Habits from the years of fighting insurgents.",
+        "why": "Rotating units fall back on large tented command posts and undisciplined emissions, which invite enemy electronic warfare and fire.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "les-c2-sbue-fragility",
-        "situation": "The Fires section’s MUOS radio loses its keys. The signal section is asked to reload them.",
+        "situation": "The fires section's satellite radio loses its encryption keys. The signal section is asked to reload them.",
         "q": "What did the field report find?",
         "options": [
-          "The S6 did not hold the Fires section’s MUOS encryption keys",
-          "The S6 reloaded them in minutes",
-          "MUOS needs no keys",
-          "The keys were held by the brigade commander"
+          "The signal section did not hold the fires section's keys",
+          "The keys were reloaded in minutes",
+          "The radio needs no keys",
+          "The brigade commander held the keys"
         ],
         "answer": 0,
-        "why": "Key custody was split between the S6 and the Fires section."
+        "hint": "Who held which keys?",
+        "why": "Key custody was split between the signal section and the fires section, so nobody could reload them quickly."
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-c2-ukraine-ew",
+        "situation": "Guided comparison. Ukraine's tablet-linked fires cut strike times to about a minute. Reports say Russian jamming then destroyed thousands of drones a month and pushed strike times back up to 2 to 3 minutes.",
+        "q": "What lesson does this hold for any army that relies on digital fires?",
+        "options": [
+          "Speed gained from networks can be lost quickly under jamming, so fallbacks matter",
+          "Digital fires are always faster whatever the enemy does",
+          "Jamming only affects drones, never artillery",
+          "Tablets should be removed from artillery"
+        ],
+        "answer": 0,
+        "hint": "What happens to a network-based advantage when the enemy attacks the network?",
+        "why": "Reported: jamming and decoys eroded the gains, so the speed of digital fires depends on the network surviving."
       }
     ]
   },
@@ -6251,8 +6531,8 @@ export const LESSONS = [
     "order": 5,
     "addedIn": "2026.12",
     "title": "The Targeting Cycle",
-    "objective": "After this lesson you can name the four D3A phases, who runs them and what each produces.",
-    "intro": "Decide, Detect, Deliver, Assess.",
+    "objective": "After this lesson you can describe the four steps of the targeting cycle, decide, detect, deliver and assess, and what each produces.",
+    "intro": "Targeting decides what to strike, in what order and why. The US Army and US Marine Corps use a cycle of four steps: decide, detect, deliver, assess.",
     "entryIds": [
       "usa-ttp-tgt-d3a",
       "usa-ttp-tgt-decide",
@@ -6263,56 +6543,67 @@ export const LESSONS = [
       {
         "type": "order",
         "entryId": "usa-ttp-tgt-d3a",
-        "q": "Put the D3A phases in order.",
+        "q": "Put the four targeting steps in order.",
         "steps": [
           "Decide",
           "Detect",
           "Deliver",
           "Assess"
         ],
-        "why": "If the effect is not achieved, the target returns to Decide."
+        "why": "If the effect is not achieved, the target goes back to Decide.",
+        "retired": true
       },
       {
         "type": "match",
-        "entryId": "usa-ttp-tgt-decide",
-        "q": "Match each meeting to its role.",
+        "entryId": "usa-ttp-tgt-d3a",
+        "q": "Match each targeting step to what it produces.",
         "pairs": [
           [
-            "Targeting Working Group",
-            "Builds the scheme of fires across staff functions"
+            "Decide",
+            "Priorities: what to strike, and in what order"
           ],
           [
-            "Targeting Coordination Board",
-            "Approves the targeting plan"
+            "Detect",
+            "Located targets that meet the standard"
+          ],
+          [
+            "Deliver",
+            "The strike itself"
+          ],
+          [
+            "Assess",
+            "A judgement: did it work, and should we strike again?"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "scenario",
         "entryId": "usa-ttp-tgt-detect",
-        "situation": "A radar locates an enemy launch point, but its location error is larger than the lethal area of a 155mm round.",
-        "q": "What does the FAIO do?",
+        "situation": "A radar finds an enemy launch point, but its location error is bigger than the area a 155mm shell can destroy.",
+        "q": "What should the targeting officer do?",
         "options": [
-          "Ask for a second sensor, such as a drone, to refine the location",
+          "Ask for a second sensor, such as a drone, to pin down the location",
           "Fire anyway with more rounds",
           "Drop the target",
           "Pass it straight to the guns"
         ],
         "answer": 0,
-        "why": "Cross-cueing refines the location before fires are spent."
+        "hint": "Would the shells land on the target, or only near it?",
+        "why": "Cross-cueing a second sensor refines the location before ammunition is spent."
       },
       {
         "type": "match",
         "entryId": "usa-ttp-tgt-assess",
-        "q": "Match each part of combat assessment to what it judges.",
+        "q": "Match each part of assessing a strike to what it judges.",
         "pairs": [
           [
-            "Battle Damage Assessment",
+            "Battle damage assessment",
             "Physical damage"
           ],
           [
-            "Munitions Effectiveness Assessment",
-            "Weapon performance"
+            "Munitions effectiveness assessment",
+            "How well the weapon worked"
           ],
           [
             "Re-attack recommendation",
@@ -6323,8 +6614,16 @@ export const LESSONS = [
       {
         "type": "predict",
         "entryId": "usa-ttp-tgt-decide",
-        "q": "Why is Decide called the most critical phase?",
-        "a": "It sets what is struck, in what order and to what criteria. Collection and fire missions all follow from it."
+        "q": "Why is Decide called the most important step?",
+        "options": [
+          "It sets what is struck, in what order and to what standard; everything else follows from it",
+          "It is the step where the guns fire",
+          "It is the longest step"
+        ],
+        "answer": 0,
+        "hint": "Which step do all the others depend on?",
+        "a": "It sets what is struck, in what order and to what criteria. Collection and fire missions all follow from it.",
+        "why": "It sets what is struck, in what order and to what criteria. Collection and fire missions all follow from it."
       }
     ]
   },
@@ -6334,9 +6633,9 @@ export const LESSONS = [
     "level": 1,
     "order": 6,
     "addedIn": "2026.12",
-    "title": "Other Methods, Schools and Limits",
-    "objective": "After this lesson you can compare F3EAD and F2T2EA with D3A, name the joint targeting courses and describe civilian harm policy.",
-    "intro": "Methods for fleeting targets, the people trained to run them, and the limits on them.",
+    "title": "Other Targeting Methods, and the Limits on Targeting",
+    "objective": "After this lesson you can explain when other targeting methods are used, why protecting civilians is built into planning, and what limits shell production.",
+    "intro": "Other targeting methods exist for fleeting targets and for networks of people. All targeting works within limits: the law, the protection of civilians, and how many shells can be made.",
     "entryIds": [
       "joint-ttp-tgt-f3ead",
       "joint-trn-tgt-jts",
@@ -6347,67 +6646,79 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "joint-ttp-tgt-f3ead",
-        "q": "Match each method to its main use.",
+        "q": "Match each kind of target to the approach that suits it.",
         "pairs": [
           [
-            "D3A",
-            "Deliberate targeting in conventional combat"
+            "A target in a planned conventional battle",
+            "A deliberate cycle planned in advance"
           ],
           [
-            "F3EAD",
-            "Network targeting where captured material matters most"
+            "A network of people",
+            "Exploit what each raid captures to find the next target"
           ],
           [
-            "F2T2EA",
-            "Dynamic targets found too late for the deliberate cycle"
+            "A target found too late for the plan",
+            "A fast lane to find, track and strike it"
           ]
-        ]
+        ],
+        "reviewed": "P35"
       },
       {
         "type": "choice",
         "entryId": "joint-trn-tgt-jts",
-        "q": "Where is the Joint Targeting School?",
+        "q": "Why do targeting staff need joint training?",
         "options": [
-          "Naval Air Station Oceana-Dam Neck Annex, Virginia",
-          "Nellis Air Force Base",
-          "Fort Sill",
-          "Fort Gregg-Adams"
+          "Targeting relies more and more on aircraft, ships and cyber, and staff must know how to combine them",
+          "Each service now uses the same weapons",
+          "Joint training replaces unit training",
+          "It is needed only for promotion"
         ],
         "answer": 0,
-        "why": "Nellis runs the Joint Firepower Course."
+        "hint": "Who else can strike a target besides the army's guns?",
+        "why": "Targeting relies increasingly on joint assets such as aircraft, naval fires and cyber, so staff must know how to combine them."
       },
       {
         "type": "choice",
         "entryId": "joint-ttp-tgt-chmr",
-        "q": "Which instruction formalised civilian harm policy in December 2023?",
+        "q": "Why does US policy build the protection of civilians into planning, not only into strike rules?",
         "options": [
-          "DoD Instruction 3000.17",
-          "CJCSI 3160.01",
-          "DA PAM 350-38",
-          "FM 3-60"
+          "Civilian deaths can undo tactical success and hand the enemy a propaganda victory",
+          "It makes strikes faster",
+          "It removes the need for legal review",
+          "Civilians are never near targets"
         ],
         "answer": 0,
-        "why": "It followed the August 2022 action plan."
+        "hint": "What can a strike that harms civilians cost beyond the battlefield?",
+        "why": "Civilian deaths can undo tactical success and hand the adversary an information victory, so the civilian picture is built into planning."
       },
       {
         "type": "scenario",
         "entryId": "joint-eq-tgt-metal-parts",
-        "situation": "New funding raises explosive filling capacity, but metal parts plants stay as they are.",
+        "situation": "New money raises the capacity to fill shells with explosive, but the factories that make the steel shell bodies stay as they are.",
         "q": "What limits output?",
         "options": [
-          "Metal parts: a projected shortfall of 29,000 a month",
+          "The steel shell bodies (metal parts)",
           "Explosive filling",
-          "Barrel supply",
+          "Gun barrels",
           "Fuzes"
         ],
         "answer": 0,
-        "why": "Even with Mesquite at capacity the shortfall remains."
+        "hint": "A shell needs a body before it can be filled.",
+        "why": "Metal parts, not explosive filling, are the binding limit: even with a new plant, a shortfall of 29,000 a month remains."
       },
       {
         "type": "predict",
         "entryId": "joint-ttp-tgt-f3ead",
-        "q": "Why does F3EAD put weight on Exploit and Analyze?",
-        "a": "In network targeting, devices and documents captured at a target site often matter more than the strike. Each raid feeds the next."
+        "q": "Why does the find-fix-finish method put so much weight on exploiting and analysing?",
+        "options": [
+          "Material captured at a target, such as phones and documents, can matter more than the strike, and each raid feeds the next",
+          "Analysing is quicker than striking",
+          "Exploiting captured material is required by law"
+        ],
+        "answer": 0,
+        "hint": "In a network of people, what does a raid leave behind?",
+        "a": "In network targeting, devices and documents captured at a target site often matter more than the strike itself. Each raid feeds the next.",
+        "why": "In network targeting, devices and documents captured at a target site often matter more than the strike itself. Each raid feeds the next."
       }
     ]
   },

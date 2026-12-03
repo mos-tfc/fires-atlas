@@ -1,0 +1,1104 @@
+{
+  "c2-us-1-1": {
+    "objective": "After this lesson you can explain the two chains a fire mission passes through, the one that asks for fire and the one that delivers it, and who works in each.",
+    "intro": "A digital fire mission crosses from the people who ask for fire to the people who deliver it. Computers pass it between them as data, without anyone reading it out. The US Army and US Marine Corps are the worked example.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "joint-org-c2-two-chains",
+        "q": "What does the fire support side of a fire mission do?",
+        "options": [
+          "Asks for, ranks and clears fire alongside the commander it supports",
+          "Chooses which guns fire and works out their aim",
+          "Maintains the radars",
+          "Writes the air force's airspace orders"
+        ],
+        "answer": 0,
+        "hint": "This side sits with the infantry or tank commander, not with the guns.",
+        "why": "The fire support chain sits with the supported commander. The artillery's own chain chooses the shooters and works out the engagement."
+      },
+      {
+        "type": "match",
+        "entryId": "joint-org-c2-two-chains",
+        "q": "Match each part of a fire mission to who does it.",
+        "pairs": [
+          [
+            "Asking for fire and clearing it",
+            "The side that sits with the commander being supported"
+          ],
+          [
+            "Choosing the guns and working out the aim",
+            "The artillery's own side"
+          ],
+          [
+            "Passing the mission between the two",
+            "Computers, as data, without voice"
+          ]
+        ],
+        "reviewed": "P35",
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "usaf-org-tacp-cuts",
+        "q": "Reports say the US Air Force plans fewer forward air controllers. How does the Army cope?",
+        "options": [
+          "It relies more on its own trained observers and on clearance at division",
+          "It stops using air support",
+          "It lets every soldier clear aircraft",
+          "It asks the navy to clear all air strikes"
+        ],
+        "answer": 0,
+        "hint": "If fewer air force controllers are forward, who fills the gap?",
+        "why": "The Army relies more on its own joint fires observers and on centralised clearance at the division's joint air-ground cell."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usmc-org-c2-agencies",
+        "situation": "A US Marine battalion needs an air strike now, while its artillery is also firing.",
+        "q": "What must happen so the air strike and the artillery do not clash?",
+        "options": [
+          "The air support centre coordinates it directly with the ground fire support team",
+          "The artillery stops for the rest of the day",
+          "The pilot decides alone",
+          "The battalion waits for the next day's air plan"
+        ],
+        "answer": 0,
+        "hint": "Two kinds of fire, one piece of sky: who must talk to whom?",
+        "why": "The Marines' air support centre coordinates immediate air support directly with ground fire support, so strikes and shells fit one plan."
+      },
+      {
+        "type": "predict",
+        "entryId": "joint-org-c2-two-chains",
+        "q": "Why keep two chains instead of one?",
+        "options": [
+          "One side asks for and clears fire with the commander; the other chooses the guns and works out the aim",
+          "Two chains mean twice the radios in case one fails",
+          "The army and the air force each need their own chain"
+        ],
+        "answer": 0,
+        "hint": "Who knows what the commander wants, and who knows what the guns can do?",
+        "a": "One chain sits with the commander to ask for, rank and clear fire. The other sits in the artillery to choose the shooters and work out the engagement. Digital links pass the mission between them without voice.",
+        "why": "One chain sits with the commander to ask for, rank and clear fire. The other sits in the artillery to choose the shooters and work out the engagement. Digital links pass the mission between them without voice."
+      }
+    ]
+  },
+  "c2-us-1-2": {
+    "title": "The Link Between Army Fires and the Air Force",
+    "objective": "After this lesson you can explain what the army's team inside the air force's operations centre does for fires and airspace, and why practice is running ahead of the manuals.",
+    "intro": "Rockets, guided shells and aircraft share the same sky, so the army needs a team inside the air force's operations centre. Meanwhile new practice, such as flying many drones, is moving faster than the written rules.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "usa-org-bcd-airspace",
+        "q": "Match each task to what the army's team in the air force's operations centre does about it.",
+        "pairs": [
+          [
+            "Army requests for air support",
+            "Argues for them in the air plan"
+          ],
+          [
+            "The army's airspace plan",
+            "Submits it for the airspace order"
+          ],
+          [
+            "Rockets and shells crossing air force airspace",
+            "Runs quick clearance drills"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "joint-doc-c2-publications",
+        "q": "Which practices are ahead of the published manuals?",
+        "options": [
+          "Layering airspace for brigade loitering munitions, and supervising targeting by machines",
+          "Calling for fire by voice",
+          "Clearing fires with lines on a map",
+          "Using radars to find enemy guns"
+        ],
+        "answer": 0,
+        "hint": "Look for the newest practices: drones and computers that choose targets.",
+        "why": "Concepts in 2025 and 2026 have outpaced the manuals: airspace layers for loitering munitions and supervising autonomous targeting are not yet in doctrine."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-org-bcd-airspace",
+        "situation": "A rocket mission will fly through airspace controlled by the air force.",
+        "q": "What must happen before the rockets fly?",
+        "options": [
+          "They are cleared against the aircraft using that airspace",
+          "Nothing: rockets always fly above aircraft",
+          "The air force fires them instead",
+          "The pilots are told afterwards"
+        ],
+        "answer": 0,
+        "hint": "Who else is using that sky?",
+        "why": "Rocket and guided-shell paths cross air force airspace, so they are cleared against the aircraft there first."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-org-bcd-airspace",
+        "q": "Why does the army need a team inside the air force's operations centre at all?",
+        "options": [
+          "To link all land forces to the air commander for air support and airspace",
+          "To fly the army's helicopters",
+          "To command air force squadrons"
+        ],
+        "answer": 0,
+        "hint": "Who decides what flies where in the theatre's sky?",
+        "a": "It bridges all land forces to the air component commander: it argues for army air support requests, submits the army's airspace plan and runs clearance when army rounds cross air force airspace.",
+        "why": "It bridges all land forces to the air component commander: it argues for army air support requests, submits the army's airspace plan and runs clearance when army rounds cross air force airspace."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-org-bcd-airspace",
+        "q": "Why must army rocket and guided-shell missions be cleared with the air force?",
+        "options": [
+          "They pass through airspace the air force controls, where aircraft fly",
+          "The air force owns all rockets",
+          "The air force must approve every army target",
+          "Shells cannot fly without air force radar"
+        ],
+        "answer": 0,
+        "hint": "Who else is in that sky?",
+        "why": "Army rocket and guided-shell paths cross the air component's airspace, so clearance drills are run there.",
+        "retired": true
+      }
+    ]
+  },
+  "c2-us-1-3": {
+    "title": "The Fire Control Computer and Its Translators",
+    "objective": "After this lesson you can explain what a fire control computer does, why old software is being rebuilt, and why translators are needed between ground and air networks.",
+    "intro": "One piece of software, AFATDS, has run US artillery fire control for about thirty years. It plans and orders missions for guns, rockets, ships and aircraft. It is now being rebuilt, and the Marine Corps adds a translator to reach the aircraft.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "usa-eq-afatds-arch",
+        "q": "What does a fire control computer such as AFATDS do?",
+        "options": [
+          "Plans, ranks and orders fire missions for guns, rockets, ships and aircraft",
+          "Flies the drones",
+          "Repairs the guns",
+          "Replaces the observers"
+        ],
+        "answer": 0,
+        "hint": "It sits between the people asking for fire and those delivering it.",
+        "why": "AFATDS plans, prioritises and executes cannon, mortar, rocket, missile, naval gunfire and air support missions."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-eq-afatds-arch",
+        "q": "Why is the US fire control software being broken into smaller parts?",
+        "options": [
+          "Its 30-year-old code is hard to update whenever new weapons or sensors arrive",
+          "It was built for the navy",
+          "It cannot run on any computer today"
+        ],
+        "answer": 0,
+        "hint": "Think about adding new things to very old software.",
+        "a": "It was designed in 1995. Its project manager called the old code 'spaghetti code' that is hard to update whenever new munitions or sensors arrive.",
+        "why": "It was designed in 1995. Its project manager called the old code 'spaghetti code' that is hard to update whenever new munitions or sensors arrive."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usmc-eq-cac2s",
+        "situation": "A ground fire control message must reach an aircraft that uses a different data network.",
+        "q": "What is needed?",
+        "options": [
+          "A translator system between the ground and air networks",
+          "Nothing: all networks use the same messages",
+          "A voice radio only",
+          "A different aircraft"
+        ],
+        "answer": 0,
+        "hint": "Two networks, two message languages.",
+        "why": "Ground and aviation networks use different message formats, so a system such as the Marines' CAC2S translates between them."
+      },
+      {
+        "type": "match",
+        "entryId": "usmc-eq-cac2s",
+        "q": "Match each problem to its fix.",
+        "pairs": [
+          [
+            "Ground and air networks use different message formats",
+            "A translator system joins them"
+          ],
+          [
+            "Old fire control code is hard to update",
+            "Break it into smaller parts"
+          ],
+          [
+            "Overlays are re-typed into the target lists",
+            "A tool loads them straight in"
+          ]
+        ],
+        "reviewed": "P35",
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "usmc-eq-afatds-emt",
+        "q": "What does the Marines' Effects Management Tool save operators from doing?",
+        "options": [
+          "Re-typing situation overlays into the fire control computer's target lists",
+          "Calling for fire",
+          "Laying the guns",
+          "Choosing targets"
+        ],
+        "answer": 0,
+        "hint": "Think about moving information between two systems.",
+        "why": "The tool takes situation overlays straight into the fire control computer's target databases."
+      }
+    ]
+  },
+  "c2-us-1-4": {
+    "title": "The Observer's Tools",
+    "objective": "After this lesson you can explain what an observer's devices do to send a digital call for fire, and why connecting them to other systems is hard.",
+    "intro": "The chain starts with one person and a device. A laser measures where the target is, and an app on a tablet or phone sends the request. The US is the worked example.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "usa-eq-jets",
+        "q": "Match each observer device to its job.",
+        "pairs": [
+          [
+            "Laser target locator",
+            "Measures where the target is"
+          ],
+          [
+            "Laser designator",
+            "Marks a target for laser-guided weapons"
+          ],
+          [
+            "Observer app on a tablet or phone",
+            "Sends the digital call for fire"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-eq-jets",
+        "q": "What is a laser designator for?",
+        "options": [
+          "Marking a target so a laser-guided weapon can home on it",
+          "Measuring the weather",
+          "Jamming enemy radios",
+          "Lighting the battlefield at night"
+        ],
+        "answer": 0,
+        "hint": "Some bombs and shells follow a spot of laser light.",
+        "why": "The designator marks stationary and moving targets for laser-guided munitions."
+      },
+      {
+        "type": "scenario",
+        "entryId": "joint-eq-observer-apps",
+        "situation": "A US Marine observer needs fire from a ship on a target ashore.",
+        "q": "Why send a request for naval gunfire as data instead of by voice?",
+        "options": [
+          "It goes straight into the fire control computer without being read out and re-typed",
+          "Ships cannot hear voice radio",
+          "Data is slower but always safer",
+          "Voice is not allowed at sea"
+        ],
+        "answer": 0,
+        "hint": "Every time a message is read out and typed again, what can go wrong?",
+        "why": "The observer's tablet sends the request straight into the fire control computer, so nothing is read out or re-typed."
+      },
+      {
+        "type": "predict",
+        "entryId": "joint-eq-observer-apps",
+        "q": "Common apps such as ATAK run on phones across all US services. What problem do Army units report?",
+        "options": [
+          "Linking them to the fire control computer and other command systems is difficult",
+          "The apps cannot show maps",
+          "The phones cannot use GPS"
+        ],
+        "answer": 0,
+        "hint": "The app works; what about connecting it to everything else?",
+        "a": "Army units report barriers linking their encrypted unclassified fire control computers to the ATAK and WinTAK apps and to mounted command systems.",
+        "why": "Army units report barriers linking their encrypted unclassified fire control computers to the ATAK and WinTAK apps and to mounted command systems."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-eq-jets",
+        "q": "Why does a laser target locator help an observer send accurate requests?",
+        "options": [
+          "It measures the target's position instead of the observer estimating it from a map",
+          "It fires the first round",
+          "It talks directly to the aircraft",
+          "It jams the target's radio"
+        ],
+        "answer": 0,
+        "hint": "Measuring, or guessing?",
+        "why": "The target locator measures the target's location, which the observer's app then sends into the fire control computer.",
+        "retired": true
+      }
+    ]
+  },
+  "c2-us-2-1": {
+    "objective": "After this lesson you can explain how a fire control computer ranks and clears missions from the commander's guidance, and where a person still decides.",
+    "intro": "The fire control computer does what the staff tells it. This lesson shows what the staff must enter, what the computer checks, and where a person must still approve. The US Army is the worked example.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-afatds-arbitration",
+        "q": "The computer ranks fire missions using several things the staff enters. Which of these is one?",
+        "options": [
+          "Priority of fire",
+          "Time of day",
+          "Ammunition cost",
+          "The observer's rank"
+        ],
+        "answer": 0,
+        "hint": "The commander decides which units get fire first.",
+        "why": "The computer scores priority on target type, priority of fire, target area precedence and on-call target precedence."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-ttp-afatds-arbitration",
+        "situation": "A staff marks its third- and fourth-priority targets as 'immediate' in the attack guidance.",
+        "q": "What happens?",
+        "options": [
+          "The computer's mission queues are distorted",
+          "Those targets are ignored",
+          "The computer rejects the guidance",
+          "Clearance becomes faster"
+        ],
+        "answer": 0,
+        "hint": "What happens to a queue when too many things are marked urgent?",
+        "why": "Fire support officers note this as a frequent error: marking lower-priority targets 'immediate' distorts the queues."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-ttp-afatds-arbitration",
+        "q": "What is an intervention point?",
+        "options": [
+          "A point set by the commander where a person must approve a mission before it goes to the guns",
+          "The moment the guns stop firing",
+          "The place on the map where the observer stands"
+        ],
+        "answer": 0,
+        "hint": "Where does automation stop and a human decide?",
+        "a": "A place set by the commander where a person, such as the fire support officer, must approve a digital mission before it moves on to a firing unit.",
+        "why": "A place set by the commander where a person, such as the fire support officer, must approve a digital mission before it moves on to a firing unit."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-afatds-clearance",
+        "q": "Before firing, the computer checks the mission against airspace measures. Where do they come from?",
+        "options": [
+          "The air force's airspace control order, passed through the army's airspace system",
+          "The radar crew",
+          "The observer's tablet",
+          "The gun crews"
+        ],
+        "answer": 0,
+        "hint": "Who controls the airspace for the whole force?",
+        "why": "Airspace measures are imported from the airspace control order through the army's airspace planning system."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-ttp-direct-s2s",
+        "situation": "A brigade flies small reconnaissance drones and loitering munitions in the same area, and wants to stop clearing each flight by radio.",
+        "q": "What do some US brigades do?",
+        "options": [
+          "Set standing flight zones at separate heights for each",
+          "Ground the reconnaissance drones during strikes",
+          "Send every launch to division for clearance",
+          "Fly both at the same height"
+        ],
+        "answer": 0,
+        "hint": "How could two kinds of drone share the sky without asking each time?",
+        "why": "For example, 0 to 500 feet for reconnaissance drones and 500 to 1,200 feet for loitering munitions."
+      }
+    ]
+  },
+  "c2-us-2-2": {
+    "objective": "After this lesson you can explain why several message formats exist for fires data, and why translating between them loses information.",
+    "intro": "Several message formats carry fires data. Each was built for a different network: some are tiny to fit narrow radio links, others carry more detail. Translating between them costs something.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "joint-eq-vmf",
+        "q": "Match each kind of network to the message style it needs.",
+        "pairs": [
+          [
+            "Narrow combat radio",
+            "Tiny, compact messages"
+          ],
+          [
+            "Fast network for phones and tablets",
+            "Detailed messages"
+          ],
+          [
+            "Daily air and airspace orders",
+            "Formatted text"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "choice",
+        "entryId": "joint-eq-vmf",
+        "q": "Why are ground fire messages sent as tiny binary codes?",
+        "options": [
+          "They fit the narrow bandwidth of combat radios",
+          "They are easier for people to read",
+          "They need no receipts",
+          "They work only over satellite"
+        ],
+        "answer": 0,
+        "hint": "Ground combat radios carry very little data at a time.",
+        "why": "Compact binary messages fit the narrow bandwidth of combat net radios."
+      },
+      {
+        "type": "match",
+        "entryId": "joint-eq-link16-jreap",
+        "q": "Match each problem to its fix.",
+        "pairs": [
+          [
+            "Aircraft data links reach only within line of sight",
+            "Carry them further over satellite or networks"
+          ],
+          [
+            "Narrow radios carry little data",
+            "Send compact binary messages"
+          ],
+          [
+            "Translating between formats",
+            "Expect some detail to be lost"
+          ]
+        ],
+        "reviewed": "P35",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "joint-eq-cot-usmtf",
+        "situation": "A target marked in a phone app must reach aircraft on Link 16 through a translator.",
+        "q": "What should the operator expect?",
+        "options": [
+          "Some detail is lost in translation",
+          "The message arrives unchanged",
+          "It is turned into plain text",
+          "Aircraft cannot receive ground targets"
+        ],
+        "answer": 0,
+        "hint": "Can a long, detailed message fit into a short, fixed word?",
+        "why": "Translating between the detailed phone format and the bit-packed aircraft or ground formats loses information in both directions."
+      },
+      {
+        "type": "predict",
+        "entryId": "joint-eq-cot-usmtf",
+        "q": "Why has no single message format replaced the others?",
+        "options": [
+          "Each trades bandwidth against detail differently, so each suits a different network",
+          "The services refuse to share",
+          "Newer formats are always worse"
+        ],
+        "answer": 0,
+        "hint": "Narrow radios on one side, fast networks on the other.",
+        "a": "Each trades bandwidth against detail differently. Compact binary fits narrow radio links; detailed formats carry more but need far more bandwidth.",
+        "why": "Each trades bandwidth against detail differently. Compact binary fits narrow radio links; detailed formats carry more but need far more bandwidth."
+      }
+    ]
+  },
+  "c2-us-2-3": {
+    "objective": "After this lesson you can put a fallback plan for fires communications in order, explain what a jammed radar crew does, and how a command post survives.",
+    "intro": "Training centres now treat broken communications as normal. This lesson covers the fallback plan, what a jammed radar crew does, and how command posts stay alive while they transmit. The US Army is the worked example.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "usa-ttp-fires-pace",
+        "q": "A fallback plan lists four ways to pass fires data, best first. Put them in order.",
+        "steps": [
+          "A fast internet-style network",
+          "Satellite or mesh radio",
+          "Ordinary line-of-sight radio",
+          "A voice call for fire"
+        ],
+        "why": "Primary, alternate, contingency, emergency: voice is the last resort, not the first."
+      },
+      {
+        "type": "order",
+        "entryId": "usa-ttp-radar-eccm",
+        "q": "A radar is being jammed. Put the crew's five countermeasures in order.",
+        "steps": [
+          "Switch on the radar's anti-jamming features",
+          "Use terrain to hide from the jammer",
+          "Change frequency",
+          "Stop transmitting for a while",
+          "Move"
+        ],
+        "why": "Crews try the least disruptive measure first and move only as a last step.",
+        "retired": true
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-eq-itn-sbue",
+        "q": "Why are newer radios and networks being added for fires data?",
+        "options": [
+          "Older combat radios carried little data, and only within line of sight",
+          "Older radios were too heavy to carry",
+          "The enemy could not hear the old radios",
+          "Voice calls are no longer allowed"
+        ],
+        "answer": 0,
+        "hint": "Think about how much data, and how far.",
+        "why": "Older combat radios were capped at 16 kbps and strictly line of sight; newer radios, mesh networks and satellite links carry more, further."
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-eq-itn-sbue",
+        "situation": "A unit's fire control computer is on an encrypted unclassified network. The division's systems are on a secret network.",
+        "q": "What is needed before the two can connect?",
+        "options": [
+          "Special approval for a link between networks, or a custom bridge",
+          "A second generator",
+          "A Link 16 terminal",
+          "Nothing: they connect directly"
+        ],
+        "answer": 0,
+        "hint": "Two networks at different security levels.",
+        "why": "Networks at different security levels cannot connect without approval for a cross-domain link or a custom bridge."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-ttp-cp-survive",
+        "q": "How does a command post survive against drones and precision strikes?",
+        "options": [
+          "Low or short emissions, spreading out, using terrain to hide, and fast drills",
+          "Bigger tents and more radios",
+          "Staying in one well-defended place"
+        ],
+        "answer": 0,
+        "hint": "What would make a command post hard to find and quick to move?",
+        "a": "2026 US guidance combines disciplined low-power or intermittent emissions, dispersion, terrain masking and fast battle drills.",
+        "why": "2026 US guidance combines disciplined low-power or intermittent emissions, dispersion, terrain masking and fast battle drills."
+      }
+    ]
+  },
+  "c2-us-3-1": {
+    "objective": "After this lesson you can explain why links between services and between allies still need manual work, and why allies rehearse the set-up.",
+    "intro": "The hardest links are those between services and between nations. Systems built at different times, to different standards and security levels, do not always talk to each other.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "joint-eq-jadocs-tais",
+        "q": "A 2021 test found the air force's air tasking system still used a 2004 message standard. Why does that matter?",
+        "options": [
+          "Newer systems struggle to synchronise fires and airspace with it automatically",
+          "It makes the air force faster",
+          "It means no air strikes can be planned",
+          "It only affects training"
+        ],
+        "answer": 0,
+        "hint": "What happens when one system in a chain is stuck in the past?",
+        "why": "The frozen standard complicates automatic synchronisation of fire support and airspace measures between the services' systems."
+      },
+      {
+        "type": "scenario",
+        "entryId": "joint-eq-asca",
+        "situation": "In a multinational force, the US uses a newer version of the allied fire mission software. Most allies use an older one.",
+        "q": "What must the force do?",
+        "options": [
+          "Drop to the oldest common version, because the two cannot work together",
+          "Run both versions side by side",
+          "Switch to aircraft data links instead",
+          "Wait for the allies to upgrade during the exercise"
+        ],
+        "answer": 0,
+        "hint": "Can the new version talk to the old one?",
+        "why": "The two versions are not backward compatible, so the force is forced down to the lowest common version."
+      },
+      {
+        "type": "predict",
+        "entryId": "joint-eq-asca",
+        "q": "What is 'swivel chair' re-entry, and why is it a risk?",
+        "options": [
+          "An operator re-types a mission from one screen into another; it adds delay and risks errors, including hitting friendly troops",
+          "A chair used in command posts",
+          "An automatic link between allied systems"
+        ],
+        "answer": 0,
+        "hint": "Picture someone turning between two screens.",
+        "a": "An operator re-types a mission from one terminal into another because the networks sit at different security levels. It adds delay and raises the risk of hitting friendly forces.",
+        "why": "An operator re-types a mission from one terminal into another because the networks sit at different security levels. It adds delay and raises the risk of hitting friendly forces."
+      },
+      {
+        "type": "choice",
+        "entryId": "joint-trn-asca-univ",
+        "q": "Why do allies rehearse setting up their digital links before an exercise?",
+        "options": [
+          "Multinational digital fires fail on set-up errors, such as wrong unit codes",
+          "To practise firing live ammunition",
+          "Because the software must be bought new each time",
+          "To choose the exercise commander"
+        ],
+        "answer": 0,
+        "hint": "Where do the links usually break?",
+        "why": "Multinational digital fires fail on set-up errors, so allies build and check their databases and unit codes beforehand."
+      },
+      {
+        "type": "match",
+        "entryId": "joint-eq-asca",
+        "q": "Match each problem between services or allies to what it causes.",
+        "pairs": [
+          [
+            "Systems sit at different security levels",
+            "Missions are re-typed by hand between screens"
+          ],
+          [
+            "Allies use older software versions",
+            "Everyone drops to the oldest version"
+          ],
+          [
+            "An air tasking system is stuck on a 2004 standard",
+            "Airspace is hard to synchronise automatically"
+          ],
+          [
+            "Allied unit codes are entered wrongly",
+            "Missions go to the wrong place until fixed"
+          ]
+        ],
+        "reviewed": "P35",
+        "retired": true
+      }
+    ]
+  },
+  "c2-us-3-2": {
+    "objective": "After this lesson you can explain how a unit measures fire mission time, why it times each section, and why digital skills are practised every few weeks.",
+    "intro": "There is no published US time standard for a whole fire mission, so units measure themselves. This lesson shows how, and how they train to keep the time down.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "usa-ttp-mission-latency",
+        "q": "Is there one published US standard for how long a whole fire mission should take?",
+        "options": [
+          "No: units measure their own times instead",
+          "Yes: under 30 seconds",
+          "Yes: 2 to 3 minutes",
+          "Yes: 7 to 10 minutes"
+        ],
+        "answer": 0,
+        "hint": "The entry says what is verified: how units measure themselves.",
+        "why": "Open official sources hold no service-wide standard; what is verified is how units measure their own delay.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-trn-odst",
+        "situation": "A battalion certifies its digital fire mission chain once a year. By mid-year, missions go by voice because the links no longer work.",
+        "q": "What does the US 1-37 Field Artillery model do differently?",
+        "options": [
+          "Every battery and several observer teams prove the digital chain every three weeks, with no voice",
+          "It certifies twice a year",
+          "It trains only the fire direction centres",
+          "It switches to voice missions"
+        ],
+        "answer": 0,
+        "hint": "How often must a skill be used to stay sharp?",
+        "why": "The battalion runs continuous three-week cycles with no voice or manual workarounds, and tracks each section's delay."
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-ttp-mission-latency",
+        "q": "Why time each section, and not only the whole mission?",
+        "options": [
+          "It shows whether a delay comes from a person, a procedure or the equipment",
+          "It makes each section faster automatically",
+          "It replaces the need for training"
+        ],
+        "answer": 0,
+        "hint": "If the whole mission is slow, how do you find the slow part?",
+        "a": "Section-level timing isolates whether a delay comes from an operator, a procedure or hardware.",
+        "why": "Section-level timing isolates whether a delay comes from an operator, a procedure or hardware."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-trn-odst",
+        "q": "Why did some US units move from yearly to frequent digital fires training?",
+        "options": [
+          "The skill fades quickly and does not last a year",
+          "Yearly training was too expensive",
+          "The software changes every month",
+          "Commanders wanted less training"
+        ],
+        "answer": 0,
+        "hint": "What happens to a skill you use once a year?",
+        "why": "Digital fires skills fade quickly without continuous practice, so once-a-year certification does not last."
+      },
+      {
+        "type": "match",
+        "entryId": "usa-ttp-mission-latency",
+        "q": "Match each path a fire mission can take to its route.",
+        "pairs": [
+          [
+            "Radar path",
+            "Radar, brigade, battalion, battery, guns"
+          ],
+          [
+            "Normal observer path",
+            "Observer, battalion, battery, guns"
+          ],
+          [
+            "Direct path",
+            "Observer, battery, guns"
+          ]
+        ],
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-c2-ukraine-stack",
+        "situation": "Guided comparison. US missions often pass through several headquarters on their way to the guns. Ukraine linked drone feeds, artillery tablets and maps so that requests skipped layers of approval, and reportedly cut the time from about 30 minutes in 2022 to under a minute by 2024 in good conditions.",
+        "q": "What made the biggest difference, according to the reports?",
+        "options": [
+          "Skipping layers of approval through linked apps",
+          "Bigger guns",
+          "More radars",
+          "Longer-range shells"
+        ],
+        "answer": 0,
+        "hint": "Count the stops a mission makes on its way to the guns.",
+        "why": "Reported: linking separate apps and bypassing multi-tier approvals cut the time from seeing a target to firing on it sharply."
+      }
+    ]
+  },
+  "c2-us-4-1": {
+    "objective": "After this lesson you can explain why finding targets by machine is now fast while passing them to the guns is still slow, and what stays manual.",
+    "intro": "Computers can now find and rank targets in seconds. Passing them to the guns is not yet as fast. This lesson separates what is confirmed from what is claimed.",
+    "exercises": [
+      {
+        "type": "choice",
+        "entryId": "usa-eq-titan-production",
+        "q": "Why combine data from space and ground sensors in one ground station?",
+        "options": [
+          "To find targets faster by joining what many sensors see",
+          "To fire missiles from space",
+          "To train new observers",
+          "To jam enemy radios"
+        ],
+        "answer": 0,
+        "hint": "One sensor sees part of the picture. What do many together give?",
+        "why": "Fusing space and ground sensors in one station speeds up finding targets and passing them on."
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-c2-cjadc2-seams",
+        "situation": "A computer system finds and ranks a target in seconds. The fire mission still takes many minutes to reach the guns.",
+        "q": "Which cause did the experiments find?",
+        "options": [
+          "The mission must be passed by hand between networks of different security levels",
+          "The system must restart for each target",
+          "The guns have no digital link",
+          "Each target must be confirmed by radar"
+        ],
+        "answer": 0,
+        "hint": "Where do networks at different security levels meet?",
+        "why": "Three hand-overs stay manual: between networks of different security levels, between allied software versions, and with an outdated air tasking system."
+      },
+      {
+        "type": "predict",
+        "entryId": "les-c2-cjadc2-seams",
+        "q": "Why does fast detection not give a fast fire mission?",
+        "options": [
+          "Manual steps between systems cancel out the speed gained in detection",
+          "The guns fire more slowly than before",
+          "Computers find too many targets to fire at"
+        ],
+        "answer": 0,
+        "hint": "Fast at the start, slow in the middle...",
+        "a": "Manual 'swivel chair' steps between systems cancel the speed gained in detection.",
+        "why": "Manual 'swivel chair' steps between systems cancel the speed gained in detection."
+      },
+      {
+        "type": "choice",
+        "entryId": "les-c2-cjadc2-seams",
+        "q": "Which of these is NOT one of the three manual hand-overs found?",
+        "options": [
+          "Loading the gun",
+          "Passing the mission between networks of different security levels",
+          "Bridging allied software versions",
+          "Synchronising airspace with the old air tasking system"
+        ],
+        "answer": 0,
+        "hint": "Three of these are about passing data between systems.",
+        "why": "The three named are the link between security levels, the allied software versions and the old air tasking system.",
+        "retired": true
+      }
+    ]
+  },
+  "c2-us-4-2": {
+    "objective": "After this lesson you can describe how digital links fail in the field, name the self-inflicted causes of slow fire missions, and draw one lesson from Ukraine.",
+    "intro": "Ukraine showed how fast tablets can make artillery, and how fast jamming takes it back. US field reports show failures much closer to home.",
+    "exercises": [
+      {
+        "type": "scenario",
+        "entryId": "les-c2-sbue-fragility",
+        "situation": "A command post runs its fire control computer, its command systems, its unclassified network and its phones from one generator. The generator fails.",
+        "q": "What did a 2025 US field report record in this case?",
+        "options": [
+          "All four were cut at the same moment",
+          "The fire control computer stayed up on battery for an hour",
+          "Only the phones failed",
+          "The fallback plan switched over automatically"
+        ],
+        "answer": 0,
+        "hint": "What did all four systems share?",
+        "why": "One generator was a single point of failure for every digital system at once."
+      },
+      {
+        "type": "choice",
+        "entryId": "les-c2-sbue-fragility",
+        "q": "Units used commercial mobile Wi-Fi devices to restore their unclassified network. Why was that a concern?",
+        "options": [
+          "It badly weakened the command post's control of its emissions",
+          "It slowed the fire control computer",
+          "It broke the encryption",
+          "It cost too much"
+        ],
+        "answer": 0,
+        "hint": "What can an enemy detect from a Wi-Fi signal?",
+        "why": "The commercial devices restored the network but severely degraded the command post's emissions discipline."
+      },
+      {
+        "type": "predict",
+        "entryId": "les-c2-ctc-trends",
+        "q": "What are the self-inflicted causes of slow digital fire missions at US training centres?",
+        "options": [
+          "Network set-up errors, split custody of radio keys, single generators, and fallback plans never practised",
+          "Enemy hacking of every system",
+          "Old guns that cannot use digital data"
+        ],
+        "answer": 0,
+        "hint": "Look inside the unit, not at the enemy.",
+        "a": "Network gateway errors, encryption keys held by the wrong section, generators as single points of failure, and fallback changeovers that were never practised.",
+        "why": "Network gateway errors, encryption keys held by the wrong section, generators as single points of failure, and fallback changeovers that were never practised."
+      },
+      {
+        "type": "choice",
+        "entryId": "les-c2-ctc-trends",
+        "q": "What do units at one US training centre routinely fall back on?",
+        "options": [
+          "Large tents for command posts, and careless Wi-Fi and radio use",
+          "Voice-only fire missions",
+          "Small, spread-out vehicle posts",
+          "Paper maps only"
+        ],
+        "answer": 0,
+        "hint": "Habits from the years of fighting insurgents.",
+        "why": "Rotating units fall back on large tented command posts and undisciplined emissions, which invite enemy electronic warfare and fire.",
+        "retired": true
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-c2-sbue-fragility",
+        "situation": "The fires section's satellite radio loses its encryption keys. The signal section is asked to reload them.",
+        "q": "What did the field report find?",
+        "options": [
+          "The signal section did not hold the fires section's keys",
+          "The keys were reloaded in minutes",
+          "The radio needs no keys",
+          "The brigade commander held the keys"
+        ],
+        "answer": 0,
+        "hint": "Who held which keys?",
+        "why": "Key custody was split between the signal section and the fires section, so nobody could reload them quickly."
+      },
+      {
+        "type": "scenario",
+        "entryId": "les-c2-ukraine-ew",
+        "situation": "Guided comparison. Ukraine's tablet-linked fires cut strike times to about a minute. Reports say Russian jamming then destroyed thousands of drones a month and pushed strike times back up to 2 to 3 minutes.",
+        "q": "What lesson does this hold for any army that relies on digital fires?",
+        "options": [
+          "Speed gained from networks can be lost quickly under jamming, so fallbacks matter",
+          "Digital fires are always faster whatever the enemy does",
+          "Jamming only affects drones, never artillery",
+          "Tablets should be removed from artillery"
+        ],
+        "answer": 0,
+        "hint": "What happens to a network-based advantage when the enemy attacks the network?",
+        "why": "Reported: jamming and decoys eroded the gains, so the speed of digital fires depends on the network surviving."
+      }
+    ]
+  },
+  "tgt-us-1-1": {
+    "objective": "After this lesson you can describe the four steps of the targeting cycle, decide, detect, deliver and assess, and what each produces.",
+    "intro": "Targeting decides what to strike, in what order and why. The US Army and US Marine Corps use a cycle of four steps: decide, detect, deliver, assess.",
+    "exercises": [
+      {
+        "type": "order",
+        "entryId": "usa-ttp-tgt-d3a",
+        "q": "Put the four targeting steps in order.",
+        "steps": [
+          "Decide",
+          "Detect",
+          "Deliver",
+          "Assess"
+        ],
+        "why": "If the effect is not achieved, the target goes back to Decide.",
+        "retired": true
+      },
+      {
+        "type": "match",
+        "entryId": "usa-ttp-tgt-d3a",
+        "q": "Match each targeting step to what it produces.",
+        "pairs": [
+          [
+            "Decide",
+            "Priorities: what to strike, and in what order"
+          ],
+          [
+            "Detect",
+            "Located targets that meet the standard"
+          ],
+          [
+            "Deliver",
+            "The strike itself"
+          ],
+          [
+            "Assess",
+            "A judgement: did it work, and should we strike again?"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "scenario",
+        "entryId": "usa-ttp-tgt-detect",
+        "situation": "A radar finds an enemy launch point, but its location error is bigger than the area a 155mm shell can destroy.",
+        "q": "What should the targeting officer do?",
+        "options": [
+          "Ask for a second sensor, such as a drone, to pin down the location",
+          "Fire anyway with more rounds",
+          "Drop the target",
+          "Pass it straight to the guns"
+        ],
+        "answer": 0,
+        "hint": "Would the shells land on the target, or only near it?",
+        "why": "Cross-cueing a second sensor refines the location before ammunition is spent."
+      },
+      {
+        "type": "match",
+        "entryId": "usa-ttp-tgt-assess",
+        "q": "Match each part of assessing a strike to what it judges.",
+        "pairs": [
+          [
+            "Battle damage assessment",
+            "Physical damage"
+          ],
+          [
+            "Munitions effectiveness assessment",
+            "How well the weapon worked"
+          ],
+          [
+            "Re-attack recommendation",
+            "Whether to strike again"
+          ]
+        ]
+      },
+      {
+        "type": "predict",
+        "entryId": "usa-ttp-tgt-decide",
+        "q": "Why is Decide called the most important step?",
+        "options": [
+          "It sets what is struck, in what order and to what standard; everything else follows from it",
+          "It is the step where the guns fire",
+          "It is the longest step"
+        ],
+        "answer": 0,
+        "hint": "Which step do all the others depend on?",
+        "a": "It sets what is struck, in what order and to what criteria. Collection and fire missions all follow from it.",
+        "why": "It sets what is struck, in what order and to what criteria. Collection and fire missions all follow from it."
+      }
+    ]
+  },
+  "tgt-us-1-2": {
+    "title": "Other Targeting Methods, and the Limits on Targeting",
+    "objective": "After this lesson you can explain when other targeting methods are used, why protecting civilians is built into planning, and what limits shell production.",
+    "intro": "Other targeting methods exist for fleeting targets and for networks of people. All targeting works within limits: the law, the protection of civilians, and how many shells can be made.",
+    "exercises": [
+      {
+        "type": "match",
+        "entryId": "joint-ttp-tgt-f3ead",
+        "q": "Match each kind of target to the approach that suits it.",
+        "pairs": [
+          [
+            "A target in a planned conventional battle",
+            "A deliberate cycle planned in advance"
+          ],
+          [
+            "A network of people",
+            "Exploit what each raid captures to find the next target"
+          ],
+          [
+            "A target found too late for the plan",
+            "A fast lane to find, track and strike it"
+          ]
+        ],
+        "reviewed": "P35"
+      },
+      {
+        "type": "choice",
+        "entryId": "joint-trn-tgt-jts",
+        "q": "Why do targeting staff need joint training?",
+        "options": [
+          "Targeting relies more and more on aircraft, ships and cyber, and staff must know how to combine them",
+          "Each service now uses the same weapons",
+          "Joint training replaces unit training",
+          "It is needed only for promotion"
+        ],
+        "answer": 0,
+        "hint": "Who else can strike a target besides the army's guns?",
+        "why": "Targeting relies increasingly on joint assets such as aircraft, naval fires and cyber, so staff must know how to combine them."
+      },
+      {
+        "type": "choice",
+        "entryId": "joint-ttp-tgt-chmr",
+        "q": "Why does US policy build the protection of civilians into planning, not only into strike rules?",
+        "options": [
+          "Civilian deaths can undo tactical success and hand the enemy a propaganda victory",
+          "It makes strikes faster",
+          "It removes the need for legal review",
+          "Civilians are never near targets"
+        ],
+        "answer": 0,
+        "hint": "What can a strike that harms civilians cost beyond the battlefield?",
+        "why": "Civilian deaths can undo tactical success and hand the adversary an information victory, so the civilian picture is built into planning."
+      },
+      {
+        "type": "scenario",
+        "entryId": "joint-eq-tgt-metal-parts",
+        "situation": "New money raises the capacity to fill shells with explosive, but the factories that make the steel shell bodies stay as they are.",
+        "q": "What limits output?",
+        "options": [
+          "The steel shell bodies (metal parts)",
+          "Explosive filling",
+          "Gun barrels",
+          "Fuzes"
+        ],
+        "answer": 0,
+        "hint": "A shell needs a body before it can be filled.",
+        "why": "Metal parts, not explosive filling, are the binding limit: even with a new plant, a shortfall of 29,000 a month remains."
+      },
+      {
+        "type": "predict",
+        "entryId": "joint-ttp-tgt-f3ead",
+        "q": "Why does the find-fix-finish method put so much weight on exploiting and analysing?",
+        "options": [
+          "Material captured at a target, such as phones and documents, can matter more than the strike, and each raid feeds the next",
+          "Analysing is quicker than striking",
+          "Exploiting captured material is required by law"
+        ],
+        "answer": 0,
+        "hint": "In a network of people, what does a raid leave behind?",
+        "a": "In network targeting, devices and documents captured at a target site often matter more than the strike itself. Each raid feeds the next.",
+        "why": "In network targeting, devices and documents captured at a target site often matter more than the strike itself. Each raid feeds the next."
+      }
+    ]
+  }
+}

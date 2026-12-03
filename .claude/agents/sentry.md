@@ -28,3 +28,4 @@ Check every change against all of `ops/OWNER_PREFERENCES.md`; a breach is a FAIL
 - **P23** Every fact in a research report carries a word-for-word quote, and reports are checked with `tools/quote_check.py`.
 - **P26** Sensitive items are left out of research-based facts (such as Did You Know); only acceptable ones are used.
 - **P34** Every owner preference is recorded here and in the owning agent's brief.
+- **P35** Every Learn question must give a general learner a takeaway. Test ideas (purpose, reasons, cause and effect, trade-offs, what to do), never names of roles, codes, units, systems, programmes, formats or documents, and not memorised sequences. Fewer, better questions are fine: retire weak ones rather than force replacements.

@@ -35,6 +35,17 @@ The reader is someone who wants to understand artillery and fire support as a sy
   - Wrong twice: the right answer is shown.
   - In every case the `why` explains the right answer, so write `why` to teach the principle, not to repeat the option.
 
+## 2b. Test ideas, not names; fewer questions are fine (owner, 3 Dec 2026)
+
+- **Ask whether a general learner gains anything from the question.** If not, do not ask it. The focus is the learning and the takeaway, not the number of questions.
+- **Never test a name.** That covers the names of roles, ranks, specialty codes, units, headquarters, agencies, systems, products, programmes, message formats, documents and acronyms. A name may appear in a question as context, never as the answer.
+  - Not this: "Match each role to its job", "Which agency handles it?", "Which message is the fire mission?"
+  - Do this: "Too many radar reports to act on: how is it solved?", "Why must the air strike and the artillery be coordinated?"
+- **Do not test memorised sequences** (the five anti-jamming steps, a six-step cycle) unless the order itself is the lesson. Test the idea behind the order instead, for example "voice is the last resort".
+- **Matching questions pair a problem or situation with what solves it, or a choice with what it gives**, not a name with a definition.
+- **Retire rather than force.** Mark a weak question `"retired": true` in its slot. The app skips it in lessons, scoring and Review, and saved progress stays safe. A lesson needs at least one live question; two to five is normal.
+- `node tools/check.mjs` warns per topic on questions that may test a name (`tools/name_recall.mjs`). Rewrite them, retire them, or mark them `"reviewed": "P35"` after a human has judged that they test an idea.
+
 ## 3. Levels: what each may ask
 
 | Level | Name | Ask about | Comparing armies |
