@@ -1072,9 +1072,9 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "addedIn": "2026.12",
-    "title": "Army Radar Platoons and the Sections That Process Targets",
-    "objective": "After this lesson you can name the Army units that hold the radars, say what a Target Processing Section does, and match each specialty to its job.",
-    "intro": "A radar gives a point on a map. People turn it into a target. This lesson covers who holds the radars in the US Army, who processes what they find, and who controls them.",
+    "title": "Who Holds the Radars and Who Checks Their Targets",
+    "objective": "After this lesson you can explain what a weapon-locating radar unit does, why a separate team checks its targets, and how the radars are controlled.",
+    "intro": "A weapon-locating radar spots enemy shells in flight and works out where they were fired from. That gives a point on a map, but people must turn it into a target worth hitting. The US Army is the worked example.",
     "entryIds": [
       "usa-org-tap",
       "usa-org-tps",
@@ -1085,71 +1085,82 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-org-tap",
-        "q": "Under the 2015 baseline, what does the TAP of a BCT direct support field artillery battalion hold?",
+        "q": "What does an artillery target acquisition platoon hold?",
         "options": [
-          "Two AN/TPQ-53 sections and four AN/TPQ-50 teams",
-          "Two AN/TPQ-53 sections and two AN/TPQ-50 teams",
-          "Four AN/TPQ-53 sections and two AN/TPQ-50 teams",
-          "One AN/TPS-80 G/ATOR detachment"
+          "The weapon-locating radars that find enemy guns",
+          "The guns that fire back at enemy artillery",
+          "The drones that carry out strikes",
+          "The trucks that bring up ammunition"
         ],
         "answer": 0,
-        "why": "The battalion TAP has two AN/TPQ-53 sections and four AN/TPQ-50 teams. Two and two is the TAP of a DIVARTY or a Field Artillery Brigade."
+        "hint": "Target acquisition means finding targets. What finds enemy guns?",
+        "why": "The platoon holds the weapon-locating radars. Firing on what they find is the job of the guns."
       },
       {
         "type": "match",
         "entryId": "usa-org-ta-mos",
-        "q": "Match each Army specialty to its role.",
+        "q": "Match each role in US counter-battery work to its job.",
         "pairs": [
           [
-            "13R",
-            "Operates and maintains the AN/TPQ-53 and AN/TPQ-50"
+            "Radar operator",
+            "Runs and maintains the weapon-locating radars"
           ],
           [
-            "131A",
-            "Warrant officer: TAP Leader and targeting officer"
+            "Targeting officer (a warrant officer)",
+            "Leads the radar platoon and plans targeting"
           ],
           [
-            "13F",
-            "Forms the Fire Support Teams with manoeuvre units"
+            "Fire support team",
+            "Finds targets by eye and laser with the infantry"
           ],
           [
-            "13J",
-            "Operates AFATDS in fires cells and FDCs"
+            "Fire control specialist",
+            "Checks sensor targets and works out the firing data"
           ]
         ]
       },
       {
         "type": "scenario",
         "entryId": "usa-org-tps",
-        "situation": "A DIVARTY radar reports many acquisitions in one hour. Someone must check them against the commander’s priorities and pass on only vetted targets.",
-        "q": "Which element does this?",
+        "situation": "A division's radars report many enemy firing points in one hour. Someone must check them against the commander's priorities and pass on only real targets.",
+        "q": "Which team does this?",
         "options": [
-          "The Target Processing Section in the DIVARTY TOC",
-          "The radar section leader alone",
-          "The company Fire Support Team",
-          "The Battlefield Coordination Detachment"
+          "A target processing section in the artillery headquarters",
+          "Each radar crew on its own",
+          "The company fire support team",
+          "The air force liaison team"
         ],
         "answer": 0,
-        "why": "The Target Processing Section integrates the sensors, keeps the order-of-battle and target files, and passes vetted counterfire targets to the fires cell or delivery units."
+        "hint": "The radars find points. Who decides which ones matter?",
+        "why": "The target processing section is the clearing house: it keeps the target files, sets radar zones and passes on only checked targets."
       },
       {
         "type": "choice",
         "entryId": "usa-org-wlr-control",
-        "q": "Through which order is a radar positioned and given its sector?",
+        "q": "Why does each radar receive a written order setting where it goes and which sector it watches?",
         "options": [
-          "A Radar Deployment Order (RDO)",
-          "An Air Tasking Order",
-          "A Call for Fire",
-          "A Combat Readiness Evaluation"
+          "So the radars together cover every sector without gaps",
+          "So each radar can choose its own targets",
+          "So the radars can transmit all the time",
+          "So the enemy cannot jam them"
         ],
         "answer": 0,
-        "why": "Under ATP 3-09.12, radar missions are executed through Radar Deployment Orders, which coordinate positioning and continuous sector coverage."
+        "hint": "Several radars, one area to watch. What could go wrong without a plan?",
+        "why": "These orders coordinate where each radar sits and which sector it searches, so coverage stays continuous."
       },
       {
         "type": "predict",
         "entryId": "usa-org-wlr-control",
-        "q": "Why did the Army begin reactivating DIVARTYs in 2014?",
-        "a": "It recognised that a decade of counterinsurgency had eroded operational-level fires competencies. Modularity, from around 2004, had inactivated the DIVARTYs and left radars spread across BCTs and Fires Brigades."
+        "q": "Why did the US Army bring its radars back under division artillery headquarters from 2014?",
+        "options": [
+          "Years of fighting insurgents had eroded its skill at large-scale fires, and the radars had been spread across brigades",
+          "Brigades had stopped using radars",
+          "Divisions needed the radars for air defence"
+        ],
+        "answer": 0,
+        "hint": "What had the Army been fighting for a decade, and which skills fell away?",
+        "a": "A decade of fighting insurgents had eroded the Army's skill at fires above brigade level, and the radars had been spread across brigades. Division artillery headquarters bring them back under one control.",
+        "why": "A decade of fighting insurgents had eroded the Army's skill at fires above brigade level, and the radars had been spread across brigades. Division artillery headquarters bring them back under one control."
       }
     ]
   },
@@ -1159,9 +1170,9 @@ export const LESSONS = [
     "level": 1,
     "order": 2,
     "addedIn": "2026.12",
-    "title": "Marine Corps Target Acquisition",
-    "objective": "After this lesson you can say where the Marine Corps keeps its radar personnel, who uses each G/ATOR block, and what an ANGLICO is for.",
-    "intro": "The Marine Corps organises the same task differently: radar people sit at the regiment, and the main radar is shared with the aviation side.",
+    "title": "Another Way to Organise: The US Marine Corps",
+    "objective": "After this lesson you can explain why an army might keep its radar crews in one place and send them out as needed, and why one radar may serve two users.",
+    "intro": "The US Marine Corps does the same job differently. It keeps its radar crews together at the artillery regiment and sends detachments where they are needed, and its main radar is shared with the aviation side.",
     "entryIds": [
       "usmc-org-tap",
       "usmc-org-gator-split",
@@ -1173,81 +1184,87 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usmc-org-tap",
-        "q": "Where do Marine radar operators (0842) and sensor support Marines (0847) belong?",
+        "q": "Where does the US Marine Corps keep its radar operators?",
         "options": [
-          "The Target Acquisition Platoon in the Headquarters Battery of the artillery regiment",
-          "A radar section in each artillery battalion",
-          "The Marine Air Control Squadron",
-          "The rifle company FiST"
+          "Together in one platoon at the artillery regiment",
+          "Spread across every artillery battalion",
+          "With the aircraft squadrons",
+          "Inside each rifle company"
         ],
         "answer": 0,
-        "why": "The Marine Corps centralises radar and sensor personnel at the artillery regiment, in the Target Acquisition Platoon of the Headquarters Battery."
+        "hint": "Are they kept centrally, or spread out?",
+        "why": "The Marine Corps keeps radar and sensor crews together in the regiment's target acquisition platoon."
       },
       {
         "type": "scenario",
         "entryId": "usmc-org-tap",
-        "situation": "A Marine Expeditionary Unit is about to deploy and needs a counterfire radar.",
+        "situation": "A small Marine force is about to deploy overseas and needs a radar to find enemy guns.",
         "q": "How does the Marine Corps provide it?",
         "options": [
-          "The regimental Target Acquisition Platoon sends a tailored radar detachment",
-          "The MEU draws on its own permanent radar platoon",
-          "An Army Target Acquisition Battery is attached",
-          "An ANGLICO team brings the radar"
+          "The regiment's platoon sends a radar detachment tailored to the task",
+          "The force uses its own permanent radar platoon",
+          "The Army lends a radar battery",
+          "A liaison team brings a radar"
         ],
         "answer": 0,
-        "why": "The regimental platoon sends tailored radar detachments to artillery battalions, MEUs and independent task forces."
+        "hint": "Where are the radar crews kept, and how do they reach units that need them?",
+        "why": "Because the crews are kept centrally, the regiment can send a detachment sized for each battalion or task force."
       },
       {
         "type": "match",
         "entryId": "usmc-org-gator-split",
-        "q": "Match each item to its place in the Marine system.",
+        "q": "One Marine radar type serves two users. Match each item to its place.",
         "pairs": [
           [
-            "G/ATOR Block 1",
-            "Marine Air Control Squadrons: air defence and air surveillance"
+            "Air version (Block 1)",
+            "Air control squadrons: air defence and air surveillance"
           ],
           [
-            "G/ATOR Block 2",
-            "Artillery regiments: weapons locating and counterfire"
+            "Ground version (Block 2)",
+            "Artillery regiments: finding enemy guns for counterfire"
           ],
           [
-            "FSCC",
-            "Where battalion or regimental target reporting ends"
-          ],
-          [
-            "FECC",
-            "Fires coordination at the MAGTF headquarters"
+            "Where radar target reports end",
+            "The fires coordination centre at battalion or regiment"
           ]
         ]
       },
       {
         "type": "match",
         "entryId": "usmc-org-ta-mos",
-        "q": "Match each Marine specialty to its role.",
+        "q": "Match each Marine job to what it does.",
         "pairs": [
           [
-            "0842",
-            "Radar operator"
+            "Radar operator",
+            "Runs the radar, plans its position and does quick surveys"
           ],
           [
-            "0847",
-            "Meteorology, survey and registration observation"
+            "Sensor support Marine",
+            "Works out weather corrections and surveys a common grid"
           ],
           [
-            "0803",
-            "Warrant officer who supervises target acquisition sensors"
+            "Target acquisition officer",
+            "Plans and supervises the regiment's sensors"
           ],
           [
-            "0861",
-            "Forward observation and calls for fire"
+            "Fire support Marine",
+            "Observes forward and calls for fire"
           ]
         ]
       },
       {
         "type": "predict",
         "entryId": "usmc-org-anglico",
-        "q": "What is an ANGLICO for, and how big is it?",
-        "a": "Joint or coalition formations that are not Marine tie into Marine and joint fires through it. It is a company of roughly 150 people, with Brigade Platoons, Supporting Arms Liaison Teams of 18 to 20 and Firepower Control Teams of four to seven."
+        "q": "Why does the US Marine Corps keep a special liaison company (ANGLICO)?",
+        "options": [
+          "So units that are not Marines can call on Marine and joint fire support",
+          "To train new Marine radar operators",
+          "To command the Marine artillery regiments"
+        ],
+        "answer": 0,
+        "hint": "Who needs a link into Marine fire support but has none of their own?",
+        "a": "Army and allied formations that are not Marines tie into Marine and joint fires through its liaison and fire control teams.",
+        "why": "Army and allied formations that are not Marines tie into Marine and joint fires through its liaison and fire control teams."
       }
     ]
   },
@@ -1258,8 +1275,8 @@ export const LESSONS = [
     "order": 3,
     "addedIn": "2026.12",
     "title": "The Radars and Other Sensors",
-    "objective": "After this lesson you can describe the AN/TPQ-53 and the AN/TPQ-50, and say which to use for a given threat.",
-    "intro": "Two radars do most of the Army’s weapon locating. One reaches far in one direction or less far all round. The other is small and watches all round at short range.",
+    "objective": "After this lesson you can explain the difference between a large radar that sees far and a small radar that watches all round at short range, and when each fits.",
+    "intro": "Two kinds of radar do most of the work of finding enemy guns. A large one sees far in one direction, or less far all round. A small one watches all round at short range. Other sensors listen instead. The US is the worked example.",
     "entryIds": [
       "usa-eq-tpq53",
       "usa-eq-tpq50",
@@ -1271,61 +1288,73 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-eq-tpq53",
-        "q": "What crew and vehicles does an AN/TPQ-53 need?",
+        "q": "A large weapon-locating radar sees much further than a small one. What does it need in return?",
         "options": [
-          "A crew of 5 and two FMTV trucks",
-          "Two MTVRs and one HMMWV",
-          "One operator and a tripod",
-          "A crew of 12 and four trucks"
+          "A larger crew and two trucks",
+          "Nothing more than a small radar needs",
+          "A satellite link for every detection",
+          "An aircraft to carry it each day"
         ],
         "answer": 0,
-        "why": "The AN/TPQ-53 has a crew of 5 on two FMTV trucks. Two MTVRs and a HMMWV carry the Marine G/ATOR."
+        "hint": "Think about size. What comes with a bigger radar?",
+        "why": "The large AN/TPQ-53 needs a crew of five and two trucks; the small AN/TPQ-50 can be set on a tripod by a light team."
       },
       {
         "type": "choice",
         "entryId": "usa-eq-tpq50",
-        "q": "Which description fits the AN/TPQ-50?",
+        "q": "What is a small radar that watches all round, such as the AN/TPQ-50, best for?",
         "options": [
-          "L-band, 360 degrees, out to 10 km",
-          "X-band, 90-degree sector, out to 24 km",
-          "90 or 360 degrees, out to 100 km against rockets",
-          "Acoustic, no emissions, 10 × 20 km sector"
+          "Mortar and short-range rocket fire from any direction",
+          "Heavy rockets fired from 100 km away",
+          "Tracking aircraft at high altitude",
+          "Finding enemy radios"
         ],
         "answer": 0,
-        "why": "The AN/TPQ-50 works in the L-band, scans 360 degrees and reaches 10 km."
+        "hint": "Small and all-round: think close, and from any side.",
+        "why": "It watches all the way round out to about 10 km, so it suits close mortar and rocket threats, but it is of little use against long-range guns."
       },
       {
         "type": "scenario",
         "entryId": "usa-eq-tpq53",
-        "situation": "Heavy rockets are expected from one known direction at long range.",
-        "q": "How should the AN/TPQ-53 section search?",
+        "situation": "Heavy rockets are expected from one known direction, a long way off.",
+        "q": "How should the large radar search?",
         "options": [
-          "A 90-degree sector, which reaches far further than 360-degree mode",
-          "A full 360 degrees, which reaches furthest",
-          "Hand the task to an AN/TPQ-50",
-          "Friendly Mode"
+          "Watch one narrow sector, which reaches much further than watching all round",
+          "Watch all round, which reaches furthest",
+          "Hand the task to the small all-round radar",
+          "Stay switched off until the rockets land"
         ],
         "answer": 0,
-        "why": "In 90-degree mode the radar is demonstrated to 100 km against rockets. In 360-degree mode the demonstrated ranges stop at 15 to 20 km."
+        "hint": "Focusing on one direction, or spreading out: which reaches further?",
+        "why": "Watching one sector, the radar has been shown to reach 100 km against rockets; watching all round, only about 15 to 20 km."
       },
       {
         "type": "choice",
-        "entryId": "usa-eq-tpq53",
-        "q": "How many AN/TPQ-53 systems are in the programme of record?",
+        "entryId": "usa-eq-acoustic",
+        "q": "Some sensors find guns by sound instead of radar. What is their big advantage?",
         "options": [
-          "189",
-          "45",
-          "57",
-          "115"
+          "They give off no signal, so the enemy cannot find them by it",
+          "They work best in strong wind",
+          "They see further than any radar",
+          "They locate every kind of round perfectly"
         ],
         "answer": 0,
-        "why": "The programme of record is 189 systems. 45, cut from 57, is the G/ATOR plan."
+        "hint": "A radar transmits. What does a microphone do?",
+        "why": "Acoustic sensors only listen, so they suit strict radio silence. Wind and weather have always limited their accuracy."
       },
       {
         "type": "predict",
-        "entryId": "usa-eq-tpq53",
-        "q": "The FY2014 operational test found the AN/TPQ-53 suitable. What did it find the radar was not, and why?",
-        "a": "Not operationally effective, and not survivable against persistent cyber threats. DOT&E cited reliability shortfalls, excessive false target rates and suspected radar-to-radar interference."
+        "entryId": "usa-eq-radar-cuas",
+        "q": "Artillery radars are now also used to watch for drones and aircraft. Why do analysts favour upgrading these radars instead of buying separate drone radars?",
+        "options": [
+          "Upgrading radars that already do several jobs is a better path than adding single-purpose ones",
+          "Drones are easier to find than shells",
+          "Air forces no longer have radars of their own"
+        ],
+        "answer": 0,
+        "hint": "Which is easier to field: a new radar for every job, or one radar doing more jobs?",
+        "a": "A 2021 analysis argues that software upgrades to radars that already do several jobs are a better path than fielding separate single-purpose drone radars.",
+        "why": "A 2021 analysis argues that software upgrades to radars that already do several jobs are a better path than fielding separate single-purpose drone radars."
       }
     ]
   },
@@ -1335,9 +1364,9 @@ export const LESSONS = [
     "level": 1,
     "order": 4,
     "addedIn": "2026.12",
-    "title": "The Army Restructures, and Outside Sensors Join In",
-    "objective": "After this lesson you can say what ARSTRUC 2025–2029 removed from brigades, what Transformation in Contact added, and where outside sensors join the artillery picture.",
-    "intro": "The Army is moving target acquisition back towards the division. Its own radars only see rounds in flight, so the rest of the picture comes from joint and intelligence sources.",
+    "title": "Where the Sensors Sit Now",
+    "objective": "After this lesson you can explain why the US Army moved artillery and sensors from brigades up to divisions, what brigades received instead, and where outside sensors join in.",
+    "intro": "Armies keep deciding at which level to hold their sensors and guns. The US Army has recently moved them up to the division and given brigades small drones instead. Radars only see rounds in flight, so other sensors fill in the rest of the picture.",
     "entryIds": [
       "usa-org-arstruc-tic",
       "usa-org-tab-1cd",
@@ -1349,69 +1378,80 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-org-arstruc-tic",
-        "q": "What do manoeuvre brigades lose under ARSTRUC 2025–2029?",
+        "q": "Why did US manoeuvre brigades lose their own artillery battalions and drones in the latest restructure?",
         "options": [
-          "Organic field artillery battalions, cavalry squadrons, military intelligence companies, and Shadow and Raven",
-          "Their fires cells and Fire Support Teams",
-          "Their AN/TPQ-50 radars only",
-          "Their mortars and anti-tank weapons"
+          "The division became the main fighting formation, so those units moved up to it",
+          "Brigades no longer fight",
+          "Drones were banned",
+          "Artillery was replaced by aircraft"
         ],
         "answer": 0,
-        "why": "Divisions become the principal warfighting formation. Brigades lose organic field artillery battalions, cavalry squadrons, brigade military intelligence companies, and Shadow and Raven UAS."
+        "hint": "Which level did the Army make its main fighting formation?",
+        "why": "Under the 2025–2029 restructure, divisions replace brigades as the main warfighting formation, so artillery, cavalry, intelligence and drones move up."
       },
       {
         "type": "predict",
         "entryId": "usa-org-arstruc-tic",
-        "q": "What did Transformation in Contact brigades field to cover the gap, and who synchronises the LASSO strikes?",
-        "a": "Battalion-level LUS platoons, brigade UAS platoons, Recon and Strike Companies and LASSO loitering munition teams. Field Artillery Targeting Officers (131A) synchronise LASSO deep strikes through the brigade fires cell."
+        "q": "What did the Army give some brigades to make up for what they lost?",
+        "options": [
+          "Platoons of low-cost drones, strike companies and loitering munition teams",
+          "More towed guns and larger radars",
+          "Extra aircraft from the air force"
+        ],
+        "answer": 0,
+        "hint": "Think small and cheap, able both to find and to strike.",
+        "a": "Platoons of low-cost drones, reconnaissance and strike companies, and loitering munition teams, linked into the brigade fires cell.",
+        "why": "Platoons of low-cost drones, reconnaissance and strike companies, and loitering munition teams, linked into the brigade fires cell."
       },
       {
         "type": "choice",
         "entryId": "usa-org-mdc",
-        "q": "How was Multi-Domain Command Europe formed on 11 July 2025?",
+        "q": "What do the new US multi-domain commands combine?",
         "options": [
-          "By merging the 56th Artillery Command with the 2nd MDTF",
-          "By renaming the 7th Infantry Division",
-          "By activating the 4th MDTF at Fort Carson",
-          "By reactivating the 1st Cavalry Division Artillery"
+          "Long-range missile units with cyber and surveillance specialists",
+          "Infantry and tank battalions",
+          "Helicopter and transport squadrons",
+          "Medical and engineer units"
         ],
         "answer": 0,
-        "why": "The Army merged the reactivated 56th Artillery Command with the 2nd MDTF. The 7th Infantry Division is Multi-Domain Command Pacific."
+        "hint": "Multi-domain means more than one kind of effect.",
+        "why": "They combine long-range fires battalions with cyber and surveillance personnel to strike deep targets."
       },
       {
         "type": "scenario",
         "entryId": "joint-org-ta-external",
-        "situation": "A division headquarters must clear a joint fire quickly. Fires, airspace, intelligence and the Air Force all have a say.",
-        "q": "Which element brings them together in one place?",
+        "situation": "A division must clear a joint strike quickly. Fires, airspace, intelligence and the air force all have a say.",
+        "q": "Where are they brought together?",
         "options": [
-          "The JAGIC",
-          "The Battlefield Coordination Detachment",
-          "A Tactical Air Control Party",
-          "The Target Acquisition Platoon"
+          "A joint air-ground cell at division headquarters",
+          "The air force's operations centre",
+          "A forward air controller team",
+          "The radar platoon"
         ],
         "answer": 0,
-        "why": "The Joint Air-Ground Integration Center puts fires, airspace, intelligence and the Air Force ASOC in one place at division, to clear joint fires and fuse air and ground target streams."
+        "hint": "Look for the one place where all four sit together at division.",
+        "why": "The division's joint air-ground integration cell puts fires, airspace, intelligence and the air force in one place to clear joint fires."
       },
       {
         "type": "match",
         "entryId": "joint-org-ta-external",
-        "q": "Match each element to where it works.",
+        "q": "Match each team to where it works.",
         "pairs": [
           [
-            "JAGIC",
+            "Joint air-ground cell",
             "Division headquarters"
           ],
           [
-            "TACP",
-            "With manoeuvre units below division"
+            "Air force tactical air control party",
+            "With fighting units below division"
           ],
           [
-            "BCD",
-            "Inside the Air Force Air Operations Center"
+            "Army liaison team",
+            "Inside the air force's operations centre"
           ],
           [
-            "GLD and RLD",
-            "At flying and ISR wings"
+            "Ground liaison teams",
+            "At flying and surveillance wings"
           ]
         ]
       }
@@ -1424,8 +1464,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Putting a Radar to Work",
-    "objective": "After this lesson you can explain the three radar modes, choose a radar site, and put the cueing sequence in order.",
-    "intro": "A radar that transmits can be found. This lesson follows a radar from the choice of site to the moment it switches off again.",
+    "objective": "After this lesson you can explain the three things a radar can look for, how its site is chosen, and why it only transmits when told.",
+    "intro": "A radar that transmits can be found and hit. This lesson follows a radar from choosing its site to switching off again. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-radar-modes",
       "usa-ttp-radar-site",
@@ -1438,38 +1478,46 @@ export const LESSONS = [
         "q": "Match each radar mode to what it does.",
         "pairs": [
           [
-            "Hostile Mode",
-            "Finds the enemy point of origin and predicts the point of impact"
+            "Hostile mode",
+            "Finds where enemy rounds were fired from and where they will land"
           ],
           [
-            "Friendly Mode",
-            "Tracks outgoing rounds for registration"
+            "Friendly mode",
+            "Tracks your own rounds to check your guns' aim"
           ],
           [
-            "Sense and Warn",
-            "Warns friendly forces of incoming rounds"
+            "Sense and warn",
+            "Warns friendly troops that rounds are coming in"
           ]
         ]
       },
       {
         "type": "order",
         "entryId": "usa-ttp-cueing",
-        "q": "Put the cueing sequence in order.",
+        "q": "Put the steps of switching a radar on and off in order.",
         "steps": [
-          "The cueing criteria are met",
-          "The cueing agent orders the radar section to radiate",
-          "The operator activates the transmitter in the assigned sector",
-          "The radar acquires the incoming rounds",
-          "The operator computes the point of origin and sends it to the fires cell",
-          "The radar ceases emissions"
+          "The conditions for switching on are met",
+          "The cueing agent orders the radar to transmit",
+          "The operator transmits in the assigned sector",
+          "The radar picks up the incoming rounds",
+          "The operator works out the firing point and sends it to the fires cell",
+          "The radar stops transmitting"
         ],
-        "why": "The radar transmits only when a cueing agent orders it, and stops as soon as the target data has gone to the fires cell."
+        "why": "The radar transmits only when ordered, and stops as soon as the target data has gone to the fires cell."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-cueing",
         "q": "Why does a radar not transmit all the time?",
-        "a": "Continuous transmission invites signals intelligence direction finding and counterfire. Cueing keeps the radar silent until there is something to find."
+        "options": [
+          "A transmitting radar can be found by the enemy and fired on",
+          "Transmitting wears the radar out within hours",
+          "Radars may only transmit at night"
+        ],
+        "answer": 0,
+        "hint": "What can the enemy do with a signal it detects?",
+        "a": "Continuous transmission lets the enemy find the radar by its signal and fire on it. Cueing keeps it silent until there is something to find.",
+        "why": "Continuous transmission lets the enemy find the radar by its signal and fire on it. Cueing keeps it silent until there is something to find."
       },
       {
         "type": "scenario",
@@ -1477,25 +1525,27 @@ export const LESSONS = [
         "situation": "A section leader finds a position behind a high ridge. The ridge hides the radar from every enemy observer.",
         "q": "What must the section leader check before accepting it?",
         "options": [
-          "That the crest does not create an excessive masking angle that blocks incoming rounds from early detection",
+          "That the ridge does not block the radar's view of incoming rounds",
           "That the ridge is high enough to stop all radar energy",
-          "That the position is at least 1 km from any road",
-          "That the radar can see the friendly gun line"
+          "That the position is close to a road",
+          "That the radar can see the friendly guns"
         ],
         "answer": 0,
-        "why": "Terrain should mask the emitter from ground observation and line-of-sight jamming, but an excessive masking angle blocks incoming projectile arcs from early detection."
+        "hint": "A ridge can hide the radar, but what else might it hide?",
+        "why": "Terrain should hide the radar from the enemy, but a ridge that is too high blocks the incoming rounds from early detection."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-radar-site",
-        "q": "Why is the radar surveyed onto a common grid with the firing batteries?",
+        "q": "Why must the radar and the guns use exactly the same map grid?",
         "options": [
-          "It is an essential prerequisite for accurate massed counterfire",
-          "It lets the radar transmit continuously",
-          "It removes the need for radar zones",
-          "It hides the radar from jamming"
+          "So the location the radar reports is the place the guns hit",
+          "So the radar can transmit all the time",
+          "So radar zones are not needed",
+          "So the radar cannot be jammed"
         ],
         "answer": 0,
+        "hint": "If two maps disagree by 100 metres, where do the shells land?",
         "why": "If the radar and the guns are not on the same grid, the location the radar gives is not the location the guns fire at."
       }
     ]
@@ -1507,8 +1557,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Zones, Coverage and Jamming",
-    "objective": "After this lesson you can choose the right radar zone for a task, explain why radars work in pairs, and recognise the signs of jamming.",
-    "intro": "A radar sees more than anyone can act on. Zones tell it what matters. Pairs of radars keep the watch unbroken.",
+    "objective": "After this lesson you can choose the right radar zone for a task, explain why radars work in pairs, and recognise signs of jamming.",
+    "intro": "A radar sees more than anyone can act on. Zones set in its computer tell it what matters most, and radars work in pairs so the watch never breaks. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-radar-zones",
       "usa-ttp-multi-radar",
@@ -1518,27 +1568,27 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-ttp-radar-zones",
-        "q": "Match each zone or boundary to its function.",
+        "q": "Match each radar zone to its purpose.",
         "pairs": [
           [
-            "CFZ",
-            "Friendly area needing priority protection"
+            "Critical Friendly Zone",
+            "Friendly area that gets top-priority protection"
           ],
           [
-            "CFFZ",
-            "Enemy area from which acquisitions call for immediate counterfire"
+            "Call for Fire Zone",
+            "Enemy area where any firing point is hit at once"
           ],
           [
-            "ATIZ",
-            "Enemy area watched mainly for intelligence"
+            "Artillery target intelligence zone",
+            "Enemy area watched to learn, not to fire"
           ],
           [
-            "CZ",
-            "Area from which the radar is prohibited from reporting"
+            "Censor zone",
+            "Area the radar must not report from"
           ],
           [
-            "CSB",
-            "Boundary that sets search responsibility between sensors"
+            "Search boundary",
+            "Splits which radar searches where"
           ]
         ]
       },
@@ -1548,45 +1598,56 @@ export const LESSONS = [
         "situation": "A friendly battery fires often, and the radar keeps reporting it as a target.",
         "q": "Which zone solves this?",
         "options": [
-          "A Censor Zone over the battery",
+          "A censor zone over the battery",
           "A Critical Friendly Zone over the battery",
           "A Call for Fire Zone over the battery",
-          "An Artillery Target Intelligence Zone over the battery"
+          "A target intelligence zone over the battery"
         ],
         "answer": 0,
-        "why": "A Censor Zone prohibits the radar from reporting acquisitions from that area. It suppresses friendly clutter and false targets."
+        "hint": "Your own guns keep showing up. Which zone tells the radar to ignore an area?",
+        "why": "A censor zone stops the radar reporting from that area, which removes false targets from friendly guns."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-multi-radar",
-        "q": "What does automated RAM Warn require under ATP 3-09.12?",
+        "q": "Why do radars overlap their search sectors?",
         "options": [
-          "Two or more sensors acquiring the same incoming round at the same time",
-          "One AN/TPQ-53 in 360-degree mode",
-          "A Critical Friendly Zone and a Censor Zone",
-          "Visual confirmation by a drone"
+          "To remove blind spots behind hills and allow automatic warnings",
+          "To use less power",
+          "To confuse the enemy about which radar is real",
+          "So each radar can switch off for good"
         ],
         "answer": 0,
-        "why": "Two or more sensors must acquire the same round at the same time before the alert goes out through FAAD, the ADAM element and AMDWS."
+        "hint": "What can one radar not see that two could?",
+        "why": "Overlapping sectors remove dead space behind hills, and automatic incoming-fire warnings need two sensors to see the same round."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-multi-radar",
-        "q": "Why do paired radars stagger their radiation and displacement?",
-        "a": "So one radar keeps watch on the sector while the second relocates, cools or is maintained. Coverage stays unbroken while each radar still moves to survive."
+        "q": "Why do paired radars take turns to transmit and to move?",
+        "options": [
+          "So one radar keeps watching while the other moves, cools or is repaired",
+          "So both can move at the same moment and confuse the enemy",
+          "So the enemy thinks there is only one radar"
+        ],
+        "answer": 0,
+        "hint": "If both moved at once, what would happen to the watch?",
+        "a": "One radar keeps watch on the sector while the other relocates, cools or is maintained, so coverage never breaks while each still moves to survive.",
+        "why": "One radar keeps watch on the sector while the other relocates, cools or is maintained, so coverage never breaks while each still moves to survive."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-jamming-signs",
-        "q": "Which is an indication of jamming listed in ATP 3-09.12?",
+        "q": "Which of these on the radar screen suggests the radar is being jammed?",
         "options": [
-          "A vertical azimuth strobe line on the operator screen",
+          "A strobe line and many short-lived false tracks",
           "A slow fall in generator output",
           "A single long track that does not end",
           "Loss of the GPS position"
         ],
         "answer": 0,
-        "why": "The indications are a vertical azimuth strobe line, jam strobe printouts, the interference indicator lighting up, and multiple short-duration phantom tracks."
+        "hint": "Jamming fills the screen with things that are not real.",
+        "why": "The signs listed are a strobe line, jam printouts, the interference light, and many short phantom tracks."
       }
     ]
   },
@@ -1597,8 +1658,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "Training the People",
-    "objective": "After this lesson you can state how long the confirmed courses last and how radar crews stay certified.",
-    "intro": "Sensors are only as good as the crews. Both services train at Fort Sill and then keep crews current through tables and timed events.",
+    "objective": "After this lesson you can explain how radar crews stay ready, and weigh what is hard to train in sensor specialists.",
+    "intro": "Sensors are only as good as their crews. The US trains both its Army and Marine Corps artillery at one school, then keeps crews current with regular tests. Some weaknesses remain.",
     "entryIds": [
       "usa-trn-ta-pipelines",
       "usa-trn-radar-cert",
@@ -1609,54 +1670,64 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-trn-ta-pipelines",
-        "q": "Match each course to its length.",
+        "q": "Match each US training choice to what it gives.",
         "pairs": [
           [
-            "131A Warrant Officer Basic Course",
-            "30 weeks"
+            "One school for Army and Marine artillery",
+            "A shared standard in gunnery and sensors"
           ],
           [
-            "Joint Fires Observer course",
-            "2 weeks"
+            "Marine radar skills refreshed every three months",
+            "Crews stay current before readiness checks"
           ],
           [
-            "USMC TACP course",
-            "5 weeks"
+            "Weekly digital readiness tracking",
+            "Shows how fast each team really works"
           ]
         ]
       },
       {
         "type": "choice",
         "entryId": "usa-trn-ta-pipelines",
-        "q": "Where does target acquisition training for both services centre?",
+        "q": "Why train both services' artillery at the same school?",
         "options": [
-          "Fort Sill, Oklahoma",
-          "Nellis AFB, Nevada",
-          "Camp Lejeune, North Carolina",
-          "Fort Leavenworth, Kansas"
+          "It gives both a common standard in gunnery and sensors",
+          "Ammunition is cheaper there",
+          "Only one place has radars",
+          "It removes the need for unit training"
         ],
         "answer": 0,
-        "why": "Fort Sill is the home of the Fires Center of Excellence. Nellis, Coronado and Camp Lejeune add joint fires and expeditionary schools."
+        "hint": "What do two services gain from learning the same way?",
+        "why": "Training Army and Marine artillery in one place gives both services a common technical baseline."
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-radar-cert",
-        "situation": "A Marine radar operator last performed the required radar events five months ago. The unit’s Combat Readiness Evaluation is next month.",
+        "situation": "A Marine radar operator last practised the required radar skills five months ago. The unit's readiness check is next month.",
         "q": "What is the problem?",
         "options": [
-          "The events must be sustained every three months, so the operator is out of currency",
-          "Nothing: the events are annual",
+          "The skills must be refreshed every three months, so the operator is out of date",
+          "Nothing: the skills are refreshed once a year",
           "The operator must repeat the whole basic course",
-          "Only the regiment’s warrant officer needs to be current"
+          "Only the officer needs to be current"
         ],
         "answer": 0,
-        "why": "NAVMC 3500.7 events are sustained on a strict three-month interval before unit Combat Readiness Evaluations."
+        "hint": "How often must these skills be practised?",
+        "why": "Marine radar skills must be practised every three months before a unit readiness check."
       },
       {
         "type": "predict",
-        "entryId": "usa-trn-radar-cert",
-        "q": "Under which publication do Army 13R radar sections qualify, and up to which table?",
-        "a": "Chapter 5 of TC 3-09.8, progressing to Radar Table IV (Radar Operations)."
+        "entryId": "usa-trn-ta-critiques",
+        "q": "Soldiers can learn to fly a drone in days. Why is that not enough to make them good at finding targets?",
+        "options": [
+          "Judging what a sensor shows takes years of experience to build",
+          "Drones are too difficult to fly",
+          "Targets are always easy to recognise"
+        ],
+        "answer": 0,
+        "hint": "Flying is one skill. What is the other?",
+        "a": "Basic drone flight is quick to learn, but tactical judgement about what a sensor shows has taken three to seven years of experience to build, and cannot easily be compressed.",
+        "why": "Basic drone flight is quick to learn, but tactical judgement about what a sensor shows has taken three to seven years of experience to build, and cannot easily be compressed."
       }
     ]
   },
@@ -1667,8 +1738,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Trade-Offs: Accuracy, Survival and Mobility",
-    "objective": "After this lesson you can compare radar accuracy in the two search modes and explain why moving quickly matters more for a counterfire radar than for an air-defence radar.",
-    "intro": "No radar does everything. Wide coverage costs accuracy, transmitting costs safety, and a radar that does many jobs may be slow to move.",
+    "objective": "After this lesson you can weigh radar accuracy against coverage, explain when a drone must confirm a radar's target, and why moving fast matters most for counter-battery radars.",
+    "intro": "No radar does everything. Watching all round costs accuracy, transmitting costs safety, and a radar that does many jobs may be slow to move. The US radars are the worked example.",
     "entryIds": [
       "usa-ttp-poi-accuracy",
       "usa-ttp-crosscue",
@@ -1680,54 +1751,73 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usa-ttp-poi-accuracy",
-        "q": "What is the demonstrated point-of-origin accuracy of the AN/TPQ-53 in 90-degree mode?",
+        "q": "A radar's location error is stated as a share of the range. What does that mean for a firing point 30 km away?",
         "options": [
-          "20–30 m, or 0.2–0.3% of range",
-          "50–75 m, or 0.5–1.0% of range",
-          "0–6 m",
-          "About 200 m"
+          "The error is larger than for one 10 km away",
+          "The error is the same at any range",
+          "The error shrinks with distance",
+          "Range has no effect on accuracy"
         ],
         "answer": 0,
-        "why": "20–30 m or 0.2–0.3% of range. The wider figure belongs to 360-degree mode, and 0–6 m is TLE Category I."
+        "hint": "If the error is a percentage of the range, what happens as the range grows?",
+        "why": "Radar error grows with range: at 30 km, even 0.2% of the range is 60 metres."
       },
       {
         "type": "predict",
         "entryId": "usa-ttp-poi-accuracy",
-        "q": "What happens to AN/TPQ-53 accuracy when it changes from a 90-degree sector to 360 degrees?",
-        "a": "It gets worse: from 20–30 m (0.2–0.3% of range) to 50–75 m (0.5–1.0% of range)."
+        "q": "What does a radar give up when it watches all round instead of one sector?",
+        "options": [
+          "Accuracy and reach, in return for seeing every direction",
+          "Nothing: watching all round is better in every way",
+          "The ability to see mortar rounds"
+        ],
+        "answer": 0,
+        "hint": "Spreading attention wider has a price.",
+        "a": "It gives up accuracy and reach. The AN/TPQ-53's error grows from 20–30 metres to 50–75 metres when it watches all round.",
+        "why": "It gives up accuracy and reach. The AN/TPQ-53's error grows from 20–30 metres to 50–75 metres when it watches all round."
       },
       {
         "type": "scenario",
         "entryId": "usmc-eq-gator",
-        "situation": "A Marine artillery counterfire section with G/ATOR Block 2 expects to move many times a day.",
-        "q": "Which test finding matters most to this section?",
+        "situation": "A Marine counter-battery radar section expects to move many times a day.",
+        "q": "Which test finding matters most to it?",
         "options": [
-          "Block 2 failed its displacement and emplacement time requirements",
-          "Block 1 could not track aircraft",
-          "The radar needs a crew of 5 and two FMTV trucks",
-          "It can only search a 90-degree sector"
+          "The ground version failed its time limits for moving and setting up",
+          "The air version could not track aircraft",
+          "It needs two trucks and a utility vehicle",
+          "It can only watch one sector"
         ],
         "answer": 0,
-        "why": "DOT&E reported that Block 2 failed its displace and emplace time requirements in the FY18 operational assessment. The radar also needs two MTVRs and a HMMWV."
+        "hint": "What does a section that moves often care about most?",
+        "why": "Testing found the counter-battery version too slow to pack up and set up, a serious limit for a section that must move often."
       },
       {
         "type": "choice",
-        "entryId": "usmc-eq-gator",
-        "q": "How many G/ATOR systems are planned?",
+        "entryId": "usa-ttp-crosscue",
+        "q": "When should a drone check a radar's location before firing?",
         "options": [
-          "45, cut from 57",
-          "189",
-          "57, raised from 45",
-          "115"
+          "When the target is a gun that moves quickly, a hardened launcher or possibly a decoy",
+          "Never, because radar locations are exact",
+          "Only when firing at night",
+          "Only for mortar fire"
         ],
         "answer": 0,
-        "why": "45 systems are planned, cut from 57. 189 is the AN/TPQ-53 programme of record."
+        "hint": "Area fire on a large target, or a precise strike on something that may move or be fake?",
+        "why": "Raw radar locations are good enough for area fire, but guns that move fast, hardened launchers and decoys need visual confirmation."
       },
       {
         "type": "predict",
         "entryId": "usmc-eq-gator",
-        "q": "Why is a slow displace and emplace time a more serious limit for artillery than for air defence?",
-        "a": "Artillery counterfire sections must move far more often than air-defence sites."
+        "q": "Why is slowness in packing up and setting up worse for a counter-battery radar than for an air defence radar?",
+        "options": [
+          "Counter-battery radars must move far more often than air defence radars",
+          "Air defence radars never move",
+          "Counter-battery radars are heavier"
+        ],
+        "answer": 0,
+        "hint": "Which radar is hunted by enemy guns after every detection?",
+        "a": "Counter-battery radar sections must move far more often than air defence sites.",
+        "why": "Counter-battery radar sections must move far more often than air defence sites, so every minute spent packing up or setting up matters more."
       }
     ]
   },
@@ -1738,8 +1828,8 @@ export const LESSONS = [
     "order": 1,
     "addedIn": "2026.12",
     "title": "What the Wars Showed",
-    "objective": "After this lesson you can describe what Iraq and Afghanistan changed in US radar equipment and manning, and how Ukraine and Nagorno-Karabakh differ from that experience.",
-    "intro": "Two decades of base defence shaped the equipment. The wars since 2020 changed the problem: the gun has moved before the reply arrives.",
+    "objective": "After this lesson you can explain how defending fixed bases shaped US radars, and why recent wars made firing back after the enemy fires too slow.",
+    "intro": "Two decades of defending fixed bases shaped US radars. The wars since 2020 changed the problem: the enemy gun has often moved before the reply lands.",
     "entryIds": [
       "les-ta-iraq-afghanistan",
       "les-ta-ukraine",
@@ -1749,48 +1839,59 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "les-ta-iraq-afghanistan",
-        "q": "When was the EQ-36, later the AN/TPQ-53, urgently fielded to Iraq and Afghanistan?",
+        "q": "What kind of threat shaped US radar equipment in Iraq and Afghanistan?",
         "options": [
-          "October 2010",
-          "September 2011",
-          "December 2015",
-          "October 2026"
+          "Mortar and rocket fire on fixed bases, and sniper ambushes",
+          "Large tank armies",
+          "Long-range ballistic missiles",
+          "Enemy aircraft"
         ],
         "answer": 0,
-        "why": "It was fielded in October 2010 as a Quick Reaction Capability. The formal designation came in September 2011 and Full-Rate Production in December 2015."
+        "hint": "The troops lived in bases. What was fired at them?",
+        "why": "The campaigns drove new equipment against indirect fire on static bases and sniper ambushes."
       },
       {
         "type": "choice",
         "entryId": "les-ta-iraq-afghanistan",
-        "q": "What did the Marine Corps do with its 0842 radar operator specialty between 2002 and 2007?",
+        "q": "Which kind of sensor did US forces add to find snipers?",
         "options": [
-          "Doubled it",
-          "Halved it",
-          "Merged it with 0847",
-          "Moved it to the aviation element"
+          "Acoustic shooter locators",
+          "Long-range air surveillance radars",
+          "Weather balloons",
+          "Satellite cameras"
         ],
         "answer": 0,
-        "why": "The Marine Corps was temporarily forced to double its 0842 specialty."
+        "hint": "A shot makes a sound. What could listen for it?",
+        "why": "Acoustic shooter locators such as Boomerang were introduced in Iraq and Afghanistan."
       },
       {
         "type": "scenario",
         "entryId": "les-ta-iraq-afghanistan",
-        "situation": "A static base is hit by mortars fired from close range and from any direction.",
-        "q": "Which equipment did the campaigns expand for this problem?",
+        "situation": "A fixed base is hit by mortars fired from close range and from any direction.",
+        "q": "Which kind of radar did the campaigns add for this?",
         "options": [
-          "Man-portable AN/TPQ-48 and AN/TPQ-50 counter-mortar radars",
-          "The AN/TPQ-37 long-range radar",
-          "Sound-ranging sets",
-          "The AN/MPQ-4A mortar locator"
+          "Small, portable radars that watch all round",
+          "A long-range radar that watches one sector",
+          "Weather radars",
+          "Older mortar locators from the Cold War"
         ],
         "answer": 0,
-        "why": "The campaigns expanded the man-portable AN/TPQ-48 and AN/TPQ-50 Lightweight Counter Mortar Radars."
+        "hint": "Close range, any direction: which radar fits?",
+        "why": "The campaigns expanded the small, portable all-round counter-mortar radars."
       },
       {
         "type": "predict",
-        "entryId": "les-ta-iraq-afghanistan",
-        "q": "What kind of threat drove the equipment changes in Iraq and Afghanistan?",
-        "a": "Static indirect fire and sniper ambushes. The report sets this against the present, which it describes as rapid, EW-contested reconnaissance-strike duels."
+        "entryId": "les-ta-ukraine",
+        "q": "Why is firing back at an enemy gun after it has fired often too slow in Ukraine?",
+        "options": [
+          "Guns move within one or two minutes, so the reply lands on an empty position or a decoy",
+          "Radars in Ukraine cannot detect shells",
+          "Firing back at guns is not allowed there"
+        ],
+        "answer": 0,
+        "hint": "How long does an enemy gun stay where it fired?",
+        "a": "Guns fire from surveyed positions and move within one or two minutes, so the slow chain of detecting, checking and firing back hits empty berms or decoys.",
+        "why": "Guns fire from surveyed positions and move within one or two minutes, so the slow chain of detecting, checking and firing back hits empty berms or decoys."
       }
     ]
   },
@@ -1801,8 +1902,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Adaptation, Open Debates and Recurring Weaknesses",
-    "objective": "After this lesson you can list how the US adapted across doctrine, structure, materiel and training, and name the weaknesses that keep appearing at Warfighter Exercises.",
-    "intro": "Change on paper is not yet change in practice. The same weaknesses return at exercises, and four debates remain open.",
+    "objective": "After this lesson you can describe how the US adapted after 2020, the weaknesses that keep showing at exercises, and one open debate.",
+    "intro": "Change on paper is not yet change in practice. The same weaknesses return at exercises, and several debates remain open.",
     "entryIds": [
       "les-ta-adaptations",
       "les-ta-debates",
@@ -1812,58 +1913,68 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "les-ta-adaptations",
-        "q": "Match each area to one adaptation.",
+        "q": "Match each area of change to one US example.",
         "pairs": [
           [
             "Doctrine",
-            "FM 3-09 (2020), ATP 3-09.12 (2021), FM 3-60 (2023), MCWP 3-31 (2024)"
+            "New manuals aimed at large-scale war"
           ],
           [
-            "Structure",
-            "Fires re-centred at division and theatre"
+            "Organisation",
+            "Fires moved back up to division and theatre"
           ],
           [
-            "Materiel",
-            "189 AN/TPQ-53 fielded, AN/TPQ-37 divested"
+            "Equipment",
+            "New radars fielded and the oldest retired"
           ],
           [
             "Training",
-            "EW-contested gunnery progressions"
+            "Gunnery practised under electronic jamming"
           ]
         ]
       },
       {
         "type": "choice",
         "entryId": "les-ta-ctc-weak",
-        "q": "In which phase of D3A do division staffs at Warfighter Exercises perform weakly?",
+        "q": "Targeting runs in four steps: decide, detect, deliver, assess. Where do US division staffs keep falling short at exercises?",
         "options": [
-          "Assess",
-          "Decide",
-          "Detect",
-          "Deliver"
+          "Assessing the results",
+          "Deciding the targets",
+          "Detecting the targets",
+          "Delivering the fire"
         ],
         "answer": 0,
-        "why": "The confirmed finding is weak assessment during the Assess phase of D3A."
+        "hint": "Which step comes after the shells land?",
+        "why": "Exercise reports confirm weak assessment: staffs do not judge well what their fire achieved."
       },
       {
         "type": "scenario",
         "entryId": "les-ta-ctc-weak",
-        "situation": "A division staff at a Warfighter Exercise spreads its artillery evenly across all brigades and cannot say which fight is deep, close or security.",
-        "q": "How does this compare with the trend reports?",
+        "situation": "At an exercise, a division staff spreads its artillery evenly across all its brigades and cannot say which fight is deep, close or in the rear.",
+        "q": "How does this compare with the exercise reports?",
         "options": [
-          "It repeats two confirmed weaknesses: not weighting the main effort and not delineating the fires fights",
-          "It is a new problem not seen before",
-          "It is a brigade-level weakness only",
-          "It matches recommended practice"
+          "It repeats two known weaknesses: not giving the main effort more artillery, and not separating the deep, close and rear fights",
+          "It is a new problem never seen before",
+          "It only happens at brigade level",
+          "It is the recommended practice"
         ],
         "answer": 0,
-        "why": "Division and DIVARTY staffs repeatedly struggle to delineate the deep, close and security fires fights and fail to weight the main effort with artillery."
+        "hint": "Spreading fire evenly: is that a strength?",
+        "why": "Division staffs repeatedly fail to weight the main effort with artillery and to separate the deep, close and security fights."
       },
       {
         "type": "predict",
-        "entryId": "les-ta-ctc-weak",
-        "q": "Name the confirmed weaknesses of division and DIVARTY staffs at Warfighter Exercises.",
-        "a": "They struggle to delineate the deep, close and security fires fights; fail to weight the main effort with artillery; plan shallowly; and assess weakly in the Assess phase of D3A."
+        "entryId": "les-ta-debates",
+        "q": "Some planners want drones to watch enemy routes and firing points all the time. Why?",
+        "options": [
+          "So the artillery can strike enemy guns before they fire, instead of reacting afterwards",
+          "So no artillery is needed at all",
+          "So radars are never needed again"
+        ],
+        "answer": 0,
+        "hint": "Reacting after the enemy fires has proved too slow.",
+        "a": "Keeping continuous watch on routes, assembly areas and firing points lets the artillery strike guns before they fire, rather than reacting after.",
+        "why": "Keeping continuous watch on routes, assembly areas and firing points lets the artillery strike guns before they fire, rather than reacting after."
       }
     ]
   },
