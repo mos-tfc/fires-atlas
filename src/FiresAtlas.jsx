@@ -1716,6 +1716,10 @@ const reducedMotion = () => { try { return window.matchMedia('(prefers-reduced-m
 
 // Names on the globe never overlap (owner, 3 Dec 2026): each name tries beside its dot first, then further out
 // (right, left, above, below, then the diagonals), with a thin leader line back to the dot when it had to move.
+// The side each name prefers, matching the map: north above, west to the left, and so on (owner, 3 Dec 2026).
+const LABEL_PREFER = { 'North Korea': [0, -1], 'South Korea': [1, 0], Japan: [1, 0], China: [-1, 0], Russia: [0, -1], Ukraine: [-1, 0],
+  India: [-1, 0], Thailand: [0, -1], Malaysia: [-1, 0], Singapore: [0, 1], Indonesia: [0, 1], Australia: [0, 1], 'United States': [1, 0] };
+const GLOBE_HOME = [-100, -25];
 const placeLabels = (items, S) => {
   const boxes = [], out = [];
   const hit = (b) => boxes.some((o) => b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0);
@@ -1726,8 +1730,10 @@ const placeLabels = (items, S) => {
   items.slice().sort((a, b) => crowd(b) - crowd(a)).forEach((it) => {
     const w = it.size * 0.62 * it.name.length + 4, h = it.size + 4;
     let best = null;
+    const pref = LABEL_PREFER[it.c];
+    const order = pref ? [pref].concat(dirs.filter(([a, b]) => a !== pref[0] || b !== pref[1])) : dirs;
     for (const d of [10, 26, 44, 64]) {
-      for (const [dx, dy] of dirs) {
+      for (const [dx, dy] of order) {
         const ax = it.x + dx * d, ay = it.y + dy * d;
         const x0 = dx > 0 ? ax : dx < 0 ? ax - w : ax - w / 2;
         const y0 = dy > 0 ? ay : dy < 0 ? ay - h : ay - h / 2;
@@ -1751,7 +1757,7 @@ function WorldGlobe({ region, onArmy }) {
   const { t } = useApp();
   const [lib, setLib] = useState(null);
   const [failed, setFailed] = useState(false);
-  const [rot, setRot] = useState(() => VIEW_MEMORY['globe.rot'] || [-100, -25]);
+  const [rot, setRot] = useState(() => VIEW_MEMORY['globe.rot'] || GLOBE_HOME);
   const rotRef = useRef(rot);
   const drag = useRef(null);
   const moved = useRef(false);
@@ -1759,26 +1765,31 @@ function WorldGlobe({ region, onArmy }) {
   const setR = (r) => { rotRef.current = r; VIEW_MEMORY['globe.rot'] = r; setRot(r); };
   useEffect(() => { let live = true; loadGlobe().then((x) => live && setLib(x)).catch(() => live && setFailed(true)); return () => { live = false; }; }, []);
   // Spin slowly until the reader touches it or picks a region.
+  const [spin, setSpin] = useState(0);
   useEffect(() => {
     if (!lib || region || touched.current || reducedMotion()) return undefined;
     let id; const step = () => { if (touched.current) return; const r = rotRef.current; setR([r[0] + 0.12, r[1]]); id = requestAnimationFrame(step); };
     id = requestAnimationFrame(step);
     return () => cancelAnimationFrame(id);
-  }, [lib, region]);
-  // A region turns the globe to face it.
+  }, [lib, region, spin]);
+  // A region turns the globe to face it; All turns it back to the starting view and lets it spin again.
+  const firstRun = useRef(true);
   useEffect(() => {
     const reg = REGIONS.find((r) => r.name === region);
-    if (!lib || !reg) return undefined;
+    if (!lib) return undefined;
+    if (!reg && firstRun.current) { firstRun.current = false; return undefined; }
+    firstRun.current = false;
     touched.current = true;
     const from = rotRef.current.slice();
-    const to = [-reg.centre[0], -reg.centre[1]];
+    const to = reg ? [-reg.centre[0], -reg.centre[1]] : [GLOBE_HOME[0], GLOBE_HOME[1]];
+    const done = () => { if (!reg) { touched.current = false; setSpin((n) => n + 1); } };
     let d0 = ((to[0] - from[0]) % 360 + 540) % 360 - 180;
-    if (reducedMotion()) { setR(to); return undefined; }
+    if (reducedMotion()) { setR(to); done(); return undefined; }
     const t0 = performance.now(); let id;
     const step = (now) => {
       const k = Math.min(1, (now - t0) / 900); const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
       setR([from[0] + d0 * e, from[1] + (to[1] - from[1]) * e]);
-      if (k < 1) id = requestAnimationFrame(step);
+      if (k < 1) id = requestAnimationFrame(step); else done();
     };
     id = requestAnimationFrame(step);
     return () => cancelAnimationFrame(id);
@@ -1810,8 +1821,9 @@ function WorldGlobe({ region, onArmy }) {
         {lib.land.map((f, i) => {
           const army = ARMY_OF_OUTLINE[f.properties.name];
           const d = path(f); if (!d) return null;
-          return <path key={i} d={d} fill={army ? countryColour(army) : landC} fillOpacity={army ? (inRegion(army) ? 0.9 : 0.35) : 1}
-            stroke={edge} strokeWidth="0.5" onClick={army ? () => tap(army) : undefined} style={army ? { cursor: 'pointer' } : undefined} />;
+          const live = army && inRegion(army);
+          return <path key={i} d={d} fill={live ? countryColour(army) : landC} fillOpacity={live ? 0.9 : 1}
+            stroke={edge} strokeWidth="0.5" onClick={live ? () => tap(army) : undefined} style={live ? { cursor: 'pointer' } : undefined} />;
         })}
         {(() => {
           // Names for the armies facing the reader (not those squeezed at the rim); the chosen region's are larger.
@@ -1828,8 +1840,8 @@ function WorldGlobe({ region, onArmy }) {
           ));
         })()}
         {Object.entries(ARMY_POINTS).filter(([c]) => ALL_COUNTRIES.includes(c)).map(([c, p]) => {
-          if (geo.geoDistance(p, centre) > Math.PI / 2 - 0.08) return null;
-          const [x, y] = proj(p); const on = inRegion(c);
+          if (geo.geoDistance(p, centre) > Math.PI / 2 - 0.08 || !inRegion(c)) return null;
+          const [x, y] = proj(p); const on = true;
           return (
             <g key={c} onClick={() => tap(c)} style={{ cursor: 'pointer' }} role="button" aria-label={'Open ' + c}>
               <circle cx={x} cy={y} r="14" fill="transparent" />
