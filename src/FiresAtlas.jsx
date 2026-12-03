@@ -1548,7 +1548,7 @@ function UpdateDue() {
         ) : 'Ask your instructor for the current link.'}
         {' '}To keep your progress, copy it here first and restore it there.
       </div>
-      <Btn kind="ghost" className="mt-2" onClick={() => go('more')}><Copy size={16} /> Copy my progress</Btn>
+      <Btn kind="ghost" className="mt-2" onClick={() => go('more')}><Copy size={16} /> Copy My Progress</Btn>
     </div>
   );
 }
@@ -2363,7 +2363,7 @@ function LessonView({ lessonId }) {
     return (
       <Card>
         <div className="flex items-center gap-2 text-lg font-bold"><Lock size={18} /> {lesson.title}</div>
-        <p className={`mt-2 ${t.muted}`}>This lesson opens when you pass the one before it. To read in any order, switch on free study under More.</p>
+        <p className={`mt-2 ${t.muted}`}>This lesson opens when you pass the one before it. To read in any order, switch on Free Study under More.</p>
         <div className="flex flex-wrap gap-2 mt-4">
           {idx > 0 && <Btn onClick={() => go('lesson', list[idx - 1].id)}>Go to the lesson before</Btn>}
           <Btn kind="ghost" onClick={() => go('topic', lesson.topic)}>See the learning path</Btn>
@@ -2686,7 +2686,7 @@ function NewsView() {
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-2xl font-bold">What's new</h1>
+        <h1 className="text-2xl font-bold">What's New</h1>
         <p className={`mt-1 ${t.muted}`}>Content version {CONTENT.version}, released {CONTENT.released}. Content is reviewed against open sources.</p>
       </div>
       <UpdateDue />
@@ -3787,7 +3787,7 @@ function ShowSupportRow() {
     <button type="button" onClick={support} disabled={supported || busy} className="w-full flex items-center gap-3 text-left min-h-[48px]">
       <span className={supported ? t.link : t.muted}><Star size={20} fill={supported ? 'currentColor' : 'none'} /></span>
       <span className="flex-1">
-        <span className="block font-semibold">{supported ? 'Supported. Thank you.' : busy ? 'Sending…' : 'Show support'}</span>
+        <span className="block font-semibold">{supported ? 'Supported. Thank You.' : busy ? 'Sending…' : 'Show Support'}</span>
         <span className={`block text-sm ${t.muted}`}>{supportError ? 'Not recorded. Check your connection and press again.'
           : supporters !== null ? supporters.toLocaleString('en-GB') + (supporters === 1 ? ' supporter' : ' supporters') + (supported ? ', including you' : '. One tap says this helped you.') : 'One tap says this helped you.'}</span>
       </span>
@@ -3897,7 +3897,7 @@ function WelcomeView({ first }) {
 
       <section className="space-y-3">
         <H>Your Progress</H>
-        <p className="text-base leading-relaxed max-w-[70ch]">Progress is kept in this browser on this device. To move it to another device or browser, go to More, then Your progress, and press “Move to another device”.</p>
+        <p className="text-base leading-relaxed max-w-[70ch]">Progress is kept in this browser on this device. To move it to another device or browser, go to More, then Your Progress, and press “Move to Another Device”.</p>
       </section>
 
 
@@ -3997,7 +3997,7 @@ function MoreView() {
 
       <Card>
         <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
-          <NavRow icon={<Star size={20} />} label="What's new" hint={'Content version ' + CONTENT.version + ', released ' + CONTENT.released} onClick={() => go('news')} />
+          <NavRow icon={<Star size={20} />} label="What's New" hint={'Content version ' + CONTENT.version + ', released ' + CONTENT.released} onClick={() => go('news')} />
           <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
         </div>
@@ -4014,47 +4014,47 @@ function MoreView() {
       <Card>
         <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
           <div className="py-3">
-            <div className="font-semibold">Your starting point</div>
+            <div className="font-semibold">Your Starting Point</div>
             <div className="mt-2 flex flex-wrap gap-2">
               {[['new', 'New to Artillery'], ['some', 'Some Background'], ['expert', 'Gunner']].map(([k, label]) => (
                 <Chip key={k} on={state.track === k} onClick={() => update({ track: k })}>{label}</Chip>
               ))}
             </div>
           </div>
-          <Switch label="Dark theme" hint={state.themeSet ? 'Set by you' : 'Following your device setting'} on={t.dark} onChange={(v) => update({ dark: v, themeSet: true })} />
-          {state.themeSet && <div className="py-2"><button type="button" onClick={() => update({ themeSet: false })} className={`text-sm font-semibold ${t.link}`}>Follow my device setting</button></div>}
-          <Switch label="Free study" hint="Open every lesson without passing the one before it" on={state.freeStudy} onChange={(v) => update({ freeStudy: v })} />
+          <Switch label="Dark Theme" hint={state.themeSet ? 'Set by you' : 'Following your device setting'} on={t.dark} onChange={(v) => update({ dark: v, themeSet: true })} />
+          {state.themeSet && <div className="py-2"><button type="button" onClick={() => update({ themeSet: false })} className={`text-sm font-semibold ${t.link}`}>Follow My Device Setting</button></div>}
+          <Switch label="Free Study" hint="Open every lesson without passing the one before it" on={state.freeStudy} onChange={(v) => update({ freeStudy: v })} />
         </div>
       </Card>
 
       <Card>
-        <div className="font-bold">Your progress</div>
+        <div className="font-bold">Your Progress</div>
         <p className={`mt-1 text-sm ${t.muted}`}>{passed} of {LESSONS.length} lessons passed. Saved in this browser only.</p>
         {moving ? (<>
           <p className={`mt-2 text-sm ${t.muted}`}>Copy your progress here, then paste it into Restore on the other device or browser.</p>
-          <div className="mt-2"><CopyBox text={() => JSON.stringify(state)} label="Copy my progress" /></div>
+          <div className="mt-2"><CopyBox text={() => JSON.stringify(state)} label="Copy My Progress" /></div>
           <textarea rows={3} value={paste} onChange={(e) => setPaste(e.target.value)} placeholder="To restore, paste a progress copy here."
             className={`mt-3 w-full rounded-lg border p-3 text-sm font-mono ${t.input}`} />
         </>) : null}
         <div className="flex flex-wrap items-center gap-2 mt-2">
           {moving ? <Btn kind="ghost" disabled={!paste.trim()} onClick={restore}>Restore</Btn>
-            : <Btn kind="ghost" onClick={() => setMoving(true)}><Copy size={16} /> Move to another device</Btn>}
+            : <Btn kind="ghost" onClick={() => setMoving(true)}><Copy size={16} /> Move to Another Device</Btn>}
           {confirmReset ? (
             <>
-              <Btn onClick={() => { update({ ...DEFAULT_STATE, dark: state.dark, themeSet: state.themeSet, seenVersion: CONTENT.version }); setConfirmReset(false); setMessage('Progress cleared.'); }}>Confirm: clear everything</Btn>
+              <Btn onClick={() => { update({ ...DEFAULT_STATE, dark: state.dark, themeSet: state.themeSet, seenVersion: CONTENT.version }); setConfirmReset(false); setMessage('Progress cleared.'); }}>Confirm: Clear Everything</Btn>
               <Btn kind="ghost" onClick={() => setConfirmReset(false)}>Cancel</Btn>
             </>
-          ) : <Btn kind="ghost" onClick={() => setConfirmReset(true)}><Trash2 size={16} /> Clear progress</Btn>}
+          ) : <Btn kind="ghost" onClick={() => setConfirmReset(true)}><Trash2 size={16} /> Clear Progress</Btn>}
         </div>
         {message && <div className={`mt-2 text-sm ${t.muted}`}>{message}</div>}
       </Card>
 
       {authorMode && <Card>
-        <div className="font-bold">For the author</div>
+        <div className="font-bold">For the Author</div>
         <p className={`mt-1 text-sm ${t.muted}`}>A plain-text copy of every entry. Paste it into the monthly research prompt so the check starts from what the app says now.</p>
-        <div className="mt-3"><CopyBox text={contentAsText} label="Copy all content as text" /></div>
+        <div className="mt-3"><CopyBox text={contentAsText} label="Copy All Content as Text" /></div>
         {counterBase() && <div className="mt-3">
-          <a href="/admin/stats" target="_blank" rel="noreferrer" className={`inline-flex items-center gap-2 min-h-[44px] px-4 rounded-lg text-base font-semibold ${t.btn2}`}>Open visitor statistics</a>
+          <a href="/admin/stats" target="_blank" rel="noreferrer" className={`inline-flex items-center gap-2 min-h-[44px] px-4 rounded-lg text-base font-semibold ${t.btn2}`}>Open Visitor Statistics</a>
           <p className={`mt-1 text-xs ${t.muted}`}>Today, last 7 days, this month and the total. Uses the same password as the feedback page.</p>
         </div>}
       </Card>}
@@ -4375,7 +4375,7 @@ export default function App() {
               <button type="button" aria-label="Back" onClick={back} className={`w-11 h-11 -ml-2 rounded-lg flex items-center justify-center ${t.muted}`}><ChevronLeft size={22} /></button>
             ) : null}
             <button type="button" onClick={() => tab('home')} className="font-bold text-lg tracking-tight">Fires Atlas</button>
-            <button type="button" onClick={() => go('news')} title="What's new"
+            <button type="button" onClick={() => go('news')} title="What's New"
               className={`hidden sm:inline-block ml-1 px-2 py-0.5 rounded border text-xs font-medium ${unread ? t.info : t.chip}`}>v{CONTENT.version}{unread ? ' · new' : ''}</button>
             <nav className="hidden sm:flex items-center gap-1 ml-auto">
               {TABS.map(({ view, label }) => (
