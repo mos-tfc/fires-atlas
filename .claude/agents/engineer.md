@@ -51,7 +51,7 @@ From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
 - **P6** An equipment card with no official photo shows a still from its first approved video, with a play button and a caption saying where it is from. With no video either, it points to the outside links. Clips for systems with neither come first.
 - **P8** Voice typing appears only on Ask and Feedback, with a privacy note, and never for lesson answers.
 - **P11** Learn is the home section. Lessons show a time label per lesson only, with no totals or countdowns.
-- **P12** Compare offers one option per country, its main army (`MAIN_ARMY`); the US keeps both the US Army and the USMC.
+- **P12** One force per country, its main army (`MAIN_ARMY`), in Compare and in the Library Force filter; the US keeps both the US Army and the USMC.
 - **P14** Glossary cards are closed until tapped (Open all / Close all), so the list stays short.
 - **P19** "Why" questions are multiple choice with three options and plausible wrong answers. Every multiple-choice question has a hint and allows a second try, and the explanation shows once the right answer is chosen.
 - **P37** A glossary term tagged to one army is linked only on that army's cards; general terms link everywhere; with no army known, only general terms link.

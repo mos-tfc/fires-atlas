@@ -2,7 +2,7 @@
 
 A learning reference on artillery and fire support worldwide, built from open sources.
 
-Developed by ITCH.
+Curated by Ivan Toh.
 
 ## What is in this repository
 

@@ -639,7 +639,7 @@ function Library() {
     (!f.topic || e.topic === f.topic) &&
     (!f.country || e.country === f.country) &&
     (!f.section || e.module === f.section) &&
-    (!f.force || e.force === f.force || (e.force === 'Multiple' && e.country === FORCE_COUNTRY[f.force])) &&
+    (!f.force || forceMatches(e, f.force)) &&
     (!f.echelon || inEchelon(e, f.echelon)) &&
     (!f.conf || e.confidence === f.conf) &&
     (!f.changed || entryChange(e, state.seenVersion)) &&
@@ -669,7 +669,7 @@ function Library() {
             {ENTRY_TOPICS.length > 1 && <Pick label="Topic" value={f.topic} onChange={(v) => setF('topic', v)} options={ENTRY_TOPICS.map((x) => ({ value: x.key, label: x.name }))} />}
             {ALL_COUNTRIES.length > 1 && <Pick label="Country" value={f.country} onChange={(v) => setF('country', v)} options={ALL_COUNTRIES} />}
             <Pick label="Section" value={f.section} onChange={(v) => setF('section', v)} options={SECTIONS} />
-            <Pick label="Force" value={f.force} onChange={(v) => setF('force', v)} options={ALL_FORCES} />
+            <Pick label="Force" value={f.force} onChange={(v) => setF('force', v)} options={FORCE_PICK} />
             <Pick label="Echelon" value={f.echelon} onChange={(v) => setF('echelon', v)} options={ALL_ECHELONS} />
             <Pick label="Confidence" value={f.conf} onChange={(v) => setF('conf', v)} options={CONFIDENCES} />
             <Chip on={!!f.changed} onClick={() => setF('changed', f.changed ? null : true)}>New or updated</Chip>
@@ -724,6 +724,15 @@ const MAIN_ARMY = {
   'Ukraine': [['Armed Forces of Ukraine']]
 };
 const FORCE_ALIASES = {};
+// Library Force filter: one option per country, its main army; the US keeps US Army and USMC (owner, 3 Dec 2026).
+const FORCE_PICK_COUNTRY = Object.create(null);
+const FORCE_PICK = Object.keys(MAIN_ARMY).sort(byCountry).flatMap((c) => MAIN_ARMY[c].map((names) => { FORCE_PICK_COUNTRY[names[0]] = c; return names[0]; }));
+const forceMatches = (e, pick) => {
+  const c = FORCE_PICK_COUNTRY[pick];
+  if (!c) return e.force === pick;
+  if (MAIN_ARMY[c].length > 1) return MAIN_ARMY[c].some((names) => names[0] === pick && names.includes(e.force)) || (e.force === 'Multiple' && e.country === c);
+  return e.country === c;
+};
 const COMPARE_SIDES = uniq(APP_DATA.map((e) => e.country)).filter(Boolean)
   .sort(byCountry)
   .flatMap((c) => (MAIN_ARMY[c] || [['Multiple']]).map((names) => { const key = c + ' · ' + names[0]; FORCE_ALIASES[key] = names; return key; }));
@@ -3880,7 +3889,7 @@ export default function App() {
             </button>
           )}
           {page}
-          <div className={`mt-10 pt-4 border-t text-center text-sm font-medium ${t.border} ${t.muted}`}><div>Built from open sources · Researched with Gemini</div><div className="mt-0.5">Built with Claude · Curated by ITCH</div></div>
+          <div className={`mt-10 pt-4 border-t text-center text-sm font-medium ${t.border} ${t.muted}`}><div>Built from open sources · Researched with Gemini</div><div className="mt-0.5">Built with Claude · Curated by Ivan Toh</div></div>
         </main>
 
         <nav className={`sm:hidden fixed bottom-0 inset-x-0 z-40 border-t ${typing ? 'hidden' : ''} ${t.nav}`}>

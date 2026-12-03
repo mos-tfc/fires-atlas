@@ -21,9 +21,9 @@ A preference stays in force until the owner changes it. A change replaces the ro
 | P7 | Videos: one Library tile per equipment with an "N videos" badge, and the card shows all its clips (at most three). New clips go in hidden (`ok: false`) until the owner approves them at `?review`. English or explanatory clips come first; non-English clips need `lang` and an English title. | 1 Dec 2026 | Armourer | check.mjs |
 | P8 | Voice typing appears only on Ask and Feedback, with a privacy note, and never for lesson answers. | 3 Dec 2026 | Engineer | Engineer |
 | P9 | Plain UK English, clinical tone, no intensifiers, and title case for every title and label. | Nov 2026 | All; Sentry checks | check.mjs (intensifiers), Sentry |
-| P10 | Keep the credit line at the foot of every page, and keep the front page's "Who it is for" line as the owner wrote it. | 18 Nov 2026 | Herald | Herald |
+| P10 | The credit at the foot of every page reads "Curated by Ivan Toh" (the owner's choice, 3 Dec 2026; it replaces "ITCH"). Keep the front page's "Who it is for" line as the owner wrote it. The owner's name appears only in that credit and the README, never in commits, which use the noreply address. | 18 Nov and 3 Dec 2026 | Herald | Herald |
 | P11 | Learn is the home section. Lessons show a time label per lesson only, with no totals or countdowns. | 24 Nov 2026 | Herald, Engineer | Observer |
-| P12 | Compare offers one option per country, its main army (`MAIN_ARMY`); the US keeps both the US Army and the USMC. | 1 Dec 2026 | Engineer | Engineer (new army wiring) |
+| P12 | One force per country, its main army (`MAIN_ARMY`), in Compare and in the Library Force filter; the US keeps both the US Army and the USMC. | 1 and 3 Dec 2026 | Engineer | Engineer (new army wiring) |
 | **Glossary** | | | | |
 | P13 | Every term names the armies that use it (`armies`). It is General (`[]`) only if every army uses it the same way. | 3 Dec 2026 | Instructor | check.mjs (fails) |
 | P14 | Glossary cards are closed until tapped (Open all / Close all), so the list stays short. | 3 Dec 2026 | Engineer | Observer |
