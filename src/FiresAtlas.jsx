@@ -1718,7 +1718,7 @@ const reducedMotion = () => { try { return window.matchMedia('(prefers-reduced-m
 // (right, left, above, below, then the diagonals), with a thin leader line back to the dot when it had to move.
 // The side each name prefers, matching the map: north above, west to the left, and so on (owner, 3 Dec 2026).
 const LABEL_PREFER = { 'North Korea': [0, -1], 'South Korea': [1, 0], Japan: [1, 0], China: [-1, 0], Russia: [0, -1], Ukraine: [-1, 0],
-  India: [-1, 0], Thailand: [0, -1], Malaysia: [-1, 0], Singapore: [0, 1], Indonesia: [0, 1], Australia: [0, 1], 'United States': [1, 0] };
+  India: [-1, 0], Thailand: [0, -1], Malaysia: [-1, 0], Singapore: [0, 1], Indonesia: [1, 0], Australia: [0, 1], 'United States': [1, 0] };
 const GLOBE_HOME = [-100, -25];
 const placeLabels = (items, S) => {
   const boxes = [], out = [];
@@ -1763,6 +1763,13 @@ function WorldGlobe({ region, onArmy }) {
   const moved = useRef(false);
   const touched = useRef(!!VIEW_MEMORY['globe.rot']);
   const setR = (r) => { rotRef.current = r; VIEW_MEMORY['globe.rot'] = r; setRot(r); };
+  // Zoom (owner, 3 Dec 2026): + and - buttons, pinch, and each region's own zoom; All zooms back out.
+  const [zoom, setZoom] = useState(() => VIEW_MEMORY['globe.zoom'] || 1);
+  const zoomRef = useRef(zoom);
+  const setZ = (z) => { const v = Math.max(1, Math.min(4, z)); zoomRef.current = v; VIEW_MEMORY['globe.zoom'] = v; setZoom(v); };
+  const pts = useRef({});
+  const anim = useRef(0); // the running turn; any touch or zoom stops it
+  const stopAnim = () => { cancelAnimationFrame(anim.current); anim.current = 0; };
   useEffect(() => { let live = true; loadGlobe().then((x) => live && setLib(x)).catch(() => live && setFailed(true)); return () => { live = false; }; }, []);
   // Spin slowly until the reader touches it or picks a region.
   const [spin, setSpin] = useState(0);
@@ -1782,36 +1789,48 @@ function WorldGlobe({ region, onArmy }) {
     touched.current = true;
     const from = rotRef.current.slice();
     const to = reg ? [-reg.centre[0], -reg.centre[1]] : [GLOBE_HOME[0], GLOBE_HOME[1]];
+    const z0 = zoomRef.current, z1 = reg ? reg.zoom || 1.6 : 1;
     const done = () => { if (!reg) { touched.current = false; setSpin((n) => n + 1); } };
     let d0 = ((to[0] - from[0]) % 360 + 540) % 360 - 180;
-    if (reducedMotion()) { setR(to); done(); return undefined; }
+    if (reducedMotion()) { setR(to); setZ(z1); done(); return undefined; }
     const t0 = performance.now(); let id;
     const step = (now) => {
       const k = Math.min(1, (now - t0) / 900); const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
-      setR([from[0] + d0 * e, from[1] + (to[1] - from[1]) * e]);
-      if (k < 1) id = requestAnimationFrame(step); else done();
+      setR([from[0] + d0 * e, from[1] + (to[1] - from[1]) * e]); setZ(z0 + (z1 - z0) * e);
+      if (k < 1) { id = requestAnimationFrame(step); anim.current = id; } else { anim.current = 0; done(); }
     };
-    id = requestAnimationFrame(step);
+    id = requestAnimationFrame(step); anim.current = id;
     return () => cancelAnimationFrame(id);
   }, [lib, region]);
 
   if (failed) return null;
   const S = 400, R = 188;
-  const down = (e) => { drag.current = { x: e.clientX, y: e.clientY, r: rotRef.current.slice() }; moved.current = false; touched.current = true; };
+  // One finger turns the globe (more finely when zoomed in); two fingers pinch to zoom.
+  const gap = () => { const p = Object.values(pts.current); return p.length < 2 ? 0 : Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y); };
+  const down = (e) => {
+    pts.current[e.pointerId] = { x: e.clientX, y: e.clientY }; touched.current = true; stopAnim();
+    if (Object.keys(pts.current).length === 2) { drag.current = { pinch: gap(), z: zoomRef.current }; moved.current = true; return; }
+    drag.current = { x: e.clientX, y: e.clientY, r: rotRef.current.slice() }; moved.current = false;
+  };
   const move = (e) => {
+    if (pts.current[e.pointerId]) pts.current[e.pointerId] = { x: e.clientX, y: e.clientY };
     const d = drag.current; if (!d) return;
+    if (d.pinch) { if (gap()) setZ(d.z * gap() / d.pinch); return; }
     const dx = e.clientX - d.x, dy = e.clientY - d.y;
     if (Math.abs(dx) + Math.abs(dy) > 4) moved.current = true;
-    setR([d.r[0] + dx * 0.35, Math.max(-75, Math.min(75, d.r[1] - dy * 0.35))]);
+    const k = 0.35 / zoomRef.current;
+    setR([d.r[0] + dx * k, Math.max(-75, Math.min(75, d.r[1] - dy * k))]);
   };
-  const up = () => { drag.current = null; };
+  const up = (e) => { if (e && pts.current[e.pointerId]) delete pts.current[e.pointerId]; drag.current = null; };
+  const zoomBy = (f) => { touched.current = true; stopAnim(); setZ(zoomRef.current * f); };
   const tap = (c) => { if (!moved.current) onArmy(c); };
   const ocean = t.dark ? '#172554' : '#dbeafe', landC = t.dark ? '#334155' : '#cbd5e1', edge = t.dark ? '#0f172a' : '#f8fafc';
   const inRegion = (c) => { const reg = REGIONS.find((r) => r.name === region); return !reg || reg.armies.includes(c); };
   let body = <circle cx={S / 2} cy={S / 2} r={R} fill={ocean} />;
   if (lib) {
     const { geo } = lib;
-    const proj = geo.geoOrthographic().scale(R).translate([S / 2, S / 2]).rotate(rot).clipAngle(90);
+    const proj = geo.geoOrthographic().scale(R * zoom).translate([S / 2, S / 2]).rotate(rot).clipAngle(90);
+    const inView = ([x, y]) => x > 4 && x < S - 4 && y > 4 && y < S - 4;
     const path = geo.geoPath(proj);
     const centre = [-rot[0], -rot[1]];
     body = (
@@ -1827,7 +1846,7 @@ function WorldGlobe({ region, onArmy }) {
         })}
         {(() => {
           // Names for the armies facing the reader (not those squeezed at the rim); the chosen region's are larger.
-          const items = Object.entries(ARMY_POINTS).filter(([c, p]) => ALL_COUNTRIES.includes(c) && geo.geoDistance(p, centre) < 1.25)
+          const items = Object.entries(ARMY_POINTS).filter(([c, p]) => ALL_COUNTRIES.includes(c) && geo.geoDistance(p, centre) < 1.25 && inView(proj(p)))
             .map(([c, p]) => { const [x, y] = proj(p); const on = region ? inRegion(c) : true; return { c, x, y, name: c, size: region && on ? 13 : 11, bold: !region || on, dim: region && !on }; })
             .filter((it) => !it.dim);
           const ink = t.dark ? '#f1f5f9' : '#0f172a', halo = t.dark ? '#0f172a' : '#ffffff';
@@ -1840,7 +1859,7 @@ function WorldGlobe({ region, onArmy }) {
           ));
         })()}
         {Object.entries(ARMY_POINTS).filter(([c]) => ALL_COUNTRIES.includes(c)).map(([c, p]) => {
-          if (geo.geoDistance(p, centre) > Math.PI / 2 - 0.08 || !inRegion(c)) return null;
+          if (geo.geoDistance(p, centre) > Math.PI / 2 - 0.08 || !inRegion(c) || !inView(proj(p))) return null;
           const [x, y] = proj(p); const on = true;
           return (
             <g key={c} onClick={() => tap(c)} style={{ cursor: 'pointer' }} role="button" aria-label={'Open ' + c}>
@@ -1854,12 +1873,22 @@ function WorldGlobe({ region, onArmy }) {
   }
   return (
     <div className="flex flex-col items-center">
-      <svg viewBox={`0 0 ${S} ${S}`} className="w-full max-w-[340px] select-none" style={{ touchAction: 'pan-y' }} role="img"
+      <div className="relative w-full max-w-[340px]">
+      <svg viewBox={`0 0 ${S} ${S}`} className="w-full select-none" style={{ touchAction: zoom > 1.05 ? 'none' : 'pan-y' }} role="img"
         aria-label="Globe of the armies in this app. Drag to spin; tap a dot to open an army."
         onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerLeave={up} onPointerCancel={up}>
         {body}
       </svg>
-      <div className={`mt-1 text-xs text-center ${t.faint}`}>{lib ? 'Drag to spin. Tap a country or dot to open that army.' : 'Loading the globe…'} Borders are simplified and do not imply any position.</div>
+      {lib && (
+        <div className="absolute bottom-1 right-1 flex flex-col gap-1">
+          {[['+', 1.5, 'Zoom in'], ['−', 1 / 1.5, 'Zoom out']].map(([l, f, a]) => (
+            <button key={l} type="button" aria-label={a} onClick={() => zoomBy(f)} disabled={f > 1 ? zoom >= 4 : zoom <= 1}
+              className={`w-10 h-10 rounded-full border text-xl font-bold leading-none disabled:opacity-40 ${t.card}`}>{l}</button>
+          ))}
+        </div>
+      )}
+      </div>
+      <div className={`mt-1 text-xs text-center ${t.faint}`}>{lib ? 'Drag to spin; pinch or use + and − to zoom. Tap a country or dot to open that army.' : 'Loading the globe…'} Borders are simplified and do not imply any position.</div>
     </div>
   );
 }

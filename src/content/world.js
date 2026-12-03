@@ -3,14 +3,15 @@
 // since the core course in Learn is built on it). A conflict lists entry ids, newest lessons first; an id that
 // no longer exists is skipped. Add a new army to its region here, and a new case study as a conflict.
 export const REGIONS = [
-  { name: 'Americas', armies: ['United States'], centre: [-98, 30] },
-  { name: 'Europe', armies: ['Russia', 'Ukraine'], centre: [32, 52] },
-  { name: 'Northeast Asia', armies: ['China', 'Japan', 'North Korea', 'South Korea'], centre: [122, 37] },
-  { name: 'South Asia', armies: ['India'], centre: [79, 20] },
-  { name: 'Southeast Asia', armies: ['Indonesia', 'Malaysia', 'Singapore', 'Thailand'], centre: [108, 6] },
-  { name: 'Oceania', armies: ['Australia'], centre: [134, -24] }
+  { name: 'Americas', armies: ['United States'], centre: [-98, 30], zoom: 1.5 },
+  { name: 'Europe', armies: ['Russia', 'Ukraine'], centre: [32, 52], zoom: 1.3 },
+  { name: 'Northeast Asia', armies: ['China', 'Japan', 'North Korea', 'South Korea'], centre: [122, 37], zoom: 2.2 },
+  { name: 'South Asia', armies: ['India'], centre: [79, 20], zoom: 1.9 },
+  { name: 'Southeast Asia', armies: ['Indonesia', 'Malaysia', 'Singapore', 'Thailand'], centre: [108, 6], zoom: 2.0 },
+  { name: 'Oceania', armies: ['Australia'], centre: [134, -24], zoom: 1.7 }
 ];
 
+// zoom: how far the globe zooms in when the region is chosen (1 = whole globe).
 // The globe: one tappable dot per army [longitude, latitude] (a capital or the country's middle; Singapore is too small
 // to draw at this scale, so its dot is all it has), and the world outline's name where it differs from the army's.
 // Outline: Natural Earth 1:110m via world-atlas (public domain), public/world-110m.json. Borders are simplified.
