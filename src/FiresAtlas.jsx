@@ -2548,7 +2548,7 @@ function KitVideos({ clips }) {
 }
 
 function KitCard({ k, onClose }) {
-  const { t } = useApp();
+  const { t, go } = useApp();
   const [wiki, setWiki] = useState('idle');
   const [imgFail, setImgFail] = useState(false);
   const spec = specsFor(k.n);
@@ -2660,6 +2660,13 @@ function KitCard({ k, onClose }) {
             <div className={`text-sm ${t.muted}`}>No figures in this app’s sources yet.</div>
           )}
           <div className={`mt-1 text-xs ${t.faint}`}>From this app’s own sources. “(reported)” marks a press or vendor figure. A figure not listed is not stated in our sources.</div>
+          {view && byArmy[view] && (
+            <div className={`mt-1 text-xs ${t.muted}`}>
+              {view} figures from {byArmy[view].src && ENTRY_BY_ID[byArmy[view].src]
+                ? <button type="button" className={`underline ${t.link}`} onClick={() => go('entry', byArmy[view].src)}>{ENTRY_BY_ID[byArmy[view].src].title}</button>
+                : asList(byArmy[view].sources).map((x, i) => <span key={i}>{i ? '; ' : ''}<a href={x.url} target="_blank" rel="noreferrer" className={`italic underline ${t.link}`}>{x.title}</a> ({x.publisher}, {x.year})</span>)}.
+            </div>
+          )}
         </div>
         <div className="text-sm">
           <a href={specsUrl(k.q)} target="_blank" rel="noreferrer" className={`underline underline-offset-2 ${t.link}`}>Search Wikipedia</a>

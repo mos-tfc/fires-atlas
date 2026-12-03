@@ -202,9 +202,12 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   // P38: an army's own figures for a shared system cite that army's own entry.
   const byId = new Map(D.APP_DATA.map((e) => [e.id, e]));
   for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) for (const [army, set] of Object.entries(sp.byArmy || {})) {
-    const src = byId.get(set.src);
-    if (!src) fail(`Specs ${n} / ${army}: source entry ${set.src} not found (P38)`);
-    else if (src.country !== army) fail(`Specs ${n} / ${army}: source entry ${set.src} belongs to ${src.country}, not ${army} (P38)`);
+    // Either an entry of that army (src) or the army's own published sources (sources with links).
+    if (set.src) {
+      const src = byId.get(set.src);
+      if (!src) fail(`Specs ${n} / ${army}: source entry ${set.src} not found (P38)`);
+      else if (src.country !== army) fail(`Specs ${n} / ${army}: source entry ${set.src} belongs to ${src.country}, not ${army} (P38)`);
+    } else if (!Array.isArray(set.sources) || !set.sources.length || set.sources.some((x) => !x.url)) fail(`Specs ${n} / ${army}: needs src (an entry of ${army}) or sources with links (P38)`);
     if (!Array.isArray(set.r) || !set.r.length) fail(`Specs ${n} / ${army}: no figures (P38)`);
   }
   // P27: every Ranges row is in a group the view shows.

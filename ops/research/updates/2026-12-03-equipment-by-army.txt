@@ -1,0 +1,766 @@
+AN/TPQ-36 as used by Singapore
+
+National designation and service entry
+System: AN/TPQ-36
+Country: Singapore
+Figure: Designated TPQ-36 Weapon Locating Radar (WLR) in Singapore Army service; in service since 1986, replaced by TPQ-53 WLR.
+Key quote: "The TPQ-53 Weapon Locating Radar (WLR) replaces the Singapore Army's current fleet of TPQ-36 and TPQ-37 WLRs, which have been in service since 1986 and 1991 respectively."
+Page title: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms
+Publisher: Ministry of Defence, Singapore (MINDEF) (mindef.gov.sg)
+Date: 30 June 2021
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_8fSIl_0-K4zSzYzSD8GI-e0BPN_JPGC_-WUfMYrzcF9qDXZ_LVpKVa7hTTS8nLQj7zjiya1T4acTlmeAVhBm4c43F4fIW13UDZwbjwyh8lujXjNwFj2Ig81Oc2GDmxNlZ4EZWlenF7dpMLlHniwYwR1ZncJijTshLyE=
+
+Range
+System: AN/TPQ-36
+Country: Singapore
+Figure: Up to 50 km in staring mode (published by MINDEF collectively for the legacy TPQ-36 and TPQ-37 WLR fleet; a separate standalone range for TPQ-36 alone is Not published by Singapore).
+Key quote: "In comparison, its predecessors are limited to only staring mode at a range of up to 50km."
+Page title: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms
+Publisher: Ministry of Defence, Singapore (MINDEF) (mindef.gov.sg)
+Date: 30 June 2021
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVUYgSZIpcP5zs2MvrJ96Py0bt2l2WhiKm0RYQQfD6fe4iHvR_3nZB1YFYKx3b5iQUIssujUgyayfCKBgAtMmLNIvAEzMgAyAB0EH7NOPtikP5A6pFS8iGJdyXUVcnEA_3q1rSXpJfxkQfgLQ5WBwsbkhLsBFut5YtVrjX
+
+Crew / manpower
+System: AN/TPQ-36
+Country: Singapore
+Figure: Relative figure only — MINDEF states its replacement TPQ-53 requires about 30% less manpower than predecessors TPQ-36 and TPQ-37; exact crew count is Not published by Singapore.
+Key quote: "Reduced Manpower Requirement. As the TPQ-53 WLR is highly automated, it requires about 30% less manpower to operate as compared with its predecessors."
+Page title: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms
+Publisher: Ministry of Defence, Singapore (MINDEF) (mindef.gov.sg)
+Date: 30 June 2021
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn4_xUiCXRRIUzw1xrJnhLLJWf4pDFP5Cnccijbhw-IJozSIZbjFS5QvThra5coH3fT5bWKB6HugtK7ijf3-oQxuqG3MWy2UITmB0VA0sYtGtOx2YA4CDOIXH0DsjUwWZMNjG1_SY47meEafSQCxF9noSSczWCFK9W0unD
+
+Calibre or rocket type: Not published by Singapore (radar system).
+Weight: Not published by Singapore.
+Rate of fire: Not published by Singapore (radar system).
+Munitions in service: Not published by Singapore (radar system).
+Fleet size: Not published by Singapore.
+
+
+AN/TPQ-37 as used by Singapore
+
+National designation and service entry
+System: AN/TPQ-37
+Country: Singapore
+Figure: Designated TPQ-37 Weapon Locating Radar (WLR) in Singapore Army service; in service since 1991, replaced by TPQ-53 WLR.
+Key quote: "The TPQ-53 Weapon Locating Radar (WLR) replaces the Singapore Army's current fleet of TPQ-36 and TPQ-37 WLRs, which have been in service since 1986 and 1991 respectively."
+Page title: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms
+Publisher: Ministry of Defence, Singapore (MINDEF) (mindef.gov.sg)
+Date: 30 June 2021
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_8fSIl_0-K4zSzYzSD8GI-e0BPN_JPGC_-WUfMYrzcF9qDXZ_LVpKVa7hTTS8nLQj7zjiya1T4acTlmeAVhBm4c43F4fIW13UDZwbjwyh8lujXjNwFj2Ig81Oc2GDmxNlZ4EZWlenF7dpMLlHniwYwR1ZncJijTshLyE=
+
+Range
+System: AN/TPQ-37
+Country: Singapore
+Figure: Up to 50 km in staring mode (published by MINDEF collectively for the legacy TPQ-36 and TPQ-37 WLR fleet).
+Key quote: "In comparison, its predecessors are limited to only staring mode at a range of up to 50km."
+Page title: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms
+Publisher: Ministry of Defence, Singapore (MINDEF) (mindef.gov.sg)
+Date: 30 June 2021
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVUYgSZIpcP5zs2MvrJ96Py0bt2l2WhiKm0RYQQfD6fe4iHvR_3nZB1YFYKx3b5iQUIssujUgyayfCKBgAtMmLNIvAEzMgAyAB0EH7NOPtikP5A6pFS8iGJdyXUVcnEA_3q1rSXpJfxkQfgLQ5WBwsbkhLsBFut5YtVrjX
+
+Crew / manpower
+System: AN/TPQ-37
+Country: Singapore
+Figure: Relative figure only — MINDEF states its replacement TPQ-53 requires about 30% less manpower than predecessors TPQ-36 and TPQ-37; exact crew count is Not published by Singapore.
+Key quote: "Reduced Manpower Requirement. As the TPQ-53 WLR is highly automated, it requires about 30% less manpower to operate as compared with its predecessors."
+Page title: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms
+Publisher: Ministry of Defence, Singapore (MINDEF) (mindef.gov.sg)
+Date: 30 June 2021
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn4_xUiCXRRIUzw1xrJnhLLJWf4pDFP5Cnccijbhw-IJozSIZbjFS5QvThra5coH3fT5bWKB6HugtK7ijf3-oQxuqG3MWy2UITmB0VA0sYtGtOx2YA4CDOIXH0DsjUwWZMNjG1_SY47meEafSQCxF9noSSczWCFK9W0unD
+
+Calibre or rocket type: Not published by Singapore (radar system).
+Weight: Not published by Singapore.
+Rate of fire: Not published by Singapore (radar system).
+Munitions in service: Not published by Singapore (radar system).
+Fleet size: Not published by Singapore.
+
+
+ARTHUR as used by Ukraine
+
+Detection range
+System: ARTHUR
+Country: Ukraine
+Figure: 20-25 km against artillery guns; 35-40 km against 120 mm mortars (circular error probable 0.35% of range).
+Key quote: «Відмічається, що комплекс здатен виявляти гармати на відстані 20-25 км і 120-мм міномети на відстані 35-40 км з круговою ймовірною похибкою 0,35% від дальності»
+Page title: Нова бойова техніка ЗСУ завдає рашистам чимало клопоту
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 12 жовтня 2022 (2022)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFILp1popD2s22mDxW4fdwfz7ZHzcj7KkpkLxMQWlIJDWC7wUSh070C1rOQeaOcghW14nW8Kt-yVu4TjemcLk4KIujnGsMEhlsxFfqdl9pYfXYzbz5pH2ffTDrmF8lLsJSzfs9e91VhBIXl3WaUeTiAAry5qwLsHbX_HBr1ACx4JgAJbKYI_wFbAVIUxmx0kA4pBi-dtA==
+
+Variant name noted in Ukrainian MoD reporting
+System: ARTHUR
+Country: Ukraine
+Figure: British-supplied variant named MAMBA (mobile artillery monitoring battlefield asset); no separate Ukrainian national variant name published.
+Key quote: «Контрбатарейний радарний комплекс ARTHUR (акронім від «ARTillery HUnting Radar») був розроблений у 90-х роках шведською компанією Ericsson Microwave Systems. У британській армії, де він перебуває на озброєнні з 2003 року, та отримав назву MAMBA ( від «mobile artillery monitoring battlefield asset»).»
+Page title: Нова бойова техніка ЗСУ завдає рашистам чимало клопоту
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 12 жовтня 2022 (2022)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTYI3McvmSrKkb74JcVEYWUW4IwSHORZFz43xF4Z2UOBxXmFsWyT_Jc-5vXgE_bbc554Tcyc-dRXouiibbC2o9rPEoe8cfqP96SDSMPcXOvv3zOl6yysMH0lEW-3XL9aLHxjtYfmZKf1KaMSAAOc2CDaGUfUk2fnlSsJHJw4B2NpcuzxbMOi_CsJhlavEgTJvt23i6DA==
+
+Fleet size (announced Swedish tranche)
+System: ARTHUR
+Country: Ukraine
+Figure: 5 ARTHUR counter-battery radars announced for procurement and transfer by Sweden in March 2025 (total overall fleet size in Ukrainian service is Not published by Ukraine).
+Key quote: «Швеція закупить і передасть Україні 18 додаткових самохідних артилерійських установок Archer і 5 контрбатарейних радарів Arthur.»
+Page title: Швеція передасть Україні САУ Archer і контрбатарейні радари
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 14 березня 2025 (2025)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0tjt1pLfO_0AlXBCNvOzVlezpFda9vHl0S36SLhJl4lZZM9ttm2RY9BVve00tQfZTw8Qe_ULLPnnE4lrOcNIyvOLHU5ZFt5lBsHqSOLOw1SXUZbdyb91KwXggIPL2LcHTXZFqykyYM78asQuWZ8poxNGf8wUqH03da1CuDbRDlLkolYGWTyT2iqaTrKWwIbcfckLGqN45EY5Z
+
+Calibre or rocket type: Not published by Ukraine (radar system).
+Crew: Not published by Ukraine.
+Weight: Not published by Ukraine.
+Rate of fire: Not published by Ukraine (radar system).
+Munitions in service: Not published by Ukraine (radar system).
+
+
+Archer as used by United States
+
+Not published by United States.
+Note: Archer is not in service with the United States armed forces. Official U.S. Army sources only reference Archer in the context of allied demonstrations (such as Swedish Armed Forces at Bold Quest 21: "Swedish Armed Forces demonstrate Archer Artillery System at Bold Quest 21 (with lower thirds)", U.S. Army, army.mil, November 16, 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAqJ-jq98L_N6uOOUccbri9XaCcZBuWLkLEouNsZGu1SMxgS9a4PF2YJYRvW4uLqO5Bv4Qy3G78sX9XrVmvibqZ_J6tjJdLDScB_-Ji0YEUyQGrnN6wfNCtNeBGAjmTC_OoZt4zsy0mAeBJe1tnLQMU1ux), and the U.S. Army did not adopt Archer after its 2021 mobile howitzer shoot-off.
+
+
+Archer as used by Ukraine
+
+Calibre
+System: Archer
+Country: Ukraine
+Figure: 155 mm (barrel length 8.06 m).
+Key quote: «САУ Archer має калібр 155 мм, довжину ствола — 8,06 м. Боєкомплект складає 21 снаряд.»
+Page title: Швидкість, точність та мобільність: у Міністерстві оборони назвали переваги шведської САУ Archer
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 01 липня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuB1lOZiLGnkpi0xrmrecg08uWedm2smNlgs13c4FKOFkGF6pOM-HjlBXlcYnUGo9LzB427tcP0W4JgdWIPkX8SoBdMV3g_cTvZ-LTsovlGgvLnRxqQ6ZHdg2Wi3ssrao_TAIKfb6ydUj_vHR9UvSsp0BC1T6GoLQTCiE8akjsp-sfJf5nvjXC-BXxeJtR2lrDd37f16p4hExSk26f0C8CcjCv-541SiaiE9DtGRhUOzRW78fAExwbuGY=
+
+Range (and munitions)
+System: Archer
+Country: Ukraine
+Figure: Up to 30 km with conventional HE-fragmentation shells; up to 40 km with rocket-assisted projectiles; up to 60 km with M982 Excalibur precision-guided projectiles.
+Key quote: «Звичайним осколково-фугасним снарядом САУ влучає у цілі на відстані до 30 км, активно-реактивними — до 40 км, високоточними керованими снарядами M982 Excalibur — до 60 км...»
+Page title: Швидкість, точність та мобільність: у Міністерстві оборони назвали переваги шведської САУ Archer
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 01 липня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuB1lOZiLGnkpi0xrmrecg08uWedm2smNlgs13c4FKOFkGF6pOM-HjlBXlcYnUGo9LzB427tcP0W4JgdWIPkX8SoBdMV3g_cTvZ-LTsovlGgvLnRxqQ6ZHdg2Wi3ssrao_TAIKfb6ydUj_vHR9UvSsp0BC1T6GoLQTCiE8akjsp-sfJf5nvjXC-BXxeJtR2lrDd37f16p4hExSk26f0C8CcjCv-541SiaiE9DtGRhUOzRW78fAExwbuGY=
+
+Crew
+System: Archer
+Country: Ukraine
+Figure: 3-4 personnel (reduced crew inside armored cabin).
+Key quote: «...повна автоматизація процесів — обслуга перебуває у бронекабіні; скорочений екіпаж — 3-4 особи; швидке перезаряджання — боєкомплект поповнюється за 8 хв; високий темп вогню — 21 снаряд за 3 хв; далекобійність...»
+Page title: Швидкість, точність та мобільність: у Міністерстві оборони назвали переваги шведської САУ Archer
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 01 липня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuB1lOZiLGnkpi0xrmrecg08uWedm2smNlgs13c4FKOFkGF6pOM-HjlBXlcYnUGo9LzB427tcP0W4JgdWIPkX8SoBdMV3g_cTvZ-LTsovlGgvLnRxqQ6ZHdg2Wi3ssrao_TAIKfb6ydUj_vHR9UvSsp0BC1T6GoLQTCiE8akjsp-sfJf5nvjXC-BXxeJtR2lrDd37f16p4hExSk26f0C8CcjCv-541SiaiE9DtGRhUOzRW78fAExwbuGY=
+
+Rate of fire and onboard ammunition
+System: Archer
+Country: Ukraine
+Figure: 21 rounds fired in 3 minutes (21-round onboard magazine; reloaded in 8 minutes; deploy/redeploy time 20 seconds); capable of MRSI simultaneous impact of 4-6 rounds.
+Key quote (rate of fire): «...швидке перезаряджання — боєкомплект поповнюється за 8 хв; високий темп вогню — 21 снаряд за 3 хв...»
+Page title: Швидкість, точність та мобільність: у Міністерстві оборони назвали переваги шведської САУ Archer
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 01 липня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuB1lOZiLGnkpi0xrmrecg08uWedm2smNlgs13c4FKOFkGF6pOM-HjlBXlcYnUGo9LzB427tcP0W4JgdWIPkX8SoBdMV3g_cTvZ-LTsovlGgvLnRxqQ6ZHdg2Wi3ssrao_TAIKfb6ydUj_vHR9UvSsp0BC1T6GoLQTCiE8akjsp-sfJf5nvjXC-BXxeJtR2lrDd37f16p4hExSk26f0C8CcjCv-541SiaiE9DtGRhUOzRW78fAExwbuGY=
+
+Key quote (MRSI): «САУ Archer – одна з небагатьох у світі гаубиць, яка може працювати в режимі MRSI, тобто здійснювати одночасний удар кількома снарядами. Тобто випустити 4-6 снарядів під різними траєкторіями, щоб вони влучили в одну ціль одночасно»
+Page title: Снайперська точність і далекобійність: переваги шведської САУ Archer
+Publisher: Міністерство оборони України (mod.gov.ua)
+Date: 1 липня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5EPJEaQnOTwbYIoaqNCxd5upFm_PHDhawk6m7g2oOAveiidGf1gJ-uhxW5EOz_Qu97CJR4ilsXUXg4iXALYz1_9rQd60Z2G5Q1RZ0BLzwsY7XKbLq1T6V9oXJzVwAhMY-4K-sqdfACZRMACkf91gLlu7a5YvNXir7K_NJTOBaCjCWtTO_P--DfMtLSQMPuw==
+
+Munitions in service
+System: Archer
+Country: Ukraine
+Figure: Standard 155 mm HE-fragmentation projectiles, rocket-assisted projectiles, and M982 Excalibur precision-guided projectiles (see Range quote above, ArmyInform, 1 July 2026).
+
+Fleet size
+System: Archer
+Country: Ukraine
+Figure: First 8 Archer SPGs received at the end of 2023; 18 additional Archer SPGs announced by Sweden in March 2025 for procurement and transfer to Ukraine.
+Key quote (initial 8): «Перші 8 САУ Archer Україна отримала наприкінці 2023 року»
+Page title: Снайперська точність і далекобійність: переваги шведської САУ Archer
+Publisher: Міністерство оборони України (mod.gov.ua)
+Date: 1 липня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7V3HqSKhYxmSsUE1cIBe3UsIATiwg_jytuQKBvGtiF5Lm3v95JWiN18TDt1Ui7gxtyde8eYbdGWv5qPebAn_gOyyZe-qPm7ClDQf5BrxU32DA98yEjFcBbvGp0PgsRRZSthQmFodQGTtBQFOA82lVr3QotJ4LqQIbTvwppi6lZxnNJf4WXlxdA7h2DRz-sQ==
+
+Key quote (additional 18): «Швеція закупить і передасть Україні 18 додаткових самохідних артилерійських установок Archer і 5 контрбатарейних радарів Arthur.»
+Page title: Швеція передасть Україні САУ Archer і контрбатарейні радари
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 14 березня 2025 (2025)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0tjt1pLfO_0AlXBCNvOzVlezpFda9vHl0S36SLhJl4lZZM9ttm2RY9BVve00tQfZTw8Qe_ULLPnnE4lrOcNIyvOLHU5ZFt5lBsHqSOLOw1SXUZbdyb91KwXggIPL2LcHTXZFqykyYM78asQuWZ8poxNGf8wUqH03da1CuDbRDlLkolYGWTyT2iqaTrKWwIbcfckLGqN45EY5Z
+
+Weight: Overall vehicle weight Not published by Ukraine (ArmyInform/MoD published only armored cabin mine protection against up to 6 kg mine blast: «Броньована кабіна-капсула САУ Archer має протикульовий та протиосколковий захист, а також витримує підрив на мінах вагою до 6 кг.» — АрміяInform, 1 липня 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo7h_DJC7AK3hKbjt5sqoNa16fkgg_J9rTYU1kzbEpNnH1Hdc47RJ_lBtSZYs-bruoah-jwxyyMHnjxFwq-xHPOQHlU7a5mmCPQMspxJ1D7ia8URq3O-A8NniPPCbs1RwWDN2seQzP3_btpEWLcLhDdvl47_g7E2SlpduWZ1kqc5kTSrnab755h88saeLuyNq6TKFFxkswKen1pNx3drDqzZLT3IJxzRFByd80JhllmPcj8jkRDLOB5_I=).
+National variant name: Not published by Ukraine.
+
+
+BONUS as used by United States
+
+Calibre, munition type, and submunition payload
+System: BONUS
+Country: United States
+Figure: 155 mm sensor-fuzed munition (SFM) carrying two submunitions with advanced sensors and EFP top-attack warheads; qualified by the U.S. Army and procured from Sweden under PEO Ammunition's PM CAS bridging strategy for 155 mm C-DAEM.
+Key quote 1: "To provide an improved replacement capability as quickly as possible, PEO Ammunition's Project Manager for Combat Ammunition Systems, headquartered at Picatinny Arsenal, New Jersey, is executing a bridging strategy to accelerate the development of the U.S. Army's XM1128 extended-range HE projectile, to procure the BONUS SFM round from Sweden and to qualify the M999 grenade-carrying projectile from Israel."
+Key quote 2: "The BONUS SFM is similar in concept to the U.S. SADARM, has been qualified by the U.S. Army and is in production. It has two submunitions with advanced sensors and is designed to defeat heavy target sets. After ejection from its artillery shell over the target area, each submunition independently searches for armored vehicles, and upon detection, fires an EFP through its roof to defeat the target."
+Page title: The king of battle gets stronger
+Publisher: The United States Army (army.mil)
+Date: October 16, 2017 (2017)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz0M6ayJEG409qGXdu1TZACo7-5G5QmyJuPUFS111Th3y6cYt4mlMEd3jTWrW16vGDU97VwZE_Jfdb5NNPlQmW_47CztR0gAo604eEWrKysgXeGu9B34f3IUOyWIklVFqZ07lza6lbaVMay-ubkRftCcTUegcl6jBvYQ==
+
+Range: Not published by United States.
+Crew: Not published by United States (munition).
+Weight: Not published by United States.
+Rate of fire: Not published by United States (munition).
+Fleet size / procurement quantity: Not published by United States.
+National variant name: Not published by United States (referred to as BONUS SFM).
+
+
+BONUS as used by Ukraine
+
+Calibre and munition type
+System: BONUS
+Country: Ukraine
+Figure: 155 mm anti-tank guided / "smart" munition containing self-homing submunitions, employed with 155 mm artillery systems including CAESAR.
+Key quote 1: «Калібр – 155 мм (52 калібри)... Для стрільби CAESAR може застосовувати касетні боєприпаси, уламково-фугасні, освітлювальні, димові снаряди, протитанкові керовані снаряди BONUS, а також активно-реактивні снаряди...»
+Page title: Мобільність, точність, цифрове наведення: огляд французької САУ CAESAR
+Publisher: Міністерство оборони України (mod.gov.ua)
+Date: 26 травня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-HQifx6LWrg4tChSh0xmiFiBtYQf1-BgHIGc8XwZlZhwqjEGxlQZ94_RvX6kcVNQ-suuicBAyBQ6BoXAdokoNWq3OU1d7dHWDgCOdqe7kcZ7OnVoy2Ud7RycHdQ1DJc44cdhGBnXJitJckdhO3-TuoMBFW6qGdTTH1BIcDEcCvdTs1SjtwkuOnFi6AMeoR-0uts=
+
+Key quote 2: «Для ураження ворожої бронетехніки наша артилерія активно і вкрай результативно використовує „розумні боєприпаси“ типу SMArt 155 та BONUS, які містять субелементи із самонаведенням»
+Page title: Знищити артилерію ворога: експерт розкрив секрет успіху Сил оборони України
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 26 вересня 2024 (2024)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvPSn4dadv_YcHnLEWNaB9H93iTRc3hKhk8NFceoluUDkdTlTiI3tQA5DPc-mk3tzbDQ299eic38NktzYyw4Tt8RHCP5gr14R3hugGV4QJXV2ul4bs4DPiLiq5wrPNw5GKvuuSSUKpK53XQqBu7R9r4eUjINI7jPygieEumqWl99lFQJswmKOC5xmOwOYbq3T2b6mW-cyjDsJRQ6zhvPDkuKmqCT0Kzr666g==
+
+Range: Not published by Ukraine.
+Crew: Not published by Ukraine (munition).
+Weight: Not published by Ukraine.
+Rate of fire: Not published by Ukraine (munition).
+Fleet size / stockpile quantity: Not published by Ukraine.
+National variant name: Not published by Ukraine.
+
+
+CAESAR as used by Ukraine
+
+Calibre
+System: CAESAR
+Country: Ukraine
+Figure: 155 mm / 52 calibres.
+Key quote: «Калібр – 155 мм (52 калібри). Боєкомплект – 18 снарядів безпосередньо на установці.»
+Page title: Мобільність, точність, цифрове наведення: огляд французької САУ CAESAR
+Publisher: Міністерство оборони України (mod.gov.ua)
+Date: 26 травня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-HQifx6LWrg4tChSh0xmiFiBtYQf1-BgHIGc8XwZlZhwqjEGxlQZ94_RvX6kcVNQ-suuicBAyBQ6BoXAdokoNWq3OU1d7dHWDgCOdqe7kcZ7OnVoy2Ud7RycHdQ1DJc44cdhGBnXJitJckdhO3-TuoMBFW6qGdTTH1BIcDEcCvdTs1SjtwkuOnFi6AMeoR-0uts=
+
+Range (and munitions)
+System: CAESAR
+Country: Ukraine
+Figure: Over 40 km with base-bleed ERFB projectiles; over 55 km with rocket-assisted or guided projectiles.
+Key quote: «Установка здатна точно уражати цілі на відстані понад 40 км з використанням боєприпасів ERFB з донним газогенератором, а за допомогою реактивно-активних або керованих боєприпасів – на відстані понад 55 км»
+Page title: Мобільність, точність, цифрове наведення: огляд французької САУ CAESAR
+Publisher: Міністерство оборони України (mod.gov.ua)
+Date: 26 травня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-HQifx6LWrg4tChSh0xmiFiBtYQf1-BgHIGc8XwZlZhwqjEGxlQZ94_RvX6kcVNQ-suuicBAyBQ6BoXAdokoNWq3OU1d7dHWDgCOdqe7kcZ7OnVoy2Ud7RycHdQ1DJc44cdhGBnXJitJckdhO3-TuoMBFW6qGdTTH1BIcDEcCvdTs1SjtwkuOnFi6AMeoR-0uts=
+
+Crew
+System: CAESAR
+Country: Ukraine
+Figure: Standard crew of 5 personnel; operable by 3 personnel if needed.
+Key quote: «Стандартний екіпаж – 5 осіб, хоча за потреби система може обслуговуватись трьома військовими.»
+Page title: Мобільність, точність, цифрове наведення: огляд французької САУ CAESAR
+Publisher: Міністерство оборони України (mod.gov.ua)
+Date: 26 травня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-HQifx6LWrg4tChSh0xmiFiBtYQf1-BgHIGc8XwZlZhwqjEGxlQZ94_RvX6kcVNQ-suuicBAyBQ6BoXAdokoNWq3OU1d7dHWDgCOdqe7kcZ7OnVoy2Ud7RycHdQ1DJc44cdhGBnXJitJckdhO3-TuoMBFW6qGdTTH1BIcDEcCvdTs1SjtwkuOnFi6AMeoR-0uts=
+
+Weight
+System: CAESAR
+Country: Ukraine
+Figure: About 18 tonnes for the standard 6x6 version.
+Key quote: «Стандартна версія 6×6 важить близько 18 тонн»
+Page title: Мобільність, точність, цифрове наведення: огляд французької САУ CAESAR
+Publisher: Міністерство оборони України (mod.gov.ua)
+Date: 26 травня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEozQZ2h9XTb22Lkp5ZnTBz7Fr6baohYu4tG8OCtJnEwTTceMxorOWlKvBgiF0QOimuUOeRyIHemuSMvnKiIBXtBybzlS8FcvoCAsTQYrRSlR35DoJ7V--cEGiesHE8STf_yTb8r_o_xQylb3kbhT6nUEOUc5dKmC-0bI-E-Bsa_QthNwa5i1pZ0R2wqPJ2zR1c2SjqmdmiVk4tTqLcN0g98YYzv_P0uZzB4znuvuDVo4yj
+
+Rate of fire
+System: CAESAR
+Country: Ukraine
+Figure: Up to 6 rounds per minute; first shot in less than 1 minute after stopping.
+Key quote: «Завдяки цьому CAESAR здатен здійснити перший постріл менш ніж за хвилину після зупинки, а також вести до шести пострілів за хвилину, залишаючи позицію до прибуття контрбатарейного вогню»
+Page title: Мобільність, точність, цифрове наведення: огляд французької САУ CAESAR
+Publisher: Міністерство оборони України (mod.gov.ua)
+Date: 26 травня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdKIenNPbso5Tb8tKcfJ6_R7p8afRkIvbcUF7LWg37gXZlSAiJxJFcvsD1zIGGNmMigIycBVMMZDhi8RnhtjcmFxezOAK-q8ugKO2hmuPyoABcIMK4Mo52WaTKcsBn5YX_lz3a0EmHJmkPtjtvgF6CGEMVZyy8Wp8qK7Gjuy5_UUPoMXqnF0giYTAsQR9ZMu_1WFY=
+
+Munitions in service (and onboard load)
+System: CAESAR
+Country: Ukraine
+Figure: 18 rounds carried directly on the vehicle; fires cluster, HE-fragmentation, illumination, smoke, BONUS anti-tank guided projectiles, ERFB base-bleed, and rocket-assisted / guided projectiles.
+Key quote: «Боєкомплект – 18 снарядів безпосередньо на установці... Для стрільби CAESAR може застосовувати касетні боєприпаси, уламково-фугасні, освітлювальні, димові снаряди, протитанкові керовані снаряди BONUS, а також активно-реактивні снаряди...»
+Page title: Мобільність, точність, цифрове наведення: огляд французької САУ CAESAR
+Publisher: Міністерство оборони України (mod.gov.ua)
+Date: 26 травня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-HQifx6LWrg4tChSh0xmiFiBtYQf1-BgHIGc8XwZlZhwqjEGxlQZ94_RvX6kcVNQ-suuicBAyBQ6BoXAdokoNWq3OU1d7dHWDgCOdqe7kcZ7OnVoy2Ud7RycHdQ1DJc44cdhGBnXJitJckdhO3-TuoMBFW6qGdTTH1BIcDEcCvdTs1SjtwkuOnFi6AMeoR-0uts=
+
+Fleet size
+System: CAESAR
+Country: Ukraine
+Figure: Total active Ukrainian fleet size is Not published by Ukraine (ArmyInform reported France's announcement of 78 CAESARs to be produced in 2024 for Ukraine).
+Key quote: «Франція оголосила про виробництво 78 гармат CAESAR у 2024 році. Це революція, оскільки вони виготовлятимуться без попереднього замовлення»
+Page title: У Франції заявили про революцію в оборонній промисловості задля України
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 23 лютого 2024 (2024)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbOyVRSPzOKDWRjACySweMWlHifkUXvY6ZGk41YxfKyrFgkGQyePx9rqYeYIrIOkgcSTiI-xWqm9HJWGynePGVvGHXt3EB7QjYJ0r9efY5vzcgz_-38kfc9gZhUmJBlcYeaklJnOtJEPSrtstoNcMrisTn3eVdPxwOUeXWJ_2AyVQCjOkSUr58DOagR7UUkysz82RKSAxN_PhPe9bYikVCEo6tztkWxgc5iKg=
+
+National variant name: Not published by Ukraine.
+
+
+CAESAR as used by United States
+
+Not published by United States.
+Note: CAESAR is not in service with the United States armed forces. Official U.S. Army articles mention CAESAR only when operated by allied forces in joint/NATO exercises, and no U.S.-service figures have been published by the United States.
+
+
+CAESAR as used by Thailand
+
+Calibre
+System: CAESAR
+Country: Thailand
+Figure: 155 mm / 52 calibres.
+Key quote: «ขอเชิญชวนเสนอข้อมูลทางเทคนิค สิ่งอุปกรณ์ชิ้นส่วนซ่อมสายสรรพาวุธ ของ ปืนใหญ่อัตตาจร ขนาด 155 มม./52 คาร์ลิเบอร์ แบบ CAESAR»
+Page title: ขอเชิญชวนเสนอข้อมูลทางเทคนิค สิ่งอุปกรณ์ชิ้นส่วนซ่อมสายสรรพาวุธ ของ ปืนใหญ่อัตตาจร ขนาด 155 มม./52 คาร์ลิเบอร์ แบบ CAESAR
+Publisher: กองวิทยาการ กรมสรรพาวุธทหารบก (Ordnance Department, Royal Thai Army, rta.mi.th)
+Date: 7 ธันวาคม 2567 (2024)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6o1oQtUdDsKlTeGSIddhxmoGTgCWcGDxs_Z-1rMUbilduu5SEvMYZ5lg9our1sKEHv9BSRtCCjA1YXPYmyJKTxCb464G8SLNwOFfDvzk=
+
+National variant name
+System: CAESAR
+Country: Thailand
+Figure: ปนร.52 ขนาด 155 มม. อัตราจร CAESAR (Royal Thai Army Type 52 155 mm Self-Propelled Howitzer CAESAR).
+Key quote: «ขอเชิญชวนเสนอข้อมูลรายละเอียดประกอบการจ้างซ่อม สาย สพ. ของ สพ.ทบ. ของ การจ้างซ่อม ปนร.52 ขนาด 155 มม. อัตราจร CAESAR»
+Page title: ขอเชิญชวนเสนอข้อมูลรายละเอียดประกอบการจ้างซ่อม สาย สพ. ของ สพ.ทบ. ของ การจ้างซ่อม ปนร.52 ขนาด 155 มม. อัตราจร CAESAR
+Publisher: กองวิทยาการ กรมสรรพาวุธทหารบก (Ordnance Department, Royal Thai Army, rta.mi.th)
+Date: 27 พฤศจิกายน 2568 (2025)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFymAOCao4ZzuvlPBrn2czGAo6ea1oXrq5sPU1CMgL-4XnVbgyzh3PE9L-vVRpr1DdyVmS93Y1O2PEpta6haS3LAhK4NZm9_Qhtdcob9w==
+
+Range: Not published by Thailand.
+Crew: Not published by Thailand.
+Weight: Not published by Thailand.
+Rate of fire: Not published by Thailand.
+Munitions in service: Not published by Thailand.
+Fleet size: Not published by Thailand.
+
+
+GMLRS as used by Australia
+
+Range
+System: GMLRS
+Country: Australia
+Figure: 70 kilometres (primary weapon for HIMARS).
+Key quote: "The GMLRS is a precision strike surface-to-surface missile capable of striking targets beyond conventional artillery range... The GMLRS are the primary weapon for the High Mobility Artillery Rocket System, with a range of 70 kilometres."
+Page title: First firing of Australian-made missiles a success | Defence
+Publisher: Australian Department of Defence (defence.gov.au)
+Date: 24 April 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqfKpMZoNK_lbuccdMkyq5WKOZZ9f_ImoTsdWf6e650lFzOVBiGBrPKrw7XbTdC_oAQdjMdcRljvtNyQQgG-cs1RxppxiXN8MTqy3b0AcNjuXjaFvpaz4I0H0aiMar9DTh5i3TyC5y6HuKR10Xfl1vKj23b8MXZpQ4x2p_RhXbzZooI6bQA2AW3RQ8dWs80DUQ2uSj9SihkMM=
+
+Rocket type and domestic manufacturing
+System: GMLRS
+Country: Australia
+Figure: Guided Multiple Launch Rocket System (GMLRS) precision strike surface-to-surface missile; Australian-made GMLRS missiles test-fired at Woomera Test Range in April 2026.
+Key quote: "The first Australian-made Guided Multiple Launch Rocket System (GMLRS) missiles have been successfully test-fired at the Woomera Test Range in South Australia. The successful firing expands the long-range strike capability of the Australian Army and demonstrates the Albanese Government's commitment to building the nation's sovereign defence industry."
+Page title: First Australian-made missiles test-fired
+Publisher: Defence Ministers / Australian Department of Defence (minister.defence.gov.au / defence.gov.au)
+Date: 13 April 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOqfDKEEIjSZleNWNLYCcqYnXqFOp-h0GtDJ31gPDayfIE_FFmVpo1wGJgRp0hA3arzY7dA-31ra9picCS6SLk-SXdDSS7epotXGfmuWp-GLRZrZSzGOtkfuB2UN8tAe3q_2Ch3iukjBvOGLFgBbMScCwYopxiGilhd-vyqZYlzQxnoqB4TP5zxw2AFVqjuy3T0PpKQPKJOT3FWFLW
+
+Associated launcher fleet size (HIMARS)
+System: GMLRS
+Country: Australia
+Figure: 42 HIMARS launchers to be delivered to Australia (exact GMLRS missile stockpile quantity is Not published by Australia).
+Key quote: "These HIMARS are the first of 42 to be delivered to Australia."
+Page title: Government delivers first Australian HIMARS
+Publisher: Australian Department of Defence (defence.gov.au)
+Date: 24 March 2025 (2025)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEht6aks869udE8wr9pCBqabv-FMIlhvLE77jauZNwp4wZP1Q8tOj-4YTCXxqvIp7Rr4oMphawf9tLjegjk0O8o95hI3E3MbUcpBvl48OMkSkZt8AbSVrOAheW8K45AxxlG-RSlwqcTA5aRV8c-fse3TwmGighURT27nb4U5v0KaOUkYQdodETEff_wGn5QqV8IBNdfoCNc5G_wPOd_SZE=
+
+Calibre (millimetres): Not published by Australia.
+Crew: Not published by Australia (munition).
+Weight: Not published by Australia.
+Rate of fire: Not published by Australia.
+National variant name: Not published by Australia.
+
+
+M777 as used by United States
+
+Weight
+System: M777
+Country: United States
+Figure: 9,300 pounds (also cited as 9,800 pounds in earlier 2012 U.S. Army reporting).
+Key quote 1: "From a distance, the barrel of the 9,300-pound M777 Lightweight Howitzer can only be seen by the remnants of smoke, forming the gun line."
+Page title: Sky Soldiers’ gun line makes it rain steel
+Publisher: The United States Army (army.mil)
+Date: December 9, 2016 (2016)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunSPZVWKnSR2kWUzZqlDX-3SfhEpJpgN-qFafLGMzFH4Jz2A98V21QKO6jSMcuC47UrCag7ydJVNRjMNyHJww47ilvAntgqGfnoG4SMAuBcg0EzWoQG6fHrwgJe9HRkGHO6uie4_Or1JiWL7QXn7pOzp_aDjoeZcgA2i0veQ1muhxsw==
+
+Key quote 2: "...The huge weapon weighs 9,800 pounds and can launch projectiles more than 30 kilometers..."
+Page title: Picatinny engineers get howitzers unstuck and back on TrAK
+Publisher: The United States Army (army.mil)
+Date: March 2, 2012 (2012)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGswHqAhE-yREs4m4b0f2dsMxz3EV2JrldFTuLMUqDTkHj0bySf4drS038mG2KBsQBpnQ5f3A8lOdSppR4JA_AgO1ddEK68XTwSkQOys4ZhpYDNBdYF0IhxDKuogepA1mmwXozyWsIJnCs5HRVjDV8XP3lPY1Spw_mzZDKUIgvBRutv-AfQCcFmDw-iNMSDX-SYbHo=
+
+Range
+System: M777
+Country: United States
+Figure: More than 30 kilometers (see Picatinny engineers quote above; detailed per-munition ranges are published under M777A2 below).
+Key quote: "...The huge weapon weighs 9,800 pounds and can launch projectiles more than 30 kilometers..."
+Page title: Picatinny engineers get howitzers unstuck and back on TrAK
+Publisher: The United States Army (army.mil)
+Date: March 2, 2012 (2012)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGswHqAhE-yREs4m4b0f2dsMxz3EV2JrldFTuLMUqDTkHj0bySf4drS038mG2KBsQBpnQ5f3A8lOdSppR4JA_AgO1ddEK68XTwSkQOys4ZhpYDNBdYF0IhxDKuogepA1mmwXozyWsIJnCs5HRVjDV8XP3lPY1Spw_mzZDKUIgvBRutv-AfQCcFmDw-iNMSDX-SYbHo=
+
+Crew
+System: M777
+Country: United States
+Figure: Normally 8 soldiers; operable with a reduced detachment of 5.
+Key quote: "The M777 is normally operated by a crew of eight soldiers but can be operated with a reduced detachment of five."
+Page title: Iron Thunder Strikes Fear
+Publisher: The United States Army (army.mil)
+Date: November 7, 2012 (2012)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtyW_QC7H-eeJ7oA-XswQM8mFd1wpuyLgD0wX3h2yugDSk-YYkg_vhWiyA8_jl37UJMdBcleGvMEYgaJu6OCUwTa8RlwAYR8okmPKz-kfrZNdwYO1qQ-rC-dSOuEpWNYyu-5qj8TX6Aa_wWw8Ic-1fobw=
+
+Calibre, rate of fire, munitions in service: Published by the United States primarily under the fielded M777A2 designation (see "M777A2 as used by United States" below).
+Fleet size: Not published by United States.
+National variant name: M777 Lightweight Howitzer (upgraded in U.S. service to M777A2).
+
+
+M777 as used by Ukraine
+
+Calibre and barrel length
+System: M777
+Country: Ukraine
+Figure: 155 mm, 39 calibres.
+Key quote: «Якщо брати технічні характеристики, в M777 хоч і менша довжина ствола, 39 калібрів, але вона має більшу дальність ураження, аніж „Мста-Б“.»
+Page title: Гаубиця М777: американські «сокири» «рубають» голови росіянам
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 31 березня 2025 (2025)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYiOOecXogJVZyKrzDoq8WCQodEHwhhG2OQVI9UVpmdcYDc6dPxfJgrnEt_eDWkP8j43BNX8TRM_1Zm2V6sCGw8-Y-QIVFwi1g44d95AMugQn2Tt08gOqrk-G98BG2_VgHps1D4slxgjE2TPUgD8CuzgusflDm_A1EugiiGKE6zi5o6hCMN_jyyDynpoCmS-BAz7Q9Jw==
+
+Range (and munitions)
+System: M777
+Country: Ukraine
+Figure: Up to 22 km on standard shells (ArmyInform) / 24.7 km with M795 standard shells (Ukrinform); up to 30 km / 30+ km with rocket-assisted shells (M549); up to 40 km with M982 Excalibur precision-guided projectiles.
+Key quote 1: «Американська гаубиця може бити по ворогу до 40 км... Наприклад, активно-реактивним снарядом американська гаубиця може бити до 30 км, а якщо брати „Ескалібур“, то до й 40 км.»
+Page title: Гаубиця М777: американські «сокири» «рубають» голови росіянам
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 31 березня 2025 (2025)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYiOOecXogJVZyKrzDoq8WCQodEHwhhG2OQVI9UVpmdcYDc6dPxfJgrnEt_eDWkP8j43BNX8TRM_1Zm2V6sCGw8-Y-QIVFwi1g44d95AMugQn2Tt08gOqrk-G98BG2_VgHps1D4slxgjE2TPUgD8CuzgusflDm_A1EugiiGKE6zi5o6hCMN_jyyDynpoCmS-BAz7Q9Jw==
+
+Key quote 2: «Дальність стрільби — на одних снарядах до 22 кілометрів, на інших — до 30.»
+Page title: Гаубиці М777: легкокеровані, маневрені та влучно б'ють по окупантах
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 27 травня 2022 (2022)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ_LwksCSYf3OELeaaTMkr96z9BmxTvCM9-1d5Di2YCMLGk6gHHBuuQTz_A4Mv7RT7cu1Iy-AwnizxfH4cbBhYv5Sw9chqS2o0ABFKVlIqsgPPVYQZ8OZFyKoUIpC5XQ_I68dO_CCApjbBMQGOfFKNh3Z4JIB0LI7quJWQLW1paq1SQf-bpyHolJ3-ryCZMz-uIaLGqMRHUCVO828OVg==
+
+Key quote 3: «- вага: 4,2 т; […] далекобійність: звичайними снарядами (М795) – 24,7 км, спеціальними снарядами (М549) – 30+ км, високоточними снарядами M982 Excalibur – 40 км; […] понад 100 гаубиць М777 отримає Україна від США, Канади та Австралії»
+Page title: Зброя перемоги: гаубиці M777
+Publisher: Укрінформ (Ukrinform, ukrinform.ua)
+Date: 17 травня 2022 (2022)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHcwYGqufj_hFBpKn9lesAkJupCj7WInZrFieYFkiQGPoP0COmbcnLdXKxYOnRma8COkISmXcgM9iKVKoZHz6JmZZ-HxRGW5-CXnTbtU_eo9fJbBmkfbZ4aV7W1LAqB_C7BbG-UdNyudFFfZJiQcHgbpK9sefxWDvXHjFDoGik_cU2KrpNbkT1
+
+Weight
+System: M777
+Country: Ukraine
+Figure: About 4,200 kg (4.2 tonnes).
+Key quote: «M777 створювали за концепцією UFH — Ultralightweight Field Howitzer, тобто надлегкої польової гаубиці. Її маса становить близько 4200 кг, що дозволяє буксирувати гармату звичайною вантажівкою.»
+Page title: «На межі дальності»: британська гаубиця M777 уразила схованку окупантів на Гуляйпільському напрямку
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 25 травня 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGopFChlTGZVQImksT_kb37t3LFHc-nkxBf1mQ1fdSEEm4cAqUoU4HOwlsq71EBGz3UNc-QGPgIeBzPeeUAq8iWc01EFbE2aJfBPrb4xIoJXaSe48PZVoVVo6o2pPix1Oc96FcQw8gpEUV_uyCrYqAGqV8kP4gKraQe5HXKJi1HGv1q5rJJhdqhaMZ3YT5UQxYon9ZJZi0hKBh-iW-ehJHTPZ2FjjAeE39DlaacDB7n7hvevtwNiyc2sq74ZUSQ
+
+Rate of fire
+System: M777
+Country: Ukraine
+Figure: About 5 rounds per minute with an experienced crew.
+Key quote: «За їхніми словами, досвідчений розрахунок гаубиці може зробити близько 5 пострілів за хвилину.»
+Page title: «Три сокири» – це потужно і точно. Перевірено українськими артилеристами
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 27 вересня 2022 (2022)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4za63vgL1CClVeDlenOSStYIKPIKZq3mSx77AfIvuf2q1ZYocUR1L_NXwgFSgL2aNl2AwLVUsr3F54FOEZT_eXCnfbAxlcUAT0YyjKqjrxA-t8je26aZMH8Gwi-7HzV7SqT81vN195RSteb7umheGeDlv8I5NDNlSwvdWYouzzfNiWMxz2K-3CAP_SDYs6wI0crSUVNuXYqvzXfLrJqCAZw==
+
+Munitions in service
+System: M777
+Country: Ukraine
+Figure: M795 standard 155 mm projectiles, M549 rocket-assisted projectiles, and M982 Excalibur precision-guided projectiles (see Ukrinform quote above, 17 May 2022).
+
+Fleet size
+System: M777
+Country: Ukraine
+Figure: Over 100 M777 howitzers (initial May 2022 delivery figure published by Ukrinform; current exact fleet size is Not published by Ukraine's Ministry of Defence).
+Key quote: «понад 100 гаубиць М777 отримає Україна від США, Канади та Австралії»
+Page title: Зброя перемоги: гаубиці M777
+Publisher: Укрінформ (Ukrinform, ukrinform.ua)
+Date: 17 травня 2022 (2022)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHcwYGqufj_hFBpKn9lesAkJupCj7WInZrFieYFkiQGPoP0COmbcnLdXKxYOnRma8COkISmXcgM9iKVKoZHz6JmZZ-HxRGW5-CXnTbtU_eo9fJbBmkfbZ4aV7W1LAqB_C7BbG-UdNyudFFfZJiQcHgbpK9sefxWDvXHjFDoGik_cU2KrpNbkT1
+
+National nickname / variant name
+System: M777
+Country: Ukraine
+Figure: Informally nicknamed «Три сокири» ("Three Axes") in Ukrainian service; no formal national variant designation published.
+Key quote: «— М777 або „Три сокири“, як ще називають цю гаубицю, дуже ефективна зброя.»
+Page title: «Три сокири» – це потужно і точно. Перевірено українськими артилеристами
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 27 вересня 2022 (2022)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4za63vgL1CClVeDlenOSStYIKPIKZq3mSx77AfIvuf2q1ZYocUR1L_NXwgFSgL2aNl2AwLVUsr3F54FOEZT_eXCnfbAxlcUAT0YyjKqjrxA-t8je26aZMH8Gwi-7HzV7SqT81vN195RSteb7umheGeDlv8I5NDNlSwvdWYouzzfNiWMxz2K-3CAP_SDYs6wI0crSUVNuXYqvzXfLrJqCAZw==
+
+Crew (exact number): Not published by Ukraine in retrieved official Ukrainian MoD verbatim text.
+
+
+M777A2 as used by United States
+
+Calibre and range (with munitions)
+System: M777A2
+Country: United States
+Figure: 155 mm; U.S. Army lists 24 km (14.9 miles) with unassisted projectiles, 30 km (18.6 miles) with assisted projectiles, and 40 km (24.9 miles) with Excalibur Precision 155 mm projectiles. U.S. Marine Corps lists 18,100 meters (standard), 30,100 meters with rocket assisted projectile (RAP), and 40,000 meters with Excalibur (GPS-aided).
+Key quote 1 (U.S. Army): "The M777A2 fires 155 mm ammunition including unassisted projectiles to a range of 24 kilometers (14.9 miles) and assisted projectiles to 30 kilometers (18.6 miles). With upgraded systems, it can also fire Excalibur Precision 155 mm projectiles, GPS-guided at a maximum range of 40 kilometers (24.9 miles)."
+Page title: M777A2 Howitzer Fielding, Firing Makes History
+Publisher: The United States Army (army.mil)
+Date: July 28, 2018 (2018)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_JPdGORUdXDj9sJ6nWAAMN_gulduemno8SWgVbBVa9oxx0a4EyiKkFjX3HyK61FxQfImOssa-3M9vQA1HzZdxxSdBTqiUXS66b5NbVPktW-QzUkBcGEOcdjC4vu8SYHHj5mzpCqQTJyeUugkB7dLqYg==
+
+Key quote 2 (U.S. Marine Corps): "M777A2 155mm Towed Howitzer ... Range: 18,100 meters; 30,100 meters with rocket assisted projectile (RAP); 40,000 meters with Excalibur (GPS-aided)"
+Page title: Principles of Fire Support Student Handout (B2C0289XQ)
+Publisher: U.S. Marine Corps Training Command, Basic Officer Course (marines.mil)
+Date: February 20, 2018 (2018)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEceBm1CHktHagkvn3PKfRWc33c9-ah1_54m6Vx_UFtH4HBSr66WgkDPRVjWWotAbCIwvygYZ_Ubkkda8dBEU6qZTl6P7byqvV6ZS5GFC5JoOTDeqh_PMyV0FsZ5oHrgss0Q-IPS6yk_uxXDyJCXyOmrrZDEN7-OLGSUietLr5IpwjclCDDuMvm4MhKOCthtLLZSw==
+
+Weight
+System: M777A2
+Country: United States
+Figure: 9,840 pounds.
+Key quote: "Weight of weapon: 9,840 pounds."
+Page title: Principles of Fire Support Student Handout (B2C0289XQ)
+Publisher: U.S. Marine Corps Training Command, Basic Officer Course (marines.mil)
+Date: February 20, 2018 (2018)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEceBm1CHktHagkvn3PKfRWc33c9-ah1_54m6Vx_UFtH4HBSr66WgkDPRVjWWotAbCIwvygYZ_Ubkkda8dBEU6qZTl6P7byqvV6ZS5GFC5JoOTDeqh_PMyV0FsZ5oHrgss0Q-IPS6yk_uxXDyJCXyOmrrZDEN7-OLGSUietLr5IpwjclCDDuMvm4MhKOCthtLLZSw==
+
+Rate of fire
+System: M777A2
+Country: United States
+Figure: Maximum rate of fire 5 rounds per minute for 3 minutes; sustained rate of fire 2 rounds per minute.
+Key quote: "Maximum rate of fire: 5 rounds per minute for 3 minutes ... Sustained rate of fire: 2 rounds per minute"
+Page title: Principles of Fire Support Student Handout (B2C0289XQ)
+Publisher: U.S. Marine Corps Training Command, Basic Officer Course (marines.mil)
+Date: February 20, 2018 (2018)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEceBm1CHktHagkvn3PKfRWc33c9-ah1_54m6Vx_UFtH4HBSr66WgkDPRVjWWotAbCIwvygYZ_Ubkkda8dBEU6qZTl6P7byqvV6ZS5GFC5JoOTDeqh_PMyV0FsZ5oHrgss0Q-IPS6yk_uxXDyJCXyOmrrZDEN7-OLGSUietLr5IpwjclCDDuMvm4MhKOCthtLLZSw==
+
+Munitions in service
+System: M777A2
+Country: United States
+Figure: Standard 155 mm ammunition, rocket-assisted projectiles (RAP), and Excalibur (GPS-aided) precision 155 mm projectiles (see U.S. Army and USMC quotes above; USMC handout notes "Ammunition available: Standard 155mm ammunition").
+
+Crew
+System: M777A2
+Country: United States
+Figure: Published by U.S. Army under M777 as normally 8 soldiers, reduced detachment of 5 (see "M777 as used by United States" above).
+
+Fleet size: Not published by United States.
+National variant name: M777A2 155mm Towed Howitzer (the U.S. upgraded variant designation).
+
+
+M777A2 as used by Ukraine
+
+Not published by Ukraine.
+Note: Official Ukrainian Ministry of Defence (mod.gov.ua) and ArmyInform (armyinform.com.ua) publications do not publish separate technical figures under the specific "M777A2" designation; all official Ukrainian published figures appear under "M777" (see "M777 as used by Ukraine" above).
+
+
+M795 as used by Australia
+
+Calibre and domestic production output
+System: M795
+Country: Australia
+Figure: 155 mm M795 projectile; planned domestic forging capability at Maryborough, Queensland, beginning by end of 2028 with initial production of 15,000 rounds a year (for ADF artillery systems including M777A2 and AS9 Huntsman).
+Key quote: "The new forging capability for 155mm M795 projectiles will be established at the contractor owned, contractor operated forge in Maryborough, Queensland. It will begin operating by the end of 2028 and is expected to produce an initial 15,000 rounds a year, with the capacity to scale up to higher volumes."
+Page title: Australia fires up second artillery forging capability
+Publisher: Australian Department of Defence (defence.gov.au)
+Date: 8 June 2026 (2026)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEV-8KiF_CSyi-1IdkMVjaq4J1wxM9VXVkB5AuFObFpBq0QP2dZ2iFinTJUBByfaF8nxHn2ODgqOUsdh_HwGLCqDyyABa2AAsyCzyLKxsk_O86aAwF6e0YtTCYWleVLemLRJ3J2MYkeLhuTqHh00OV28cVHFWySEEGETKNQ8dZ6bNdCz3F_Shb4Idkg2HlyjvGtwnTC9G68PUttMKtPxSfYBPiWGbj8Y2Om
+
+Range: Not published by Australia.
+Crew: Not published by Australia (munition).
+Weight: Not published by Australia.
+Rate of fire: Not published by Australia (munition).
+Fleet size / stockpile size: Not published by Australia.
+National variant name: Not published by Australia.
+
+
+M982 Excalibur as used by United States
+
+Calibre and range
+System: M982 Excalibur
+Country: United States
+Figure: 155 mm precision-guided projectile; DoD Selected Acquisition Report cites 37.5 kilometers range (with <4 meters radial miss distance); U.S. Army and USMC cite 40 kilometers (24.9 miles / 40,000 meters) maximum range when fired from M777A2.
+Key quote 1 (DoD SAR): "The Excalibur Precision 155-millimeter (mm) Projectiles (Excalibur) program provides the Brigade Combat Teams with an organic precision fires capability. Additionally, it provides improved fire support capability due to its increased range of 37.5-kilometers and demonstrated accuracy of less than four-meters radial miss distance, which enables a first round effect on target reducing the number of rounds required while reducing collateral damage."
+Page title: Selected Acquisition Report (SAR): Excalibur Precision 155mm Projectiles (Excalibur)
+Publisher: U.S. Department of Defense / Washington Headquarters Services Executive Services Directorate (whs.mil)
+Date: December 2013 (Published April 16, 2014)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCTjKxuQWr88xDegr8WC1QcpLUtwYBcfQeARt3H8KiVfKgzBCc6iMjCf0u3EWC-9AsOJG7eSg7MD1G-jcINOHTJSlgWBu6sBy7ofPlFRmfQyQ9gSLBc-5r8FkyKGY5v_PUsIBe5rNRTxWfpWkRt9h2c7BtGYpnSdK_cELSh1yUutOJucDNJJaMuz-ZkxT8QPO5v5WH6rkEkAgLkj5RM3xFIbdQwQcabhKeGBNxpvX5XiTW-Aw3uHZQfAInotPeFO5nFotwnldLyA7jjpX0RNo=
+
+Key quote 2 (U.S. Army): "With upgraded systems, it can also fire Excalibur Precision 155 mm projectiles, GPS-guided at a maximum range of 40 kilometers (24.9 miles)."
+Page title: M777A2 Howitzer Fielding, Firing Makes History
+Publisher: The United States Army (army.mil)
+Date: July 28, 2018 (2018)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_JPdGORUdXDj9sJ6nWAAMN_gulduemno8SWgVbBVa9oxx0a4EyiKkFjX3HyK61FxQfImOssa-3M9vQA1HzZdxxSdBTqiUXS66b5NbVPktW-QzUkBcGEOcdjC4vu8SYHHj5mzpCqQTJyeUugkB7dLqYg==
+
+Procurement quantity / stockpile objective
+System: M982 Excalibur
+Country: United States
+Figure: 7,039 total procurement quantity (6,373 to inventory and 666 for testing; war stock objective 6,264 projectiles; program baseline 6,930).
+Key quote: Exact word-for-word tabular quote not reproduced verbatim in search summary; figures cited from Selected Acquisition Report (SAR) for Excalibur Precision 155mm Projectiles.
+Page title: Selected Acquisition Report (SAR): Excalibur Precision 155mm Projectiles (Excalibur)
+Publisher: U.S. Department of Defense / Washington Headquarters Services Executive Services Directorate (whs.mil)
+Date: December 2013 (Published 2014)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPANN32tzxww7SMhhfIC2FChs1BqTIzufeJS6BDcqL-d7DYFEk2Qd6Raoc3nGRnAB0BgnCHuH7rgTBcXQC9OgYAhfqavY3QhUbH5Ahy9lrt7HrrxU4rEGfKouVOajhED_HGZfNgiqAYJvZU4pTbhZTWiySxhhmy3OBy3vbbOFjiRQ5aWI9NjY-DFjHqAkJXJt6j_qdeITBbGlVSpXvbfi25fKSNJ1vUzm4-wVYzhfWE5Z2TdFs75Wy2pOjY3ZDcr_ieiYHCu4=
+
+Weight: Not published by United States in retrieved verbatim U.S. government sources.
+Crew: Not published by United States (munition).
+Rate of fire: Not published by United States (munition).
+National variant name: Excalibur Precision 155mm Projectile (XM982 / M982 / M982A1).
+
+
+M982 Excalibur as used by Australia
+
+Range and accuracy
+System: M982 Excalibur
+Country: Australia
+Figure: Reach out to 50 km; radial miss distance of less than 2 metres.
+Key quote: "Excalibur. This projectile provides accurate first-round effects at all ranges in all weather conditions. It has a reach out to 50km and impacts at a radial 'miss distance' of less than two metres from a target. US Army analysis has shown it can require at least 10 conventional munitions to accomplish what one Excalibur round can."
+Page title: The Future Ready RAA | Part 2: Artillery Close Support
+Publisher: Australian Army (The Cove, army.gov.au)
+Date: 27 January 2023 (2023)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH3wHb_sDG0HNc5EM6qzcU7BS7j93Q0aZkcf79-LSuWKZ824zGaKW4XU2mk-BCvSDMco7ZJCr8ZWGPL78I9cLl4A1OKoYRGxZw_VQckYTXuatLsTuSusBs4NqS-TYuN9-TSpL_zjUOWRawdrH6O6UfJuEJSrWVzu2oeXHN2uUbWqB_QRNE
+
+Calibre (numeric in retrieved verbatim quote): Not published by Australia.
+Crew: Not published by Australia (munition).
+Weight: Not published by Australia.
+Rate of fire: Not published by Australia (munition).
+Fleet size / stockpile size: Not published by Australia.
+National variant name: Not published by Australia.
+
+
+SMArt 155 as used by Ukraine
+
+Calibre and submunition payload
+System: SMArt 155
+Country: Ukraine
+Figure: 155 mm precision-guided ("smart") artillery shell containing two self-homing parachute-retarded anti-armour submunitions.
+Key quote: «З-поміж великої номенклатури артилерійських снарядів до нового для нас 155-мм калібру ми отримали і „розумні“ снаряди, які були розроблені в Німеччині, але й можуть використовуватись артсистемами інших країн. Одним із таких високоточних снарядів є SMArt 155, що має два суббоєприпаси, які своєю чергою вже після пострілу розділяються та у відповідній зоні починають „шукати“ броньовану ціль»
+Page title: SMArt 155 — артилерійський снаряд із самонаведенням на російські танки
+Publisher: АрміяInform (Міністерство оборони України, armyinform.com.ua)
+Date: 23 липня 2022 (2022)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPc6qCLreLzzt8NNYbDsXVHfek4S8Gwt0QqLi3Coa-RX6z8DCaOWiHtKifM0pzU3pVWJWjTtOC6JqLK-4vgP05ctPef2vOglxabYBj70fxLl8H1KXv-IUaP2BouiUMe0lr6c4uHD9Bgzuw75jkSPR211q9MKPrblNnkDJhb-njbmtnbh2lY8Jb4AVDLYI0xESiHNVtoZigfhI61DQBk12oLnijepYxmxA=
+
+Range: Not published by Ukraine.
+Crew: Not published by Ukraine (munition).
+Weight: Not published by Ukraine.
+Rate of fire: Not published by Ukraine (munition).
+Fleet size / stockpile quantity: Not published by Ukraine.
+National variant name: Not published by Ukraine.
+
+
+SMArt 155 as used by Australia
+
+Calibre and submunition payload
+System: SMArt 155
+Country: Australia
+Figure: 155 mm Sensor-fused Munition for Artillery (SMArt 155); each round contains two parachute-retarded submunitions with sensors and explosively formed penetrator (EFP) warheads for long-range top attack.
+Key quote 1: "The Australian Army's Royal Regiment of Australian Artillery (RAA) successfully tested the new Sensor-fused Munition for Artillery (SMArt) 155mm round during Exercise Chimera recently held at the Shoalwater Bay Training Area near Rockhampton."
+Key quote 2: "The round is specifically designed for long range, top attack. Each round contains two submunitions which descend over the battlefield on parachutes, identify armoured vehicles using advanced sensors, and then fire an explosively formed penetrator warhead into the target."
+Page title: Artillery round a direct hit
+Publisher: Australian Department of Defence (defence.gov.au)
+Date: 4 April 2019 (2019)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0MqmkH3ubuf_KK5X6v1Tv37xX_dGCHDhQPZjZGySJbnvU6qy5cGZPbsf_VSk5p9pN0SDA6mCbh3GFJtoKXVbkjkoSZb8HBGpWexU8Qa_GijOkOBFoCKDUxYCVVd84HLt2jrvaEW2-gBqBAOf_Ss1PRGi-XaAoNNpwRqNiTJ5q89cX3gD6bjJsn86v
+
+Range (numeric): Not published by Australia.
+Crew: Not published by Australia (munition).
+Weight: Not published by Australia.
+Rate of fire: Not published by Australia (munition).
+Fleet size / stockpile quantity: Not published by Australia.
+National variant name: Not published by Australia.
+
+
+Switchblade 300 as used by Australia
+
+System acquisition / service role
+System: Switchblade 300
+Country: Australia
+Figure: Precision loitering munition acquired for Australian soldiers / ADF (announced July 2024; entering service 2025). No numeric technical specifications (range, weight, quantity, or variant block) were published by the Australian Department of Defence.
+Key quote: "Australian soldiers will be equipped with the Switchblade 300 precision loitering munition, providing a critical combat edge and adding to drone capabilities available to the Australian Defence Force (ADF)."
+Page title: Australian Government announces acquisition of precision loitering munition
+Publisher: Australian Department of Defence (defence.gov.au)
+Date: 8 July 2024 (2024)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSyNB8Pha1Fogo4Znt998IcQybzQgWJc8zS8RMqr0drjJaC38VEK3oz6hnepI9kj6UrEm47W3T6r_yMcpGsbUHuZviNgE_kJJUGAsD6MoNkHvJ160W5x5rq48sYpQu4Tjli38Pfv_K6MDyRDUO-NQmxg9qerljE2Qr19qy7RMH8vL6lemROAtaufugX3oq-qNWnWvpJKb9EfZAhRUCA_ZDhetiWGIi_8dlr0qSJVHYoBQtf3xCROpMwOiSzOk=
+
+Range: Not published by Australia.
+Calibre or rocket type: Not published by Australia.
+Crew: Not published by Australia.
+Weight: Not published by Australia.
+Rate of fire: Not published by Australia.
+Munitions in service: Not published by Australia.
+Fleet size / order quantity: Not published by Australia.
+National variant name: Not published by Australia.
+
+
+Vulcano as used by United States
+
+Not published by United States.
+Note: No official U.S. government publication (army.mil, navy.mil, defense.gov, or dote.osd.mil) returned published figures for Vulcano in U.S. service. Industry announcements (GD-OTS and Leonardo) describe a U.S. Army Extended Range Artillery Projectile (ERAP) development contract for a Vulcano 155 GLR-derived projectile targeting FY2030 IOC, but those figures are manufacturer announcements and are not published by the United States.
+
+
+AV-UCF as used by Indonesia
+
+System designation and role
+System: AV-UCF
+Country: Indonesia
+Figure: Fire Control Unit equipped with Trajectography Radar for the Indonesian Army (TNI AD) ASTROS rocket artillery system, used to correct munition impact points at long range (printed as "AC-UCF" in ANTARA's 2016 report; also reported by ANTARA as AV-UCF / Unit Kendali Penembakan / Fire Direction Center for ASTROS II MK 6). No numeric figures for radar range, weight, crew, or fleet size were published by Indonesia.
+Key quote: "Roket Astros juga dilengkapi teknologi Trajectography Radar serta Fire Control Unit (AC-UCF), sehingga mampu mengoreksi titik jatuhnya amunisi pada jarak jauh."
+Page title: Satuan roket TNI AD bisa segera dimobilisasi ke seluruh Tanah Air
+Publisher: ANTARA News (antaranews.com)
+Date: 30 Maret 2016 (2016)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGkMgxnZPU0qPX818ULok7Zpb_8KlGK3eiuwJR0G_X_3v9ZRWAKsjqIqwjSpmOqmybYUCvyeaZmR0GLSznLdPWRdJzZybCT-JJw5eEx1PHiguu3jeUxJOZLv6VGFuW8rHHG8pGpQo6sDWqPk6FBEL5fRjJxFJqC8IwIynu_WJEMyYEqkB5oOOmBQG_DfQNjVflo5SkGoX1BuEkPQjeEPl0
+
+Range: Not published by Indonesia.
+Calibre or rocket type: Not published by Indonesia (radar fire-control vehicle).
+Crew: Not published by Indonesia.
+Weight: Not published by Indonesia.
+Rate of fire: Not published by Indonesia (radar fire-control vehicle).
+Munitions in service: Not published by Indonesia (radar fire-control vehicle).
+Fleet size: Not published by Indonesia.
+National variant name: Not published by Indonesia.
+
+
+AV-UCF as used by Malaysia
+
+Not published by Malaysia.
+Note: No official Malaysian Ministry of Defence (mod.gov.my), Malaysian Army (army.mil.my / btdm.my), or established Malaysian national press publication returned figures (range, crew, weight, fleet size, or national variant name) for the AV-UCF fire-control radar vehicle. Malaysian defence press (e.g., Air Times News Network, 12 August 2025) publishes figures for the Malaysian Army's ASTROS II AV-LMU launcher and rockets (SS-30, SS-40, SS-60 up to 90 km), not for AV-UCF.
+
+
+LG1 105mm as used by Indonesia
+
+Calibre and designation in Indonesian reporting
+System: LG1 105mm
+Country: Indonesia
+Figure: 105 mm howitzer operated by the Indonesian Marine Corps (Korps Marinir TNI AL), cited as "Howitzer LG-1 MKI KAL 105 mm" in ANTARA News reporting of TNI joint exercises.
+Key quote: "Setelah serangan udara berhasil membuat musuh tunggang langgang, segera dilakukan tembakan armed dengan menggunakan Howitzer LG-1 MKI KAL 105 mm dan roket multi laras RM-70 GRAD KAL 122 mm untuk mempercepat proses perebutan sasaran dari tangan musuh."
+Page title: Presiden Yudhoyono Saksikan Operasi Terpadu Latgab TNI
+Publisher: ANTARA News (antaranews.com)
+Date: 16 Juni 2008 (2008)
+Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEycpNb8RXWGKubMf_7-aBc3JZnMWqYtVIjpwDDZrqIAB_wv3icI1ZdJ3WbVtLTISJyv55b2OETp98hnB3boExvjFAHntLa7xhYn-GMpD8jKUpWqzf6HFIjZI7FsJmntVGoBnzeAIWQ76mw-_kGP-oHjCu83P0YLI3VAwCO87Dv2jHITZ4RMyyB6V-VffeblS_R9W3ikw==
+
+Range: Not published by Indonesia.
+Crew: Not published by Indonesia.
+Weight: Not published by Indonesia.
+Rate of fire: Not published by Indonesia.
+Munitions in service: Not published by Indonesia.
+Fleet size: Not published by Indonesia.
+National variant name: Not published by Indonesia.
