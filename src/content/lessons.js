@@ -4760,9 +4760,9 @@ export const LESSONS = [
     "level": 1,
     "order": 1,
     "addedIn": "2026.12",
-    "title": "Who Owns the Guns",
-    "objective": "After this lesson you can say where cannon artillery now sits in each service and name the four support relationships.",
-    "intro": "Both services are changing who owns the guns. The support relationships decide who they fire for.",
+    "title": "Who Controls the Guns",
+    "objective": "After this lesson you can explain how guns are assigned to the units they fire for, and why armies move guns up to a higher level.",
+    "intro": "A gun is only useful if everyone knows whose calls for fire it answers. Armies settle this with fixed support arrangements, and sometimes move guns to a higher level to mass them. The US Army and Marine Corps are the worked example.",
     "entryIds": [
       "usa-org-cannon-divarty",
       "usmc-org-cannon-fd2030",
@@ -4773,71 +4773,94 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "joint-org-support-relationships",
-        "q": "Match each support relationship to its meaning.",
+        "q": "Match each need to the arrangement that meets it.",
         "pairs": [
           [
-            "Direct Support",
-            "Supports one named manoeuvre unit and answers its requests for fire"
+            "An infantry battalion needs guns that answer its own calls for fire",
+            "Guns assigned to support that one battalion directly"
           ],
           [
-            "General Support",
-            "Supports the force as a whole"
+            "The division wants to mass fire anywhere across its front",
+            "Guns kept under the division's own artillery commander"
           ],
           [
-            "Reinforcing",
-            "Adds to the fires of another named artillery unit"
-          ],
-          [
-            "General Support-Reinforcing",
-            "Supports the whole force first, and reinforces a named unit second"
+            "One artillery unit needs more firepower for the main effort",
+            "Another artillery unit adds its fire to it"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Support arrangements settle who tasks the guns and who comes first, so scarce fire goes where it matters."
       },
       {
         "type": "choice",
         "entryId": "usa-org-cannon-divarty",
-        "q": "Under Army Structure 2025–2029, where is cannon artillery centralised?",
+        "q": "Why is the US Army moving its cannon out of brigades and up to the division?",
         "options": [
-          "Under the Division Artillery",
-          "Inside each manoeuvre brigade",
-          "At corps only",
-          "In the cavalry squadron"
+          "So the division can mass fire where it matters most",
+          "Brigades no longer need fire support",
+          "Divisions hold more ammunition",
+          "Guns are safer further back"
         ],
         "answer": 0,
-        "why": "The division replaces the brigade as the principal warfighting formation."
+        "hint": "What can many guns under one commander do that scattered guns cannot?",
+        "why": "Centralising gives the greatest ability to mass fires on the main effort."
       },
       {
         "type": "choice",
         "entryId": "usmc-org-cannon-fd2030",
-        "q": "How many active Marine cannon batteries remain under Force Design 2030?",
+        "q": "Why did the Marine Corps cut most of its cannon batteries?",
         "options": [
-          "Seven",
-          "Twenty-one",
-          "Fourteen",
-          "None"
+          "To pay for long-range precision fires that can strike ships",
+          "Its cannon proved inaccurate",
+          "The Army took over its artillery",
+          "Its guns were too old to repair"
         ],
         "answer": 0,
-        "why": "The cut is from twenty-one to seven, plus a small number of reserve batteries."
+        "hint": "Think about where the Marines expect to fight: islands and the sea.",
+        "why": "The Corps traded heavy ground firepower for long-range precision weapons suited to fighting at sea."
       },
       {
         "type": "scenario",
         "entryId": "usa-org-jagic-layout",
-        "situation": "A division JAGIC must pass every clearance request to the commander for approval.",
-        "q": "What does the JAGIC need to act quickly?",
+        "situation": "A division cell that clears fires against aircraft movements must pass every request up to the commander for approval.",
+        "q": "What does it need to act quickly?",
         "options": [
-          "Clearance of fires authority explicitly delegated to the JAGIC Chief and Assistant Chief",
+          "The commander's authority to clear fires, handed down to the cell's chiefs",
           "More radios",
           "A second command post",
-          "Its own howitzers"
+          "Guns of its own"
         ],
         "answer": 0,
-        "why": "Delegation lets it shift assets and clear airspace without layers of approval."
+        "hint": "Who is allowed to say yes?",
+        "why": "With authority delegated, the cell can clear fires and airspace without each request climbing through layers of approval."
       },
       {
         "type": "predict",
         "entryId": "usa-org-cannon-divarty",
-        "q": "What does a brigade lose in the short term when its artillery battalion moves to division?",
-        "a": "The ability to detect targets and deliver lethal effects on its own, without division approval. Transformation in Contact and loitering munitions are meant to offset this."
+        "q": "What does a brigade lose, at least for now, when its artillery moves up to the division?",
+        "options": [
+          "The ability to find and strike targets on its own, without division approval",
+          "All fire support, permanently",
+          "Its own mortars"
+        ],
+        "answer": 0,
+        "hint": "Who must now agree before the brigade's targets are hit?",
+        "a": "The brigade must ask the division for fire. New technology and loitering munitions are meant to fill the gap.",
+        "why": "The brigade must ask the division for fire. New technology and loitering munitions are meant to fill the gap."
+      },
+      {
+        "type": "choice",
+        "entryId": "usmc-org-cannon-fd2030",
+        "q": "Why does the Marine Corps still keep some cannon batteries?",
+        "options": [
+          "Precision rockets and missiles may be too scarce, costly or hard to supply for use against spread-out infantry",
+          "Cannon outrange rockets",
+          "Cannon are easier to hide than rocket launchers",
+          "Rockets cannot be fired from islands"
+        ],
+        "answer": 0,
+        "hint": "Would you spend an expensive missile on a few infantry in the open?",
+        "why": "Cannon shells are cheap and plentiful; precision missiles are kept for targets that justify them."
       }
     ]
   },
@@ -4847,9 +4870,9 @@ export const LESSONS = [
     "level": 2,
     "order": 1,
     "addedIn": "2026.12",
-    "title": "The Three Howitzers",
-    "objective": "After this lesson you can tell the three US howitzers apart by weight, range and the forces they serve.",
-    "intro": "One light towed gun, one medium towed gun and one armoured self-propelled gun. The entry on the wheeled replacement programme is reported, not confirmed.",
+    "title": "Light, Medium and Heavy Guns",
+    "objective": "After this lesson you can explain why an army keeps light, medium and heavy guns, and what each trades for its weight.",
+    "intro": "A gun that goes by helicopter must be light; a gun that keeps up with tanks needs armour. Armies match the gun to the force it serves. The US Army is the worked example.",
     "entryIds": [
       "usa-eq-m119a3",
       "joint-eq-m777a2",
@@ -4860,21 +4883,23 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-eq-m109a7",
-        "q": "Match each howitzer to the force it serves.",
+        "q": "Match each force to the kind of gun that suits it.",
         "pairs": [
           [
-            "M119A3",
-            "Light infantry, airborne and air assault brigades"
+            "Light infantry and air assault brigades that move by helicopter",
+            "A very light towed gun"
           ],
           [
-            "M777A2",
-            "Stryker brigades and the Marine Corps"
+            "Forces needing a 155mm gun that large helicopters can still lift",
+            "A medium towed gun built of light alloys"
           ],
           [
-            "M109A7",
-            "Armored Brigade Combat Teams"
+            "Armoured brigades that move with tanks",
+            "A heavy tracked gun under armour"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each force gets the heaviest gun it can still move the way it fights."
       },
       {
         "type": "choice",
@@ -4887,40 +4912,64 @@ export const LESSONS = [
           "40 km"
         ],
         "answer": 0,
-        "why": "It reaches 19.5 km with a rocket-assisted projectile."
+        "why": "It reaches 19.5 km with a rocket-assisted projectile.",
+        "retired": true
       },
       {
         "type": "choice",
         "entryId": "joint-eq-m777a2",
-        "q": "How was the M777 made half the weight of the M198?",
+        "q": "The medium towed gun weighs half as much as the gun it replaced. How, and why does it matter?",
         "options": [
-          "Titanium and aluminium alloys",
-          "A shorter barrel",
-          "A smaller calibre",
-          "Removing the recoil system"
+          "Titanium and aluminium alloys, so helicopters can lift it further and higher in mountains",
+          "A shorter barrel, so it is easier to tow",
+          "A smaller calibre, so it fires lighter shells",
+          "No recoil system, so there are fewer parts"
         ],
         "answer": 0,
-        "why": "The lower weight allows longer airlift and higher altitudes."
+        "hint": "Think of what it is made of, and where helicopters struggle.",
+        "why": "Light alloys keep the 155mm punch while letting aircraft carry the gun over longer distances and to high altitude."
       },
       {
         "type": "scenario",
         "entryId": "usa-eq-m119a3",
         "situation": "A light brigade must strike a target from a remote point and be gone before counter-fire arrives.",
-        "q": "Which method suits the M119A3?",
+        "q": "Which method suits a light towed gun?",
         "options": [
-          "An artillery raid: helicopters lift gun and ammunition in, it fires and is lifted out",
-          "Digging in for sustained fire",
-          "A road march by tracked carrier",
-          "Firing from the motor pool"
+          "An artillery raid: helicopters lift the gun and ammunition in, it fires, and is lifted out",
+          "Dig in for sustained fire",
+          "Drive in on a tracked carrier",
+          "Fire from its home base"
         ],
         "answer": 0,
-        "why": "The gun’s low weight makes the raid possible."
+        "hint": "How does a light force reach a remote point quickly, and leave quickly?",
+        "why": "Low weight lets helicopters move the gun in and out before counter-fire arrives."
       },
       {
         "type": "predict",
         "entryId": "usa-eq-m109a7",
-        "q": "Why does the M109A7 use Bradley chassis parts?",
-        "a": "Shared parts cut the supply and maintenance load across the armoured brigade."
+        "q": "Why build the heavy howitzer from the same parts as the armoured brigade's infantry fighting vehicle?",
+        "options": [
+          "Shared parts cut the supply and repair load",
+          "Those are the only parts strong enough",
+          "It lets the howitzer carry infantry"
+        ],
+        "answer": 0,
+        "hint": "What do mechanics and supply trucks need less of when vehicles share parts?",
+        "a": "Common parts mean fewer kinds of spares to carry and fewer skills to train across the brigade.",
+        "why": "Common parts mean fewer kinds of spares to carry and fewer skills to train across the brigade."
+      },
+      {
+        "type": "choice",
+        "entryId": "usa-eq-m109a7",
+        "q": "Why does the heavy howitzer's tracked ammunition carrier reload it by conveyor, under armour?",
+        "options": [
+          "The crew stays protected from fragments and counter-battery fire while reloading",
+          "It lets the howitzer fire while moving",
+          "It removes the need for a loader in the crew"
+        ],
+        "answer": 0,
+        "hint": "What is dangerous about stepping outside to carry shells?",
+        "why": "Reloading under armour keeps the crew protected at the moment they are most exposed."
       }
     ]
   },
@@ -4930,9 +4979,9 @@ export const LESSONS = [
     "level": 3,
     "order": 1,
     "addedIn": "2026.12",
-    "title": "Barrels, Ballistics and Laying",
-    "objective": "After this lesson you can explain how barrel wear is tracked and how a battery is laid on a common azimuth.",
-    "intro": "Accuracy depends on knowing the barrel, modelling the flight and pointing every gun the same way.",
+    "title": "Barrels, Ballistics and Aiming",
+    "objective": "After this lesson you can explain how barrel wear affects accuracy, why fire control models the shell's flight, and how a battery points every gun the same way.",
+    "intro": "Accuracy depends on three things: knowing how worn the barrel is, modelling the shell's flight, and pointing every gun the same way. The US Army is the worked example.",
     "entryIds": [
       "usa-eq-barrel-records",
       "joint-eq-nabk-model",
@@ -4942,70 +4991,91 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-eq-barrel-records",
-        "q": "Match each item to its purpose.",
+        "q": "Match each problem to how it is handled.",
         "pairs": [
           [
-            "M90 velocimeter",
-            "Measures the muzzle velocity of each round"
+            "A worn barrel's rounds leave the muzzle slower",
+            "A small radar on the barrel measures each round's speed"
           ],
           [
-            "DA Form 4982",
-            "Muzzle Velocity Record"
+            "Knowing how much life a barrel has left",
+            "Every mission fired is recorded, with its charge"
           ],
           [
-            "DA Form 4513",
-            "Record of Missions Fired"
-          ],
-          [
-            "Equivalent Full Charge",
-            "The unit in which barrel wear is counted"
+            "A practice charge wears the barrel far less than a full charge",
+            "Wear is counted in a common unit, as full-charge equivalents"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Wear is measured, recorded and corrected for, so a worn gun can still shoot accurately."
       },
       {
         "type": "order",
         "entryId": "usa-ttp-reciprocal-lay",
-        "q": "Put the steps of laying a howitzer in order.",
+        "q": "Put the steps of aiming a gun in order.",
         "steps": [
-          "Set the safety limits on the Safety Diagram",
-          "Sight the aiming circle on the howitzer’s panoramic telescope",
-          "Match the 0-3200 line with the howitzer sight",
-          "Set out a collimator or aiming posts as a reference"
+          "Set the safety limits: left, right, highest and lowest",
+          "Sight the aiming instrument on the gun's sight",
+          "Line the two up, so the barrel points along the battery's common direction",
+          "Set out a reference point to show if the gun shifts"
         ],
-        "why": "The reference point shows later whether the gun has shifted."
+        "why": "Safety limits come first, because a miscalculated gun endangers friendly troops; the reference point comes last, to show if firing has shifted the gun."
       },
       {
         "type": "choice",
         "entryId": "joint-eq-nabk-model",
-        "q": "Which model does the kernel use for a spin-stabilised 155mm shell?",
+        "q": "Why does fire control model the shell's flight in detail, rather than use a simple curve?",
         "options": [
-          "A 4-degree-of-freedom Modified Point Mass Model",
-          "A simple parabola",
-          "A 5-degree-of-freedom model",
-          "A straight-line model"
+          "A simple curve ignores the drag, lift and drift acting on a spinning shell",
+          "A simple curve takes too long to compute",
+          "Shells fly in a straight line at short range",
+          "Simple curves work only for rockets"
         ],
         "answer": 0,
-        "why": "The 5-degree-of-freedom model is for fin-stabilised rockets."
+        "hint": "What does the air do to a spinning shell?",
+        "why": "Drag, lift and gyroscopic drift change where the shell lands, so they must be modelled through the whole flight."
       },
       {
         "type": "scenario",
         "entryId": "usa-eq-barrel-records",
-        "situation": "A worn barrel is firing short. The bore has widened and gas pressure has fallen.",
+        "situation": "A worn barrel is firing short. The bore has widened and gas pressure behind the shell has fallen.",
         "q": "How is this corrected?",
         "options": [
-          "Measured muzzle velocity is recorded and its trend applied to later firing solutions",
-          "The crew adds a guess to the elevation",
-          "The gun is moved closer",
+          "The slower muzzle speed is measured, and its trend applied to later firing data",
+          "The crew adds a guessed correction to the elevation",
+          "The gun is moved closer to the target",
           "Nothing can be done until the barrel is changed"
         ],
         "answer": 0,
-        "why": "The M90 readings go on DA Form 4982 and into the digital fire control system."
+        "hint": "What can be measured on every round fired?",
+        "why": "Measured muzzle velocity feeds the fire control, which adjusts the firing data to the worn barrel."
       },
       {
         "type": "predict",
         "entryId": "usa-eq-barrel-records",
-        "q": "Besides supply accounting and safety investigation, what is DA Form 4513 used for?",
-        "a": "It is the main data source for computing remaining barrel life."
+        "q": "Why does the section chief record the charge and details of every mission fired?",
+        "options": [
+          "The records show how much life the barrel has left",
+          "They are needed for the crew's pay",
+          "They let the enemy's fire be predicted"
+        ],
+        "answer": 0,
+        "hint": "Each charge wears the barrel by a known amount.",
+        "a": "The mission record also serves supply and safety checks, but above all it is the data for working out remaining barrel life.",
+        "why": "The mission record also serves supply and safety checks, but above all it is the data for working out remaining barrel life."
+      },
+      {
+        "type": "choice",
+        "entryId": "joint-eq-nabk-model",
+        "q": "Why do allied armies share the same flight-modelling software?",
+        "options": [
+          "Their fire control systems then compute the same trajectory",
+          "It is cheaper than writing their own",
+          "It hides their firing data from the enemy"
+        ],
+        "answer": 0,
+        "hint": "What must be true if two allies fire at the same target?",
+        "why": "A shared model means allied units get the same answer for the same target, so their fire can be combined safely."
       }
     ]
   },
@@ -5016,8 +5086,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "People and Readiness",
-    "objective": "After this lesson you can name the artillery specialties and describe how readiness is now measured.",
-    "intro": "Crews, experts and the data that shows a unit is ready. The Ukraine entry is reported, not confirmed.",
+    "objective": "After this lesson you can explain what makes artillery specialists effective, and how readiness is now measured.",
+    "intro": "Guns need skilled people, and commanders need proof that the whole chain from sensor to gun works. The US Army is the worked example.",
     "entryIds": [
       "usa-trn-cannon-specialties",
       "usa-trn-cannon-experts",
@@ -5046,7 +5116,8 @@ export const LESSONS = [
             "13R",
             "Radar Operator"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
@@ -5059,40 +5130,51 @@ export const LESSONS = [
           "The driver"
         ],
         "answer": 0,
-        "why": "The qualification carries Additional Skill Identifier A7."
+        "why": "The qualification carries Additional Skill Identifier A7.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "usa-trn-cannon-experts",
-        "situation": "A targeting warrant officer knows artillery process in depth but cannot work with the intelligence or manoeuvre staff.",
+        "situation": "A targeting specialist knows artillery procedure in depth but cannot work with the intelligence or manoeuvre staff.",
         "q": "What do senior leaders recommend?",
         "options": [
-          "Broadening assignments outside artillery",
+          "Postings outside the artillery to broaden them",
           "More time in the radar section",
-          "Removing warrant officers from targeting",
+          "Taking specialists out of targeting",
           "A longer basic course"
         ],
         "answer": 0,
-        "why": "The problem is called “tunnel vision”."
+        "hint": "How do you learn how other branches think?",
+        "why": "Targeting needs people who understand intelligence, manoeuvre and airspace, not just artillery procedure."
       },
       {
         "type": "choice",
         "entryId": "usa-trn-killchain-metrics",
-        "q": "What is logged under the continuous readiness model?",
+        "q": "What does continuous readiness measurement track?",
         "options": [
-          "Occupation times, target acquisition intervals and fire mission processing times, for each digital pathway",
-          "Only the annual certification date",
-          "Ammunition cost",
-          "Vehicle mileage alone"
+          "How fast the unit occupies positions, finds targets and processes missions, on each communication path",
+          "Only the date of the annual test",
+          "The cost of ammunition fired",
+          "Vehicle mileage"
         ],
         "answer": 0,
-        "why": "Readiness is moving from annual, static certification to continuous measurement."
+        "hint": "Think of the time a mission takes, from sensor to gun.",
+        "why": "Readiness is moving from a yearly pass mark to timed evidence of how the whole chain performs."
       },
       {
         "type": "predict",
         "entryId": "usa-trn-killchain-metrics",
-        "q": "Why time more than one digital pathway?",
-        "a": "To prove the network is resilient before combat. If one pathway fails, the unit knows another works and how fast it is."
+        "q": "Why time more than one communication path?",
+        "options": [
+          "To prove a backup works if one path fails, and how fast it is",
+          "To find the cheapest path",
+          "Because each path serves a different gun"
+        ],
+        "answer": 0,
+        "hint": "What happens in combat when the main link is jammed?",
+        "a": "Timing every path before combat shows the network is resilient, not just fast on a good day.",
+        "why": "Timing every path before combat shows the network is resilient, not just fast on a good day."
       }
     ]
   },
@@ -7043,8 +7125,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Why Mortars",
-    "objective": "After this lesson you can explain how mortars differ from artillery and where each formation holds them.",
-    "intro": "The commander’s own indirect fire.",
+    "objective": "After this lesson you can explain what mortars do that artillery cannot, and why each level of a unit has its own.",
+    "intro": "Mortars are the infantry commander's own indirect fire: quick, close and steep. They reach targets that artillery's flatter shots cannot. The US Army is the worked example.",
     "entryIds": [
       "joint-ttp-mor-role",
       "usa-org-mor-ibct",
@@ -7055,67 +7137,80 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "joint-ttp-mor-role",
-        "q": "Why can mortar fire be brought closer to friendly troops than 155mm fire?",
+        "q": "Why can mortar fire land closer to friendly troops than 155mm fire?",
         "options": [
-          "Its bursting radius is smaller, so its Risk Estimate Distance is shorter",
+          "Its burst is smaller, so the safe distance is shorter",
           "It is always guided",
           "It has a longer range",
-          "It is fired by the FDC, not the guns"
+          "Its rounds fall more slowly"
         ],
         "answer": 0,
-        "why": "This lets attackers keep moving under fire."
+        "hint": "Think about the size of the explosion.",
+        "why": "A smaller burst means a shorter safe distance, so mortar fire can be walked closer to assaulting troops."
       },
       {
         "type": "scenario",
         "entryId": "joint-ttp-mor-role",
-        "situation": "Enemy infantry sit on the reverse slope of a steep hill.",
-        "q": "Why are mortars suited to this target?",
+        "situation": "Enemy infantry shelter on the far side of a steep hill.",
+        "q": "Why do mortars suit this target?",
         "options": [
-          "High-angle rounds fall almost vertically into the defilade",
-          "Mortars have more range",
+          "Their rounds fall almost vertically, into ground hidden behind the hill",
+          "Mortars reach further than artillery",
           "Mortars fire flatter",
           "Mortars need no observer"
         ],
         "answer": 0,
-        "why": "Artillery’s flatter path may hit the forward slope."
+        "hint": "Picture the path of the round over the crest.",
+        "why": "Steep fire drops into dead ground; artillery's flatter path may hit the front of the hill instead."
       },
       {
         "type": "match",
         "entryId": "usa-org-mor-ibct",
-        "q": "Match each IBCT echelon to its mortars.",
+        "q": "Match each need to the mortar that meets it.",
         "pairs": [
           [
-            "Rifle company",
-            "Two 60mm"
+            "A rifle company needs smoke and suppression at once",
+            "Its own light 60mm mortars"
           ],
           [
-            "Battalion",
-            "Four 120mm and four 81mm"
+            "A battalion moving on foot, or landed by helicopter",
+            "81mm mortars carried by the crews"
           ],
           [
-            "Dismounted reconnaissance troop",
-            "Two 60mm"
+            "A battalion on roads or at a base needing the heaviest punch",
+            "120mm mortars towed on trailers"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Each level holds the mortar it can carry and needs, so it does not wait for someone else's fire."
       },
       {
         "type": "choice",
         "entryId": "usa-org-mor-abct",
-        "q": "What is replacing the M1064A3 in armoured brigades?",
+        "q": "Why are armoured brigades replacing their old tracked mortar carriers?",
         "options": [
-          "The M1287 AMPV mortar carrier",
-          "The M1252 Stryker",
-          "The M1101 trailer",
-          "The M327 EFSS"
+          "The old ones are too vulnerable and too slow to keep up with tanks",
+          "The old ones cannot fire 120mm",
+          "Mortars are being removed from armoured brigades",
+          "The old ones are too heavy for bridges"
         ],
         "answer": 0,
-        "why": "The M113 chassis is too vulnerable and too slow."
+        "hint": "What must a mortar carrier do in a tank battle?",
+        "why": "A carrier must survive and keep pace with the tanks and fighting vehicles it supports."
       },
       {
         "type": "predict",
         "entryId": "usa-org-mor-sbct",
-        "q": "Why do Stryker mortar crews also carry 81mm mortars inside?",
-        "a": "They can dismount and fire where the vehicle cannot go, or when a smaller signature is needed."
+        "q": "Why do wheeled mortar carriers also carry smaller 81mm mortars inside?",
+        "options": [
+          "Crews can dismount and fire where the vehicle cannot go, or when a smaller signature is needed",
+          "The 81mm reaches further",
+          "The vehicle's mortar cannot fire at night"
+        ],
+        "answer": 0,
+        "hint": "Where can a vehicle not go?",
+        "a": "The smaller mortar gives a back-up that goes on foot and is harder to spot.",
+        "why": "The smaller mortar gives a back-up that goes on foot and is harder to spot."
       }
     ]
   },
@@ -7126,8 +7221,8 @@ export const LESSONS = [
     "order": 3,
     "addedIn": "2026.12",
     "title": "Three Calibres",
-    "objective": "After this lesson you can compare the 60, 81 and 120mm mortars and their effects.",
-    "intro": "Weight against punch.",
+    "objective": "After this lesson you can explain what the light, medium and heavy mortars each trade between weight and punch.",
+    "intro": "The lighter the mortar, the easier it is to carry; the heavier, the more it can destroy. The US Army is the worked example.",
     "entryIds": [
       "joint-eq-m224a1",
       "joint-eq-m252a1",
@@ -7138,47 +7233,51 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-eq-m120",
-        "q": "Match each mortar to its maximum range.",
+        "q": "Match each mortar to what it brings.",
         "pairs": [
           [
-            "M224A1 60mm",
-            "3,490 m"
+            "60mm",
+            "Light enough for one soldier to fire, even on the move"
           ],
           [
-            "M252A1 81mm",
-            "Beyond 5,800 m"
+            "81mm",
+            "Carried on foot by the battalion's crews"
           ],
           [
-            "M120A1 120mm",
-            "7,200 m"
+            "120mm",
+            "The heaviest punch; it can break overhead cover"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Weight and punch go together: each step up in calibre adds destructive power and makes the mortar harder to carry."
       },
       {
         "type": "choice",
         "entryId": "joint-eq-m224a1",
-        "q": "What lets one soldier fire the 60mm on the move?",
+        "q": "Why is the company's 60mm mortar built so one soldier can fire it, even on the move?",
         "options": [
-          "Handheld mode with the M8 baseplate",
-          "The M326 stowage kit",
-          "The M95 fire control",
-          "A tripod"
+          "To give immediate suppression during an assault",
+          "Because companies have no other weapons",
+          "To reach further than the 81mm",
+          "So it can be fired from vehicles"
         ],
         "answer": 0,
-        "why": "Handheld mode weighs 8.89 kg."
+        "hint": "When does a rifle company need fire with no delay at all?",
+        "why": "Its light weight puts suppression in the company's hands at the moment of the assault."
       },
       {
         "type": "choice",
         "entryId": "joint-eq-mor-effects",
-        "q": "How much earth and timber overhead cover can a 120mm round with delay fuze defeat?",
+        "q": "Enemy troops are under earth-and-timber overhead cover. Which mortar round can defeat it?",
         "options": [
-          "Up to 18 inches",
-          "Up to 6 inches",
-          "Up to 4 feet",
-          "None"
+          "A 120mm round with a delay fuse",
+          "A 60mm round with a delay fuse",
+          "An 81mm illumination round",
+          "Any mortar round, if enough are fired"
         ],
         "answer": 0,
-        "why": "60mm and 81mm cannot penetrate overhead cover."
+        "hint": "Only the heaviest calibre can penetrate cover.",
+        "why": "The 60mm and 81mm cannot break overhead cover; the 120mm with a delay fuse can."
       },
       {
         "type": "scenario",
@@ -7186,19 +7285,28 @@ export const LESSONS = [
         "situation": "A light battalion must move its 120mm mortars by road and fire quickly.",
         "q": "What makes this possible?",
         "options": [
-          "The M326 kit lifts the mortar onto an M1101 trailer towed by a HMMWV or JLTV",
-          "Crews carry it by hand",
-          "It is airdropped",
-          "It is mounted on a Stryker"
+          "A powered lift hoists the assembled mortar onto a trailer towed by a light vehicle",
+          "The crew carries it by hand",
+          "It is dropped by parachute",
+          "It is mounted on an armoured carrier"
         ],
         "answer": 0,
-        "why": "The weapon weighs about 320 lb."
+        "hint": "A heavy mortar needs help on and off its transport.",
+        "why": "Quick loading and towing let the heavy mortar set up and move before counter-battery fire arrives."
       },
       {
         "type": "predict",
         "entryId": "joint-eq-mor-effects",
-        "q": "Why does enemy posture matter so much to mortar planning?",
-        "a": "Mortars kill mainly by fragments. Fire against standing troops is nearly twice as effective as against prone troops, and only the 120mm defeats overhead cover."
+        "q": "Why does the enemy's posture matter so much when planning mortar fire?",
+        "options": [
+          "Mortars kill mainly by fragments, so standing troops are far more exposed than troops lying down or under cover",
+          "Mortars are more accurate against moving troops",
+          "Mortar rounds cannot reach troops in trenches"
+        ],
+        "answer": 0,
+        "hint": "What actually causes the casualties when a mortar round bursts?",
+        "a": "Fire on standing troops is almost twice as effective as on prone troops, and only the 120mm defeats overhead cover.",
+        "why": "Fire on standing troops is almost twice as effective as on prone troops, and only the 120mm defeats overhead cover."
       }
     ]
   },
@@ -7209,8 +7317,8 @@ export const LESSONS = [
     "order": 2,
     "addedIn": "2026.12",
     "title": "Fire Direction and Precision",
-    "objective": "After this lesson you can describe digital and analog mortar fire control, guided rounds and the mortar’s place in targeting.",
-    "intro": "From call for fire to round on target.",
+    "objective": "After this lesson you can explain how mortar fire is computed, why crews keep a manual backup, and what guided mortar rounds add.",
+    "intro": "Computers make mortars fast, but jamming can take them away. Guided rounds add precision. The US Army is the worked example.",
     "entryIds": [
       "usa-ttp-mor-targeting",
       "usa-eq-mor-fire-control",
@@ -7221,67 +7329,80 @@ export const LESSONS = [
       {
         "type": "match",
         "entryId": "usa-eq-mor-fire-control",
-        "q": "Match each device to its use.",
+        "q": "Match each situation to the right fire control.",
         "pairs": [
           [
-            "M95 MFCS",
-            "Mounted in Stryker and AMPV, linked to AFATDS"
+            "A carrier must halt, fire and move fast",
+            "A mounted fire control computer linked to the network"
           ],
           [
-            "M32A1 LHMBC",
-            "Handheld, for towed and man-packed squads"
+            "A squad carrying its mortar on foot",
+            "A handheld ballistic computer"
           ],
           [
-            "M16 plotting board",
-            "Analog fallback for 81mm and 120mm"
+            "Jamming knocks out the digital systems",
+            "A manual plotting board"
           ]
-        ]
+        ],
+        "reviewed": "P35",
+        "why": "Digital tools give speed; the manual board is kept because jamming can take the digital tools away."
       },
       {
         "type": "scenario",
         "entryId": "usa-eq-mor-fire-control",
-        "situation": "Jamming knocks out the MFCS during a fire mission.",
-        "q": "What must the FDC do?",
+        "situation": "Jamming knocks out the digital fire control during a fire mission.",
+        "q": "What should the fire direction centre do?",
         "options": [
-          "Continue on the M16 plotting board",
+          "Carry on with the manual plotting board",
           "Stop firing until the system returns",
-          "Pass the mission to artillery",
-          "Fire without data"
+          "Pass the mission to the artillery",
+          "Fire without firing data"
         ],
         "answer": 0,
-        "why": "The switch is graded in crew evaluations."
+        "hint": "What does the crew still have when the electronics fail?",
+        "why": "Crews are graded on switching to the plotting board under jamming, so fire continues."
       },
       {
         "type": "choice",
         "entryId": "usa-eq-mor-pgm",
-        "q": "How is the target set into a guided 120mm round?",
+        "q": "How does a guided 120mm round find its target?",
         "options": [
-          "By the XM701 PLUMSS before firing",
-          "By radio in flight",
-          "By the observer’s laser",
-          "It is not set; the round finds the target"
+          "Target coordinates are set into it before firing; GPS and fins then steer it",
+          "The observer steers it by radio in flight",
+          "It follows the observer's laser spot",
+          "It homes on the target's heat"
         ],
         "answer": 0,
-        "why": "GPS and fins then steer the round."
+        "hint": "What does a GPS-guided round need to know before it leaves the tube?",
+        "why": "The coordinates are loaded first; GPS steers it in flight, which is why jamming GPS is its weakness."
       },
       {
         "type": "choice",
         "entryId": "usa-ttp-mor-targeting",
-        "q": "Under ARSTRUC 2025–2029, what must 120mm mortars be paired with for the brigade deep area?",
+        "q": "With brigades losing their howitzers, what extends the brigade's reach beyond its mortars?",
         "options": [
-          "Loitering munitions such as LASSO",
+          "Loitering munitions, paired with 120mm mortars",
           "Brigade howitzer battalions",
           "Naval gunfire",
-          "Rocket launchers"
+          "Longer-range 60mm mortars"
         ],
         "answer": 0,
-        "why": "Brigades lose their howitzer battalions to the DIVARTY."
+        "hint": "What can strike deeper than a mortar without needing a gun?",
+        "why": "Mortars cover the close fight; loitering munitions carry the brigade's reach deeper."
       },
       {
         "type": "predict",
         "entryId": "joint-ttp-mor-chmr",
-        "q": "Why are mortars suited to towns under civilian harm rules?",
-        "a": "Smaller bursting radius, steeper descent and less explosive than 155mm, and guided 120mm rounds can hit point targets."
+        "q": "Why do mortars help limit harm to civilians in towns?",
+        "options": [
+          "Smaller burst, steeper fall and less explosive than 155mm; guided rounds can hit single points",
+          "They are quieter, so civilians are less alarmed",
+          "Their rounds cannot damage buildings"
+        ],
+        "answer": 0,
+        "hint": "Compare the size and path of a mortar round with a 155mm shell.",
+        "a": "A smaller, steeper, lighter strike lets commanders attack the enemy while staying within civilian harm rules.",
+        "why": "A smaller, steeper, lighter strike lets commanders attack the enemy while staying within civilian harm rules."
       }
     ]
   },
@@ -7291,9 +7412,9 @@ export const LESSONS = [
     "level": 2,
     "order": 3,
     "addedIn": "2026.12",
-    "title": "Marines, Training and the Turret",
-    "objective": "After this lesson you can describe Marine mortars, mortar training in both services and the turreted mortar.",
-    "intro": "People and the next carrier.",
+    "title": "Mortar Crews and the Next Carrier",
+    "objective": "After this lesson you can explain why a force may give up heavy mortars, why crews must aim exactly, and what an armoured turret adds.",
+    "intro": "How a force fights decides which mortars it keeps, and drones are changing how mortar crews must be protected. The US Army and Marine Corps are the worked example.",
     "entryIds": [
       "usmc-org-mor",
       "usa-trn-11c",
@@ -7304,15 +7425,16 @@ export const LESSONS = [
       {
         "type": "choice",
         "entryId": "usmc-org-mor",
-        "q": "Why did the Marine Corps give up the 120mm EFSS?",
+        "q": "Why did the Marine Corps give up its 120mm mortar?",
         "options": [
-          "Its ammunition and tow vehicles did not suit fast, quiet moves between islands",
+          "Its heavy ammunition and tow vehicles did not suit fast, quiet moves between islands",
           "It was too inaccurate",
-          "It could not be flown by MV-22",
-          "The Army took it"
+          "Its aircraft could not carry it",
+          "The Army took it over"
         ],
         "answer": 0,
-        "why": "Heavy fire now comes from aviation, loitering munitions or naval fires."
+        "hint": "Think about how the Marines now expect to move.",
+        "why": "A force built to move quickly and quietly between islands could not carry the weight of 120mm ammunition and tow vehicles."
       },
       {
         "type": "match",
@@ -7331,7 +7453,8 @@ export const LESSONS = [
             "Advanced Mortarman Course",
             "7 weeks"
           ]
-        ]
+        ],
+        "retired": true
       },
       {
         "type": "choice",
@@ -7344,27 +7467,37 @@ export const LESSONS = [
           "120mm only"
         ],
         "answer": 0,
-        "why": "The class splits by MOS on day 21."
+        "why": "The class splits by MOS on day 21.",
+        "retired": true
       },
       {
         "type": "scenario",
         "entryId": "usa-eq-mor-nemo",
-        "situation": "Drones are hunting open-hatch mortar carriers.",
-        "q": "What does the NEMO turret give the crew?",
+        "situation": "Drones are hunting mortar carriers that fire through open hatches.",
+        "q": "What does an armoured turreted mortar give the crew?",
         "options": [
-          "Firing from under armour, plus direct fire",
+          "Firing from under armour, plus direct fire at fortifications",
           "Longer range only",
           "Lighter weight",
           "A second barrel"
         ],
         "answer": 0,
-        "why": "It is breech-loaded and semi-automatic."
+        "hint": "What threat is the situation about?",
+        "why": "The crew no longer stands in open hatches, and direct fire turns the carrier into an assault vehicle."
       },
       {
         "type": "predict",
         "entryId": "usa-trn-11c",
-        "q": "Why is the Mortar Gunner’s Examination tested to the mil?",
-        "a": "Deflection and elevation errors grow with range. Passing it is required to stay qualified."
+        "q": "Why are mortar gunners tested on aiming to the smallest unit of angle?",
+        "options": [
+          "Small aiming errors grow with range, so they must be exact",
+          "It saves ammunition in training",
+          "Every army uses the same test"
+        ],
+        "answer": 0,
+        "hint": "What happens to a tiny angle error over several kilometres?",
+        "a": "An error of a fraction of a degree at the tube becomes many metres at the target.",
+        "why": "An error of a fraction of a degree at the tube becomes many metres at the target."
       }
     ]
   },
