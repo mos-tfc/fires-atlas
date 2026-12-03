@@ -1,0 +1,264 @@
+TASK A: LEVEL-UP
+
+---
+Entry 1
+
+1. Title: Real-Time Ammunition Tracking and Networked Sustainment
+2. Area: Sustainment
+3. Section: Lessons
+4. Force: People's Liberation Army Ground Force (PLAGF)
+5. Echelon: Brigade
+6. What: PLA combined arms brigades found during live-fire and plateau exercises that fixed resupply schedules and rigid unit pairings leave artillery battalions short of ammunition when targets change mid-battle. Brigades are linking ammunition and repair elements directly into the brigade battlefield information network to track expenditure in real time.
+7. How:
+   1. During an 81st Group Army brigade live-fire exercise, umpires added surprise fire targets after the start of the engagement.
+   2. Because the ammunition support detachment did not have real-time data on the artillery battalion's round expenditure, it resupplied against the pre-exercise plan and the battalion ran out of ammunition.
+   3. In a parallel plateau movement, a gun-howitzer battery called its assigned First Repair Company from tens of kilometres away and waited over 20 minutes past the deadline, unaware that the brigade's Second Repair Company was only a few kilometres away.
+   4. To correct these failures, brigades have begun plugging logistics and equipment data terminals directly into the brigade battlefield network so command posts can task the nearest support element.
+8. Why: High-tempo artillery fire consumes ammunition faster than static push-logistics plans can anticipate. Without shared expenditure visibility across the brigade network, firing battalions stall mid-mission even when supplies exist nearby.
+9. Compare with the US: The US Army uses digital logistics tracking through systems such as Battle Command Sustainment Support System and the Brigade Support Battalion to adjust Class V resupply dynamically rather than relying on fixed one-to-one company pairings.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - 《补短、求变、盘活……从基层末端观察新年新气象》 (Mending Shortcomings, Seeking Change, Revitalising: Observing New Year Trends from the Grassroots), PLA Daily / China Military Online (81.cn), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELkQEqCEeOwtp3DNGa5AKGd78FcI3oFWoK4gVy_JvxfeKHb9g7qliMkA4M8aX3V3RctzsdvFS1tEbNtOM5kJ0A_N8sELwJFJLOG-7WsDCiS4dj9XOBsxVYX6xWsWfF
+      Key quote: 一次实弹射击，导调组临机增加火力打击目标，由于弹药保障分队未能实时掌握炮兵营弹药消耗数据，仍按原方案进行补给，最终导致该营缺乏弹药，未能完成火力打击任务。
+    - ATP 7-100.3: Chinese Tactics, US Department of the Army (hosted by Australian Army Research Centre), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzYOA2I2sv12Q5h4pwmsM3JCFzI_NkDYApE4x7Bo_Ho6cfXzQSC2lpVQgHEcGfIDSmEUVc5R27AYsF3Yww1aJsoOHkySAnf5T8mGg68SUIXmAwo9Ne6WlTaUkS3WHZtWcrkepy-vlzgZ13eyHIgrtL7YZ85xJTh9ltHuzx
+      Key quote: The service support brigade includes logistics, transportation, medical, repair, ammunition, command and communication, UAS, and EW units.
+
+---
+Entry 2
+
+1. Title: PHL-11 and PHZ-11 122mm Modular Rocket Launchers
+2. Area: Rocket and Missile Artillery
+3. Section: Equipment
+4. Force: People's Liberation Army Ground Force (PLAGF)
+5. Echelon: Brigade
+6. What: The wheeled PHL-11 and tracked PHZ-11 are 122mm multiple rocket launchers fielded in PLAGF combined arms brigades and military district artillery units to replace the older PHL-81 and PHZ-89. They give manoeuvre brigades organic area-suppression rocket fire distinct from the heavier 300mm and 370mm launchers held at group army level.
+7. How:
+   1. The PHL-11 mounts its launcher on a wheeled chassis for medium and light brigades, while the PHZ-11 uses a tracked chassis suited to heavy brigades and high-altitude terrain.
+   2. Reported: Both launchers carry 40 rockets in two replaceable 20-tube pods with a maximum range of up to 40 to 50 km depending on ammunition type.
+   3. PLA Xizang Military Command rocket units conduct plateau live-fire drills with the PHZ-11 covering individual launcher firing, battery salvos, and field reloading.
+   4. Combined arms brigade artillery battalions pair 122mm rocket launchers with tube howitzers in day-and-night fire-strike exercises.
+8. Why: Giving each combined arms brigade its own rapid-reload 122mm rocket battery lets brigade commanders suppress dispersed targets without waiting for group army long-range rocket support.
+9. Compare with the US: US Army brigade combat teams have no organic 122mm multiple rocket launchers and rely on division- or corps-level HIMARS and MLRS battalions for rocket artillery.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - PHZ-11 MLRS in Live-Fire Training Exercise on Plateau, Ministry of National Defense of the People's Republic of China (eng.mod.gov.cn), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhQ-91GtWKYdJH_bzMHbHyJ1CyKlNpKIsOnz-ARPQG3NiUGetChu9vNvSdNbHOvxUNphrRFnFtGVbWmm1ZVOXceyBKxyblNoiVVqVr4OMf12Ml2YXMhCoFOVV2d2KgQoZUu3Yd
+      Key quote: An army rocket artillery unit assigned to the Chinese PLA Xizang Military Command recently conducted a live-fire training exercise deep in the plateau. The training covered subjects including individual rocket launcher firing, battery salvo and reloading, honing the troops' core capabilities for all-domain precision strike.
+    - 《“战神”怒吼，火光冲天！一场跨昼夜火力打击演练拉开战幕》 ('God of War' Roars, Flames Reach the Sky! A Day-and-Night Fire Strike Exercise Opens), China Military Online (81.cn), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb10smkhlzaBRAV9UuYat3xDnt1zSLjqu6Zj1uwlbac181WfipmN-kJM4alPP3njsuX_ob4KZPtrjTKl2ueUEzCJ7TPXaHqjh3Q16EMMajoOc9-AIgnV__rVp4Vy7Xhb5Zi78jI6Apwxw0rPJy
+      Key quote: 随即，阵地上传来刺耳的轰鸣声，一枚枚火箭弹拖着尾焰直刺苍穹。
+    - ATP 7-100.3: Chinese Tactics, US Department of the Army (hosted by Australian Army Research Centre), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3jA-l0UMfzjzBwOJt5oAywQ98VoP_bZzgCMBK1yRVHQxFr8J7CDRQbE7u6oZ_H1av2WT_lOX3pVvhuav9hkxaH9lGJ4RO8o01GuHz_sfdFVPWJ4vIMhNjSP8Ya_6yfQPQ2f2BTPFOc7LgOWIK9qjLYjtKkt17u3V4q3Zz
+      Key quote: The PHL-11 is the new wheeled variant, and the PHZ-11 as the tracked.
+    - PHL-11 Chinese 122mm Multiple Launch Rocket System (MLRS), US Army TRADOC ODIN (army.mil), undated, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWr8ZX2MSu7gG6dk0keb-W_h2v_RNcnsP7o8Pvh1xQc72jr1X_rhwR_rB9Hrgx8celXnuOitvNPK5TRehN1HE--N4s-3Xx41l-oVJL4O5qn1zDCLcU8EIw2JWDG7b6MVxkRQ==
+      Key quote: PHL-11 Chinese 122mm Multiple Launch Rocket System (MLRS)
+
+---
+Entry 3
+
+1. Title: Guided Penetrating, Thermobaric and Top-Attack Artillery Munitions
+2. Area: Ammunition and Effects
+3. Section: Equipment
+4. Force: People's Liberation Army Ground Force (PLAGF)
+5. Echelon: Brigade
+6. What: Beyond standard high-explosive and cluster rounds, PLA artillery brigades employ mixed salvos of guided penetrating, fragmentation, and thermobaric rockets alongside sensor-fuzed top-attack submunitions and extended-range tactical missiles. This ammunition mix lets artillery units match warhead effects to bunkers, armour, and deep theatre targets.
+7. How:
+   1. During long-range Gobi desert live-fire drills, PLA artillery brigades fire mixed salvos of long-range guided penetrating rockets, high-explosive fragmentation rockets, and thermobaric (fuel-air) rockets from separate firing positions onto assigned targets.
+   2. PLA commentary describes parachute-retarded terminal-sensitive submunitions (末敏弹) delivered by rockets, shells, or missiles that scan spirally and fire explosively formed penetrators through the top armour of armoured formations.
+   3. For deeper targets, the PHL-191 (PHL-16) fires guided rockets out to 350 km and Reported: Fire Dragon 480 tactical ballistic missiles out to a reported 500 km.
+   4. Reported: Chinese state media have also claimed that PHL-03 300mm rockets can engage moving maritime targets at 100 km.
+8. Why: Mixing penetrating, thermobaric, and top-attack warheads lets PLA artillery defeat hardened fortifications and dispersed armour without expending theatre ballistic missiles on every target.
+9. Compare with the US: The US Army fields GMLRS unitary and alternative warheads, PrSM missiles, and 155mm BONUS/SADARM-class top-attack concepts, but does not field thermobaric artillery rockets.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - 《炮兵旅万里机动远程火力群戈壁精准打击太壮观》 (Artillery Brigade Ten-Thousand-Li Manoeuvre: Long-Range Fire Group Precision Strike in the Gobi), China Military Online (81.cn), 2018, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcdkFuFsJfTnzFpxNfxhIt6qOqoP75IALEOj__g132EjMMHKZdrbsEpBx_tzv1k1YjJrWcBvdr8kuy_RNBvaCcLCWwAh422j1ZHKnq5Z1Pk8bxJH1t5KjNccBKFHZckPnsEFdiTCr1_Ee_K4=
+      Key quote: 数分钟后，火炮轰鸣，数十枚远程制导侵彻弹、杀爆弹和云爆弹从不同发射阵地扑向‘敌’阵，‘敌’目标成功被摧毁。
+    - 《说长论短话“末敏”：谈谈末敏弹的优长与局限》 (Weighing the Pros and Cons of Terminal-Sensitive Munitions: Strengths and Limits), PLA Daily / China Military Online (81.cn), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjW6VNC7dWvzpt90SVpewvbkK_w1ga86XUgVeP3ejxoDSMlH8Y3C5mZqht3Y3S9QoLby-TLDpXOQ0mOIJUP-xMwy-Lggyf_C0pG-eCWVrZaExkxcGSFpcquF4INRUe
+      Key quote: 末敏弹最擅长的是攻击顶部装甲，无论是用导弹、火箭弹、炮弹发射还是由布撒器布放，从天而降的优势都使它更易于攻击装甲集群的这一‘命门’。
+    - The Emergence of an Air and Space Superpower: China's Continuing Revolutions, Air University (Wild Blue Yonder, af.edu), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuXrt8_hLcHL-ZLnevLfHg8M2L_LJ0zEowpcCEwNIYMesKF6JGBB-XhCLxQUeg7ER4ic_0gU4rb1xr65VIPuPqEPpbmVRa8UXhH4Odi0cFeeYJAGZOFHHtsnWkgwhotWktcU7-w56IQLq7vS6O9OZetm6grsQ2_RMfrk53fOWR0gPkuIE9aQ4f5YpCDRMnbaY9SSiLqU57FL7e83IPajoQGEBKsWCwepPlhfVT9pajDZeiUNjdXs4hIB3lpg-c5ICBY3V7fZAheepdli8_d-MIkCZXnw==
+      Key quote: In addition, the PLA has recently started deploying another MLRS system, the PHL-16 or PCL-191, which can launch rockets with a range of up to 350 km, which would put most or all targets on the west coast of Taiwan within range, or Fire Dragon 480 TBMs with a reported maximum range of up to 500 km, which would put the entire island within range.
+
+---
+Entry 4
+
+1. Title: Brigade Artillery Reconnaissance Teams and Man-Portable Spotting Radars
+2. Area: Target Acquisition
+3. Section: TTPs
+4. Force: People's Liberation Army Ground Force (PLAGF)
+5. Echelon: Battalion
+6. What: Below the group army's SLC-2 counter-battery radars and KVD002 drones, combined arms brigade artillery battalions rely on organic artillery reconnaissance specialists and man-portable battlefield radars to locate targets and adjust fire. These teams retain rapid mental and manual calculation skills alongside electronic sensors.
+7. How:
+   1. Artillery reconnaissance soldiers in combined arms brigade artillery battalions drill rapid mental arithmetic and manual plotting tools so they can compute fire corrections in seconds when automated links are unavailable.
+   2. Frontline units employ man-portable mini radars designed to travel with dismounted or light-vehicle teams and feed target location and fire-adjustment data directly to supporting artillery.
+   3. Larger dedicated counter-battery (artillery reconnaissance and fire-adjustment) radars track incoming projectiles to locate enemy firing positions and cue counter-fire.
+   4. Passive acoustic sound-ranging methods remain documented in PLA professional literature as a non-emitting supplement to active radar.
+8. Why: Active heavy radars and large drones are prime targets for enemy electronic warfare and air defence. Keeping lightweight portable radars and mathematically drilled forward scouts at battalion level preserves target acquisition under contested conditions.
+9. Compare with the US: US Army brigade combat teams use Forward Observers (Fire Support Specialists, MOS 13F) and lightweight AN/TPQ-50 counter-fire radars, though manual plotting is concentrated in Fire Direction Centres rather than forward observer teams.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - 《想要火炮打击又快又准?这群士兵竟练出了"最强大脑"》 (How Do Artillery Strikes Become Fast and Accurate? These Soldiers Trained 'Super Brains'), PLA Daily / China Military Online (81.cn), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEWM8aoP1kFZAyyXoQdcYkUq64ojI0wgME9ItFVvNU6EYV2WwHFP7nzI9qBePgWkPW07oU3zDyxIGqZIqqT1VmqzhRgaNkJ6i0iM31o_tGR6TDm5-vdOvbuQ3OmKA=
+      Key quote: 战场上，只有具备较高的数字敏感度，才能在最短时间计算出修正量。所以我们要通过平时练习，把数字敏感度练到极致。
+    - 《单兵可携行、适装多平台！走近灵活的一线“哨兵”迷你雷达》 (Man-Portable and Multi-Platform Compatible: A Closer Look at Agile Frontline 'Sentry' Mini Radars), PLA Daily / China Military Online (81.cn), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8qMh8Gug7i48Ky81j-UWSGpXPBnssmR07I_RtyTLAiN_vhxTzNG-c4khY8pdc-6XQUH9xJ2aN9k53OiXIYIOia3hqtuDlvev2w4U_7u7SndTQ-GaNp8GKVoZHhaqU
+      Key quote: 便携式雷达最初的设计目标，是以其便捷机动的特点为己方炮兵提供目标信息。
+    - 《战神“克星”在进化——反炮兵雷达的过去、现在和将来》 (The Evolution of the 'God of War's Nemesis': Past, Present and Future of Counter-Battery Radar), PLA Daily / China Military Online (81.cn), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpOGTFgN-lE56_vYnVWAVkd9T3Usbcw3NqQ1LAsPx3B0vPIjS9WD7UTePBsiS0ATqXCwqFfRnPs9rBxH7EzCWG1M2np9_q8Lnp6-JyzU0pna9rAN2H_2ll3HLNWC89
+      Key quote: 反炮兵雷达，是炮兵侦察校射雷达的通俗叫法，主要用于探测敌方炮兵阵地，为己方实施火力压制提供引导。
+
+---
+Entry 5
+
+1. Title: Extreme-Range Plateau Gunnery and Manual Fallback Under Navigation Disruption
+2. Area: Technical Fire Direction and Gunnery
+3. Section: Training
+4. Force: People's Liberation Army Ground Force (PLAGF)
+5. Echelon: Battery
+6. What: PLA artillery training has shifted from shooting at optimal handbook ranges toward live firing beyond nominal equipment range limits at high altitude and executing manual coordinate fallback when automated navigation updates fail. This training prepares crews for thin plateau air and contested electromagnetic environments.
+7. How:
+   1. Xizang Military District artillery brigades moved away from placing live-fire targets inside optimal engagement zones, where modern fire-control systems routinely achieved first-round hits, and began firing at extreme ranges to map ballistic limits.
+   2. Batteries test equipment repeatedly under high-altitude cold and complex electromagnetic conditions to build firing methods against distant and fast-moving targets beyond theoretical handbook range.
+   3. In rocket artillery drills reported in December 2025, crews diagnosed an error caused by automated navigation updates and switched immediately to manual fixed-coordinate entry to zero out firing-data error and score a first-round hit.
+   4. Crews record non-standard environmental and ballistic correction data across repeated plateau deployments to refine local firing tables.
+8. Why: Thin air at 4,000 to 5,000 metres alters projectile drag and range, while satellite navigation jamming can corrupt automated fire-control solutions. Drilling manual fallback prevents modern digital artillery from becoming unusable when electronic aids degrade.
+9. Compare with the US: US Army artillery batteries similarly certify crews on degraded-mode manual gunnery (using M2A2 aiming circles, graphical firing tables, and manual fire direction) alongside automated AFATDS operations.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - 《军营观察丨让“每一公里”都向胜战延伸》 (Barracks Observation: Extending 'Every Kilometre' Toward Combat Victory), PLA Daily / China Military Online (81.cn), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFS5cBoRvvG4bD0hXIlRhWNkt48AzZbi-9x1YylHydFuuDBee_Ji1oOVVREfv3laoa5AH2y3gCeHdHrVMB6snPJeFyu3gQ8dlhV0OeQvuuT0m70LGntUKuyG0=
+      Key quote: “切换手动输入固定坐标！”指令下达。当修正后的诸元再次上报，电台里终于传来“误差为零”的消息。
+    - 《目标超出装备理论射距，他们又该如何打出“满堂彩”？》 (When Targets Exceed Theoretical Range, How Do They Score a Full Hit?), China Military Online (81.cn), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI4jVDxDmrE-3OF0q5oAXkxG4Sc01CJ3wMGP4S0MEqiyejKgPj28fbn7O317f20Rz_8u2v5SRGsZZJ9zSII5LPYtY51_uLp_PKrS09LbUxna9HZm1eu_zeYmKYo1BY
+      Key quote: 他们反复测试新装备在高原高寒、复杂电磁环境等多种因素影响下的战斗性能，摸索出该型装备在高海拔、远距离、大速度条件下对多型目标射击的管用招法，取得一批实用成果。
+    - 《西藏军区某旅深挖装备最大潜能，极限射击“一剑封喉”》 (A Xizang Military District Brigade Taps Maximum Equipment Potential with Extreme-Range Firing), China Military Online (81.cn), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoNtienNJP6cHJFJkFvoiuNGBywtB3c51l8pK8sfDlFZaHAyy-NfraaKhZmwsd7bIKBy6f92nPs7IFfjjdvBVGpBFne7YCAZF76RdQgdpP-b00I8Qf1NsLwnY_Mk0=
+      Key quote: 该旅过去组织实弹射击，目标大多设于最佳火力打击距离，新型装备“首发命中、发发命中”不是难事。
+
+---
+Entry 6
+
+1. Title: Decoy Firing Positions and Dispersed Gun Squad Employment
+2. Area: Counter-Fire and Force Protection
+3. Section: Lessons
+4. Force: People's Liberation Army Ground Force (PLAGF)
+5. Echelon: Brigade
+6. What: PLA artillery brigades combine rapid displacement with deliberate decoy emplacement on vacated firing positions and wide dispersion of individual gun squads at reserve positions. These procedures reflect lessons from transparent battlefields where massed batteries attract immediate counter-fire.
+7. How:
+   1. Immediately after destroying a priority target, the commander orders the artillery detachment to displace to a reserve firing position once exposure is assumed.
+   2. A small team stays briefly behind to erect decoy targets on the vacated firing position before enemy counter-battery fire strikes the abandoned site.
+   3. Upon reaching the reserve area, the command post disperses individual gun squads rather than co-locating the battery, then coordinates massed fire digitally from separate points.
+   4. US Army doctrine manuals on PLA tactics note that PLA commanders pair mobile firepower assault with hardening and deception to preserve artillery survivability.
+8. Why: Modern counter-battery radars and drones compress enemy counter-fire response times to minutes. Drawing enemy munitions onto decoys while splitting real guns into single-piece positions reduces battery losses without sacrificing volume of fire.
+9. Compare with the US: US Army artillery doctrine similarly emphasises survivability moves after fire missions and dispersed platoon or single-gun firing points, though formal decoy emplacement teams are less common at battery level.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - 《第74集团军某旅推动训练转型升级——锻造攻防兼备的“火力铁拳”》 (A 74th Group Army Brigade Drives Training Transformation: Forging an Offensive and Defensive 'Firepower Iron Fist'), PLA Daily / China Military Online (81.cn), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw3yvuckofUNXwmxyPyGb468pK1QNFmHBgbCzXECpUx4VkEGm_QQs9ZUui15x-Sho0eGqPZtEI-Lgv3HRKba5v-0ru4QLMGo9hqbfOg8wTSWkMUW_9YUOQnlZA4Ns=
+      Key quote: “阵地位置已经暴露，迅速转移！”重点目标被成功“摧毁”后，指挥员丝毫不敢松懈，即刻命令炮兵分队向预备阵地转移，并组织少量官兵在原阵地设置一批假目标。果不其然，炮兵分队刚转移，原阵地就遭“敌”火力打击。
+    - ATP 7-100.3: Chinese Tactics, US Department of the Army (hosted by Australian Army Research Centre), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsYW7lVsO6es0AN_0f2ZPhl-LGaC3FpXynC3qO5bgdijciMy8O4Pr9Xq1ebX0af0649NwnU3E55ICJuZJ83NljuggejsZbd7_BdFA7f0QOXnOofi-jMNpHv9t7TfPp4Zb6Lgr6dhWoHm5CA0enyKVVrdDP9rnD8F361Y60
+      Key quote: Commanders may employ mobile artillery in the firepower assault role or may rely on hardening or deception to protect their artillery force.
+
+
+TASK B: WHAT CHANGED SINCE 1 DECEMBER 2026
+
+New or changed equipment
+- No change found. (Note: Airshow China 2026 in Zhuhai opens on 7 December 2026; pre-show press previews of planned exhibits are excluded.)
+
+Organisation
+- 2026-12-01 — Official PLA media profiled the Army Branches University Artillery and Air Defense NCO School (陆军兵种大学炮兵防空兵军士学院) in Shenyang, Liaoning, confirming that the former PLA Academy of Artillery and Air Defense NCO School now operates as an internal NCO school under the newly established Army Branches University. It trains artillery and air-defence equipment NCOs for combined arms, artillery, and air-defence units.
+  Updates existing entry: Technical Fire Direction and Gunnery — From the Academy of Artillery and Air Defense to an Army Branches University.
+  Source: 《强军进行时·军士院校巡礼丨逐梦强军路，我们等你来》 (Strong Military in Progress · NCO Schools Tour: Chasing the Dream of a Strong Military, We Are Waiting for You), PLA Daily / Ministry of National Defense (mod.gov.cn), 1 December 2026 (timestamped 2026-12-01 on 81.cn), https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7ms3IUSB7N-xb_NgHEemshnNgDJXR9fjiOnHzmtpgOZI9wXDrdy0WbevFS_llG5vo7-lWdU9LmzP1kWP6cdjZK6_smqM8GOlzbHduZVnNvzP2YDzCktFqbC0RDkRozbIifjWVr4ymcw== and https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtdGdLG2RI6DtCFvXEo-fb0YXW_Rlx84LRvtoOtys9y61HLFVU0ABPznAeSPik-gpxB76Ba4uCX_oQ1A4ENcZhnxO02XYq3pDgTZKf95joXT6s_2DwJeP15CDs6E1LP0yy5m9Eq9slMcg=
+  Key quote: 陆军兵种大学炮兵防空兵军士学院是陆军兵种大学内设军士院校，主要面向陆军合成部队和炮兵、防空兵部队培养炮兵、防空兵装备作战运用军士，是高层次专业技能军士人才培养基地、高水平军事科学技术创新基地、高效益服务陆军战斗力建设基地。
+
+Doctrine, training and schools
+- 2026-12-01 — The official profile of the Army Branches University Artillery and Air Defense NCO School published its current training scope: 2 associate-to-bachelor programmes and 10 specialist enrolment programmes covering 99 training tracks in artillery and air-defence equipment employment and combat support, with more than 18,000 NCOs trained to date.
+  Updates existing entry: Technical Fire Direction and Gunnery — From the Academy of Artillery and Air Defense to an Army Branches University.
+  Source: 《强军进行时·军士院校巡礼丨逐梦强军路，我们等你来》 (Strong Military in Progress · NCO Schools Tour: Chasing the Dream of a Strong Military, We Are Waiting for You), PLA Daily / Ministry of National Defense (mod.gov.cn), 1 December 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7ms3IUSB7N-xb_NgHEemshnNgDJXR9fjiOnHzmtpgOZI9wXDrdy0WbevFS_llG5vo7-lWdU9LmzP1kWP6cdjZK6_smqM8GOlzbHduZVnNvzP2YDzCktFqbC0RDkRozbIifjWVr4ymcw==
+  Key quote: 学院位于辽宁沈阳，办学基础扎实，教学条件优越，育人成果丰硕，主要承担军士职业技术教育、晋升培训、岗前培训和定向培养军士培训任务，开设2个专升本、10个专科招生专业，涵盖炮兵防空兵装备运用、作战保障等99个培训方向。
+
+- 2026-12-01 — China Military Online published a doctrinal commentary by Wang Guangming describing a cross-domain sensor-to-shooter loop in which electromagnetic spectrum monitoring detects and locates jammers targeting friendly satellites and passes target coordinates directly to artillery for fire strikes.
+  Updates existing entry: Digital Fires and Targeting — From Strategic Support Force to Information Support Force: The Integrated Command Platform.
+  Source: 《科技前沿丨电磁攻防重塑未来战场作战形态》 (Science and Technology Frontier: Electromagnetic Offence and Defence Reshaping Future Battlefield Combat Forms), Wang Guangming, China Military Online (81.cn), 1 December 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7RvYXSq8OGFsp7YSnPnkew9isOqbMpA8C_lXzA64yReIg17sWrIUEd9sNNWDF94DeKUkUoq8a7YW4Wfp06-P6SXS6l0tfSVPIKDs8OW7R7T--lg4oVt_64qzVJwp1
+  Key quote: 此外，电磁干扰系统还能推动天基侦察、频谱监测、指挥控制与火力打击形成更紧密的跨域作战闭环：电磁设备全天候扫描频谱，探测、定位针对己方卫星的干扰源，随后将定位坐标交由炮兵进行火力打击。
+
+Exercises with a fires element
+- No change found. (Note: The 73rd Group Army PCL-181 live-fire assessment was published on 28 November 2026 and already recorded; the China–Cambodia Golden Dragon-2026 joint exercise running from late November to mid-December 2026 was in its adaptive training phase during 1–3 December 2026 with no reported artillery live-fire during those dates.)
+
+Operations or combat use, and any published lessons
+- 2026-12-01 — China Military Online published a battlefield lesson article citing RUSI reporting on Russian frontline electronic warfare density in Ukraine alongside US disclosures, concluding that contesting electromagnetic dominance has moved ahead of artillery fire strikes as a prerequisite enabling stage rather than a supporting afterthought.
+  Updates existing entry: Loitering Munitions and Armed Drones — The “Living Textbook”: What the PLA Takes from Ukraine.
+  Source: 《科技前沿丨电磁攻防重塑未来战场作战形态》 (Science and Technology Frontier: Electromagnetic Offence and Defence Reshaping Future Battlefield Combat Forms), Wang Guangming, China Military Online (81.cn), 1 December 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7RvYXSq8OGFsp7YSnPnkew9isOqbMpA8C_lXzA64yReIg17sWrIUEd9sNNWDF94DeKUkUoq8a7YW4Wfp06-P6SXS6l0tfSVPIKDs8OW7R7T--lg4oVt_64qzVJwp1
+  Key quote: 在乌克兰战场，俄军已将电磁压制列为火力突击的先决动作，据英国皇家联合军种研究所调查显示，俄军在前线密集部署电子战系统，密度已创现代战争之最。两个战场的相似走向，折射出作战样式的嬗变：制电磁权的争夺，已前移到火力打击之前，成为实现联合作战的先导环节。
+
+
+TASK C: FILL THE GAPS
+
+Sustainment (2 new entries)
+
+---
+Entry 1
+
+1. Title: Containerised Rocket Pod Reloading and Multi-Role Transloader Crews
+2. Area: Sustainment
+3. Section: Equipment
+4. Force: People's Liberation Army Ground Force (PLAGF)
+5. Echelon: Battalion
+6. What: Fielding modular containerised rocket launchers has cut PLA long-range rocket reloading times to under one-tenth of legacy single-tube loading. At the same time, containerised transloader vehicles have forced PLA rocket battalions to retrain drivers into multi-role crane and docking operators who can reload at night under emission control.
+7. How:
+   1. Containerised launch-and-storage pods replace tube-by-tube manual loading, letting a transloader vehicle swap complete rocket packs in a fraction of the legacy turnaround time.
+   2. A PLA Daily profile of a newly converted long-range containerised rocket battalion reported that integrated equipment cut ammunition loading time to no more than one-tenth of the previous standard.
+   3. In a 74th Group Army long-range rocket battalion, drivers who previously specialised only in vehicle operation had to qualify on crane hoisting and pod-docking procedures.
+   4. Crews drill night-time pod hoisting under strict radio silence, using whistle codes and hand flags to guide crane alignment while battalion commanders time each squad.
+8. Why: Rapid reloading directly governs sustained rate of fire and survivability, because launcher and transloader vehicles are most vulnerable while parked together to replenish ammunition.
+9. Compare with the US: US Army M270 MLRS and M142 HIMARS launchers have used self-loading six-rocket pods since the 1980s, whereas the PLA only achieved pod-swap reloading across heavy rocket units with the transition from the PHL-03 to the PHL-191.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - 《军营观察丨进阶，向着未来战场亮剑》 (Barracks Observation: Advancing and Drawing the Sword Toward the Future Battlefield), PLA Daily / Ministry of National Defense (mod.gov.cn), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMoZ3J4YGnZ3PaWWg-HPfT9usmBdyx3ZMWUFSQym7bgX2ktGCz43ini6jxd2JGVUhcQaJibKPL_cpH65xQWeAipu5frx4qyt-FdqQ4Xts6wPqIBQor0RJYt3-uHh0CoccIAg==
+      Key quote: 以装填弹药为例，由于装备高度集成，整个过程用时不超过之前的十分之一。
+    - 《一个远程火箭炮营的跨越之旅》 (A Long-Range Rocket Battalion's Leap Forward), PLA Daily / Ministry of National Defense (mod.gov.cn), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zjQGuXXT3M1NaV96Uv8shAN4l-1FRUUl7VfwQtiAjro1ZryLj_pqps3Lu5ZVlWXUVjdQrnQYHTVF5R7tIc4VCOKmTflJXWGbKFegUEitOS3StkX6FuaauG98mRSjKncJarhb
+      Key quote: 装备的改变要求潘海龙所在的驾驶岗位由“一专”走向“多能”——不但需要精湛的驾驶技术，还需掌握吊装操作、对接装填等技能，这让专精于驾驶技术的他一时难以适应。
+
+---
+Entry 2
+
+1. Title: Modular Field Maintenance and Mobile Repair Shelters for Fires Units
+2. Area: Sustainment
+3. Section: Forces
+4. Force: People's Liberation Army Ground Force (PLAGF)
+5. Echelon: Regiment
+6. What: PLA artillery and combined arms units rely on mobile repair shelters (修理方舱) and modular logistics-and-equipment support detachments to keep combat vehicles and guns operational in the field. Command upgrades now let battalion commanders send digital repair tasks directly to mobile maintenance teams during manoeuvre.
+7. How:
+   1. During plateau field exercises in the Xinjiang Military District, battalion commanders transmit breakdown repair orders directly from vehicle-mounted command information systems to mobile repair shelters, prompting repair technicians to deploy forward.
+   2. In joint and field exercises, PLA units group fuel, ammunition, repair, and field messing into modular logistics-and-equipment support teams paired point-to-point with firing units.
+   3. Junior repair soldiers transitioning from military schools still face practical gaps in emergency roadside recovery and fault diagnosis, requiring NCO-led field drills to build proficiency.
+   4. RAND research notes that sustaining the PLA's rapid equipment modernisation depends heavily on reforming its underlying maintenance management processes and systems.
+8. Why: Modern self-propelled howitzers, digital fire-control computers, and heavy rocket chassis fail quickly under rough terrain and plateau cold. Forward modular repair keeps guns on the firing line rather than sidelined awaiting rear-depot recovery.
+9. Compare with the US: US Army Field Maintenance Teams attached from Forward Support Companies similarly provide forward contact-truck repair to artillery batteries, backed by standard two-level (field and sustainment) maintenance doctrine.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - 《新疆军区某团：指令一键直达末端，系统升级畅通指挥链路》 (A Xinjiang Military District Regiment: One-Click Commands to the Tactical Edge, System Upgrades Clear the Command Link), PLA Daily / China Military Online (81.cn), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE89oLIUMG10lW1qdyPBDlm2KhZgYWSwtz3ace9qhANpCjnqx-l0b5l9KrKrQ6eP8GIAiVRphUKLRIWiMz8I6CQtJfWCeA_TyZxpqzda0P4Vkair8gRe1YtmuaN1GM=
+      Key quote: 面对突发特情，营长邵天帅运用车载指挥信息系统向修理方舱下达维修指令，维修技师何安林迅疾带队前出，完成抢修。
+    - 《模块编组，后装保障无缝对接》 (Modular Grouping for Seamless Logistics and Equipment Support), Ministry of National Defense (mod.gov.cn), 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiHkMWXdL6elQ76ccGcPUXmd_nVd7OaaHezRX2T741rRUFD_vU9IEmzOORCUQFAQmZUyGgv_0qxg5n9emDcBxppW4nR4E6JScQpeZIriyDr78o25Yiz02WdlLWYqQ6ewH2bvX0IU0=
+      Key quote: 在联演联训现场，后装保障模块与各火力单元无缝对接、点对点精准保障，确保主战分队油满、弹足，保持良好临战状态。
+    - Kicking the Tires? The People’s Liberation Army’s Approach to Maintenance Management, Joslyn Fleming, Cristina L. Garafola, Elisa Yoshiara, Sale Lilly, and Alexis Dale-Huang, RAND Corporation (rand.org), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6EUzGHiTs3Gx4jk_i_e10MltfZjhJwuTrN9dIcXdv-aq75YIqpKBh8OjTnXVdNhTF16Kwq8kXZcYGfAayh1L-3rrd3Vrg15KbKETPjeOfIvW29_mHRz5SARtq4YenKrtdH6waBxlklntaehZYFh4=
+      Key quote: The People’s Liberation Army’s (PLA’s) growing ability to project and sustain power will rely on its logistics capabilities, systems, and processes. Understanding the PLA’s approach to maintenance management is essential for assessing the PLA’s ability to sustain a modernized force.
+
+
+TASK D: STRENGTHEN THE EVIDENCE
+
+Entry: Selective Learning: The Limits of PLA Adaptation
+
+Assessment: Confirmed by two 2026 research institute studies (ISW and CSIS). Both confirm that while Chinese military analysts absorb foreign battlefield techniques quickly—picking up new tactics within an average of four months—PLA adaptation is constrained by two structural limits:
+1. Doctrinal and industrial filtering (ISW, April 2026): Pre-existing PLA concepts of future war and sunk investments in AI-enabled swarms and large reconnaissance drones skew the lessons drawn from Ukraine and the Middle East, creating institutional inertia that can cause the PLA to downplay or miss attritional battlefield realities.
+2. Centralised command and lack of wartime feedback (CSIS, October 2026): Turning analytical takeaways into hardware, training, and force structure takes a year or more, and a centralised approval system cannot replicate the decentralised frontline improvisation loop forged under real combat pressure.
+
+Supporting sources:
+- Lessons-learned with Chinese Characteristics: Understanding the Limits of PLA Efforts to Adapt to Contemporary Warfare, Institute for the Study of War (understandingwar.org), April 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNCFv7_VHrFFMcyTES45f2-fAlgyuBoEYFer3r011SXNXU74r3H82yQlZh9EgfQF0vFE2SrTgwHrYGgktPabI1l7-TizQhYcER48W3SVd6R5Oz9JmkjF1vNVrnzoUNYFa-INCvQMlajs4jpD2E3pj2KzDn34f8ArOOyj1azOjPulxYCF0L7U-LUegRrofvxcYC2So0-nSAmturHarM4VlK9fXSGKeNQeJV1DIPRMz_7M65mBqRbBQj6IaguqCPF6J8tdBDRND9vG8RxvDAj32tXzVPpM4zD3s32IiV-rARFQ==
+  Key quote: The People's Liberation Army (PLA)'s process of learning lessons from contemporary conflicts in Ukraine and the Middle East is being shaped by its pre-existing conceptions about the future of warfare and pre-existing defense production programs. The PLA's long-standing intellectual and financial investments in AI-enabled swarm technology and large, sophisticated reconnaissance drones, in particular, are likely skewing the lessons it draws from conflicts in Ukraine and the Middle East.
+- Learning Without Bleeding: China’s Lessons from the Russia-Ukraine Drone War, Lilly Min-Chen Lee and Kateryna Bondar, Center for Strategic and International Studies (csis.org), October 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxLgBA1-mtqGRXRvvIy92EjQhaawHllWbCJeDq7AnmUGNY5d6pp3nAJLaFGL3r4WVdnok2J-wNcF6mDt2x6VorXcPMHidnMY9RoFCDyywJSxxJnUG3QrIQQpuzdjDKHsVubb_8lyIjlUcgef9qQZJwPw12VcJ0_Cay8nRc4leiZgAOytkkXr0EOq-c9X_75i_PPP49FQ==
+  Key quote: Despite the Chinese system's advantages, there are limits to Chinese adaptation, centering on the frontline feedback loop. A military built on centralized approval, however, cannot create decentralized improvisation by command.
+
+
+CORRECTIONS
+
+- Technical Fire Direction and Gunnery — From the Academy of Artillery and Air Defense to an Army Branches University: Update to note that as of 1 December 2026, official PLA reporting confirms that the former Academy of Artillery and Air Defense NCO School in Shenyang, Liaoning now operates as an internal school of the Army Branches University under the name Army Branches University Artillery and Air Defense NCO School (陆军兵种大学炮兵防空兵军士学院), running 2 associate-to-bachelor and 10 specialist programmes across 99 training tracks.
+  Source: 《强军进行时·军士院校巡礼丨逐梦强军路，我们等你来》 (Strong Military in Progress · NCO Schools Tour: Chasing the Dream of a Strong Military, We Are Waiting for You), PLA Daily / Ministry of National Defense (mod.gov.cn), 1 December 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7ms3IUSB7N-xb_NgHEemshnNgDJXR9fjiOnHzmtpgOZI9wXDrdy0WbevFS_llG5vo7-lWdU9LmzP1kWP6cdjZK6_smqM8GOlzbHduZVnNvzP2YDzCktFqbC0RDkRozbIifjWVr4ymcw==
+  Key quote: 陆军兵种大学炮兵防空兵军士学院是陆军兵种大学内设军士院校，主要面向陆军合成部队和炮兵、防空兵部队培养炮兵、防空兵装备作战运用军士，是高层次专业技能军士人才培养基地、高水平军事科学技术创新基地、高效益服务陆军战斗力建设基地。

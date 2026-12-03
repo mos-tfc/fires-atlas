@@ -1,0 +1,238 @@
+TASK A: LEVEL-UP
+
+---
+Entry 1
+
+1. Title: Organic Fire Support Companies in Rapid Deployment Regiments
+2. Area: Liaison and Fire Support Integration
+3. Section: Forces
+4. Force: Japan Ground Self-Defense Force (JGSDF)
+5. Echelon: Regiment
+6. What: Each JGSDF Rapid Deployment Regiment holds an organic Fire Support Company combining 120mm RT mortars with a counter-mortar radar. This embeds indirect fire and target-location links inside the manoeuvre regiment.
+7. How:
+   1. The Fire Support Company provides direct indirect-fire support from rear positions to the regiment's front-line manoeuvre companies.
+   2. The company equips with 120mm RT towed heavy mortars, matching the firepower of legacy heavy mortar companies.
+   3. An organic counter-mortar radar tracks enemy mortar trajectories to locate opposing firing positions for counter-fire.
+   4. Live-fire training links three elements: the fire direction section, the firing platoons, and forward observer and fire-guidance teams.
+   5. Live drills at ranges such as Kamifurano focus on improving target-location accuracy and engagement speed across this three-part chain.
+8. Why: Consolidating divisional field artillery up to regional armies left manoeuvre regiments needing immediate organic indirect fire. Putting mortars, radar and observer links under one regimental commander shortens the sensor-to-shooter loop during rapid deployments.
+9. Compare with the US: US Army Stryker and Infantry Brigade Combat Teams separate tube artillery into a brigade field artillery battalion and place heavy mortars in battalion mortar platoons, whereas JGSDF Rapid Deployment Regiments group 120mm mortars and counter-mortar radar in a regimental Fire Support Company.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - 防衛省・自衛隊の『用語集』 (Ministry of Defense and Self-Defense Forces Glossary), Ministry of Defense (mod.go.jp), year not stated, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB07qSbMeksEZ4-YZslUcWy1HxkxdN7J28X8cP8MwfxKt8u2mOFzkq23OS1Y4SIkhbyd-VPzIOqrFZo2hEIGEJUncT4BjcbIUhUJ2-rpe0_QazLciP2OAnkZ5_kNnFaKae67Ub4B-HIAU=
+     Key quote: 敵が発射した迫撃砲の弾道から、迫撃砲の位置を測定する対迫撃レーダー装置を装備し、高い射撃能力を有する。また重迫撃砲中隊と同様に、120mm迫撃砲RTを装備。
+   - 第718号 (Camp Bihoro Official Site, Issue 718), Japan Ground Self-Defense Force / Ministry of Defense (mod.go.jp), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG1qm0joSKKkmZZdzR-pd3rFzZ0_BZ26xtZ3M8-aiB23tKGE7LzAeFZ81sNSfAgqrfKVSpli5gMhfMlSAQeOHS5_kNMabj4ew9iRJOmPPVyCzGZgSk0iST5aiYEE3wIdE1idtA58i02b4__IozCDP7zC2OZX6AjeC5c4pisBg=
+     Key quote: 第６即応機動連隊火力支援中隊は、９月８日から１０日までの間、上富良野演習場において、令和８年度第１回１２０ｍｍ迫撃砲ＲＴ実弾射撃訓練を実施しました。本訓練は、射撃指揮、射撃小隊及び各観測機関の連携を確立して射撃の精度・速度を向上させることを目的とし、射撃の精度向上に資する射撃小隊の射撃設備構築、前進観測班及び火力誘導班の目標位置決定精度及び観測能力の向上を主要演練項目として実施し、大きな成果を得ることができました。
+   - ひがし北海道だより（第236号） (East Hokkaido Newsletter, Issue 236), JGSDF 5th Brigade / Ministry of Defense (mod.go.jp), year not stated, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhAWHBeylCHDmXMJEVqZwKEIkU-P7DsRDKXufkS03eTwsgv8G9ZWv1P5JCuML-A4hw839m70cCP17tSRk8Yb6XQOBs5I7J3pmEVRim_WVMyvg4NqOnk32ak6xWLml1Ew6mrQIuUic4GqLAHXBBqA==
+     Key quote: 各小隊は、射撃指揮班の的確な指揮、前進観測班の正確な観測・測量及び分隊が適切な砲操作による三者連携射撃に思いを込め、一発一発の弾先に努力を結集して、今までの練成成果を遺憾なく発揮し、命中弾を次々と出す等、白熱した競技会となりました。
+
+---
+Entry 2
+
+1. Title: Phasing Out the M270 MLRS by FY2029
+2. Area: Rocket and Missile Artillery
+3. Section: Forces
+4. Force: Japan Ground Self-Defense Force (JGSDF)
+5. Echelon: Brigade
+6. What: Under the 2022 Defense Buildup Program, the JGSDF plans to retire its tracked M270 Multiple Launch Rocket System (MLRS) fleet by FY2029 due to obsolescence. Until then, remaining MLRS battalions continue live-fire training in the Northern and Western Armies.
+7. How:
+   1. The JGSDF introduced the 12-round tracked M270 MLRS in the 1990s, beginning with the 129th Artillery Battalion in the Northern Army's 1st Artillery Brigade.
+   2. The 130th Artillery Battalion in the North Eastern Army disbanded in March 2019 as field artillery units consolidated.
+   3. Three MLRS battalions remained active across the Northern Army (129th and 131st Artillery Battalions under the 1st Artillery Group) and the Western Army (132nd Artillery Battalion under the 2nd Artillery Brigade).
+   4. The December 2022 Defense Buildup Program designated MLRS for decommissioning by FY2029 under equipment optimisation.
+   5. Remaining battalions continue live-fire readiness inspections at ranges such as Yausubetsu while the force shifts rocket and missile investment toward long-range stand-off systems.
+8. Why: Maintaining an ageing 227mm tracked rocket fleet draws funds and personnel away from longer-range stand-off missiles suited to archipelagic defence. Retiring MLRS by FY2029 frees billets and budgets for surface-to-ship missile and gliding projectile units.
+9. Compare with the US: The US Army is modernising its tracked M270A2 fleet with new cabs, fire control and Precision Strike Missiles alongside wheeled HIMARS, whereas Japan plans to retire its M270 fleet without a tracked MLRS replacement.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - 防衛力整備計画について (About the Defense Buildup Program), Ministry of Defense (mod.go.jp), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyCiwWNrTlWNAdnAGDi74Rc361sXW15fvsEgfLUowcc6a8A8wCT7KxqFmwINsG2PpQE0xWdJDG8ggMIDjnytMpiPFyr35AX6p5VAxjdxrDAuLfoZqaKqXFGWuEst_a3OPZfpFhEFwnCbU8MTywIz-BJ0GAAprm5ydJz_fismEz
+     Key quote: 多連装ロケットシステム(MLRS)（陳腐化により2029年度までに用途廃止）
+   - 陸上自衛隊北部方面隊第１特科団WEBSITE １ABPR (JGSDF Northern Army 1st Artillery Brigade Website — History), Japan Ground Self-Defense Force / Ministry of Defense (mod.go.jp), year not stated, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFMD9LvClHGzyD_c8neEWh6dvH-11FPq_a6ExbkZNJDPqlMTLfUBHByXYRE89h5SPC2fQBvlbJIg_xso-OoV2w7lZ_Ywh3RsYIlYrodUfx5aoliCTi0zqcxXLrhkPpzWyHyVVbMukLXxvY
+     Key quote: 第３０２多連装ロケット中隊を増強改編した第１２７特科大隊に新装備である「多連装ロケットシステム（ＭＬＲＳ）」を導入し、第１２９特科大隊を新編しました。長射程のロケット弾を１２発搭載した、多連装ロケット発射機が配備されました。
+   - 陸上自衛隊北部方面隊第１特科団WEBSITE １ABPR (JGSDF Northern Army 1st Artillery Brigade Website — 1st Artillery Group Live-Fire Inspection), Japan Ground Self-Defense Force / Ministry of Defense (mod.go.jp), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEAaGkSkMYq4XZ5eKysAx4MjUCYtjBpf4oFkRwBP0F4RThq6O-nPw9n4Uv9qqenvCwHGo5DPlZ1X39y-OIRGMYPOPj1DHiT4N8bZ1qtR6up0ekCJh_A7Fo4Y2E4f1m6HaEUln8SGLt1-EE5kgeNL7p3MdPBzWy6PVgzn3sdOqVvoZaJBLmiLnAwBMiAUNC-72I5LQTAg8Q
+     Key quote: 第１特科群（群長 伊藤１佐）は、令和２年５月２９日（金）、矢臼別演習場において、ＭＬＲＳ（多連装ロケットシステム）を装備する第１２９特科大隊の実射訓練検閲を実施しました。
+
+---
+Entry 3
+
+1. Title: Domestic Surface-to-Ship Missile Live-Fire Training at Shizunai
+2. Area: Rocket and Missile Artillery
+3. Section: Training
+4. Force: Japan Ground Self-Defense Force (JGSDF)
+5. Echelon: Regiment
+6. What: Since June 2025, the JGSDF has conducted annual domestic live-fire training for Type 88 surface-to-ship missiles at Shizunai Anti-Aircraft Firing Range in Hokkaido. Previously, missile regiments had to travel overseas to US ranges for live firings.
+7. How:
+   1. From 19 to 30 June 2025, the Northern Army's 1st Artillery Brigade held Japan's first domestic annual surface-to-ship missile live-fire exercise at Shizunai.
+   2. From 16 to 25 August 2026, the JGSDF repeated the exercise at regimental scale with the Northern Army's 3rd Surface-to-Ship Missile Regiment and the Western Army's 8th Surface-to-Ship Missile Regiment.
+   3. Participating regiments deploy with tactical movement rather than firing from static test stands.
+   4. Crews rehearse the complete anti-ship kill chain, from target acquisition through command processing to live missile launch against maritime training targets.
+   5. Longer-range stand-off missiles still require overseas ranges due to domestic airspace and maritime safety limits.
+8. Why: Firing inside Japan lets more crews train each year without overseas transport costs and scheduling bottlenecks. It establishes a repeatable domestic baseline for regimental anti-ship missile proficiency.
+9. Compare with the US: US land-based anti-ship missile batteries such as Marine Corps NMESIS units have wide Pacific and continental test ranges available domestically, whereas Japan only opened a domestic coastal firing site for legacy Type 88 missiles in 2025.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - 令和７年度地対艦誘導弾年次射撃訓練（国内）の概要について (Outline of FY2025 Annual Domestic Surface-to-Ship Missile Firing Training), Ground Staff Office / Ministry of Defense (mod.go.jp), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz-Vogoba1lXIqXH0DPZX7NlK2kwQeJxovtQTyDW0RQLHBQAVn2Cv8hI6vFzAilnRktljWxZWtfKRaDhYYAmkze-FT8TJnp9eIFIkDss_TSJ_HYs0M99p0S7tNBMuQ46RdQ-6gUSM2x_s3SBGQzweOqyfOelFKtiU=
+     Key quote: 地対艦ミサイル連隊以下の戦術行動を伴う実射訓練を実施し、地対艦ミサイル部隊の任務遂行能力の向上を図る。
+   - 荒井陸上幕僚長 定例記者会見 (Regular Press Conference by Chief of Staff, JGSDF, Gen. Arai), Ministry of Defense (mod.go.jp), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaevdldIsGYz2KiJIDt9s8LNgIkifgXAMZCjd1qiNC6W30pJ-bDkiWciW_DZq9jHZzp8PYUirrXleWWmyd88TWtHGtBedvB9dCPnm9TqPxd3e8XVtDC7aJbMp0NbIc2zdadRcWVHsTaGBh6eTVpodIpg==
+     Key quote: 陸上自衛隊は、８月１６日から２５日までの間、静内対空射撃場において、北部方面隊第３地対艦ミサイル連隊及び西部方面隊第８地対艦ミサイル連隊が参加する８８式地対艦誘導弾年次射撃訓練を実施をいたします。本訓練は、地対艦ミサイル部隊が連隊規模で参加し、情報収集から目標への射撃に至る一連の行動を実射により演練するものであり、対艦戦闘能力の向上を図るものであります。
+
+---
+Entry 4
+
+1. Title: M31 Unitary Guided Rockets for Multi-Target Precision Fires
+2. Area: Ammunition and Effects
+3. Section: Equipment
+4. Force: Japan Ground Self-Defense Force (JGSDF)
+5. Echelon: Battalion
+6. What: Following Japan's ban on cluster munitions, JGSDF MLRS battalions adopted the M31 Guided Multiple Launch Rocket System (GMLRS) unitary rocket. This changed rocket artillery fire control from unguided area salvos to incremental precision engagements against multiple point targets.
+7. How:
+   1. Each M31 rocket carries a single 200-pound (approximately 90 kg) high-explosive unitary warhead with a range exceeding 70 kilometres.
+   2. Guidance replaces unguided submunition dispersion with point-target accuracy and reduced collateral damage.
+   3. In JGSDF 1st Artillery Brigade competitions, MLRS battalion headquarters, firing battery headquarters and section chiefs train specifically to match M31 characteristics.
+   4. Crews drill incremental fires, processing target data and directing fire against multiple separate targets at the same time rather than saturating one grid square.
+8. Why: Adopting a unitary precision rocket preserved long-range rocket firepower after cluster submunitions were eliminated. It required battalion and battery fire direction centres to handle higher target-data throughput per mission.
+9. Compare with the US: The US Army fires both M31 unitary rockets and M30A1 Alternative Warhead area-effect rockets, whereas Japan relies on M31 unitary rounds for its remaining M270 fleet.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - 陸上自衛隊北部方面隊第１特科団WEBSITE １ABPR（平成29年度第1特科団情報・指揮統制（ＳＳＭ）及び情報・射撃指揮（ＭＬＲＳ）競技会） (JGSDF Northern Army 1st Artillery Brigade Website: FY2017 SSM Intelligence/C2 and MLRS Intelligence/Fire Direction Competition), Japan Ground Self-Defense Force / Ministry of Defense (mod.go.jp), 2017, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOwpSk3sWDACBAaYE8Gu74VltACKT1oJ93kyj7_e_V1oOb0cWI-AZ9LKWayZcb_mPcmCdjO--R29g8N-A7wSzxFheVSWiYfgGTvQ5j9FZKAVqIBLK70As5u0q0OCQi2YPZxssBzi8o0rGE4By9HgpWcmV6nXjaQcpVNUJjwtN7yLk10_UDkYW5m1MeHY5AxPds9hNIzgi_a1AIGUXKKA==
+     Key quote: 情報・射撃指揮（ＭＬＲＳ）競技会には、３コＭＬＲＳ大隊の大隊長以下の大隊本部、射撃中隊本部及び射撃班長が参加し、Ｍ３１弾の特性に応ずる小刻みな火力戦闘（同時複数目標の情報処理と射撃指揮）の練度向上及び新たな戦い方を実現するため、全目標に対する射撃効果を競いました。
+   - Guided Multiple Launch Rocket System/Guided Multiple Launch Rocket System Alternative Warhead (GMLRS/GMLRS AW) Modernized Selected Acquisition Report (MSAR), US Department of Defense / Washington Headquarters Services (whs.mil), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRUQ1T6XGR33rrn-T80iMMdaMyRJr04aN4b69-9lXc-KDBo5KKJXgZ14s6qMKO9cpuzEZZYKJIyCdF-27ufzxG_ofW-1N7celTpAWBV6Mk7oZmttv6XaJBv7cPkOq81rBAYXdiw2t4ZNRk8VOwQ6Oh7sFSpiiuZgqAVxGwmFMq4oja6hdiBT91nearOWwJFqpqf7szlCMVzf5gjzn7SSRPNz3YFdgK_aFgDsCYeB3Me3pAAOUKC58lIeUE0e8lZQ1dmOvpUiCuS2-tMvR2__CUgvoNKsQ=
+     Key quote: The GMLRS Unitary is equipped with a single 200-pound unitary high explosive warhead with a range of 70+ Km to engage point targets with reduced collateral damage.
+
+---
+Entry 5
+
+1. Title: Artillery Meteorological Measurement Systems: JMMQ-M5 and JMMQ-M8
+2. Area: Technical Fire Direction and Gunnery
+3. Section: Equipment
+4. Force: Japan Ground Self-Defense Force (JGSDF)
+5. Echelon: Regiment
+6. What: JGSDF field artillery regiments and battalions operate dedicated mobile meteorological measurement systems, including the JMMQ-M5 and newer JMMQ-M8, to measure atmospheric conditions before firing. These readings feed ballistic corrections into technical fire direction to improve first-round accuracy.
+7. How:
+   1. Artillery meteorological detachments measure atmospheric temperature, humidity and wind direction and speed across the trajectory profile.
+   2. The JMMQ-M5 serves in division and brigade artillery formations such as the 7th Artillery Regiment and 11th Artillery Battalion.
+   3. The Acquisition, Technology & Logistics Agency (ATLA) has procured the successor JMMQ-M8 meteorological measurement system through central procurement notices into 2025.
+   4. Meteorological data is passed into artillery fire direction computations so guns compensate for air density and wind drift on long-range trajectories.
+8. Why: Unguided 155mm projectiles fired at 30 to 40 kilometres drift off target without current upper-air meteorological data. Dedicated artillery meteorological vehicles allow gun units to produce accurate firing data without relying on civilian weather stations.
+9. Compare with the US: US Army field artillery brigades use the AN/TMQ-52 Meteorological Measuring Set-Profiler (MMS-P) to combine satellite and modelled weather data with local sensors, whereas JGSDF field artillery units field dedicated indigenous truck-mounted JMMQ-series meteorological systems.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - 第11特科隊 部隊紹介 (11th Artillery Battalion Unit Introduction), JGSDF 11th Brigade / Ministry of Defense (mod.go.jp), year not stated, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkuNLJqfqJk_xlktyX4W-kPeui-pgYu24AxDGQvnFNbixXBpS6Ov_55UH3w79_Bq0YVznXAK7zq1OxbBmMZyfyGSQuaZKOdibggf9VBBp4G5Bl4OsX9GVVQj6PRTyoCen7hHoGc9SjVfRxZE4Zf8fh1CZPwG2hBIqVmf9g8JEKf_d4GN9EdvvcrvQcDedpSyfL
+     Key quote: 砲撃に際し、各種気象条件を測定する装置であり、大気の温度・湿度・風向などを測定し、射撃の命中精度の向上を行う。
+   - 中央調達に係る公告（訂正公告 第電通－８７７号） (Central Procurement Notice: Amended Notice No. Dentsu-877), Acquisition, Technology & Logistics Agency / Ministry of Defense (mod.go.jp), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8TTIHwkcS9ZuY143wYrTyiTTKHdWh8dDbHxxw9VVK7AywN_UDapt3p8SPL9QS6d33OSqtopkFpvFBR5OMvzmaXQL5C60OC3ExvODWMCBf3fcLYlD7o5_tp3a9_uf31Qmq4Os3vvhxFKx7_krXmRssJEGM3gqQ4hjdEkA3W5CuxHWbj9SFWwgZiVMG
+     Key quote: 品名：気象測定装置ＪＭＭＱ－Ｍ８
+
+---
+Entry 6
+
+1. Title: The Fuji Firepower Review as Live-Fire Education
+2. Area: Technical Fire Direction and Gunnery
+3. Section: Training
+4. Force: Japan Ground Self-Defense Force (JGSDF)
+5. Echelon: Brigade
+6. What: Since FY2023, the JGSDF has closed its annual Fuji Firepower Review at Higashi-Fuji to general public spectators so unit manpower focuses on live-fire gunnery education. The exercise trains GSDF personnel, National Defense Academy cadets and reservists in modern combined-arms fire support.
+7. How:
+   1. On 31 March 2023, the Ground Staff Office ended general public attendance from FY2023 onwards, replacing spectator stands with official livestreams.
+   2. The exercise is divided into daytime and night-time phases to demonstrate fire support across light conditions.
+   3. Instruction splits into two parts: first showing the ballistic characteristics and effects of individual howitzers, mortars and anti-armour weapons, then executing a continuous combined-arms scenario.
+   4. In FY2026 (held on 7 June 2026), the JGSDF maintained the closed educational format for service members, National Defense Academy cadets and reservists, alongside limited invited youth and employment-support partners.
+8. Why: Managing tens of thousands of civilian spectators previously consumed substantial support manpower from Fuji School units. Ending public attendance returned the JGSDF's largest live-fire exercise to its primary role of teaching gunnery effects and combined-arms fire synchronisation.
+9. Compare with the US: The US Army separates public firepower demonstrations from schoolhouse live-fire instruction at Fort Sill, whereas the JGSDF formerly combined both in the Fuji Firepower Review before restricting it to military education in 2023.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - 令和５年度以降の富士総合火力演習について (Regarding the Fuji Firepower Review from FY2023 Onwards), Ground Staff Office / Ministry of Defense (mod.go.jp), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQne1PdEQMsDJiPv0NoX5tpkh4wFdQ5ovveqFBYb3nhYOZnYnlo-IiI3rjnP9YFErnmKjfDdRfnp5N72aUPTT94pfju6DKRMsuC6eBEVJoSmzI7D-PqNglm8xnlGCXDDP1rs1jE4xJ1SkvOacDETboCHuBxga6_0U=
+     Key quote: なお、令和５年度以降の富士総合火力演習につきましては、我が国を取り巻く安全保障環境がますます厳しく複雑になる中、防衛力を抜本的に強化していく必要があることを踏まえ、部隊の人的資源を本来の目的である教育訓練に注力するために一般公開は行わず、例年同様にライブ映像を配信する等により、国民の皆様にご視聴いただくことといたしました。
+   - 令和７年度富士総合火力演習 (FY2025 Fuji Firepower Review), Japan Ground Self-Defense Force / Ministry of Defense (mod.go.jp), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx6_vtBSNpg0ZULB1YhawLQV1CjmXa70QwSCMDDguVNgcxNupi18QH0yiJP3-0V7YzHtJ7bT6xOPRxadBaWlzA9AAgcwD2vquAIghjaiST6vaCVRBHwIPxcsVC9lGO6ZCXyooxtEWyWVNtYIb4WFIxmA==
+     Key quote: 令和７年度の富士総合火力演習は、昼間演習、夜間演習に区分し、各種対戦車火器・各種砲迫火力の特性に係る教育及び諸職種協同による火力戦闘の実相に係る教育に区分し、火力戦闘の実相に係る教育は一連のシナリオで実施しました。
+   - 令和８年度富士総合火力演習について (Regarding the FY2026 Fuji Firepower Review), Ground Staff Office / Ministry of Defense (mod.go.jp), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXBxXX2QOxCYJqyNZMLKRfpa6Pta-D_L8hbkbj3gITZltVUC4iCGQDbn3oa6EIF8aoctDL0hdeUtCfdHO6OoRZPlmKJiB15UiU4UKaVucYkqNHf-Qrm7a7lFb3yU_W9vstX9fGFCc6WZqAjVbZN8ls5IEIlCQg6Q==
+     Key quote: 自衛官、防衛大学校学生、予備自衛官等に対し、現代戦における火力戦闘の実相を教育するために実施いたします。
+
+---
+Entry 7
+
+1. Title: Shoot-and-Scoot Displacement and Hardened Fires Infrastructure
+2. Area: Counter-Fire and Force Protection
+3. Section: Lessons
+4. Force: Japan Ground Self-Defense Force (JGSDF)
+5. Echelon: Theatre
+6. What: Japanese defence planning applies two linked survivability lessons to fires units and their supporting infrastructure: rapid gun displacement to defeat counter-battery fire, and underground hardening, concealment, deception and dispersal for headquarters and munitions sites.
+7. How:
+   1. The Ministry of Defense replaced towed FH70 howitzers with wheeled Type 19 self-propelled howitzers specifically to accelerate firing and position displacement (shoot-and-scoot), alongside road mobility and digital networking.
+   2. Under the 2022 Defense Buildup Program and National Defense Strategy, Japan is moving key headquarters underground, strengthening structures, adding electromagnetic pulse (EMP) protection and duplicating power and water lifelines.
+   3. Munitions storage for stand-off missiles and other ammunition is being expanded and dispersed across the islands to preserve survival against precision strikes.
+   4. National strategy explicitly directs concealment and deception measures for equipment to raise resilience against adversary intelligence and strike networks.
+8. Why: Counter-battery radars, drones and long-range missiles expose static towed guns, surface command posts and concentrated magazines to rapid destruction. Combining mobile wheeled shooters with hardened and dispersed support nodes preserves fire support under sustained attack.
+9. Compare with the US: The US Army retains towed M777A2 and M119A3 howitzers in light formations alongside tracked M109A7s and disperses command posts through mobile tactical operations centres, whereas Japan is phasing out towed 155mm guns in favour of wheeled self-propelled howitzers while investing in underground hardened domestic headquarters and island magazines.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+   - プロジェクト管理対象装備品等の新規選定等について：取得計画の概要（１９式装輪自走１５５ｍｍりゅう弾砲） (New Selection of Project-Managed Equipment: Outline of Acquisition Plan for Type 19 Wheeled 155mm Self-Propelled Howitzer), Ministry of Defense (mod.go.jp), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAU4Rs9d-OftrVlAex7VXcTv-OrdylMX5q9hldX6myHTOka1UA9eTjF4IdGD_dQ3sdDP5HPJWTrQjs3YyxPplhsLmqHmkiVqgmsUEbhZ04_YKNJI-2fSB33_L8gxQW8-Pgg8MNq_Bu9O9rJmiqkSvI4__CgSHqqA==
+     Key quote: 射撃・陣地変換の迅速化、戦略機動性の向上及びネットワーク化を図った装輪自走砲である、１９式装輪自走１５５ｍｍりゅう弾砲を整備する。
+   - 防衛力整備計画 (Defense Buildup Program), Ministry of Defense (mod.go.jp), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFulfK4fmtoxchHKwb7CDaarE88GyAKb2isPsmMlYOzlL2TtMINFnNM-Wz34t4P_XEDAG0tW_dX7OJOtiMEKNICaMUEZMOpUycPFOaATIhGjl72F3ymOICjGWVp8zuJILDkHomSZScYf11EskBAkmGrjKvqHEoKiA==
+     Key quote: 主要な装備品、司令部等を防護し、粘り強く戦う態勢を確保するため、主要司令部等の地下化・構造強化・電磁パルス（ＥＭＰ）攻撃対策、戦闘機用の分散パッド、アラート格納庫のえん体化、ライフライン多重化等を実施する。
+   - 令和5年版防衛白書 (Defense of Japan 2023 — National Defense Strategy extract, Reference 2), Ministry of Defense (mod.go.jp), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqfGeK4MEZOd-maT2GZ4Lq87iuxu1LScRXp5DSfT1MWhPtjVaGckwvldvNW_0gm9YjHk8y9cCSDDC5hSm-69_jq20G8I-W4tx5c_V5Z-lGbdpNOPMd7eE1U52OlPQ_RZN2QzPrnnMN2xk135-SkJX9918ghDGB0tA=
+     Key quote: さらに、装備品の隠ぺい及び欺まん等を図り、抗たん性を向上させる。
+
+---
+TASK B: What changed since 1 December 2026
+
+Period checked: 1 December 2026 to 3 December 2026.
+
+New or changed equipment:
+- 2026-12-03: Type 25 Hypervelocity Gliding Projectile (25式高速滑空弾) launchers and equipment delivered to Camp Kamifurano, Hokkaido, with deployment officially confirmed for 11 December 2026.
+  Summary: Following unloading at Tomakomai Port on 2 December 2026, vehicle-mounted launchers and associated equipment for the Type 25 Hypervelocity Gliding Projectile were transported into JGSDF Camp Kamifurano on 3 December 2026. The Ministry of Defense confirmed on 3 December 2026 that the system will be formally deployed at Camp Kamifurano on 11 December 2026—its first deployment in Hokkaido, following initial fielding at Camp Fuji earlier in 2026. Earlier, on 1 December 2026, Chief of Staff JGSDF Gen. Masayoshi Arai explained in his regular press conference that Camp Kamifurano was selected for its training environment, proximity to cooperating units, existing artillery maintenance infrastructure and site space for forming the new unit.
+  Updates existing entry: Rocket and Missile Artillery — Type 25 Long-Range Missiles and the Glide Projectile.
+  Sources:
+  - 北海道駐屯地に長射程ミサイル 発射装置搬入、１１日に配備 (Long-Range Missile at Hokkaido Camp: Launchers Delivered, Deployment on the 11th), Saitama Shimbun (saitama-np.co.jp), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtH2sqxK6Ik8kYGh93eAE4o1GcSgmbhPcEpJJ31vxXUZuelg0ypt4DSc8kLZqbALmsoOEF5-QK7Xf2KptzFFArRg1JvUD3zDt043eZNTp0p1ds1y_h3bBLRBXQ2yWUWSP7cg==
+    Key quote: 防衛省は３日、政府が『反撃能力』の名称で導入した敵基地攻撃能力の行使を担う陸上自衛隊の長射程ミサイル『２５式高速滑空弾』を１１日に北海道の上富良野駐屯地へ配備すると明らかにした。同省関係者によると、３日に発射装置などを駐屯地へ搬入した。
+  - 【北海道に初配備】長射程ミサイル「25式高速滑空弾」12月3日に陸上自衛隊上富良野駐屯地へ搬入～2日に苫小牧港に陸揚げ『敵基地攻撃能力』有し射程は数百キロ〈北海道〉 (First Deployment in Hokkaido: Long-Range Missile 'Type 25 Hypervelocity Gliding Projectile' Delivered to JGSDF Camp Kamifurano on 3 December — Unloaded at Tomakomai Port on the 2nd), FNN Prime Online / Hokkaido Cultural Broadcasting (fnn.jp), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrmPvmCLi3erNcFtYQm-Quzv8IaLjTFB7vjNEAOJLFAY2jLgzA8PVPH6VrER8n4qP3tREwlMF295KR9O1RnedrSYuAdT7XE1XyolwlxoLkejYIL1nyxe0FBrns
+    Key quote: 上富良野駐屯地に配備されるのは、長射程ミサイル『25式高速滑空弾』で、車両型の発射機からミサイルを発射します。ミサイルの射程は数百キロメートルあり、相手の射程圏外から反撃する『敵基地攻撃能力』があります。
+  - 荒井陸幕長が定例会見 25式高速滑空弾の上富良野配備、「拒否力」、「Defense AI Vision」など（12月1日） (GSDF Chief of Staff Arai Holds Regular Press Conference: Camp Kamifurano Deployment of Type 25 HVGP, 'Denial Capability', 'Defense AI Vision', etc., 1 December), Ikaros / Defense Daily (ikaros.jp), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZql4gQcH3wDTJohzzfqDdl5reKcxZRD5prOZaLGC2xMfJXg0HFoJSIBnJoeki5LYuVlPje9UcjYNpFhusBmOsTkroiMPOgIQy2FrUgF8xbSu5auDUGOhBzFeerZxNQXnIGXStSFU=
+    Key quote: 25式高速滑空弾は、相手方の迎撃が困難な高高度を高速滑空飛翔し、侵攻してきた相手の上陸部隊等の地上目標に対処するためのスタンド・オフ・ミサイルです。
+
+Organisation:
+- No change found. (Note: Press reports on 2 December 2026 described unconfirmed draft plans to reduce authorised JGSDF personnel strength by roughly 10,000 over ten years and merge regional armies; skipped as unconfirmed future plans. The Camp Kamifurano Type 25 HVGP unit activation is scheduled for 11 December 2026.)
+
+Doctrine, training and schools:
+- No change found. (Note: The Ministry of Defense published "Defense AI Vision" on 27 November 2026, before the 1 December 2026 cutoff.)
+
+Exercises with a fires element:
+- No change found. (Note: The bilateral JGSDF–USMC field training exercise at Yausubetsu featuring USMC HIMARS practice firings was announced by the Ground Staff Office on 19 November 2026 and is scheduled for 6–12 December 2026, outside the 1–3 December 2026 window.)
+
+Operations or combat use, and any published lessons:
+- No change found.
+
+---
+TASK C: Key figures
+
+System: Terra B1
+- Type: AI-powered autonomous counter-UAS interceptor drone (domestically produced by Terra Drone Corporation; procured by ATLA under the Interceptor Drone Early Acquisition Program after JMSDF demonstration trials to counter long-range one-way attack drones such as Shahed-type UAVs).
+- Calibre: Not stated (uncrewed aerial interceptor; warhead or kinetic-impact details not disclosed in open sources).
+- Combat weight: Not stated.
+- Crew: Uncrewed aircraft; operated via a Ground Control Station (GCS) PC, control module/software and communication antenna/module; exact ground crew size Not stated.
+- Range by round type: Not stated for Terra B1. Reported: Defence press reports citing the predecessor Terra A1 baseline note a range of 32 km and endurance of 15 minutes, while explicitly stating that Terra B1's own range, payload and unit cost have not been published.
+- Rate of fire: Not stated.
+- Mobility: Reported: Rocket-launched autonomous fixed-wing/streamlined interceptor drone (3D-printed airframe components for rapid mass production). Exact maximum speed for Terra B1 is Not stated; Reported: predecessor Terra A1 maximum speed is 300 km/h.
+- Time into and out of action: Not stated.
+
+Sources for Terra B1:
+- 迎撃ドローン早期取得プログラムに基づく量産調達契約の締結について (Conclusion of Mass-Production Procurement Contract under the Interceptor Drone Early Acquisition Program), Acquisition, Technology & Logistics Agency / Ministry of Defense (mod.go.jp), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZBw_ZPC0sswp5Fvt4uD80Yrgvgswv7B4dAc5C-suffPPHo4T3h21YSy56_ToW_dmFLJ2cBOiMlJDvtaIyk1Cj8RynpZyWiopl4pYOwTY3XPl50JclVoKfAgXfT5zydXvM
+  Key quote: 迎撃ドローン早期取得プログラムの一環として、本年７月１５日から８月６日まで海上自衛隊が企業に委託する形で４つの機種の実証試験を実施し、その結果を踏まえ、本日８月２５日、TerraDrone 株式会社と量産調達契約を締結しました。
+- テラドローン、国産迎撃ドローン「Terra B1」が防衛装備庁の実証試験を単独で通過～採択から国産迎撃ドローンの短期量産・納入フェーズへ前進～ (Terra Drone's Domestic Interceptor Drone 'Terra B1' Solely Passes ATLA Demonstration Trial), Terra Drone Corporation (terra-drone.net), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzT6dL64drC4J1JzfJt42SewP72x2892jKxeK1Ybc8DVRuToYCN1OXeZImRcaCAwr_wVY89QHAb0FkAfxzM4f82y4fIUMMDR4hkshfoPunC1VioQ==
+  Key quote: 実証試験を通過した「Terra B1」は、シャヘド型をはじめとする長射程自爆型UAVへの対処を想定した国産迎撃ドローンです。
+- テラドローン、防衛装備庁が日本初採用した国産・AI自律型迎撃ドローン「Terra B1」の生産・納品を完了 (Terra Drone Completes Production and Delivery of 'Terra B1', Japan's First Domestic AI-Powered Autonomous Interceptor Drone Procured by ATLA), Impress Watch / Drone Journal (impress.co.jp), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-7gSBM2Z-zb1DXKqTjQ7ktJm3c9z54iJgYOjyzgbbwgNDA9UNLwtz6SalWvYAhvOU6dTt0XjqhLIjzfC_yXVsEeNtTlQj_UUjZC0Npph_vRbjdQDDn-SYxqF-ij-8h0Q8lXxex-aEmcgLE7zSdwfv
+  Key quote: AIによる目標識別と自律誘導機能を備えており、国内生産基盤を持つAI自律型迎撃ドローンとして防衛装備庁に日本で初めて採用された機体となります。
+- Japan Taps 3D Printing for Latest Interceptor Drone Fleet, 3D Printing Industry (3dprintingindustry.com), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD2i72IgX8QnhMCG1gEapQ7XxFN-gXTmqCuLlIiIE8z3E2G3nHaO877H3SObVBHkdoKiF-0jjqdJjHk7ELgO26pdxFvU-3j_xtGdqiTsDrQ0iNEfVC_lz4zkpbnk1ByLDoeafFUZRliiBKqwvJ28wIGE0tgV172ZkgDIWeYykoETzuX8RcayvCZH-X6rtoj6AeJsI5y2s6EDpIXQ==
+  Key quote: ATLA selected the Terra B1, a rocket-launched interceptor drone, after a demonstration with Japan's Maritime Self-Defense Forces.
+- Note on Terra A1 baseline figures (300 km/h speed, 32 km range, 15 minutes endurance): Reported via Janes, Japan's Terra Drone wins ATLA contract for UAV interceptor (janes.com), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMHvYkn8ZztQ7J9nTQb7hYdTODzF8deyYWAnHC2BlU9c3jSoVtttyBQjY4MrG9aoN9YruCiORWNh4ibLV1PpJuO1AU6GizEzPf_q8Lhr_8D1sucutdhBlgyt-6sYsX1i54XOoAA6frslxSAz8v4p3m0ntTAFgxEL5ps-GIrp8M6hCggzbUqRqBbHq57RQNcNok-B-TrekSTWJi2n9HfoxoOacpCWcew6UWc6Ucp3hoqVfAwBRr7uDFUA== (No verbatim quote retrieved from the paywalled Janes article; Terra B1's own performance figures remain undisclosed per 3D Printing Industry: "Terra Drone has not published detailed specifications on the B1's range, payload, or unit cost.")
+
+---
+Corrections
+
+None found among the 28 existing entries. (The entry "Rocket and Missile Artillery — Type 25 Long-Range Missiles and the Glide Projectile" requires a routine currency update for the 3 December 2026 Camp Kamifurano delivery recorded under TASK B above.)

@@ -1,0 +1,423 @@
+TASK A: LEVEL-UP
+
+---
+
+1. Title: Artillery Officer and Tactical Staff Training at the National Ground Forces Academy
+2. Area: Liaison and Fire Support Integration
+3. Section: Training
+4. Force: Ground Forces of the Armed Forces of Ukraine (Missile Forces and Artillery)
+5. Echelon: Battery
+6. What: Ukraine trains its regular artillery officers and tactical fire-support staff at the Hetman Petro Sahaidachnyi National Ground Forces Academy (NASV) through revised combat-focused curricula and NATO-aligned L-courses. Almost all instructors now bring direct combat experience into the classroom.
+7. How:
+   1. Officers progress through tactical, operational and strategic professional military education (L-courses), including the L-2 (RVA) tactical command-and-staff course for Missile Forces and Artillery at NASV.
+   2. In 2026, the academy revised its curricula to reduce drill and expand practical live-fire and tactical field training.
+   3. Curricula integrate unmanned aerial vehicles (UAVs), unmanned ground vehicles (UGVs), fire training and combat deployment of missile, artillery and engineer units.
+   4. Serving combat officers, including former brigade commanders, lead academic departments and instruct cadets.
+8. Why: Rapid wartime expansion of artillery units requires officers who can coordinate fire support across brigades and integrate unmanned systems from their first posting. Bringing combat commanders into NASV keeps officer education aligned with battlefield conditions rather than pre-war manuals.
+9. Compare with the US: NASV performs a role comparable to the US Army Field Artillery School at Fort Sill, combining pre-commissioning artillery education with career-level L-courses analogous to the Field Artillery Captain's Career Course.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - «Менше стройової, більше вогневої: у Академії Сагайдачного змінили всі навчальні програми» [Less Drill, More Firepower: Sahaidachnyi Academy Changed All Curricula], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKPdhR2_aqbYijgp1OPmw6-tNIPvOWqML0ahjrojXFeEW8h02kxF9mOebW1zWLb6omFN-6mEGv-vkKiPLhwVTvYY0twBc0m3wan_fGdptNxYz2atd7o6t5TxoXaL_r3jCIuWWnbw1afmWQcWWnOG-NmO4QzawXaLtsOjmmXZUKV1bex-P5MevPR0DQkBDUZMzABA4KP0oDWyrhG6VO1Ne3BmtFytgV_RlBf1qjS3eoEhP9dcttgJPy
+      Key quote: Додали для вивчення тієї ж тактики, НРК та БПЛА, вогневої підготовки, бойового висування підрозділів ракетних військ та артилерії, інженерних військ і т.д. При цьому збільшили власне практичну складову занять, змінили підхід до їхнього проведення.
+    - «Багато командирів бригад очолюють кафедри»: у НАСВ майже 100% викладачів мають бойовий досвід ["Many Brigade Commanders Head Departments": Almost 100% of Instructors at NASV Have Combat Experience], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAAagDWkt2szSnABdbC130F6rBkOTnI4FrsgRqrXUcXgmczaimAo7wmshPLsNeVxbNlWAy7ro36Q_JRscwtBjjT9gg4rDsgeb2tbspq12gyAJVn7Ap9p7hAjInoM7bWL28vbq-JB9QXHGU0lPn6-CkZhSWMDRMVz5-4BSg5NDkTGD3qJozUIQhQkWzWqsh-2QqouN7rwoUxJYbvd6F4g8i2WaAzdMQbyjH-V7ZwCFk2wIe37XiAjMSQPd7
+      Key quote: Академія, в яку вступають максимально мотивовані, а навчають — виключно бойові офіцери. Про неї в етері телемарафону «Єдині новини» розповідав Олексій Федак, тимчасовий виконувач обов'язків начальника відділення рекрутингу Національної академії Сухопутних військ імені гетьмана Петра Сагайдачного.
+    - У Міноборони оприлюднили повний перелік курсів професійної військової освіти (L-курси) [The Ministry of Defence Published the Full List of Professional Military Education Courses (L-Courses)], ArmyInform (Ministry of Defence of Ukraine), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFExEIxwcHO0NnKTrRWFV6wyQjmvonML3vm2Ffi7aO2aykfFDRdTfEgQ85Pu0ujtLHk9T1rC-nzpXsZvTpALEy6aELBONivU3YnyP3l83nIFUjOalGdZ64G7KovqXVG1sMCnYng4BxNtA7V2L8sze8zu-P05i18b1KEYwfCoEu_Vj7gsv0YbhPcuOg11jMUsfJB3jD6-HA6FKMs-RR9bf-tQdOwvmXy_BSNRS5D_G3bp4bF
+      Key quote: Про повний перелік курсів професійної військової освіти у вищих військових навчальних закладах (ВВНЗ) та військових навчальних підрозділах закладів вищої освіти (ВНП ЗВО) кореспонденту АрміяInform повідомили в Департаменті військової освіти і науки Міністерства оборони України. «У системі професійної військової освіти, яка функціонує у ВВНЗ і ВНП ЗВО, офіцерський склад відтепер здобуває тактичний, оперативний та стратегічний рівні військової освіти», — зазначають у Департаменті.
+
+---
+
+1. Title: Artillery Liaison Officers and Fire Support Priority Friction
+2. Area: Liaison and Fire Support Integration
+3. Section: Lessons
+4. Force: Ground Forces of the Armed Forces of Ukraine (Missile Forces and Artillery)
+5. Echelon: Brigade
+6. What: Separate Ukrainian artillery brigades post artillery liaison officers to supported ground combat brigades to coordinate fires, yet differing echelon priorities still cause periodic delays. Placing artillery brigades organically under corps headquarters aims to reduce friction between supported and supporting units.
+7. How:
+   1. Separate artillery brigades receive priority for ammunition resupply because of their stronger targeting and fire-mission coordination capacity.
+   2. Ground combat brigades consequently experience sharper munition shortages and depend on external artillery brigades for sustained fires.
+   3. Artillery brigades embed liaison officers inside supported ground combat brigades to translate manoeuvre needs into fire missions.
+   4. Competing targeting priorities between the ground brigade and the separate artillery brigade still produce periodic delays in delivering fire.
+   5. Corps artillery brigades such as the 147th Separate Artillery Brigade now operate directly in support of a parent corps, improving unit cohesion compared with ad hoc attachments.
+8. Why: Liaison officers improve coordination but cannot eliminate command friction when ammunition and guns are controlled outside the manoeuvre commander's chain of command. Aligning artillery brigades to corps headquarters addresses a structural lesson from three years of high-intensity combat.
+9. Compare with the US: US brigade combat teams rely on an organic field artillery battalion and a brigade fire support officer (FSO) supported by division artillery (DIVARTY) liaison teams, giving the manoeuvre commander direct ownership of close-support tubes.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - Tactical Developments During the Third Year of the Russo–Ukrainian War, Royal United Services Institute (RUSI), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7eI8lsAPALtBLkQJ7DM3slYcokDxp4XlFs-6ggZoDha6OeAD3lktGHPJPCZzr4FLyL8tuGBH2l_eVa5_RCVWYSJI06z65fM7_XaAEVLxm55XFtZNMkUdNfQ5IaCp_V0G1kH8P1W6qR5gW56VKHxWvn1yeEnK9WXv82zPFzv4AtgkNfQOgJewRtrmFka1kysZABOVI
+      Key quote: While some of this is mitigated by artillery liaison officers posted to the ground combat brigades which they support, this nevertheless results in periodic delays in fire.
+    - Як артилерія 147 ОАБр працює в кілзоні на Покровському напрямку, а їхні «тендітні цезарі» витримують 20-градусні морози. Інтерв'ю [How the Artillery of the 147th Separate Artillery Brigade Operates in the Kill Zone on the Pokrovsk Axis, and Their "Fragile CAESARs" Withstand Minus-20-Degree Frosts. Interview], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdGAXsM5mbRdnOTFmk_SrYLitF_q-HZGonPTRlb8BglSYD-o3hWlbWQ8U51TzFXtcEdEzREMq4l_F24l5YPd5dPyfpcpvoFe1bVoh2W6LOffeultAWk-g962Gq9Fasp7eTu04_ybhrtZZgbCTycxSMWXjoH9sUF4ticIRcdLbBmTu_BTqr4e17W_QrpGpBrhvWWFu641ynkOFZAhr3XPFSmJxTKJFgwpkrjaWv8T3lyYttsWNbssXMnnkIt6Xiim89A_3czBxXsCTo8mVkRnT8nzx7NtMuciH_uwOqiFsZkg==
+      Key quote: Створення артбригад передбачалося для вогневої підтримки корпусу, ми цим зараз і займаємося. До слова, це колосальна різниця і ставлення до військової частини — коли ти працюєш не в своєму підрозділі і коли у своєму.
+
+---
+
+1. Title: Sapsan Tactical Ballistic Missile Programme
+2. Area: Rocket and Missile Artillery
+3. Section: Equipment
+4. Force: Armed Forces of Ukraine (Missile Forces and Artillery)
+5. Echelon: Theatre
+6. What: Sapsan is Ukraine's domestically developed operational-tactical ballistic missile system (OTRK), which reached a range of 280 km and entered the final stage of state testing in late 2026. Trials are conducted under combat conditions against real targets inside Russia.
+7. How:
+   1. Ukrainian defence industry produced an initial batch of Sapsan missiles and launchers to validate operational parameters.
+   2. Reported: The current tested configuration reaches 280 km, while a longer-range variant of 480 km is under development.
+   3. State trials verify minimum and maximum range as well as salvo launches directly against Russian targets.
+   4. Formal adoption into service is scheduled upon completion of these combat state trials.
+8. Why: A domestic ballistic missile gives Ukraine a fast, hard-to-intercept deep-strike weapon free from partner targeting restrictions and supply bottlenecks. Ballistic trajectories compress enemy air-defence reaction times compared with subsonic cruise missiles and one-way attack drones.
+9. Compare with the US: Sapsan fills a role analogous to the US Army Tactical Missile System (ATACMS, 300 km) and the shorter end of the Precision Strike Missile (PrSM, 499+ km) fired from HIMARS and M270 launchers.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - Бойові випробування «Сапсана» йдуть вдало: начальник ракетних військ і артилерії розповів про українську балістику [Sapsan Combat Tests Are Going Well: Chief of Missile Forces and Artillery Spoke About Ukrainian Ballistics], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEHLBZhQ_K7S_4icHopwXtEPWR0Lud4NBc7S-vXpMYpx7iDTaus7Y8IFk4Rjz72AIQshRUN538NJv_z0DMpwjpndS2QF5MSQ1fI-AisXQRDYVQUrU4ToxqzAe26eaUfi67m2pemlgw3ilLV5Ka_ePChuNWm8hpEDf1W7foe1_Fh814obuG1jLsXQSieqS3rsTByoUqrbA1nODVlwm2goYKZT8pXlemeyxFVbGKuA_GW-g4U0oWUXwuqfMOs-TCN1wTEaauNjRFngdRuGU=
+      Key quote: Ракетне озброєння: щодо балістичної ракети «Сапсан» тривають державні випробування (бойове тестування йде доволі вдало). Комплекс уже виготовили в певній кількості, а випробування мають завершитися прийняттям ракети на озброєння.
+    - ОТРК «Сапсан» вийшов на дальність 280 км і випробовується по цілях РФ [OTRK Sapsan Reached a Range of 280 km and Is Being Tested Against RF Targets], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3JZuh9isHKNDlbXCROamaPguH7ccOg7BgYNhg_qMJtYknrmykkUnQZutX7jDN4nwU8Gn4oPiVAc-b5uNfA-58LgvVZfxTCjzZAJNeCiOtgs6S2zmuVW23DBDkJQzTQ4R1NjPgeI4AhxljNQCCwHOx2wqZX0VnkOdlWw==
+      Key quote: Ми маємо певний комплект ракет, які мають підтвердити свої характеристики в рамках випробувань — максимальну та мінімальну дальність, групові пуски і так далі. Всі ці випробування проводяться в бойових умовах саме по реальних цілях, які перебувають на території противника.
+    - ОТРК "Сапсан" матиме навіть два варіанти на 280 км і 480 км, як зараз оцінити нашу балістику [OTRK Sapsan Will Have Two Variants for 280 km and 480 km: How to Assess Our Ballistics Now], Defense Express, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5VF2evezajgEP64lVCe9TIWbe8Pcpb4Y7mmBAE7Nd02f0B-_Ht3mRJup1bUojMarK6UIuZnUkWDM54mng_ziXlBXuwFOy2kkOHNa32GUsa6V9WSO0CT2k1ZlImlMyCTKF8f-8hbM_KxwsfA4X3Ol8jKjTSZQ8lFbA5VGgS2wZXvnMfbQra145utA7sIswDkAE1L822lUaNSM-WvW_BEYShen9I6OX13v7ciAl1pryFzN38BnYnjv2GqkkiqhFFbKyu9oG
+      Key quote: Про що під час свого брифінгу 2 грудня розповів начальник Головного управління ракетних військ і артилерії та об'єднаної вогневої підтримки Генерального штабу ЗСУ - начальник ракетних військ і артилерії ЗСУ полковник Сергій Мусієнко.
+
+---
+
+1. Title: FP-5 Flamingo: Long-Range Domestic Cruise Missile and Production Limits
+2. Area: Rocket and Missile Artillery
+3. Section: Equipment
+4. Force: Armed Forces of Ukraine (Missile Forces and Artillery / Deep Strike Units)
+5. Echelon: Theatre
+6. What: FP-5 Flamingo is a Ukrainian ground-launched long-range cruise missile built by Fire Point for deep strikes against Russian defence-industrial facilities. Operational use has been officially confirmed, including strikes in Cheboksary and Samara, though Ukrainian military leadership stated in December 2026 that production volume remains constrained by manufacturer capacity.
+7. How:
+   1. Reported: The missile uses a fixed straight wing and a towed trailer launch rail rather than a sealed transport-launch canister to simplify manufacturing, trading this for a 20 to 40 minute pre-launch preparation time.
+   2. Reported: Declared performance figures cite a range of up to 3,000 km, a maximum take-off weight of 6,000 kg and a warhead or payload of 1,000 to 1,150 kg.
+   3. Ukrainian forces employed FP-5 Flamingo in strategic deep strikes, including a confirmed strike on a military plant in Cheboksary and an August 2026 strike on the Progress Rocket and Space Centre in Samara that damaged over 2,900 square metres of Building 106A.
+   4. Reported: On 2 December 2026, the Chief of Missile Forces and Artillery stated that Fire Point had not yet met expectations for large-scale serial output, with Defense Express tallying 11 officially announced successful launches since November 2025.
+8. Why: FP-5 Flamingo gives Ukraine a heavy-warhead, theatre-range strike option capable of collapsing industrial buildings that light one-way drones cannot destroy. Its slow serial ramp-up also shows that simplified airframe design alone does not guarantee industrial scale under wartime conditions.
+9. Compare with the US: The US Army fields the ground-launched Mid-Range Capability (Typhon) firing containerised Tomahawk cruise missiles (roughly 1,600 km range, 450 kg warhead) from enclosed vertical launchers rather than an open rail trailer.
+10. Confidence: Confirmed (combat employment and output constraints); Reported (technical specifications and launch tally)
+11. As of: December 2026
+12. Sources:
+    - Президент України підтвердив: воєнний завод у Чебоксарах атакували українські ракети FP-5 Flamingo [The President of Ukraine Confirmed: Ukrainian FP-5 Flamingo Missiles Attacked a Military Plant in Cheboksary], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVWwQUQuuL7Wo5jXON5aZnrxqrZvuCdUjnXkPIGyDzkEjIx2-flY5JWsW5InZLmzTQfhdwh6OmS_YswDrVEzSaQGt7NrtzV06pByk3r97BP8P8MTg-WB5Mn8zZF3GJHnP6RTx8
+      Key quote: Президент України підтвердив: воєнний завод у Чебоксарах атакували українські ракети FP-5 Flamingo.
+    - Руйнування помітні з космосу: супутник показав наслідки удару «Фламінго» по центру «Прогрес» у Самарі [Destruction Visible from Space: Satellite Showed the Aftermath of the "Flamingo" Strike on the Progress Centre in Samara], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhXn16WFOV6K2qRV3YhGWwbKGPzgFxMOZGalPjT3LMBpJTnK_rCj4tkIvs9Z_MbHIaN4cGvH_FQQAAAFX6JLyM3ZBWUZ_qj1KhFZj-qi-p8ppeoX0vUI-kcN_hFpfm9oM32cSY6JACcNLLBJQrSvFqYoKpI0L83FL2XhDu_fqKu-Fb0KAp1ZrKVtPhShjpU68jakBD5y40rs-nZwEFALRBWrsyjpfVclC3D86nKJ9WuDkEA94i8BZyEg==
+      Key quote: Судячи з оприлюднених фото, площа руйнувань на місці влучання однієї з наших крилатих ракет FP-5 «Фламінго» становить понад 2900 квадратних метрів. Пошкоджений корпус РКЦ «Прогрес» Удар припав на корпус 106А.
+    - Нова українська ракета «Фламінго»: ще один далекобійний аргумент [New Ukrainian "Flamingo" Missile: Another Long-Range Argument], Militarnyi, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1hns4mm3Nlf4e3MHBUxWlcIHOsBT20I3zqgl_0UpUeRLmXZwkVjOwwUPY__av1gg7krOfeyv8Q5gPUalmFS4PiRYmPyi-UsrQwNXDwkS_1GgvDMbHyKSbdlZ5TWq52T-8SmhNSdRLtsAnveSgvw3HDgmtgDrPjZUqQCcZKxIqVRDDp5_SQVcgv1yoolz6mekNSlKM_JQ-1g==
+      Key quote: Робоча дальність: до 3000 кілометрів. Висота польоту: до 5 кілометрів.
+    - Чи забрала FP-5 "Фламінго" ресурси від "Нептуна", та яка реальна проблема цієї ракети, по якій було всього 11 успішних пусків [Did FP-5 "Flamingo" Take Resources from "Neptune", and What Is the Real Problem of This Missile, Which Had Only 11 Successful Launches], Defense Express, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF27gt--nvVhwcJ9RI6Iu6S2UyMQgDdvpN-7u3G7OQC-P8NQQ_7yR8ozediczbO_p0MAUcQkPlOjOIPETW4WdeJWEcx93SYNpdUIL-DcXMFQTF5HHZChhEjvyO7bxNqaVFZFy8ttpOSAzuYaZCFsTQ15_8fRsTPt8S6O6FNNiFcdW-NO7KrD0OzwqwJU8VVFm462sqolVufzKM9hRT0Fewl5LUrNDI-JwVRQgyDmdtHkeHaIsz6vq2MI7ntWhEYPEgj6kKXKT33B8dOKrvyfJG4_4hu0xE4dsMlWJkyokdfEOs6
+      Key quote: Якщо брати період із листопада 2025 року, то усього було 11 офіційних оголошень про успішні епізоди застосування крилатих ракет FP-5 "Фламінго", і ця деталь уже ставить питання про реальну ефективність цього засобу. Але крім бойових характеристик, більшою проблемою виявилась реальна масовість виробництва цієї "мобілізаційної" крилатої ракети.
+
+---
+
+1. Title: Multi-Nation 155mm Ammunition Interoperability and Ballistic Calibration
+2. Area: Ammunition and Effects
+3. Section: Lessons
+4. Force: Ground Forces of the Armed Forces of Ukraine (Missile Forces and Artillery)
+5. Echelon: Battery
+6. What: Ukrainian artillery units operate 17 types of 155mm howitzers paired with nearly 50 models of high-explosive shells and varied fuzes and charges, revealing a sharp gap between physical safety compatibility and true first-round accuracy. Gunners compensate by building expedient firing tables in Kropyva from field test shots.
+7. How:
+   1. Systems compliant with the NATO Joint Ballistics Memorandum of Understanding (JBMoU) can safely fire mixed national shells, charges and fuzes, yet still fail to achieve accurate first-round effects without matched ballistic data.
+   2. Differences in projectile weight, fuze weight, propellant efficiency and barrel wear across dozens of donor munition lots degrade predictive fire accuracy.
+   3. Poor first-round accuracy forces multiple adjustment rounds, raising shell consumption and giving Russian units time to move out of the impact area.
+   4. Ukrainian crews work around missing ballistic tables by firing two or three test rounds at maximum range and generating expedient predictive tables inside the Kropyva fire-control software.
+8. Why: Standardising calibre to 155mm does not automatically deliver technical interoperability across coalition supply chains. Without validated ballistic tables for every shell-charge-gun combination, gunners spend scarce ammunition adjusting fire and expose batteries longer to counter-fire.
+9. Compare with the US: US Army batteries fire standardized domestic munition families backed by formal firing tables computed by US Army Combat Capabilities Development Command (DEVCOM), rarely mixing untested foreign charge and shell lots.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - Guns and Ammo: The Ukraine War and NATO's Ammunition Interoperability Problem, Modern War Institute at West Point, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzP5OWRq1tyO8DbirhUW_mcfMdPS8CmWiukqXrjUNV_V9DhXYqYd9vFW1ukuhb4WY-_QGV7dCRpTrNXm9G9-0Wx1Vhz_AVVm9SKx3zaQeC2oDJjRJuMzsf_9SeHykUv7cN3WYTOAoyJ4O_UWBjl8TMwJYkxsooUYZKvvShXb75YIJsoNKdn2dQdhfdvJ_UInrIFYPlrIgQ0CYkheA=
+      Key quote: Ukrainian forces operate seventeen different types of 155-millimeter howitzers manufactured by both NATO and non-NATO nations. They use ammunition from an even wider variety of sources, with nearly fifty models of high-explosive shells alone, in addition to multiple models of precision, smoke, illumination, and other rounds, which are then paired with an expansive array of propelling charges and fuzes.
+    - Guns and Ammo: The Ukraine War and NATO's Ammunition Interoperability Problem, Modern War Institute at West Point, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhAT8dfnTD3x35lFuHNQEERpKgYlhn8zDLkSTe5J-kbTAs8dTmhS1nQMOlLQ8R49EKEhh2gn59ZJTCkGnKsiOYSYRR8PQkcAnZwTufXzO9bA6AuXoyTXAQlpPetF-QCq2x3oNO4x_kdNQHrYwpCQ0GGg-TbTaVPy8E7vXIz7LhAn0tTGSK9oqE_c54GwaLotykPH5qMcDGKsCbnpg=
+      Key quote: While they are physically compatible, in the sense that they will safely fire with approved shell, propellant, and fuze combinations, they are not truly technically interoperable until a howitzer battery can achieve accurate first-round effects with munitions from another nation or nations.
+    - Guns and Ammo: The Ukraine War and NATO's Ammunition Interoperability Problem, Modern War Institute at West Point, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr6u-0uVfdw8OLk7CHCQG8cHiNfGMAHoMPUUpFRr-1V2L87AyRovVYfC0TXHWmo_d58Pw7zDpf3RdeBwfNnGN86axPzo1ES252d_PupXoy5fgPqM9lcdsXQqyjloMpsk2dDh6nYeWUepnquPYEn1S8wysRAChLsScQhRVp7gkbhK_dXxgR481oROfCUfIqBOUai0p-U0pMM9jf3g==
+      Key quote: Lack of predictive accuracy drives up ammunition consumption by requiring multiple adjustments to get on target, as well as reducing effects by giving enemy units time to reposition once adjustment rounds impact.
+
+---
+
+1. Title: 155mm DPICM Cluster Munitions Against Trenches and Dispersed Infantry
+2. Area: Ammunition and Effects
+3. Section: TTPs
+4. Force: Ground Forces of the Armed Forces of Ukraine (Missile Forces and Artillery)
+5. Echelon: Battery
+6. What: Ukrainian 155mm batteries employ US-supplied Dual-Purpose Improved Conventional Munitions (DPICM) to suppress and destroy Russian infantry in trenches and open assault formations. Use is formally governed by five Ministry of Defence targeting and accounting rules.
+7. How:
+   1. A single 155mm DPICM round disperses 72 dual-purpose submunitions over a wide footprint, increasing direct hits inside linear trench systems compared with unitary high-explosive shells.
+   2. Gunners engage concentrations of Russian troops and defensive lines in open terrain to conserve unitary shells and barrel life.
+   3. Ukrainian Defence Ministry policy restricts DPICM employment to occupied Ukrainian territory and prohibits use inside Russian territory or built-up urban areas.
+   4. Firing units record exact coordinates of every DPICM mission to prioritise post-conflict demining and provide accountability reports to donor partners.
+8. Why: Unitary 155mm shells struggle to neutralise dispersed infantry in dug-in trenches unless fired in large volumes that Ukraine often lacks. DPICM restores area lethality per round fired while creating an unexploded-ordnance burden that Ukraine manages through strict coordinate logging.
+9. Compare with the US: The US Army developed 155mm DPICM (M483A1 and M864) during the Cold War for massed Soviet formations, restricted its own employment over unexploded-submunition risks, and transferred surplus stocks to Ukraine from 2023.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - Giving Ukraine Cluster Munitions is Necessary, Legal and Morally Justified, Royal United Services Institute (RUSI), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHO8AURJ0-SHa9BQLvQ4h03n-GesVCigbijmaKfsfIjTHh7BZOzn_REpaB_xB6dYCMj3_9EQ69vj_CNJ0c3N2UZO9XE2eZou1fyV8uax0Ne9YPDmRKGJACvipgKe2VTQ6RjjCuN2Nhz9N5_BiWDCGEX-9qc_yeTufGVWVuhmIxILE1nlM0wpCnavPyr58o_yUeR91dJK00UmEbvGkKDh8G9cKUTUhVv_KpeUz9r5J9g4jlJMtKEy2RoB4TW4N3sQ==
+      Key quote: A DPICM round, by contrast, spreads 72 submunitions over a significant area. This greatly increases the chances of multiple submunition blasts directly impacting troops in trenches, providing much greater lethal and suppression effects.
+    - Касетні боєприпаси допоможуть завдати якомога більших втрат російським окупантам — Олексій Резніков [Cluster Munitions Will Help Inflict Maximum Losses on Russian Occupiers — Oleksii Reznikov], ArmyInform (Ministry of Defence of Ukraine), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEF927Z5Z6nT-Itu2GNBV6PFE2jgsSZcZDx9x8Ap6ZtZWgGkhuy8AfWfgWI1lUIW6eJpm9eq1l3Rz1tVeRQ6nUk4EpO27LY_klplBUBTHKFk3bv-S1FygpX3b9v_8xYNtW8rHg3gaKby_nbdOfCRmlYtnz4R0jmv1mg9VvvEbMpB1xdkWvTnoL4cPVkXZvqy7y4GluVB2FVLGaGvZiixoXRzOCEmYyAawuFukfUYD0qfmqx8HlAqML1e3gbg==
+      Key quote: застосовувати лише для деокупації своїх територій. Україна не обстрілюватиме ними територію росії; не використовувати боєприпаси у міській забудові, а лише в районах зосередження російських військ для прориву ліній оборони; вести суворий облік застосування касетних снарядів; території, де застосовувалися ці боєприпаси, будуть пріоритетними для розмінування; повідомляти партнерів про використання цих снарядів для звітності та контролю.
+
+---
+
+1. Title: 15th Separate Artillery Reconnaissance Brigade “Chornyi Lis”
+2. Area: Target Acquisition
+3. Section: Forces
+4. Force: Ground Forces of the Armed Forces of Ukraine (Missile Forces and Artillery)
+5. Echelon: Brigade
+6. What: The 15th Separate Artillery Reconnaissance Brigade "Chornyi Lis" (Black Forest) is the sole dedicated artillery reconnaissance brigade in the Armed Forces of Ukraine. It locates high-value Russian systems, supplies intelligence to headquarters and directs precision rocket and artillery fire.
+7. How:
+   1. The brigade conducts terrain reconnaissance, fixes precise target coordinates and feeds verified intelligence directly to fires headquarters.
+   2. It operates medium-range reconnaissance UAVs such as Shark alongside electronic and radio-technical sensors to hunt targets deep behind the line of contact.
+   3. Teams direct and verify fire from HIMARS and long-range artillery against Russian air-defence launchers, counter-battery radars, electronic warfare stations and troop concentrations.
+   4. The brigade also monitors battle damage and directs follow-on drone or artillery strikes against recovery teams and surviving equipment.
+8. Why: Concentrating specialised artillery reconnaissance personnel, sensors and analysts in a theatre-level brigade enables systematic hunting of scarce Russian air-defence and counter-battery assets that brigade-level organic drone teams cannot reach.
+9. Compare with the US: The US Army distributes target-acquisition batteries inside divisional and field artillery brigades (TABs) rather than maintaining a single theatre-level separate artillery reconnaissance brigade.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - Почесні найменування: 15-та окрема бригада артилерійської розвідки «Чорний ліс» [Honorary Titles: 15th Separate Artillery Reconnaissance Brigade "Chornyi Lis"], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH2Al8PiCyo-DixVdMS-8qwV51-hcQTJ8qIB_r0i_1MtcFUfdkCem-QBLjzwGPSWaRY7vq04oJkUiKxfQwXCkXwQzQ7p4p1DHlasn-qvm89gISfKuVc1XUfbHC9yayTzq4GtSTJG8XUYfDqOt2NbRWu4Pb8iglSk659rVU-qseS0_cP2L_9I5Z0GCDnxJ4_vD7CKoU83cGxi4E074FKCeAgDvh9iTX8wm6MHw=
+      Key quote: Сучасна бригада «Чорний ліс» є єдиною бригадою артилерійської розвідки у ЗСУ. Призначенням бригади є розвідка противника на місцевості, визначення координат цілей, забезпечення штабів розвідувальними даними, ведення та контроль вогневого ураження противника.
+    - HIMARS до кобзона — касетний боєприпас уразив скупчення російської піхоти на Півдні [HIMARS Strike — Cluster Munition Hit a Concentration of Russian Infantry in the South], ArmyInform (Ministry of Defence of Ukraine), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuxA5Vl4WXbeQVtf16HFE1OooOJNCbEzItugvyIUvguUAM0fDOu5V2rny0AqC1v0epNywleeDMgtRnis6UhF6GwBXVFGOXUvScE_hlRCrKP3FYt87xn2ayg_OXQz--u9xMIK9pj3xiRK_QxW0yn4ot90sdlCM--PBegox5l6E3jXAaRhgOaIsRGhbVHXzSsfoewJplSltkHTMijMGusk2n7mVJXB_-amb07VTTieYgKQ==
+      Key quote: Розвідувальний БПЛА Shark, переданий фондом, зміг виявити піхоту окупантів, яка займалася підготовкою на полігоні. По ній було завдано удару ракетою HIMARS з касетним боєприпасом.
+    - Фаєр-шоу посеред поля: джип окупантів не доїхав до свого «Орлана» [Fire Show in the Middle of a Field: Occupiers' Jeep Did Not Reach Its Orlan], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYazhvQ_lO8O3t24vc9G8mLEYmt-awFLMCZ7aOTUcN6dRiNQDfBacYnMYADMeG9CpBE7npBdGWKdKA9IrNW7cctySq3WRXd3GZ_QMN8rvtm0UTNKPugaMV7B6spgaYRmTAA3RLV2Zoo5rAcCduKzAt7gHb_3d8WTs5DhVMLilxvZhKGXe7a9Z0uCmpEYO-sumC5m40sNt60eP8aeatWQ==
+      Key quote: Окупанти намагалися забрати свій безпілотник із поля, але потрапили під удар українського дрона. Відповідне відео оприлюднили в бригаді артилерійської розвідки „Чорний ліс“.
+
+---
+
+1. Title: Acoustic Sound-Ranging and Passive Artillery Reconnaissance
+2. Area: Target Acquisition
+3. Section: Equipment
+4. Force: Ground Forces of the Armed Forces of Ukraine (Missile Forces and Artillery)
+5. Echelon: Battalion
+6. What: Ukrainian artillery reconnaissance supplements active counter-battery radars and drones with passive acoustic sound-ranging, notably the domestic Polozhennya-2 complex. Sound-ranging fixes firing enemy batteries and adjusts friendly shell impacts using acoustic waves without emitting detectable radio-frequency signals.
+7. How:
+   1. Sound-ranging posts detect muzzle blasts from enemy guns and mortars and calculate firing-position coordinates from sound arrival times across spaced sensor bases.
+   2. The domestic Polozhennya-2 complex mounts its command vehicle on an MT-LBu tracked carrier with a five-person crew, three acoustic bases, nine microphones, a meteorological station and GPS-adapted navigation gear.
+   3. Reported: During Ukrainian trials, crews built acoustic signature databases of Russian weapon systems so the complex could classify enemy gun types by sound in combat.
+   4. Acoustic posts also adjust friendly artillery fire by triangulating the sound of outgoing shell detonations when visual or drone observation is denied.
+8. Why: Active counter-battery radars emit strong radio-frequency signatures that Russian electronic reconnaissance and loitering munitions rapidly target. Passive acoustic arrays stay radio-silent, operate in poor weather and cue drones or radars onto active enemy firing areas.
+9. Compare with the US: The US Army relies primarily on AN/TPQ-50 and AN/TPQ-53 active weapon-locating radars and retired legacy sound-ranging units, whereas Ukraine retained and modernised passive acoustic artillery reconnaissance.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - Про радіолокаційний «Малахіт», ударний Мі-24ПУ1 та розвідкомплекс «Положеніє-2» [On the Malakhit Radar, Mi-24PU1 Attack Helicopter and Polozhennya-2 Reconnaissance Complex], ArmyInform (Ministry of Defence of Ukraine), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwX1IOK77FPVXv_MnayOTo6Dn4QHbelX8PWLpOMCik2-rnYwT8E5DvXL9-suv1GQZU1t7-ZccJN9YucZjQ8pGzE1J1mXIK8jymsN9HQXkKwHIg6UH-8Ih36oDLpR68dWjVcTnvuRI6VIZYIt2iMh7JnEPQTUH_FWzFJIUw0gbh1MsDlxUTHYnyXN1wjmFIBWj5d8zLY63dyvZMfb7BaWvXktLXFior3E6Y
+      Key quote: Комплекс нараховує апаратну машину на базі багатоцільового транспортера МТ-ЛБу (екіпаж – 5 осіб), три акустичні бази, дев'ять високочутливих датчиків-мікрофонів і метеостанцію. Використовується навігаційна апаратура, що адаптована під GPS.
+    - Що таке артилерійська розвідка? [What Is Artillery Reconnaissance?], ArmyInform (Ministry of Defence of Ukraine), 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2ucKF4ETDcXjZMirlqT_QAxf8ganKZE91rhPv13sKSzdXaRZ6Bp6wxU5kR6JNbXHYEd1xIW0x6LIiA0e8ifKR4fFb8Qr-TnElveb3sI0qNUIKrxX4JEcZMwEnbkP2ZcYIKB8wVXgN6MNiRFfSq47ThVddYp4FSRGj0g==
+      Key quote: Звукова – засікає стрільбу батареї противника за звуком від їхніх пострілів; коригує вогонь за звуком вибухів наших снарядів, які полетіли до заданої цілі.
+    - The Role of Artillery in a War Between Russia and Ukraine, Royal United Services Institute (RUSI), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErP4P8_f60eBtjfPvshj89DfpOlJFUsWi2P6mmJglWoIvYMleFo2I4dIh26q9EnN4HL_aGBeRQJMq2YBnX6U0jmYNDxVzkgdvHXNi1fqHjkSgE88FtU2gjK_f9PWhCPaem6mVoJZoLHKeVA4kzowvIVdPaG9cw-prshz5q6ZI4CzckZYrgdFF9J1sivl4NNEt3QFz1Nm-mSH-LrJ6_9PTci9D4Hcg=
+      Key quote: These systems may be supplemented by the Polozhennya-2, an acoustic detection system designed to provide data on the noise generated when an artillery system fires.
+    - На випробуваннях РАЗК “Положення-2” формуються акустичні бази російської зброї [Acoustic Databases of Russian Weapons Are Formed During Trials of the Polozhennya-2 Sound-Ranging Complex], Militarnyi, 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE0b7nLXM7NgabJ5PmMTDYUqnrFkA3UYEqlvYizx3RmWVdViEXW7m1BeQ_Z4RqknkzkvnIFEglM3c0Ceaycxu0J2pHRyza-pbWR14dVOaLV-YWCxLFYotZlUkMiA==
+      Key quote: На випробуваннях розвідувального артилерійського звукометричного комплексу (РАЗК) “Положення-2” на одному з полігонів ЗСУ триває накопичення даних щодо параметрів стрільби артилерійських систем противника. Отримана інформація закладається у пам’ять комплексу для розпізнавання типів озброєння ворога за звуком під час бойової роботи.
+
+
+---
+
+TASK B: WHAT CHANGED SINCE 1 DECEMBER 2026
+
+New or changed equipment
+
+- 2026-12-03 (reporting 2026-12-02 briefing): FP-5 Flamingo cruise missile production constraints acknowledged. Chief of Missile Forces and Artillery Colonel Serhii Musiienko stated that manufacturer Fire Point had not met expectations for mass output of FP-5 Flamingo, while Defense Express noted only 11 officially announced successful employment episodes since November 2025. Updates new entry: FP-5 Flamingo: Long-Range Domestic Cruise Missile and Production Limits (Task A).
+  Source: Чи забрала FP-5 "Фламінго" ресурси від "Нептуна", та яка реальна проблема цієї ракети, по якій було всього 11 успішних пусків [Did FP-5 "Flamingo" Take Resources from "Neptune", and What Is the Real Problem of This Missile, Which Had Only 11 Successful Launches], Defense Express, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_QzLDluSeOZ1yEM8ez6METSSiv-VYZswl7wAEpbWYTVcURtvjnRGQe6lKJ8wD3xGb2Pq0MHzs2E0xbjAd8M3F5EcV4bVnTSy9WjKoMpGzqee3el8mzD5-Na2faK003kkXDBvo4191YSh4uz2MDbBS0gvVfcRaf5gRG2UKmpOncAJPoXVPb2a5STrFrCoXBw30frbJbbxWycQe1SI_WXfZkDpyNihhWuoSmThgwD1yCR8rcYhILpgvGvuGXwBiKnemNtHSg_GKASnUjMPyx4tWBL7yjljppmAIYbFxD1SHBkRe
+  Key quote: Як по факту казав на своєму брифінгу 2 грудня 2026 року начальник Головного управління ракетних військ і артилерії та об'єднаної вогневої підтримки Генерального штабу ЗСУ - начальник ракетних військ і артилерії ЗСУ полковник Сергій Мусієнко, Fire Point змогла створити певні очікування щодо масовості виробництва крилатих ракет FP-5 "Фламінго", але ці очікування не виправдались.
+
+- 2026-12-02: Modernised Vilkha-M guided MLRS (110 km) completes state trials. Colonel Serhii Musiienko announced that Ukraine completed state testing of the upgraded Vilkha-M rocket system, viewed as a domestic counterpart to HIMARS. Updates existing entry: Rocket and Missile Artillery — Vilkha and Long Neptune: Ukraine’s Own Long-Range Fires.
+  Source: Український аналог HIMARS «Вільха-М» завершив державні випробування [Ukrainian HIMARS Analogue "Vilkha-M" Completed State Trials], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpq-g5WWdD8q-OJdqHdD7zb0xtU4eIXEo_VHEOm2jHVscpEF7sNpbPGHv6yos3VjSWJc7JIs1bZYiZcSQsDDh-YVgqe5uKY4e46CwageDKxVypYgveg5XYeEgR-nR1_7edBiR0t0BbwAqesLMIuHAGMl9jNrtqJZmpRE7r5Nc=
+  Key quote: В Україні завершили державні випробування модернізованого ракетного комплексу «Вільха-М», який у перспективі може стати вітчизняною альтернативою американським РСЗВ HIMARS. Про це 2 грудня під час брифінгу повідомив начальник управління — начальник ракетних військ і артилерії ЗСУ полковник Сергій Мусієнко, передає кореспондент «Мілітарного».
+
+- 2026-12-02: Sapsan ballistic missile reaches 280 km in final state trials against Russian targets. Colonel Serhii Musiienko confirmed an initial batch has been manufactured and is undergoing final state and combat testing against targets inside Russia (with a 480 km variant also reported in development). Needs a new entry: Sapsan Tactical Ballistic Missile Programme (added in Task A).
+  Source: Бойові випробування «Сапсана» йдуть вдало: начальник ракетних військ і артилерії розповів про українську балістику [Sapsan Combat Tests Are Going Well: Chief of Missile Forces and Artillery Spoke About Ukrainian Ballistics], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEHLBZhQ_K7S_4icHopwXtEPWR0Lud4NBc7S-vXpMYpx7iDTaus7Y8IFk4Rjz72AIQshRUN538NJv_z0DMpwjpndS2QF5MSQ1fI-AisXQRDYVQUrU4ToxqzAe26eaUfi67m2pemlgw3ilLV5Ka_ePChuNWm8hpEDf1W7foe1_Fh814obuG1jLsXQSieqS3rsTByoUqrbA1nODVlwm2goYKZT8pXlemeyxFVbGKuA_GW-g4U0oWUXwuqfMOs-TCN1wTEaauNjRFngdRuGU=
+  Key quote: Ракетне озброєння: щодо балістичної ракети «Сапсан» тривають державні випробування (бойове тестування йде доволі вдало). Комплекс уже виготовили в певній кількості, а випробування мають завершитися прийняттям ракети на озброєння.
+
+- 2026-12-02: FP-7 ballistic missile codified and used in combat, though mass production has not yet started. Colonel Serhii Musiienko stated that FP-7 (a modified analogue of the S-300 48N6 surface-to-air missile) was codified as a UAV to accelerate procurement and has been employed in combat, but serial mass production has not begun. Needs a new entry under Rocket and Missile Artillery.
+  Source: Балістичну ракету FP-7 кодифікували як БпЛА, але масове виробництво ще не почали [FP-7 Ballistic Missile Codified as a UAV, but Mass Production Has Not Yet Started], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlSD6n5PzpttLObqL4VauNllFoIh8lHLSzl-96dG7OdC-NeX2fewQKj8BgOjbTlsIw36xzI7RsJE1j_3zoOEef34aMKhC9l6xkSrgXT2Ik46dm2YWCXajVi_L49f40j2KxE1f6UtvDLuXjtLmSysqQLpqMNoNyAFCNi9-YkVA=
+  Key quote: Українську балістичну ракету FP-7, створену як модифікований аналог зенітної ракети 48Н6 комплексу С-300, уже кодифікували та застосовували в бойових умовах, проте її масове виробництво ще не розгорнули. Про це 2 грудня під час брифінгу повідомив начальник Головного управління ракетних військ, артилерії та об’єднаної вогневої підтримки Генерального штабу ЗСУ — начальник ракетних військ і артилерії ЗСУ полковник Сергій Мусієнко, передає кореспондент «Мілітарного».
+
+- 2026-12-02: Domestic 155mm towed howitzer "Kaktus" (M777 analogue) completes trials, codified and ready for delivery. Colonel Serhii Musiienko announced that Ukraine's Kaktus towed 155mm gun has completed testing and is prepared for transfer to Defence Forces units. Updates existing entry: Guns, Howitzers and Mortars — Outgunned from the Start (or merits a new entry on domestic 155mm towed howitzers).
+  Source: Українська M777: гармату «Кактус» підготували до постачання у війська [Ukrainian M777: "Kaktus" Gun Prepared for Delivery to the Troops], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyrX4M4kbPfSECD52lCZR6YKJcKyMxdawVtkU-XIvRf3h3Q-RerlQcmDjeufG2ERekiTSvUToBsCJvBtzpHn5yNwYWaUhoxzG9gktYvhO78-iKsvHR1H0oLSZT9ovWWS4n-YW3JBeU5rPOR0VggUir0TEsLcb6GcoyDw==
+  Key quote: Про це 2 грудня під час брифінгу повідомив начальник Головного управління ракетних військ, артилерії та об’єднаної вогневої підтримки Генерального штабу ЗСУ — начальник ракетних військ і артилерії ЗСУ полковник Сергій Мусієнко, передає кореспондент «Мілітарного». За його словами, артилерійська система, яка є аналогом американської гаубиці M777, уже пройшла випробування і готова до передачі підрозділам Сил оборони.
+
+- 2026-12-02: Domestic 155mm "Marta" howitzer in National Guard service and towed variant ordered for January 2027 delivery. Colonel Serhii Musiienko confirmed the towed Marta variant uses 2A65 Msta-B carriages and the first batch for the Armed Forces is expected in January 2027. Updates existing entry: Guns, Howitzers and Mortars — Outgunned from the Start (or merits a new entry on domestic 155mm guns).
+  Source: Нові гармати «Марта» на лафетах «Мста-Б» надійдуть у ЗСУ у січні 2027 року [New "Marta" Guns on Msta-B Carriages Will Arrive in the AFU in January 2027], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFZh8uomjvcNaE15int1Jy9THrYwmwi3YbvngKKnceqRpug_N4zB_LfrlIh_VElK8l5C_OruamKNwDqZUfnPYS_7H_AEjCa7CoEXMXOYegQBAoW-VejbZoPyQQgFJcGX9cBK-xixzi5JFWtr9IzSOLK_fY4ovvj502
+  Key quote: Про це 2 грудня під час брифінгу повідомив начальник Головного управління ракетних військ, артилерії та об’єднаної вогневої підтримки Генерального штабу ЗСУ — начальник ракетних військ і артилерії ЗСУ полковник Сергій Мусієнко, передає кореспондент «Мілітарного». «Думаю, що буде перша партія, яку ми отримаємо вже в січні», — розповів Сергій Мусієнко.
+  Source: Українські 155-мм САУ "Марта" вже є у НГУ та мають причіпний варіант, який вже замовили для війська [Ukrainian 155mm "Marta" SPGs Are Already in the NGU and Have a Towed Variant Already Ordered for the Army], Defense Express, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaF_dADFa2xNvBr_Sh49voGnYnKq-mDcatw9ZRLI5PELutRNj7av3M7BRSaGA8bHww-naFqmoyimdbL4uAs5mtXiY2jTTcWDk_7RD2zFBqbICJBZ-TpLKVeSdvgQhMV45uzZvZLm82BLk8EVSr4qz3nk52D8Q6CR-UGqrYgrJGAS2oCWyoe1hGjGMm2afLb5E3gRkxU0Mh_gNWncbe0PGM2mNb8CraPBMapgz28QKULUgxuvKaOwsVv9fZSKkJhziH5lI=
+  Key quote: Про це під час брифінгу повідомив начальник Головного управління ракетних військ і артилерії та об'єднаної вогневої підтримки Генерального штабу ЗСУ - начальник ракетних військ і артилерії ЗСУ полковник Сергій Мусієнко. За його словами для виробництва причіпного варіанту було використано лафети від 2А65 "Мста-Б".
+
+- 2026-12-02: Approved development concept sets gradual retirement of 203mm, 152mm and costly legacy 155mm towed guns. Colonel Serhii Musiienko confirmed the Concept for Development of Missile Forces and Artillery phases out 203mm (2S7 Pion), 152mm guns and legacy Western 155mm guns (TRF-1, FH-70, M114) while establishing 155mm as the primary calibre. Updates existing entries: Guns, Howitzers and Mortars — Outgunned from the Start; Sustainment — Barrel Wear and the One-Third Problem.
+  Source: У ЗСУ планують відмовитися від 155-мм гармат TRF-1, FH-70 і M114, а також систем калібрів 203 і 152 мм [The AFU Plans to Abandon 155mm TRF-1, FH-70 and M114 Guns, as Well as 203mm and 152mm Systems], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLxlSeOT5L_uw0Cfa9CatQxWlbr9qAvGmYkz09YaBpG5NQpnaP7TzrhiReg-qFGVcpRx8Silx154UoOZXIxeca7yu4iCyaisfP0Riv_1HYigZyUZBw5YiE5X3WqGEV7Ce2MFf3lhIm27cVxHxHKt-JkULG2dsa6sw6q8vejbbE
+  Key quote: Концепція розвитку ракетних військ і артилерії Збройних Сил України передбачає поступову відмову від артилерійських систем калібрів 203 і 152 мм, а також від низки західних 155-мм гармат, які дорого обслуговувати. Основним калібром для української артилерії визначають 155 мм.
+
+Organisation
+
+- 2026-12-02: Unified branch headquarters established in the General Staff. Colonel Serhii Musiienko announced that the Commander-in-Chief created a single senior command body — the Main Directorate of Missile Forces, Artillery and Joint Fire Support of the General Staff of the AFU — to unify artillery, missile troops and joint fire support across domains including unmanned systems, EW and air defence. Updates existing entry: Guns, Howitzers and Mortars — Brigade Artillery Groups and Corps Artillery Brigades (and merits a new command-and-control entry).
+  Source: Ракетні війська й артилерія отримали єдиний орган управління в Генштабі [Missile Forces and Artillery Received a Single Command Body in the General Staff], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP4oZ7Bxrl3K_UAX5Ia7SUaQvBlcGzVdbk__57Yr_hI2oGSQ63UT6ekSvKRKisCAph_k_L3b0ilHoeOa5YARxz9La2ZIflHsPJoDq-ZEwK9RmbCDF3nhNi9zhWx4PNJtBBEk0edFghmQRECh10x8rQl7IDWuQ1AR9RBy6Mjl1x_g==
+  Key quote: У складі Генштабу ЗСУ створили вищий орган управління родом військ — Головне управління ракетних військ і артилерії та об'єднаної вогневої підтримки. За його словами, рішення ухвалив Головнокомандувач Збройних Сил під час перебудови системи військового управління.
+
+- 2026-12-01: Presidential bill submitted to establish a Long-Range Strike Command. President Volodymyr Zelenskyy registered Bill No. 16256 in Parliament to create a dedicated Long-Range (Global) Strike Forces Command and commander post (legislative bill submitted; not yet enacted). Updates existing entry: Rocket and Missile Artillery — Vilkha and Long Neptune: Ukraine’s Own Long-Range Fires (or merits a new entry once enacted).
+  Source: Zelensky Submits Bill to Create Ukraine Long-Range Strike Command, The Defense Post, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk8U3oFZY7dZx0vol9hcTxKhFfxSfWy5U4EjwnrVl7gA8vgWTKkfiGjA92FI7hkl3fRYz3Y8Ui2Q1gsXHiZ-lYCaXutDEAIbxI4Xfnd1vSQMPIV_Qb_2iw7nWHkhMlSGT0dYvSgPA3wLVT_42s16cfsrX2Rm94mCb450iY0Q==
+  Key quote: Ukrainian President Volodymyr Zelensky has submitted a bill that would create a dedicated command for long-range strikes within Ukraine's armed forces. Bill No. 16256, registered on Monday, would set up the Long-Range (Global) Strike Forces Command and the post of its commander.
+
+Doctrine, training and schools
+
+- 2026-12-02: Artillery training posts converted into training centres with combat internships and automation-focused doctrine. Colonel Serhii Musiienko detailed ongoing reforms converting training posts into training centres, revising leadership development and introducing "combat internships" for officials, alongside a doctrinal shift towards faster sensor-to-shooter cycles, greater accuracy and automation. Updates existing entries: Technical Fire Direction and Gunnery — Training at Home: Two-Week Drone Observers; Counter-Fire and Force Protection — What the Artillery War Teaches.
+  Source: «Трансформація вогнем»: полковник Сергій Мусієнко про те, як змінюються ракетні війська і артилерія ЗСУ на сучасному етапі війни ["Transformation by Fire": Colonel Serhii Musiienko on How the Missile Forces and Artillery of the AFU Are Changing at the Current Stage of the War], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRcgXZWXQbf8-8mRLSvI0YRZaoE_cs50ZPaU8wzQbjy_ukmfj7N3QtUPN6Ps4GzGSra7pPd-abHkGFVSAFrRfHrxFD7Eezu5KruPMHOMl1XK2txNhS3pC9bwo4nOMeXfQvHOiyp4830VJxHNydQ8VTdCH-JK0rXjVA7vtX5c6OHVueG_U3YMIlZeHedsk8KH7rcCiYtcsV056wZvS5u06dEeX-qmlGRr9OYrdOoEVQKI5WhC8qIzSq9pZeLoC_okFZNdZU0p84hiIm_mQ=
+  Key quote: Навчальні пункти перетворюються на центри підготовки, змінюються підходи до навчання, виховання, лідерських якостей та «бойового стажування» посадових осіб.
+  Source: Бойові випробування «Сапсана» йдуть вдало: начальник ракетних військ і артилерії розповів про українську балістику [Sapsan Combat Tests Are Going Well: Chief of Missile Forces and Artillery Spoke About Ukrainian Ballistics], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPN3rZ6e65uPfwV85Dfg-40fe-cRWeqX6UXCW2VjMsBdwSzVgRaroSHMhVzluCq4pBlcT0PKJOfhQV-bKvEUSF2x03_k63P9VzOi7SeQw_O_4y427Lt8ZGPtgy-KAQLDq1pwvwxWQJZQo5qWdomejTs_-Y6Q1egEozQ1HrrLuMmCq-hsKgr-yYAmq7_HSMPUQThwkrq9mVhCQcvEVmWmpjuEcg-Le_XkBQpMZu89hjN9MdG0RV6FQKdVmItJFNAnGDjF4CjM98CnzBWoc=
+  Key quote: Трансформація ракетних військ і артилерії — це значно більше, ніж переозброєння, впровадження нових технологій. Ми змінюємо підхід до бойових дій. Ми змінюємо — вона, артилерія, має бути більш точнішою, більш автоматизованою.
+
+Exercises with a fires element
+
+- No change found between 1 December 2026 and 3 December 2026. (Note: the SOCEUR-led Drone Crucible UAV exercise with Ukrainian, US, UK, German and Latvian personnel was reported earlier on 22 November 2026.)
+
+Operations or combat use, and any published lessons
+
+- 2026-12-03: Ministry of Defence publishes November 2026 deep-strike tally. Ukraine's MoD reported at least 39 strategic and military targets struck in Russia during November 2026, including 8 defence-industry plants, 15 oil facilities (8 refineries, 4 pumping stations, 2 depots, Ust-Luga terminals), 5 military airfields and at least 5 aircraft, the Kerch Bridge and 2 road bridges, a small missile ship, 2 Iskander launchers, air defences and EW assets. Updates existing entries: Rocket and Missile Artillery — Vilkha and Long Neptune: Ukraine’s Own Long-Range Fires; Loitering Munitions and Armed Drones — “Powered Bombs”: Cheap One-Way Drones in Volume.
+  Source: Уражено Керченський міст, 8 російських НПЗ і 5 аеродромів: підсумки deep strike у листопаді [Kerch Bridge, 8 Russian Refineries and 5 Airfields Struck: Deep Strike Summary for November], Ministry of Defence of Ukraine, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn240QRSAO-kBDjMA31a-ktz0fsUBpkEp5kqy8mPfOfYbierSZtugrh4-bTnOJLnDEy9Qr-SIwsTinhsVXX0ePp4DrgSL3yPTK2PLlYB2NJ3_Qypz7ng8ZOfiMBr5RWzYO6quyqM2IMAIFNBm0uFeSr4KWjx9eRX7-UoI-KiZhKGH1Tz6EP28csdFLGgRyK7qn9juZPo-0DzmHAPXqfljnaTTxYGxzzEc=
+  Key quote: Сили оборони України у листопаді 2026 року уразили засобами deep strike щонайменше 39 стратегічних і військових обʼєктів росії. Під вогневий вплив далекобійних засобів ураження потрапили підприємства військово-промислового комплексу (ВПК), нафтопереробні заводи (НПЗ), ключові вузли магістральних нафтопроводів, військові аеродроми, авіація, ракетний корабель, Керченський міст, засоби протиповітряної оборони (ППО) та радіолокації рф.
+
+- 2026-12-03: Deep strike hits Taneko oil refinery in Tatarstan. Overnight on 3 December, Ukrainian Defence Forces struck the Taneko refinery in Nizhnekamsk (Tatarstan, Russia), hitting the AVT-9 primary distillation unit and an RVS-2000 storage tank. Updates existing entry: Loitering Munitions and Armed Drones — “Powered Bombs”: Cheap One-Way Drones in Volume.
+  Source: Уражено НПЗ-гігант «Танеко» у Нижньокамську республіки татарстан — Генштаб ЗСУ [Giant Taneko Oil Refinery in Nizhnekamsk, Republic of Tatarstan, Struck — General Staff of the AFU], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpqG4CyK7ia-MEYHsl6Ozc1occULygrUlCPZCVr2ev8CfVGu3laj7gHqCFOlv0sW19rjbzkrkHZHKzmWzPlnkV2d7Fgps2MBppH2n77UmxtB2QWgSha39KvmX8p0g381M3f1bTR17dWAvafoptaLoPoonIvqTsume3lV18ZOlpsKkldGlibkaMUR1BVj7Pev0jV4mvn3FTV0j4Q_nFlrq9hRvIl9cuvob3qep6rKFfnxld7ksvGpO3_3gVX8E=
+  Key quote: У ніч на 3 грудня Сили оборони у взаємодії з повстанським рухом „Черная искра“ дістали один із найбільших нафтопереробних заводів росії — НПЗ „Танеко“. Влучання по цілі підтверджуються — уражено установку первинної переробки нафти АВТ-9 і резервуар РВС-2000.
+
+- 2026-12-02: Strikes hit two Russian S-400 launchers, a command post and logistics depots. Overnight on 2 December, Ukrainian forces confirmed hits on two S-400 self-propelled launchers inside Russia, a unit command post near Krasnorichenske, and logistics depots near Yasenivske and Rovenky (Luhansk Oblast). Updates existing entries: Rocket and Missile Artillery — HIMARS and M270 in Ukraine: Deep Strikes, Jamming and Dependence; Target Acquisition — Drones, Radars and Decoys.
+  Source: Уражено дві пускові установки С-400 на території рф та командний пункт на Луганщині — Генштаб ЗСУ [Two S-400 Launchers on RF Territory and a Command Post in Luhansk Region Struck — General Staff of the AFU], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwwX-lyc5zG4nF_v_A4O4KbC6f58qL46cNm6KO-Q4NvaKVIDC5VPXahFSjr6jl18Z51Fn12pdXNSmAdLrLti9yY20kFEvq_5bfTO8OA089aqr0AVHAFKbYFfA8SYjFr07xAOm2MAWMouH8UOyQlWOIozr6Bf-UVlLNt6G3AVsDNGV4v4AP9FWhuRc6jE-hlTgOuQYMsKv6SaZzp3F3UD5M5kYHff6zAiVTC6UeSRJte8TIbXeTJt3mNh0ggDqIjM=
+  Key quote: У ніч на 2 грудня Сили оборони України дістали чи не найцінніші цілі в російській системі протиповітряної оборони. Підтверджено ураження двох самохідних пускових установок зенітного ракетного комплексу С-400.
+
+- 2026-12-01: Deep and tactical strikes hit Morozov propellant plant, Khotilovo airfield and Donetsk UAV sites. Overnight on 1 December, Ukrainian forces struck the Morozov Plant in Leningrad Oblast (producer of explosives and Iskander-M solid rocket propellant), Khotilovo airfield in Tver Oblast (preliminarily destroying a MiG-31), three Russian UAV control points near Selydove, a UAV storage depot near Kholodne and a logistics depot near Lypske in Donetsk Oblast. Updates existing entries: Loitering Munitions and Armed Drones — “Powered Bombs”: Cheap One-Way Drones in Volume; Target Acquisition — Drones, Radars and Decoys.
+  Source: Уражено завод із виробництва палива для «Іскандерів» та літак МіГ-31— Генштаб ЗСУ [Plant Producing Fuel for Iskanders and a MiG-31 Aircraft Struck — General Staff of the AFU], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtohjjN4SMaaoSOxQ7gZ-QWuBOU5RLxBZWSGWe0UPDTQQhq796ZA1ogbPnJ-3_nhtR5vs4OxzOsMe0AOZt0llL_rZUUigNaGKb9ouJRkcU50rTTFQzh9LFhKY0DZKURu0KF0qNgLcu9cp5fIs194LMBM9L9zbnHPefQ8Gvr-glmW5NaX2Yashm3Jeu9LtzuyyvfCwT4Fk6rjnS-Jm09qAe9AUKQddx8hK44V9kP9o=
+  Key quote: У ніч на 1 грудня Сили оборони, у взаємодії з повстанським рухом „Черная искра“, дотягнулися до Ленінградської області рф та уразили завод імені Морозова. Тієї ж ночі уражено аеродром „Хотілово“ у Тверській області — місце базування російських винищувачів-перехоплювачів.
+
+
+---
+
+TASK C: STRENGTHEN THE EVIDENCE
+
+1. Counter-Fire and Force Protection — What the Artillery War Teaches
+   - Confirmation and nuance: Official Ukrainian leadership statements and RUSI field analyses confirm three core lessons of the artillery war: (a) dispersing ammunition stocks, command posts and guns reduces vulnerability to initial strikes and counter-battery fire; (b) dug-in dispersed guns can fire for extended periods against counter-battery fire, yet must still relocate periodically because Russian glide bombs defeat field fortifications; and (c) winning the fires fight depends primarily on sensor-to-shooter speed, accurate identification, selecting the right effector and automation rather than volume alone.
+   - Sources:
+     - Tactical Developments During the Third Year of the Russo–Ukrainian War, Royal United Services Institute (RUSI), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXqm26zT5hI4t2ByOo0E7g9Zmr2z4knegwPLiAbo1-1avMC_PHzjhiTZD6-GRaeBo_IOVdNS9t0_C_F1bvImSO7hQbZ83jxcyMnVZrVnmE1OxTENaomVdrb-zMCEq06FYcbeL0U6eHysJ16eTWzVonjIB9kfMrVX6AcQOpMHYg4L2N_gRqcZ6bQrWBJchn1Q1qzO7l
+       Key quote: Guns tend to fire for a protracted period as the dug-in positions offer significant protection from counter-battery fire, the volume of which is itself reduced by the dispersion of guns. However, the guns move periodically to avoid being engaged by glide bombs, which are powerful enough to obviate the defences.
+     - Preliminary Lessons in Conventional Warfighting from Russia’s Invasion of Ukraine: February–July 2022, Royal United Services Institute (RUSI), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcSpUgdz8LuzlKia_W0BlOmcOvHV6THoRlZh-VsxrpVLEWKPv-lAheotfo4Pb4DPD2vZKkJMeFUtW3_8Xk9fsNreuHp26GvExNW2s83ngJbe3UtyfIPdrwEltW9g0O4MJYN8JP3FsYLoKy8ZTxJzRwmVc5PvjKc-I_s5CMlGDaiZZZW0M5ib-NVveFb3O_1W0Eg00UUdMQ5xC9hqicuiC6bAIPqsSbr-eEjwhq9wKqQWtlwUVqNbMqf4Y4dAoovF0Fs6TFW6rRR8oP-zbtDbXtehdwoFXenmA=
+       Key quote: Wartime survivability depends on dispersing ammunition stocks, command and control, maintenance areas and aircraft. Ukraine successfully evaded Russia's initial wave of strikes by dispersing its arsenals, aircraft and air defences.
+     - Бойові випробування «Сапсана» йдуть вдало: начальник ракетних військ і артилерії розповів про українську балістику [Sapsan Combat Tests Are Going Well: Chief of Missile Forces and Artillery Spoke About Ukrainian Ballistics], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjPCxptxbsG4Z-o0ll5IAThBLMM_sPlkMvdZwNUPCVQHtZG24Gpi2kepU_6nfLAJDz1TsH3BMdR0D5tHlz-Tt_7TFmCcd8K3bzWfxMJWDav9q78GNrp0GdTFkcOM5Cic3YZO41hBaudnXqNawLp_OeZUPG_U43J6nP0MPJmvvjsgEA-85tCmjcaBPy4H6_sSpk3YvyWprWZHGtHXD5n7KueoQ2yGlCM1EJL5vzz6dcEAn8SxZzAE8H2BcZ3hO5EvUSZcr_qHRuaZtqUZg=
+       Key quote: На даний час війну виграє той, хто як можна швидше виявить, ідентифікує противника, прийме рішення на ураження, знайде доцільний засіб ураження і здійснить його ураження — з розвідкою, та і прийме рішення щодо подальших дій.
+
+2. Digital Fires and Targeting — Precision, Mines and Civilian Harm
+   - Confirmation and important update: Official UN monitoring, Human Rights Watch reporting, Canadian military doctrine analysis and Ukrainian MoD records confirm both sides of the entry and show a major legal shift on landmines. Precision fires reduce collateral damage compared with area bombardment in urban areas, yet UN HRMMU data for October 2026 show long-range weapons (missiles and drones) remained the leading driver of civilian casualties in Ukraine (55% of the monthly total). On mines, Ukraine formally informed the United Nations on 18 July 2025 that it had suspended operation of the 1997 Mine Ban Treaty prohibiting antipersonnel mines, while maintaining a national MoD mine-action programme and five formal rules for logging cluster-munition strike areas for priority demining.
+   - Sources:
+     - Protection of Civilians in Armed Conflict — October 2026, UN Human Rights Monitoring Mission in Ukraine (HRMMU) / UN OHCHR, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjEQUlFSmWyscqqyIsYjwKt_D1SOj2JnTvQF9pqJf8aURj8vOkrv4R5zpJLQrOzfvqFfjGsK0MM00G__w8JxkyEPE1-V4rxhI20XNV9jJkDFdkI2IS6iA_jruVmNdn23uGjA3Rm7T79UEKH5uDHRGJaNH0T_ssB8Oadyi2pM0HBVDwFE8HONIvTw==
+       Key quote: Long-range weapons (missiles and drones) remained the leading cause of civilian casualties, accounting for 55 per cent of the total (177 killed; 1,108 injured).
+     - Ukraine 'Suspends' Vital Mine Ban Treaty, Human Rights Watch, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0tySBEWYIUQ7LR0NgkUJ-hVewyGw7AmsC34NKDvpNK6CQE58j0WPYReR55EphznFno-EziXnixr1yyNyZsJgm0Z7adKw44IaF2I1oK0BQr5dsWHomeGWNqumGvuQONX79aWRZdGFIwxYjIE8KKutpFuEKJ1965wlwfFBis3E1tQ==
+       Key quote: On July 18, Ukraine formally informed the United Nations that it has suspended its operation of the 1997 Mine Ban Treaty, the landmark international treaty prohibiting antipersonnel landmines. The action puts civilians at risk, undermines fundamental humanitarian and legal norms, and is contrary to public international law.
+     - Протимінна діяльність Міністерства оборони України [Mine Action of the Ministry of Defence of Ukraine], Ministry of Defence of Ukraine, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-a0uMFv5nch5UWn6IN3rgILMaygPdFC6PzDFfB9fbvaLuhGUSf8NquE--BajfIXXj880asVVkl_CGBT1wzH13cQ-ji0J6HJLfyVHjX_tpySWhZde7yUbr6uP9uUpEFodgOCZymdsT79MuSoV9zFrjuVsiLRG8mdX9makoEK6DqKOq21eTy0I=
+       Key quote: Протимінна діяльність – це заходи, що проводяться з метою забезпечення національної безпеки та спрямовані на зменшення соціального, економічного та екологічного впливу вибухонебезпечних предметів на життя та діяльність населення.
+     - Military History: A Guide to 21st Century Urban Warfare, Government of Canada, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzUNhJW_QwDBHAM8-_lFvE33kFzEQysi7cIVtovjGULBWEqCvdMIq8QAhirSlZVc57ft6NC7gdlQg6CHfwKcxbmwJe4hNkk5HwXKBZwpK5GrYf1CjI2Qg5aUZcPpL8XmNOsXWpu-IzAnCGi8kMiPWjFrRvWyQ7E6fbEmbf_tZ7-U0PBacpOTI1vlQ4Ne1At8uNaGrb1WRXagCnUxiLS9Zl0w1fWAL-04bv4ZlyzA==
+       Key quote: This approach reduces friendly casualties but destroys the urban infrastructure and produces significant civilian casualties. Air and artillery-delivered modern precision fires can facilitate operations without causing a large amount of collateral damage.
+
+
+---
+
+TASK D: KEY FIGURES
+
+1. M777
+   - Type: Ultralightweight towed field howitzer (titanium and aluminium alloy construction).
+   - Calibre: 155mm (39-calibre barrel length).
+   - Combat weight: About 4,200 kg.
+   - Crew: Standard crew up to 7 in Ukrainian service (6 at the gun plus driver).
+   - Range by round type: Unassisted standard HE: Not stated in primary sources opened here (US Army general maximum cited up to 37.5 km); rocket-assisted projectile (RAP): up to 30 km; M982 Excalibur precision-guided round: up to 40 km.
+   - Rate of fire: US Army official figures: maximum 4 rounds per minute, sustained 2 rounds per minute. Ukrainian MoD news agency (ArmyInform, 2023) cites 5–6 rounds per minute in Ukrainian operational accounts.
+   - Mobility: Towed by a standard military truck (also designed for rapid tactical transport).
+   - Time into and out of action: Emplacement 3 minutes or less; displacement 2 minutes or less.
+   - Sources:
+     - «На межі дальності»: британська гаубиця M777 уразила схованку окупантів на Гуляйпільському напрямку ["At the Edge of Range": British M777 Howitzer Struck an Occupiers' Hideout on the Huliaipole Axis], ArmyInform (Ministry of Defence of Ukraine), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz0aq09_f4UB3MuMvoHhSf7k4c7cvcDAuAPLSo7SJLKKLpgrz0ADNOMwV-EXvIJ5jQX6k2AfFJLJWAH1XF_jIOBfCxSyjPrnj2eTUYRcFJkYxxfjUOziPP233APSXlKL12LZM7rxErRr8UnIdEYC7dK7pakpCBDUIgVHM1_UsyJxx-BqpF3Tcyss0ge8IFH9mwa52gPUga_5XS2bSjHkZQOfD9e5_TG-Ry6Xyh98xMXaHNnLyA-MNIXo2Sky4l
+       Key quote: M777 створювали за концепцією UFH — Ultralightweight Field Howitzer, тобто надлегкої польової гармати. Її маса становить близько 4200 кг, що дозволяє буксирувати гармату звичайною вантажівкою.
+     - Гаубиця М777: американські «сокири» «рубають» голови росіянам [M777 Howitzer: American "Axes" Strike Russians], ArmyInform (Ministry of Defence of Ukraine), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzmGChpdkdPKI3YIreR_zJT7lxKVXCCyQC207pgFBYmSRP9jrsp-_H21w7JhZWL8JmqoWaOgGeHK-XKeEJUOHFJv5vtz7akX2ris0wn9tsVtjyn3Dh7aXX4t81y7iOs__jFNBgBrONWRu80OWrYiS_lWeLb7F6HDLeTrF3H6ZF2fw8DvmxdtNQKSPFF0UukyFsNs385sI=
+       Key quote: Якщо брати технічні характеристики, в M777 хоч і менша довжина ствола, 39 калібрів, але вона має більшу дальність ураження, аніж „Мста-Б“. Наприклад, активно-реактивним снарядом американська гаубиця може бити до 30 км, а якщо брати „Ескалібур“, то до й 40 км.
+     - WWII vet visits 258th Field Artillery as they fire new howitzer for the first time, US Army (army.mil), 2018, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB_IKpxJ1Z76I4tcvexb68AYIT2e-VGYeQYHqx1rqece-MB51AmMwLcM0BXVO5VeNawxRTsSVX5S9OCmoWZKdbr_2yYOnUXdnGQEyRVoRrdFIIoGZodGa7rTF_QkE_gQ7HjuXbRi-z3sPC1dHF-3BDbYRQVgVE0p4k3Nczz9vjTXUu329lYeOcICCJkUfZdRN8OrCch_T4EYHsz4yhWB0g7dpaVn9WfDc8nE4h
+       Key quote: The M777A2 can fire a maximum of four rounds per minute and has a sustained rate of fire of two rounds per minute. The new cannon can also fire up to 37.5 kilometers, compared to the 19.5 kilometers range of the 105mm cannons.
+     - ARTILLERY STRONG: Modernizing the Field Artiller for the 21st Century, Army University Press (army.mil), 2012, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeyGPNMB0DovmQoUHBXNHLAkytVTrDmG8IXqQdgBGzZ5dlOTKW-J6opi1w2X4W0CBbhZ7t0CCCjClPY9M9evHPVJmbHwURYVTrWNSPFLT1gsAeF1rqwYXHnXDnRpZcFZIJ2XUjS5WdulrnUpBTmVyMXf2ECmJoiC29mgt_IbMnTReh-1p0Rqke04Oib8G2tOeCvL1a29kABj1QQQfic63sUIO7
+       Key quote: Additionally, the XM777 (designated as the M777) could be emplaced in three minutes or less, be displaced in two minutes or less, and fire faster than the M198—with a range of 30 kilometers.
+     - M777, BAE Systems, 2017, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwhn4uG-0zVr0ZLfnCfOJ3-npZadRq9Ux__f6bH7cuEtotPDkV3dP-NzV2I304Aby6xITbBATgXv1imAXQsLLsDxyDlf8tMR_7f4Ea8B4VuTIJ__NiOU8sLV7cRoQTnxV3qKOLYDCI-Y7L_Vj0GrCirkuBp7rUVfF5z9n4Ow==
+       Key quote: Through the innovative use of titanium and aluminium alloys, the M777 is rapidly deployable and consistently accurate.
+
+2. R-360 Neptune
+   - Type: Coastal anti-ship and land-attack subsonic cruise missile (RK-360MTs system; extended-range land-attack variant designated Neptune-D / Long Neptune).
+   - Calibre: Reported: 380 mm fuselage diameter for baseline R-360; 500 mm (50 cm) fuselage diameter for extended-range Neptune-D.
+   - Combat weight: Baseline R-360 missile weight 870 kg (warhead 150 kg). Launcher vehicle combat weight: Not stated. Neptune-D total weight: Not stated.
+   - Crew: Not stated in primary sources opened here.
+   - Range by round type: Baseline anti-ship R-360: 7 to 280 km (flight speed around 900 km/h; sea-skimming altitude 3 to 10 m). Reported: Extended-range Neptune-D (Long Neptune): up to 1,000 km.
+   - Rate of fire: Salvo of up to 24 missiles (six launchers simultaneously) with a 3 to 5 second launch interval within a salvo.
+   - Mobility: Wheeled self-propelled launcher originally mounted on the KrAZ-7634NE 8x8 all-wheel-drive chassis (460 hp engine, automatic transmission), subsequently reoriented by the AFU onto Tatra 8x8 chassis; operates up to 25 km inland from the coastline.
+   - Time into and out of action: Deployment time into action: up to 15 minutes. Time out of action: Not stated.
+   - Sources:
+     - Крилата ракета «НЕПТУН» успішно пройшла випробування [Neptune Cruise Missile Successfully Passed Trials], ArmyInform (Ministry of Defence of Ukraine), 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1jwDcRvpO_lh-zKlu5u_gBSbJ4JQE8pt0MogSsiov9e6_I47gzdwnUyBrik_3GiPsKkRuUsqdgjtEVQCbC5UwSwjSxg598kGljaFvpvHqnF55R_N_xKIrnVaOXG9AMmF0orRdHe444OrGN3dPE0IHj4fVlxXkASOHZlpc27FMJy31Wn2vLbWaQhyXU1OY1p8=
+       Key quote: Довідково: крилата ракета Р-360 комплексу РК-360МЦ «Нептун» має масу 870 кг, масу бойової частини — 150 кг, дальність пуску до 280 км, швидкість біля 900 км/год, а висота польоту над гребенем хвиль — від 3 до 10 м. Комплекс забезпечує одночасний пуск до 24 ракет (тобто повний залп шість пускових установок) з інтервалом пусків у залпі від трьох до п’яти секунд.
+     - Крилата ракета «НЕПТУН» успішно пройшла випробування [Neptune Cruise Missile Successfully Passed Trials], ArmyInform (Ministry of Defence of Ukraine), 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeaWF63aYI8djVUzcU8gIx0OJWd5rAyi0eEJi1MzPfISHKiY-9upEe7KrVZE5E60nFea9ox4BuzXk4TEI899ppZg-v2BJbvLv50-l2lrUJucMiLBtMj32T3ZgCny2Q2_FdvB9QanExDLH5_r6t2cXLHkBEiakbwtfyHYistq51TNYoYgX7Ge0FBTbKpALZLGGr
+       Key quote: Комплекс може перебувати на відстані до 25 км від берегової лінії, а необхідний час для його розгортання становить до 15 хвилин.
+     - «Нептун» – крилатий аргумент для стримування агресії на морі ["Neptune" — A Winged Argument for Deterring Aggression at Sea], ArmyInform (Ministry of Defence of Ukraine), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXJ4T8fBeRlbIesvtERw7YS3ILRCBC2EKByyyQbhQ6y7TNB2YHXJPa6ZzBfj7cJ8Qraz037n0mMaKax-vdLP6mibGLBVRE0XhH0xSjy_TQwJGFYLTCiEXieEpMZBJ-02KtQ_9EUcGKlDwmJndaZiKn3lbmHoUFs8I-CG_jgHnBsH4XOfmWECvTFlFG96MVsJ7HKsmAWX-O
+       Key quote: Базовим шасі для наземної платформи обрано модифіковане повнопривідне шасі КрАЗ-7634НЕ колісної формули 8×8. Ця спецвантажівка може похвалитися потужним двигуном у 460 к.с. та автоматичною коробкою передач.
+     - «Бастіон», «Берест» та «Тайфуни» для «Граду»: історія вітчизняної артилерії ["Bastion", "Berest" and "Taifuny" for "Grad": History of Domestic Artillery], ArmyInform (Ministry of Defence of Ukraine), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGXH1WL4F0Gww154f-KXXe4nak-JpeWyjeEONsO6AqJ2vTOcyFYewobEtFi16f4MMzDYIRfahezkn2CQCuxKGHnw6bppmXBnUBhv5F9nRfZvfLjHLF1aMd9hORvuMSCmE5fcV2f-AY-nUZLDxsr-J3YeJ0nEI9uvoGYshweE0RPNH2Yiwk405Jr9WX7PMuqhu74YHq-bD56d1pKtvbRgJX57E=
+       Key quote: Рішення було цілком логічним з огляду на переорієнтацію Збройних Сил України на шасі фірми «Татра» замість КрАЗ (використання їх для берегового ракетного комплексу «Нептун», РСЗВ «Буревій», самохідної гаубиці «Богдана» тощо).
+     - «Нептун»: від протикорабельної ракети до далекобійної зброї ["Neptune": From Anti-Ship Missile to Long-Range Weapon], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVEbuRZjoKBN5JVydhcvM2tBbCN5IVKNwWsCojIvimYiExr4W51QDtTnCpdhu3FTl1PYBGQnKb0dOteWGtny4ABedyVGZHMXP3uZ8XQvQNcFpCTH4EWE_t85kAjTVSso0SlkgE5ZSSvUuDQyhSAvdn9l2Bn1SbzmUQtZo=
+       Key quote: Довжина «першого покоління» ракети Р-360 зі стартовим двигуном становила близько 5 м, маса сягала 870 кг, діаметр корпусу — 380 мм, а маса бойової частини — 150 кг.
+     - «Нептун-2»: MBDA допоможе Україні розробити нову крилату ракету ["Neptune-2": MBDA Will Help Ukraine Develop a New Cruise Missile], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsMaj_LpALkpe291LBp6yiNJ7ceBj_8j2ZyOrCkR7LMHuWzF-1_BhULfdia-3pK_Y9C9N-TFZu6b6LjZGgmmKbP4nS_uiGgwzooYAQG9IfjXeHA6YO3rMU-8JFUMsVhdBSUwKpsiXzEU9RV6vbO8nFlfFdCyDkLRBHVClfgyoVvL4Amo-n-GwQbfzdLN05RcFqparn
+       Key quote: Суттєво зросла дальність польоту: до 1000 км у версії для «Нептун-Д» проти 280 км у протикорабельній. Габарити ракети збільшені: довжина — 6 м без прискорювача, діаметр корпусу — 50 см.
+     - Стали відомі ТТХ та нові деталі про "Нептун" [Specifications and New Details About "Neptune" Became Known], Militarnyi, 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGLKrLOBFpjmikrTnmr5-GFmNmFshgB2_Y92t0FY0zjROq6xxZcOwhUtA1v2neH1xEzdB844YdX4JFZjK33JOrZwlbxZjkdt076oa1bfTXsP8IWQ_bJvmDb5BqPwxux2VUkWdpWnZiZArVxzFpRqNLa2VwmeAJMLU2CRlfDzdM2g==
+       Key quote: Комплекс РК-360 МЦ має такі заявлені розробником тактико-технічні характеристики. Дальність стрільби: від 7 до 280 км.
+
+3. FP-5 Flamingo
+   - Type: Ground-launched long-range subsonic cruise missile (Fire Point).
+   - Calibre: Fuselage diameter: Not stated. Reported: Fixed straight wingspan 6,000 mm (6 m).
+   - Combat weight: Reported: Maximum take-off weight 6,000 kg; payload up to 1,000 kg (Militarnyi, 2025) or declared warhead weight 1,150 kg (Defense Express, 2025).
+   - Crew: Not stated.
+   - Range by round type: Reported: Single declared ground-launched cruise variant with operational range up to 3,000 km, ceiling up to 5 km, cruise speed 850–900 km/h, maximum speed 950 km/h and maximum flight endurance 4 hours.
+   - Rate of fire: Not stated (single-missile towed launcher rail).
+   - Mobility: Reported: Towed ground launcher trailer fitted with a launch rail for booster clearance.
+   - Time into and out of action: Reported: Pre-launch preparation time 20 to 40 minutes. Time out of action: Not stated.
+   - Sources:
+     - Нова українська ракета «Фламінго»: ще один далекобійний аргумент [New Ukrainian "Flamingo" Missile: Another Long-Range Argument], Militarnyi, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1hns4mm3Nlf4e3MHBUxWlcIHOsBT20I3zqgl_0UpUeRLmXZwkVjOwwUPY__av1gg7krOfeyv8Q5gPUalmFS4PiRYmPyi-UsrQwNXDwkS_1GgvDMbHyKSbdlZ5TWq52T-8SmhNSdRLtsAnveSgvw3HDgmtgDrPjZUqQCcZKxIqVRDDp5_SQVcgv1yoolz6mekNSlKM_JQ-1g==
+       Key quote: Робоча дальність: до 3000 кілометрів. Висота польоту: до 5 кілометрів. Корисне навантаження: до 1000 кілограмів. Максимальний час польоту: 4 години. Максимальна швидкість: 950 км/год. Крейсерська швидкість: 850-900 км/год.
+     - Нова українська ракета «Фламінго»: ще один далекобійний аргумент [New Ukrainian "Flamingo" Missile: Another Long-Range Argument], Militarnyi, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpDsE0uZfL_0Q5Qj_a0eTsjXe_5TmTu3CcwQAalivSGfSF-j0vPVT7WMBmVBG0gqlD6hGCuXwX96tKo0VcnP5nmZD6BkmT0UR3-XRSpC1KpnPVJD3LyoDuKpu4lAkeKyEUZdsd7hYnUkuuJPCbvYfCSUqK0Y2O5BDyIOc-S1s3jdCTvG2aFs2AmyIg1E3xT4rMfEI2JLlM4g==
+       Key quote: Запуск відбувається з наземної пускової установки у вигляді трейлера на якому змонтовані напрямна для вільного проходу прискорювача ракети. Крилата ракета FP-5 має максимальну злітну масу 6000 кг та розмах крил 6000 мм.
+     - «Фламінго» на 3000 км - це крилата ракета FP-5 з 1 тонною бойової частини, які ще характеристики відомі ["Flamingo" for 3,000 km Is the FP-5 Cruise Missile with a 1-Tonne Warhead: What Other Characteristics Are Known], Defense Express, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx1p_AaUGqmoz06qcvYGlVKspz0Z2i-pR5Bl132KnIO2VyY4dPbywsyPO2l88jz6q46YQ8BbL_b6JPcsUpfXWEupd5WEBpkB9HJ3Q_H81jafXWI87XegYw0PZhl6OmbavzIAOB-qmdreT2iAylUJ37BAQ9RcMwpF6JFJ5i0owTWH-yh5NhjJwEMpmqqt4VSeAn2fH0-96Naz_UQ2WQngLJ5-DilYjGaK94QpHjwpB38M9nEOSrURMQivh_mSuIfTmre-QdJfyrV-mvrHBL7P1xiRo=
+       Key quote: Водночас детальність зйомки об'єктивно виглядає дещо зайвою, особливо враховуючи те, що мова йде про виробництво крилатої ракети, яка має стати найпотужнішим засобом для ураження цілей на території РФ. Водночас за це "заплачено" відносно довгою передстартовою підготовкою - 20-40 хвилин.
+     - FP-5 "Фламінго" від Fire Point в Україні у деталях: БЧ з США, можливо протибункерна, а корпус - як у балістичних ракет [FP-5 "Flamingo" by Fire Point in Ukraine in Detail: Warhead from the US, Possibly Bunker-Buster, and Airframe Like Ballistic Missiles], Defense Express, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7DCuUY1NlOeJgzMhwE-IfFNR0CqyPPKProAxQ7cRiJ5Dhbg4soJYNwsRYeVjI68pbdVYz6syDhdh8g7YEb87I0XsibCDDt2Md8HW8k73b66bgr7oaU3GRdLxy5-zwoH7hvqKNTnl4OTAOfViFDKo58byEa6lN8JDThQOk5V7qWiNuL6EMYg_kV9_KP5Kz_5mM4vA4_7hk0tqZvbrXx1p4bVxUV9uQvfx9w-TFhOszu0RbA9R899j_KmEH
+       Key quote: Бо озвучена дальність - до 3000 км, а вага бойової частини вагою навіть більше тонни - заявлено 1150 кг.
+
+4. KRIP-A («КРІП-А»)
+   - Type: Digital automated artillery fire-control and battlefield information-exchange suite (not a weapon system; integrates reconnaissance, command and fire effectors into one digital loop with automated gun laying).
+   - Calibre: Not applicable (digital fire-control system; installed on 220mm Burevii MLRS, tested in 2026 on 155mm 2S22 Bohdana self-propelled howitzer and reported for MLRS such as RM-70).
+   - Combat weight: Not stated.
+   - Crew: Not stated (operated inside the host gun or launcher cab by the existing commander and crew).
+   - Range by round type: Not applicable (determined by host weapon; enables radio-silent data transfer on Burevii).
+   - Rate of fire: Not applicable (reported to cut ranging rounds fivefold and overall ammunition expenditure by up to 30% on the 2026 automated system).
+   - Mobility: Vehicle-mounted on host platforms (first fielded inside the armoured cab of the Tatra T815-7 8x8 Burevii MLRS; later integrated on the wheeled 2S22 Bohdana SPG).
+   - Time into and out of action: On Burevii MLRS, allows crews to enter the firing line and lay without leaving the cab, shortening deployment and firing preparation by several minutes (exact total minutes not stated). Reported: The 2026 automated KRIP-A gun-laying version cuts firing preparation time threefold (exact minutes not stated).
+   - Sources:
+     - «Буревій» у дії. ЗСУ показали, як нищать ворога ["Burevii" in Action: AFU Showed How They Destroy the Enemy], ArmyInform (Ministry of Defence of Ukraine), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG65yfjsSl1mV0JrD8lM4cefTxa9n_17VzoZJkWSeM6g3kw_MUrnnV1mXS6eQsdoF8AdJyANOA423ciwiB6NWj7MY6tkJOPil1-wcL57TWK54BHzD3FlBgEj69FbFjolZFBA1V__Y33OiPf9Ey_8O3_dLm5GsA9QRQHVBusA6GTXICy6h7itoQg-Mw=
+       Key quote: Як розповідає командир батареї реактивно-артилерійського полку, на шасі Tatra було встановлено комплекс «Кріп-А». — За допомогою цього комплексу ми можемо заїжджати на напрямок, не виходячи з машини, чого не було на старій установці. Можемо передавати дані та обмінюватися командами, не застосовуючи радіостанції, — говорить військовослужбовець.
+     - В Україні розробили автоматизовану систему управління артилерією на базі системи «КРІП-А» [An Automated Artillery Control System Based on the "KRIP-A" System Was Developed in Ukraine], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEieRfUSk-J1EVuxxn12m5K1vrrZeBJwhJcnbkMnyyLXs-zPNSHtKJRLA678xvps36azAtOi63BIDBn0YYjKws4yrZoULT0EVeeAx3pMWNazmq8AvuFCYW5My7gruPuOWeMZzmEBQnWuVgUpLrqa3VbJkkct8MQT2YNxLhnF0y8xATpPSS7aRwVTqMq-nTEk6PK23bxzjz04Ri
+       Key quote: В Україні розробили систему автоматизованого управління вогнем артилерії на базі системи «КРІП-А», що дозволяє автоматично наводити гармату на ціль. Система вже пройшла випробування, зокрема, на українській САУ «Богдана».
+     - В Україні створили систему автоматичного наведення артилерії «КРІП-А [An Automated Artillery Laying System "KRIP-A" Was Created in Ukraine], SPEKA, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFLEqKGADdtqt11rnkVFgG3CIyMzbnttz0qbTFHw250tVXBPjn7V5ntMcApJkltZBDO42un9X0Kcu8iX-G765gHZreGeIL7OMzcnXWRVBsEoxdybzc5t0F8x_KHNCbSuEwBiRY1YcHrU0wanQSPHFqLqD3ss_aLOrQplTcGBe-Vi35SzFzKzpdhXaENrcXxzKXL-Xe9z15iZd8346Qc-LITl4HmvtKx2TU8kBVDvshlgDEnQB6
+       Key quote: Система «КРІП-А» обʼєднує розвідку, управління та вогневі засоби в єдиний цифровий контур. Вона забезпечує передачу даних у реальному часі та автоматизує виконання вогневих задач.
+
+
+---
+
+CORRECTIONS
+
+1. Guns, Howitzers and Mortars — Brigade Artillery Groups and Corps Artillery Brigades
+   - Out of date: Does not reflect the 2 December 2026 creation of a single branch-level headquarters in the General Staff — the Main Directorate of Missile Forces, Artillery and Joint Fire Support — uniting artillery, missile troops and joint fire support.
+   - Source: Ракетні війська й артилерія отримали єдиний орган управління в Генштабі [Missile Forces and Artillery Received a Single Command Body in the General Staff], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP4oZ7Bxrl3K_UAX5Ia7SUaQvBlcGzVdbk__57Yr_hI2oGSQ63UT6ekSvKRKisCAph_k_L3b0ilHoeOa5YARxz9La2ZIflHsPJoDq-ZEwK9RmbCDF3nhNi9zhWx4PNJtBBEk0edFghmQRECh10x8rQl7IDWuQ1AR9RBy6Mjl1x_g==
+   - Key quote: У складі Генштабу ЗСУ створили вищий орган управління родом військ — Головне управління ракетних військ і артилерії та об'єднаної вогневої підтримки.
+
+2. Rocket and Missile Artillery — Vilkha and Long Neptune: Ukraine’s Own Long-Range Fires
+   - Out of date: Needs updating to record that the upgraded 110 km Vilkha-M guided MLRS completed state trials as announced on 2 December 2026.
+   - Source: Український аналог HIMARS «Вільха-М» завершив державні випробування [Ukrainian HIMARS Analogue "Vilkha-M" Completed State Trials], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpq-g5WWdD8q-OJdqHdD7zb0xtU4eIXEo_VHEOm2jHVscpEF7sNpbPGHv6yos3VjSWJc7JIs1bZYiZcSQsDDh-YVgqe5uKY4e46CwageDKxVypYgveg5XYeEgR-nR1_7edBiR0t0BbwAqesLMIuHAGMl9jNrtqJZmpRE7r5Nc=
+   - Key quote: В Україні завершили державні випробування модернізованого ракетного комплексу «Вільха-М», який у перспективі може стати вітчизняною альтернативою американським РСЗВ HIMARS.
+
+3. Technical Fire Direction and Gunnery — Kropyva, Armor and KRIP-A: Fire Control at the Gun
+   - Out of date: Should be updated to note that in April 2026 Ukraine unveiled an automated gun-laying fire-control system based on KRIP-A, tested on the 2S22 Bohdana self-propelled howitzer in addition to its earlier Burevii MLRS role.
+   - Source: В Україні розробили автоматизовану систему управління артилерією на базі системи «КРІП-А» [An Automated Artillery Control System Based on the "KRIP-A" System Was Developed in Ukraine], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEieRfUSk-J1EVuxxn12m5K1vrrZeBJwhJcnbkMnyyLXs-zPNSHtKJRLA678xvps36azAtOi63BIDBn0YYjKws4yrZoULT0EVeeAx3pMWNazmq8AvuFCYW5My7gruPuOWeMZzmEBQnWuVgUpLrqa3VbJkkct8MQT2YNxLhnF0y8xATpPSS7aRwVTqMq-nTEk6PK23bxzjz04Ri
+   - Key quote: В Україні розробили систему автоматизованого управління вогнем артилерії на базі системи «КРІП-А», що дозволяє автоматично наводити гармату на ціль. Система вже пройшла випробування, зокрема, на українській САУ «Богдана».
+
+4. Digital Fires and Targeting — Precision, Mines and Civilian Harm
+   - Out of date: Must record that on 18 July 2025 Ukraine formally informed the United Nations that it had suspended operation of the 1997 Mine Ban Treaty (Ottawa Convention).
+   - Source: Ukraine 'Suspends' Vital Mine Ban Treaty, Human Rights Watch, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0tySBEWYIUQ7LR0NgkUJ-hVewyGw7AmsC34NKDvpNK6CQE58j0WPYReR55EphznFno-EziXnixr1yyNyZsJgm0Z7adKw44IaF2I1oK0BQr5dsWHomeGWNqumGvuQONX79aWRZdGFIwxYjIE8KKutpFuEKJ1965wlwfFBis3E1tQ==
+   - Key quote: On July 18, Ukraine formally informed the United Nations that it has suspended its operation of the 1997 Mine Ban Treaty, the landmark international treaty prohibiting antipersonnel landmines.
+
+5. Guns, Howitzers and Mortars — Outgunned from the Start
+   - Out of date: Needs updating to reflect the 2 December 2026 development concept phasing out 203mm, 152mm and legacy TRF-1, FH-70 and M114 155mm guns in favour of 155mm standardisation, alongside domestic Kaktus and Marta 155mm howitzers.
+   - Source: У ЗСУ планують відмовитися від 155-мм гармат TRF-1, FH-70 і M114, а також систем калібрів 203 і 152 мм [The AFU Plans to Abandon 155mm TRF-1, FH-70 and M114 Guns, as Well as 203mm and 152mm Systems], Militarnyi, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLxlSeOT5L_uw0Cfa9CatQxWlbr9qAvGmYkz09YaBpG5NQpnaP7TzrhiReg-qFGVcpRx8Silx154UoOZXIxeca7yu4iCyaisfP0Riv_1HYigZyUZBw5YiE5X3WqGEV7Ce2MFf3lhIm27cVxHxHKt-JkULG2dsa6sw6q8vejbbE
+   - Key quote: Концепція розвитку ракетних військ і артилерії Збройних Сил України передбачає поступову відмову від артилерійських систем калібрів 203 і 152 мм, а також від низки західних 155-мм гармат, які дорого обслуговувати. Основним калібром для української артилерії визначають 155 мм.

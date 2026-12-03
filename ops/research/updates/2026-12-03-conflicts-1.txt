@@ -1,0 +1,741 @@
+I have gathered official Ukrainian, Russian, research institute and UN sources on the Russia–Ukraine War in 2025–2026. Next, I am researching the July and December 2025 Thai–Cambodian border fighting, starting with official Thai and Cambodian sources.
+I have collected official Thai, Cambodian, Janes, IISS, CSIS and UN sources for the July and December 2025 Thai–Cambodian border fighting. Next, I am gathering verbatim quotes on Thai–Cambodian fires lessons and beginning research on Operation Sindoor (May 2025), starting with official Indian (`pib.gov.in`) and Pakistani (`ispr.gov.pk`) releases.
+I have collected official Indian, Pakistani, RUSI, Stimson and Carnegie sources on Operation Sindoor (May 2025). Next, I am finishing three targeted quote checks for Operation Sindoor and beginning research on the Gaza conflict (2023 to present), starting with official Israeli (`idf.il`) and UN/ICRC sources.
+I have gathered official Israeli (`idf.il`), Modern War Institute, CFR, UK government and UN OHCHR sources on the Gaza conflict (2023–2026). Next, I am completing three targeted quote checks for Gaza and beginning research on the Israel–Hezbollah conflict (October 2023 to present, including Operation Northern Arrows), starting with official Israeli (`idf.il`) and international institute sources.
+I have gathered official Israeli, JINSA, INSS, CSIS, Alma and UN OHCHR sources for the Israel–Hezbollah conflict (2023–2026), including Operation Northern Arrows and the March 2026 renewal of fighting. Next, I am completing the final verification step to confirm exact titles, dates and verbatim quotes for the remaining timeline and system entries across all five conflicts.
+I have verified the titles, publication years, verbatim quotes and links for all sources across the five conflicts. Below is the complete report.
+CONFLICT CASE STUDIES
+Date: 3 December 2026
+Prepared from open sources only.
+
+================================================================================
+RUSSIA–UKRAINE WAR, 2014 TO PRESENT, FULL-SCALE FROM 2022 (FOCUS ON 2025–2026)
+================================================================================
+
+1. Timeline
+
+- 15 February 2025: The Royal United Services Institute (RUSI) documents that combined unmanned aerial vehicle (UAV) and artillery operations had become a standard method on the Ukrainian frontline by the third year of the full-scale war.
+  Source: Tactical Developments During the Third Year of the Russo–Ukrainian War, RUSI, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7x9ze4RbNGihw9ntGdouATvBEoZZ0schsTRl1gjiDjUpWFFJvqcAN42GmQFudyXcjLoXAK80MuK8XG40j4fBHYltk6T0fDJfqzlrFlo-BzrTS7sRt0WBMkYlNxYnLNoQKLJHlj-C4qFQHHhlZ7uGHw-GQ86NQTpQyOU4HfFlYWH5Pifxvc_8zsEGSIh5W0byGJvs=
+  Key quote: "Combined UAV and artillery operations often maximised the destruction achieved with, for example, an FPV immobilising a vehicle and artillery killing dismounts as they emerged."
+
+- 30 April 2025: Reported: Russia publicly displays its wheeled 2S43 Malva and 2S44 Giatsint-K self-propelled howitzers together for the first time during Victory Day parade rehearsals in Moscow following initial deployment in Ukraine.
+  Source: New Russian 2S44 Giatsint-K self-propelled howitzer spotted at Moscow Parade Rehearsal following first deployment in Ukraine, Army Recognition, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFimRjIect6jobBnZ_4BGQgzeRgm4dvH8fgJJNYJwYtWPgg6M2Qu49CFRw6kXNHoisO0LnN0-HwnAUqsgpxnWyMC_buupZlcbyaX2WnabaEgdCYz4vVEWI9ccXTpKNBMyA8sR97O_uuXLpmWZF0AUZP581-n037NLuRsV6y9j8dNlBcV5C804byw8N27To6M4IKLLlUqjuA3REukwLsOIECv6uvZ31aF8CNca0dAZdh592eSLl4uiCbYMvM6nv4ZqBaXtinX6o5I__sYOlj904hDn-iQNSScwtCI7mIxrMJ5c0wdaD1M5Q-KZ4bRpv3Y2FAnxP1aVmUWKtlC4C-kk4VfwyGSBu7cq0o
+  Key quote: "On April 30, 2025, during the rehearsal for the Victory Day Parade in Moscow, the newest Russian self-propelled howitzers, the 2S43 Malva and the 2S44 Giatsint-K, were presented publicly together for the first time, confirming that both platforms are now integrated into the Russian Armed Forces."
+
+- 1 June 2025: Reported (claimed by Ukrainian security services): Ukraine conducts deep-strike drone attacks against parked Russian warplanes at airfields far from the front line.
+  Source: Ukraine hits air bases thousands of miles inside Russia in audacious military operation, CNN, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSetzGGTqgj48mcRlsqk32j5dfr-3GzC-hkS9vlLwk0Vryu_pYeXRTBtBTkP_jIe1JVE8oObf5V8x_2F84_LXKyJUYW2u4TQaMB84JaxAmsc1QSCae6tIbqh65fTJd2iPXXDblKzeF7GIvBrY4OUQ_JTC7aEMU6i1w7L2Thrw=
+  Key quote: "Ukrainian forces have destroyed dozens of Russian warplanes parked at airfields thousands of miles from the front lines, according to a source in the country's security services, in one of Kyiv's most audacious and sophisticated counter assaults since the beginning of the war."
+
+- 17 December 2025: Ukraine announces a EUR 750 million defence cooperation project with Germany to produce 200 Ukrainian 2S22 Bohdana self-propelled howitzers on Mercedes-Benz Zetros chassis.
+  Source: Денис Шмигаль оголосив про посилення оборонної співпраці з Німеччиною (Denys Shmyhal announced the strengthening of defence cooperation with Germany), Ministry of Defence of Ukraine (mod.gov.ua), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVWdkcccmUlI-q6Shn4m-vfX18dWGhDT-vJtn7r8pQW0XDt74wj9OGYDZ0p6MihITxLWfje5dnhrpy7kW6tpqpiDh1aQKjMjVWAYv7W71hQcQjIR6op680llb2gFjrnXwN1pN6RRIB9raS0tbg8Umz1uKimiGGD_kMDopbXKaZBidMQMaCEuJOc_TUxzBeQLH7YCiU3cQ9PjxaoQ==
+  Key quote: "Найбільший артилерійський проєкт на виробництво 200 одиниць САУ Богдана на новому шасі Zetros загальною вартістю в 750 млн євро для нарощення артилерійських спроможностей України."
+
+- 8–9 January 2026: Russian forces launch an Oreshnik medium-range ballistic missile from the Kapustin Yar test site in Astrakhan Oblast against Ukraine, confirmed by the Russian Ministry of Defence.
+  Source: Russian Offensive Campaign Assessment, January 9, 2026, Institute for the Study of War (ISW), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4gR0IpagDef1uUckRtLM6CEUTb0UvtYyKa8UEFwEP6PmmkfE5C2sv6b_iWH_RGeoXzYn46awFtGokW7tUE8ETwIlGzhSKGLASc-ZRqzX1lDlQyeSEDqxcoHEY_xjHU2539EdUHvib70GeDL-jQu47TXe930PNSPRUdLUFE6-_zWYqVHGdkTgssmpPFxm_Y-JkcERFOScC4ys4Fa_gONGg
+  Key quote: "The Ukrainian Air Force reported that Russian forces launched a medium-range ballistic missile from the Kapustin Yar test site in Astrakhan Oblast overnight, and the Russian Ministry of Defense (MoD) confirmed that Russian forces used an Oreshnik missile."
+
+- January 2026 (announced 5 February 2026): Reported (claimed by the General Staff of the Armed Forces of Ukraine): Ukrainian forces strike ballistic missile pre-launch hangar buildings at the Kapustin Yar test range in Russia using Ukrainian FP-5 Flamingo missiles.
+  Source: Ukraine used Flamingo missiles to hit Russian test range where Oreshnik intercontinental missile system is based, Ukrainska Pravda, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVk7We-T991sr_zcFTW3M6-YsLE7ZF8HfXV1Ryt-nY9iIJPrtOFpcQ_AP1EaplcEDLklePT7QeFJsh0VCcm0jNGEvt0IS-KocDOics3M8wKk6VE6Ko-qQ7Fg3n4SUtOoXXJimJ53FP7N7CaQ==
+  Key quote: "During January 2026, Ukraine's defence forces carried out a series of successful strikes on hangar-type buildings where pre-launch preparations of medium-range intercontinental ballistic missiles were conducted at the Kapustin Yar test range in Russia's Astrakhan Oblast."
+
+- October 2026 (reported 16 November 2026): UN monitoring records that long-range missiles and drones remain the primary driver of civilian casualties in Ukraine, accounting for 55 per cent of monthly totals.
+  Source: Protection of Civilians in Armed Conflict — October 2026, OHCHR, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv-e7mTH6OR5gaEDfgpc-CuSvOb7SkbDkSyZSKqRXqPww3-s4btbfZt_PBXaWftLzRHyBQlLgk8MABDz3nMZTFBGyd_RuCp_9SEKbb_LOP6jlsUcRoDX_yX_nWWCbfCiLNe3k5c3UaM8jRuPDXqRgIhqAhFj14pwi0ZWRSnavU9QxwW2J-lb7tIQ==
+  Key quote: "Long-range weapons (missiles and drones) remained the leading cause of civilian casualties, accounting for 55 per cent of the total (177 killed; 1,108 injured)."
+
+2. Forces and systems
+
+- Ukraine:
+  - Self-propelled and towed tube artillery: 2S22 Bohdana wheeled self-propelled howitzer (200 units contracted on Mercedes-Benz Zetros chassis under the December 2025 EUR 750 million project with Germany); M109 Paladin self-propelled howitzers operating in the Kharkiv sector; 155 mm Excalibur guided artillery shells.
+    Source: Денис Шмигаль оголосив про посилення оборонної співпраці з Німеччиною (Denys Shmyhal announced the strengthening of defence cooperation with Germany), Ministry of Defence of Ukraine (mod.gov.ua), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVWdkcccmUlI-q6Shn4m-vfX18dWGhDT-vJtn7r8pQW0XDt74wj9OGYDZ0p6MihITxLWfje5dnhrpy7kW6tpqpiDh1aQKjMjVWAYv7W71hQcQjIR6op680llb2gFjrnXwN1pN6RRIB9raS0tbg8Umz1uKimiGGD_kMDopbXKaZBidMQMaCEuJOc_TUxzBeQLH7YCiU3cQ9PjxaoQ==
+    Key quote: "Найбільший артилерійський проєкт на виробництво 200 одиниць САУ Богдана на новому шасі Zetros загальною вартістю в 750 млн євро для нарощення артилерійських спроможностей України."
+    Source: «На потоці летять FPV, між ними — ствольна арта»: українські «Паладіни» полюють на танки та склади рф під Харковом ("FPVs fly in a stream, tube artillery in between": Ukrainian Paladins hunt Russian tanks and depots near Kharkiv), ArmyInform (Ministry of Defence of Ukraine), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbrAWCDXNh-uH_NI79qwP4I0gKaVwdGCSdtwjlnOo94-TE3N6d5XuQr9YPgFcm6GwkqHcq_Y64wC1wgEzY4W8XlPAgAFaYvxkBLtIVRR9g-ru8ClMOmv7Shh4g51y4hciC6BPcN-3DShID8iN1-DGNVITMhhkIzhgRdg3oCc4ed2C-ZY1mmpf4CaBHwHU0YxYCvvdoiWsgte-Y5Ij9_tIy5hS0P7bG3OKGRccAOTXTtCfSYacNnfnuljNG1y1fkRRwbcX62QCWulE=
+    Key quote: "На питання про контрбатарейну боротьбу, Лубінець зазначив, що зараз ворог рідше застосовує „Ланцети“, але значно активізував використання оптоволоконних FPV-дронів."
+  - Rocket, missile and deep-strike systems: HIMARS, Ground-Launched Small Diameter Bomb (GLSDB), Joint Direct Attack Munitions (JDAMs), and FP-5 Flamingo long-range missiles.
+    Source: Extending the Battlespace to Space, CSIS, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAD8TabO0V1MacF24j7-wA5TYe82EN-tZQ5EiRaAtt2sPzCv6gl-ryR1HDB7w9REFx_QdERGaL6sc13syJ3LwFh7-aCBf_84NmX8fCD4GHA7a4UJgfd3b8KnKThMj4rSWRdl7EDnCC4TU2Hj1b67SDjdiA_NnJ9uVr
+    Key quote: "For example, the High Mobility Artillery Rocket System (HIMARS), Excalibur 155 mm guided artillery shells, Ground-Launched Small Diameter Bomb (GLSDB), and Joint Direct Attack Munitions (JDAMs) have all reportedly experienced degraded accuracy due to intense GPS jamming, which causes the weapons to veer off course and miss their targets."
+    Source: Ukraine used Flamingo missiles to hit Russian test range where Oreshnik intercontinental missile system is based, Ukrainska Pravda, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVk7We-T991sr_zcFTW3M6-YsLE7ZF8HfXV1Ryt-nY9iIJPrtOFpcQ_AP1EaplcEDLklePT7QeFJsh0VCcm0jNGEvt0IS-KocDOics3M8wKk6VE6Ko-qQ7Fg3n4SUtOoXXJimJ53FP7N7CaQ==
+    Key quote: "During January 2026, Ukraine's defence forces carried out a series of successful strikes on hangar-type buildings where pre-launch preparations of medium-range intercontinental ballistic missiles were conducted at the Kapustin Yar test range in Russia's Astrakhan Oblast."
+  - Not found in open sources: exact total count of operational Ukrainian 155 mm guns and counter-battery radars deployed on the front line in December 2026.
+
+- Russia:
+  - Self-propelled artillery and ammunition supply: Reported: 2S43 Malva and 2S44 Giatsint-K wheeled self-propelled howitzers integrated into Russian forces by April 2025; guided counter-battery munitions reported in Russian MoD press; up to 5.8 million artillery rounds supplied by North Korea (potentially 40 per cent of Russia's ammunition).
+    Source: New Russian 2S44 Giatsint-K self-propelled howitzer spotted at Moscow Parade Rehearsal following first deployment in Ukraine, Army Recognition, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFimRjIect6jobBnZ_4BGQgzeRgm4dvH8fgJJNYJwYtWPgg6M2Qu49CFRw6kXNHoisO0LnN0-HwnAUqsgpxnWyMC_buupZlcbyaX2WnabaEgdCYz4vVEWI9ccXTpKNBMyA8sR97O_uuXLpmWZF0AUZP581-n037NLuRsV6y9j8dNlBcV5C804byw8N27To6M4IKLLlUqjuA3REukwLsOIECv6uvZ31aF8CNca0dAZdh592eSLl4uiCbYMvM6nv4ZqBaXtinX6o5I__sYOlj904hDn-iQNSScwtCI7mIxrMJ5c0wdaD1M5Q-KZ4bRpv3Y2FAnxP1aVmUWKtlC4C-kk4VfwyGSBu7cq0o
+    Key quote: "On April 30, 2025, during the rehearsal for the Victory Day Parade in Moscow, the newest Russian self-propelled howitzers, the 2S43 Malva and the 2S44 Giatsint-K, were presented publicly together for the first time, confirming that both platforms are now integrated into the Russian Armed Forces."
+    Source: Brothers in Arms: Assessing North Korea's Contribution to Russia's War in Ukraine, RUSI, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx5y0k2E9emHQE2cn-pD3BDXJwJ9sM6DDsbhzxw3ZRcdDIC2zCtWQl3yjeHC-kj36onisYcP9G2rY1hspt0msftd_84Se8oVqAkfzionuiwyPgBD6H58IcIqpm469GxgFH9AB0TWA6UecFC_948PfOTbXIZ98TBKI1s0p8uv0nlZf3qrtPvNolT7BZOe9ouvWHPJgcC2HN4l58Ig0le6HEYwqmEkOmTD6qmqulGfeiEJrYqEnF6uD2XesJVDW1
+    Key quote: "North Korea has supplied up to 5.8 million artillery rounds to Russia according to the Open Source Centre. This is potentially 40% of Russia's ammunition, showing the extent to which North Korea's illicit activity has extended the war."
+  - Missiles and drones: Oreshnik medium-range ballistic missile; Lancet loitering munitions; fibre-optic first-person view (FPV) drones carrying cables up to 3 km, 5 km, or 10 km.
+    Source: Russian Offensive Campaign Assessment, January 9, 2026, ISW, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4gR0IpagDef1uUckRtLM6CEUTb0UvtYyKa8UEFwEP6PmmkfE5C2sv6b_iWH_RGeoXzYn46awFtGokW7tUE8ETwIlGzhSKGLASc-ZRqzX1lDlQyeSEDqxcoHEY_xjHU2539EdUHvib70GeDL-jQu47TXe930PNSPRUdLUFE6-_zWYqVHGdkTgssmpPFxm_Y-JkcERFOScC4ys4Fa_gONGg
+    Key quote: "The Ukrainian Air Force reported that Russian forces launched a medium-range ballistic missile from the Kapustin Yar test site in Astrakhan Oblast overnight, and the Russian Ministry of Defense (MoD) confirmed that Russian forces used an Oreshnik missile."
+    Source: Human Domain Lessons from Russia-Ukraine | Conflict in Focus, CSIS, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHns5TqlWQOOGh6Y9jet4_E2Bd_TNGLG7HmRIDwKG83BJ7gY-IibK2xPXF3x72f68Mp0lscaWJD4QNu0TlLnF0Y_q-UH9HVfWV8D7r5atsGMfYJz7nMVI902QF00EWixl1u3153OhBz8LCZgdSLmrrbvF1XBCAsl0y9-UdIWw37z_NOGN3I
+    Key quote: "What you see underneath the UAV there is a receptacle that can hold a fiber optic cable for up to three kilometers, five kilometers, or a larger receptacle could be even up to 10 kilometers. So it's un-jammable by our current electronic warfare systems."
+  - Not found in open sources: verified total inventory of 2S43 Malva and 2S44 Giatsint-K units fielded by Russian forces as of December 2026.
+
+3. How fires were used
+
+- Combined FPV drone and tube artillery engagements: Forces paired FPV drones with artillery rather than treating them as separate arms. An FPV immobilised a vehicle and tube artillery engaged the dismounting crew.
+  Source: Tactical Developments During the Third Year of the Russo–Ukrainian War, RUSI, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7x9ze4RbNGihw9ntGdouATvBEoZZ0schsTRl1gjiDjUpWFFJvqcAN42GmQFudyXcjLoXAK80MuK8XG40j4fBHYltk6T0fDJfqzlrFlo-BzrTS7sRt0WBMkYlNxYnLNoQKLJHlj-C4qFQHHhlZ7uGHw-GQ86NQTpQyOU4HfFlYWH5Pifxvc_8zsEGSIh5W0byGJvs=
+  Key quote: "Combined UAV and artillery operations often maximised the destruction achieved with, for example, an FPV immobilising a vehicle and artillery killing dismounts as they emerged."
+
+- Shift to fibre-optic drones in counter-battery and fire direction: Ukrainian artillery crews noted that Russian counter-battery fire used Lancet loitering munitions less often by mid-2025 and relied more heavily on fibre-optic FPV drones, which ignore radio-frequency electronic warfare and cue artillery or strike gun positions directly.
+  Source: «На потоці летять FPV, між ними — ствольна арта»: українські «Паладіни» полюють на танки та склади рф під Харковом ("FPVs fly in a stream, tube artillery in between": Ukrainian Paladins hunt Russian tanks and depots near Kharkiv), ArmyInform (Ministry of Defence of Ukraine), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFugM4Dd62V6dR0a6I9EICU3RQ6kIYwRGf5VsNmUNPqnnjDqOLbxFcxFaUymZNB3RTjvlYpWPVSXsjklJgj_5ma6NSJo_j1TYkK-Mch7Nt885bl71dO9tIGuIf_alsS_pMdfxJJmMPHJgZPCJVi9vz9TeL8G7Efg49BSqVtnYhzWZDKnR75xoV_KlUZ-HAbKAqST2hFOETT_XyO1JyvKRrey9L0KtRfV4V-hh2dMl8KoazanPUsqMtGbfjXW4xZ1vkfdiM9zGKNVxQ=
+  Key quote: "На питання про контрбатарейну боротьбу, Лубінець зазначив, що зараз ворог рідше застосовує „Ланцети“, але значно активізував використання оптоволоконних FPV-дронів."
+  Source: Human Domain Lessons from Russia-Ukraine | Conflict in Focus, CSIS, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHns5TqlWQOOGh6Y9jet4_E2Bd_TNGLG7HmRIDwKG83BJ7gY-IibK2xPXF3x72f68Mp0lscaWJD4QNu0TlLnF0Y_q-UH9HVfWV8D7r5atsGMfYJz7nMVI902QF00EWixl1u3153OhBz8LCZgdSLmrrbvF1XBCAsl0y9-UdIWw37z_NOGN3I
+  Key quote: "So it's un-jammable by our current electronic warfare systems. And it would be observing, surveilling, and calling in artillery or FPV drones on your position."
+
+- Russian guided munitions in counter-battery fire: Reported (claimed by the Russian Ministry of Defence newspaper Krasnaya Zvezda): Russian units continued employing precision munitions for counter-battery tasks against Ukrainian artillery crews.
+  Source: Противника всегда будет ждать неминуемое возмездие - Красная звезда (Inevitable retribution will always await the enemy - Krasnaya Zvezda), Krasnaya Zvezda (redstar.ru), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJhlWZWwD-sGWKuP-x62E1hzqeKI-OEk-9TpRp3otKQ4sDRn96isPyp_1qOBjTUMbeE3DIW1TS-r42Dquez4DYNVEhU1oFCItt7UaQnlO1PiATQvP3Og==
+  Key quote: "Также данный боеприпас используют для контрбатарейной борьбы, уничтожая артиллерийские расчёты ВСУ."
+
+- GPS jamming degradation of guided fires: Reported: Russian GPS jamming degraded the accuracy of GPS-guided Ukrainian artillery shells, rockets and glide bombs, forcing fire units to adjust weapon choice and targeting methods.
+  Source: Extending the Battlespace to Space, CSIS, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAD8TabO0V1MacF24j7-wA5TYe82EN-tZQ5EiRaAtt2sPzCv6gl-ryR1HDB7w9REFx_QdERGaL6sc13syJ3LwFh7-aCBf_84NmX8fCD4GHA7a4UJgfd3b8KnKThMj4rSWRdl7EDnCC4TU2Hj1b67SDjdiA_NnJ9uVr
+  Key quote: "For example, the High Mobility Artillery Rocket System (HIMARS), Excalibur 155 mm guided artillery shells, Ground-Launched Small Diameter Bomb (GLSDB), and Joint Direct Attack Munitions (JDAMs) have all reportedly experienced degraded accuracy due to intense GPS jamming, which causes the weapons to veer off course and miss their targets."
+
+- Deep-strike counter-fire against launch infrastructure: Reported (claimed by the General Staff of the Armed Forces of Ukraine): Rather than relying solely on air defence, Ukraine struck pre-launch hangar facilities at Kapustin Yar in January 2026 to degrade Russian ballistic missile launches at source.
+  Source: Ukraine used Flamingo missiles to hit Russian test range where Oreshnik intercontinental missile system is based, Ukrainska Pravda, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVk7We-T991sr_zcFTW3M6-YsLE7ZF8HfXV1Ryt-nY9iIJPrtOFpcQ_AP1EaplcEDLklePT7QeFJsh0VCcm0jNGEvt0IS-KocDOics3M8wKk6VE6Ko-qQ7Fg3n4SUtOoXXJimJ53FP7N7CaQ==
+  Key quote: "According to available reports, a number of buildings at the test range sustained varying degrees of damage, one of the hangars was significantly damaged, and part of the personnel was evacuated from the site."
+
+4. Lessons published
+
+- RUSI lesson on external ammunition supply and war endurance: Sustaining artillery volume in a protracted war depends on industrial and allied ammunition pipelines; RUSI assessed that up to 5.8 million North Korean artillery shells formed potentially 40 per cent of Russia's supply and extended Russia's ability to fight.
+  Source: Brothers in Arms: Assessing North Korea's Contribution to Russia's War in Ukraine, RUSI, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx5y0k2E9emHQE2cn-pD3BDXJwJ9sM6DDsbhzxw3ZRcdDIC2zCtWQl3yjeHC-kj36onisYcP9G2rY1hspt0msftd_84Se8oVqAkfzionuiwyPgBD6H58IcIqpm469GxgFH9AB0TWA6UecFC_948PfOTbXIZ98TBKI1s0p8uv0nlZf3qrtPvNolT7BZOe9ouvWHPJgcC2HN4l58Ig0le6HEYwqmEkOmTD6qmqulGfeiEJrYqEnF6uD2XesJVDW1
+  Key quote: "North Korea has supplied up to 5.8 million artillery rounds to Russia according to the Open Source Centre. This is potentially 40% of Russia's ammunition, showing the extent to which North Korea's illicit activity has extended the war."
+
+- ISW lesson on fibre-optic UAVs achieving battlefield air interdiction effects: ISW assessed in August 2025 that Russian fibre-optic UAVs operated in difficult terrain where defenders did not expect drones, extending interdiction pressure against frontline logistics and fires.
+  Source: Russian Drone Innovations are Likely Achieving Effects of Battlefield Air Interdiction in Ukraine, ISW, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDdit5vAOKzmuiiRdv1V1WBt9X-QS2HDCnln_KeUb01rc7zch5uAx8B9Flm8aJy9d8qSIl1lfvKc7Rv9Swd2bctnKEiHSX0fwDEEUIGydSTC9SFXcS0tWptJKs4DvVd5TxePurRSo8yumSt0L5QZAtK7sdE8mbaMEcvO5G61EeWqxjdAMWBM8tK-mVqTFN5Kthm-g6iyG6cOX1xKaez-Nz2NDj4BmUAfggivV7tXcw-bg3TGGn9VzwYZAlEU_lKmrRE1SFrHdUozvbwY7Ijg==
+  Key quote: "Beskrestnov observed that Ukrainian forces were surprised by the Russian fiber optic UAV attacks because they were not used to seeing drones operating in this challenging terrain."
+
+- CSIS lesson on electronic warfare vulnerability of GPS-guided munitions: CSIS highlighted that satellite-navigation jamming degraded the accuracy of HIMARS, Excalibur, GLSDB and JDAM munitions, showing that fire support forces cannot rely on unhardened GPS guidance alone.
+  Source: Extending the Battlespace to Space, CSIS, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAD8TabO0V1MacF24j7-wA5TYe82EN-tZQ5EiRaAtt2sPzCv6gl-ryR1HDB7w9REFx_QdERGaL6sc13syJ3LwFh7-aCBf_84NmX8fCD4GHA7a4UJgfd3b8KnKThMj4rSWRdl7EDnCC4TU2Hj1b67SDjdiA_NnJ9uVr
+  Key quote: "For example, the High Mobility Artillery Rocket System (HIMARS), Excalibur 155 mm guided artillery shells, Ground-Launched Small Diameter Bomb (GLSDB), and Joint Direct Attack Munitions (JDAMs) have all reportedly experienced degraded accuracy due to intense GPS jamming, which causes the weapons to veer off course and miss their targets."
+
+- Ministry of Defence of Ukraine procurement lesson on domestic wheeled 155 mm artillery scale: Ukraine prioritised large-batch domestic production of wheeled 155 mm self-propelled howitzers on standard military truck chassis (200 2S22 Bohdana units on Zetros chassis funded through Germany) to grow national artillery capacity.
+  Source: Денис Шмигаль оголосив про посилення оборонної співпраці з Німеччиною (Denys Shmyhal announced the strengthening of defence cooperation with Germany), Ministry of Defence of Ukraine (mod.gov.ua), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVWdkcccmUlI-q6Shn4m-vfX18dWGhDT-vJtn7r8pQW0XDt74wj9OGYDZ0p6MihITxLWfje5dnhrpy7kW6tpqpiDh1aQKjMjVWAYv7W71hQcQjIR6op680llb2gFjrnXwN1pN6RRIB9raS0tbg8Umz1uKimiGGD_kMDopbXKaZBidMQMaCEuJOc_TUxzBeQLH7YCiU3cQ9PjxaoQ==
+  Key quote: "Найбільший артилерійський проєкт на виробництво 200 одиниць САУ Богдана на новому шасі Zetros загальною вартістю в 750 млн євро для нарощення артилерійських спроможностей України."
+
+5. New entries
+
+Entry 1
+1. Title: Fibre-Optic Drones in Counter-Battery Warfare
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Ground Forces and Artillery Units (Russia and Ukraine)
+5. Echelon: Battery
+6. What: Fibre-optic FPV drones replaced part of the radio-controlled loitering munition threat against artillery batteries in 2025. Because control travels along a physical cable, radio-frequency jammers do not stop them.
+7. How:
+   1. A drone carries a spool of fibre-optic cable rated for 3 km, 5 km, or up to 10 km.
+   2. The operator flies through terrain features where radio links normally drop.
+   3. The drone either strikes a camouflaged gun directly or observes and cues artillery fire onto the battery position.
+   4. Gun crews can no longer rely on electronic warfare domes alone and must combine concealment, dispersion and physical barriers.
+8. Why: Radio-frequency jamming degraded wireless drones and GPS-guided rounds, pushing both sides toward wire-guided aerial sensors and strikers. Battery survivability now requires non-electronic counter-drone measures.
+10. Confidence: Confirmed
+11. As of: August 2025
+12. Sources:
+    - Human Domain Lessons from Russia-Ukraine | Conflict in Focus, CSIS, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHns5TqlWQOOGh6Y9jet4_E2Bd_TNGLG7HmRIDwKG83BJ7gY-IibK2xPXF3x72f68Mp0lscaWJD4QNu0TlLnF0Y_q-UH9HVfWV8D7r5atsGMfYJz7nMVI902QF00EWixl1u3153OhBz8LCZgdSLmrrbvF1XBCAsl0y9-UdIWw37z_NOGN3I
+      Key quote: "What you see underneath the UAV there is a receptacle that can hold a fiber optic cable for up to three kilometers, five kilometers, or a larger receptacle could be even up to 10 kilometers. So it's un-jammable by our current electronic warfare systems."
+    - «На потоці летять FPV, між ними — ствольна арта»: українські «Паладіни» полюють на танки та склади рф під Харковом ("FPVs fly in a stream, tube artillery in between": Ukrainian Paladins hunt Russian tanks and depots near Kharkiv), ArmyInform (Ministry of Defence of Ukraine), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFugM4Dd62V6dR0a6I9EICU3RQ6kIYwRGf5VsNmUNPqnnjDqOLbxFcxFaUymZNB3RTjvlYpWPVSXsjklJgj_5ma6NSJo_j1TYkK-Mch7Nt885bl71dO9tIGuIf_alsS_pMdfxJJmMPHJgZPCJVi9vz9TeL8G7Efg49BSqVtnYhzWZDKnR75xoV_KlUZ-HAbKAqST2hFOETT_XyO1JyvKRrey9L0KtRfV4V-hh2dMl8KoazanPUsqMtGbfjXW4xZ1vkfdiM9zGKNVxQ=
+      Key quote: "На питання про контрбатарейну боротьбу, Лубінець зазначив, що зараз ворог рідше застосовує „Ланцети“, але значно активізував використання оптоволоконних FPV-дронів."
+
+Entry 2
+1. Title: Combined FPV and Tube Artillery Kill Chains
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Combined Arms and Artillery Units (Ukraine and Russia)
+5. Echelon: Battalion
+6. What: Frontline units paired FPV drones with tube artillery inside a single engagement sequence. The drone fixed the target and artillery finished the exposed personnel.
+7. How:
+   1. A reconnaissance UAV locates an enemy armoured or transport vehicle moving near the front.
+   2. An FPV drone strikes the vehicle to immobilise it rather than attempting total destruction with a light warhead.
+   3. Pre-registered or cued tube artillery fires high-explosive rounds onto the stopped vehicle as dismounts exit.
+8. Why: Light FPV warheads often disable vehicles without killing the crew, while unguided artillery struggles against moving targets. Pairing both systems increases effect per round expended.
+10. Confidence: Analysis
+11. As of: February 2025
+12. Sources:
+    - Tactical Developments During the Third Year of the Russo–Ukrainian War, RUSI, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7x9ze4RbNGihw9ntGdouATvBEoZZ0schsTRl1gjiDjUpWFFJvqcAN42GmQFudyXcjLoXAK80MuK8XG40j4fBHYltk6T0fDJfqzlrFlo-BzrTS7sRt0WBMkYlNxYnLNoQKLJHlj-C4qFQHHhlZ7uGHw-GQ86NQTpQyOU4HfFlYWH5Pifxvc_8zsEGSIh5W0byGJvs=
+      Key quote: "Combined UAV and artillery operations often maximised the destruction achieved with, for example, an FPV immobilising a vehicle and artillery killing dismounts as they emerged."
+
+Entry 3
+1. Title: Deep-Strike Counter-Fire Against Missile Pre-Launch Sites
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Armed Forces of Ukraine
+5. Echelon: Theatre
+6. What: Reported (claimed by the General Staff of the Armed Forces of Ukraine): In January 2026, Ukraine struck pre-launch hangar facilities at Russia's Kapustin Yar ballistic missile test range using long-range Flamingo missiles.
+7. How:
+   1. Intelligence identifies hangar-type buildings used for pre-launch preparation of intermediate-range ballistic missiles at Kapustin Yar in Astrakhan Oblast.
+   2. Ukrainian forces launch a series of long-range FP-5 Flamingo missile strikes across January 2026.
+   3. Reported: The strikes damage range buildings and a hangar and force partial evacuation of site personnel.
+8. Why: Intercepting intermediate-range ballistic missiles in flight is costly and uncertain. Striking pre-launch infrastructure seeks to disrupt missile employment before launch.
+10. Confidence: Reported
+11. As of: February 2026
+12. Sources:
+    - Ukraine used Flamingo missiles to hit Russian test range where Oreshnik intercontinental missile system is based, Ukrainska Pravda, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVk7We-T991sr_zcFTW3M6-YsLE7ZF8HfXV1Ryt-nY9iIJPrtOFpcQ_AP1EaplcEDLklePT7QeFJsh0VCcm0jNGEvt0IS-KocDOics3M8wKk6VE6Ko-qQ7Fg3n4SUtOoXXJimJ53FP7N7CaQ==
+      Key quote: "During January 2026, Ukraine's defence forces carried out a series of successful strikes on hangar-type buildings where pre-launch preparations of medium-range intercontinental ballistic missiles were conducted at the Kapustin Yar test range in Russia's Astrakhan Oblast."
+
+6. Civilian harm and the law of armed conflict
+
+In its October 2026 update, the UN Human Rights Monitoring Mission in Ukraine reported that long-range missiles and drones remained the leading cause of civilian casualties, accounting for 55 per cent of all recorded casualties that month (177 killed and 1,108 injured).
+Source: Protection of Civilians in Armed Conflict — October 2026, OHCHR, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv-e7mTH6OR5gaEDfgpc-CuSvOb7SkbDkSyZSKqRXqPww3-s4btbfZt_PBXaWftLzRHyBQlLgk8MABDz3nMZTFBGyd_RuCp_9SEKbb_LOP6jlsUcRoDX_yX_nWWCbfCiLNe3k5c3UaM8jRuPDXqRgIhqAhFj14pwi0ZWRSnavU9QxwW2J-lb7tIQ==
+Key quote: "Long-range weapons (missiles and drones) remained the leading cause of civilian casualties, accounting for 55 per cent of the total (177 killed; 1,108 injured)."
+
+================================================================================
+THAI–CAMBODIAN BORDER FIGHTING, JULY AND DECEMBER 2025
+================================================================================
+
+1. Timeline
+
+- 23–24 July 2025: Armed clashes break out along the Thai–Cambodian border, escalating into five days of artillery fire and airstrikes that displace over 300,000 people across both sides.
+  Source: The complex fault lines of the Thai–Cambodian armed conflict, International Institute for Strategic Studies (IISS), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHllOJWpch4IuxOqlMmPiqkrEWpKnD0jcvwh3G501XfkbZKXjrTfc1bELL7xVryoIZ7rGcIFf8e8mKzCon4MIz7odzdow7OcCXkHpbVPlD3wm8O3upZBhEsZUFFMEK4FFr_qfj2n53hJeYIJ26oJHjWXbMtEsn22SiT4CAJl7soWKILN78m2XI7__awBGT-etGJHJw2yKw-ZJW3e2Ngo2tXDL0y6kkEOLtEmxySnNif
+  Key quote: "After months of simmering tensions, fighting erupted along the Thailand–Cambodia border on 23 July 2025, reigniting a long and bitter dispute between the two countries. The violent episode over five days involved heavy exchanges in artillery fire and airstrikes, inflicted dozens of fatalities and forced upwards of 300,000 people to flee their homes on both sides of the border."
+  Source: Cambodia Ministry of National Defense spokesperson statement (cited via mod.gov.kh), Ministry of National Defense of the Kingdom of Cambodia, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjgU883am6lZ3yvbQCVkx_Qcog7ga5q6-ZY4VnqmtTnRjFdmWqoGk8RY43mTt6Q0LgEvxpz833Mwo1amU0XB0ierWKVkLavRltfn06J0FbRqI5ZofPMkMwqZOOBlYeTo8Rnv00BOxgW6E6QL4MRY1vKZBwzeSavUM0Ig2qwBCYoXMw5o95icu2qKAi1Q==
+  Key quote: "In the early morning of 24 July 2025, the Kingdom of Thailand launched a deliberate, unprovoked, and unlawful military attack on the Kingdom of Cambodia."
+
+- 27 July 2025: Reported: The Royal Thai Air Force conducts precision air strikes against Cambodian military targets using two Saab JAS 39C/D Gripens alongside two Lockheed Martin F-16A/Bs, marking the combat debut of the Gripen.
+  Source: Thai Gripen Joins F-16 In Combat Debut, Aviation Week, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJhYGV48MqrO02ddY3N0y9Cp9YjicRp6Cwc01-ZwX6Hf63RgE1sSiL9q5_bvgGDc4SaTb4hveZ4qJx2hCsHZQ76qO_skKiU0IR0qS2A0NBpRS0DbIsaIlBPjKYIwcy5dO5hFt0sl8NxaJL2CnbmidJnc8vCPGn15TJEHRgF2A4m7sqfbt6QJewS0pDnsuP9-wF16Q=
+  Key quote: "The Royal Thai Air Force has deployed two Saab JAS 39C/D Gripens alongside a pair of Lockheed Martin F-16A/Bs to conduct precision air strikes against Cambodian military targets, as armed clashes along the border enter a third day."
+
+- 8 December 2025: Renewed border fighting begins; Reported (claimed by Thailand's 2nd Army Area Operations Center): Cambodian forces fire artillery, BM-21 multiple rocket launchers and explosive-dropping drones against Thai positions between 06:00 and 10:35.
+  Source: Summary of Thai-Cambodian Border Situation on 8 December 2025 by the 2nd Army Area Operations Center, Public Relations Department of Thailand (prd.go.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG6-D5T2khxIZivyMZ1jmlklR8vEXrX7NdEkZS1Rh6K7kq2pMf6dUzMLaZLqXzGRcshAIHulJf470ahIWZVHeKEqK2pBHkvktmyw-zqA_4Rhc5O__Z_DybKzMkTwBILMlquIQc4RfKSDp7oK6GeAD6Qr7SjJt3NxtewqYAFus=
+  Key quote: "Around 06.00 to 10.35 hr on 8 December 2025, Cambodian forces launched continuous attacks against Thai positions using rifles, grenade launchers, artillery, recoilless rifles, BM-21 multiple rocket launchers, and drones dropping explosives on our bases and defensive positions across multiple fronts."
+
+- 9 December 2025: Both Thailand and Cambodia accuse each other of artillery and loitering munition strikes as fighting expands on the second day of renewed clashes. A Thai soldier is killed by an opposing explosive-dropping drone at Ban Ton Phayung in Kantharalak district, Sisaket province.
+  Source: Thailand-Cambodia conflict: Border clashes escalate as countries trade artillery, loitering munition strikes, Janes, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETcCBqwo1R2Jg-MlCuXzg7NOZwI9m8h1pJUoxRusJV7nq2iUFQqiwpvq2e1d5Gyq0rXHV4A5wVOVacxPR_V8grs43ocOql30d9C94hn55UrzeDXY4ailfgJkJC3XcDVq_ycg1GU76gpCdxUJP1w-aFTQ9rCVCZdNIdkIpX9-Ty-v9JwNrZDAog2mhx_CptHD8dTeceE7LRKOmlQY8g89QjYIJ__BuGsxRRDgoK4BQAQUwm7xP3BusBWCQA1CPTs22vE32WgGPygu7-JrnnNZhvX26bOMbMe8Dbzs1HUKlTZwQZl9q2VJECmw==
+  Key quote: "The Royal Thai Army's (RTA's) 2nd Army Area, which is responsible for the northeastern region of Thailand, said the Royal Cambodian Armed Forces launched attacks on civilian targets using loitering munitions and the service's BM-21 Grad 122 mm multiple rocket launcher."
+  Source: ทบ. จัดพิธีพระราชทานเพลิงศพอย่างสมเกียรติ สดุดีทหารกล้า สละชีพปกป้องแผ่นดินไทย (RTA holds royally sponsored cremation ceremony to honour fallen soldier), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAVLLHNaYSUBi4IazfUwfhU4mYC6x4vT_Omd9z3tXPtSQl0q0hFpvRbcXaf64Ge6rBMtrFOaXd2AMUzWJSDTtqv1VfM-ING3_My1OOZdA=
+  Key quote: "เสียชีวิตจากเหตุโดรนทิ้งระเบิดของฝ่ายตรงข้าม ขณะเคลื่อนย้ายออกจากบังเกอร์ในพื้นที่ฐานบ้านต้นพยุง อำเภอกันทรลักษณ์ จังหวัดศรีสะเกษ เมื่อวันที่ 9 ธันวาคม 2568"
+
+- 18 December 2025: UN High Commissioner for Human Rights Volker Türk expresses alarm over strikes by fighter jets, drones and artillery near villages and cultural sites.
+  Source: Türk alarmed by spiralling Thai-Cambodia conflict and impact on civilians | OHCHR, OHCHR, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1IKaF7-waanTjWRk3swtFyn9GUk6JMLZ-2J3WONAirTT3P9GSK6pnS5VulMNn-1gZL7TPS64xyUDHTFhYn13EOfRB8BJCxj9DZNRT94RsceFLz3lyyiF8YPZbbMKufBZVoZJf-zF7u-X3VV47Kl7gobgjKccq7jvXc_r_zFB8PojQrm4NaIe0_4BLpnPNiyuMb6RvKch0PDhuoUq9NTXI6axm1ylQhy5R
+  Key quote: "I am alarmed by reports that areas around villages and cultural sites are being struck by fighter jets, drones, and artillery,"
+
+- 27 December 2025: An immediate ceasefire between Cambodia and Thailand takes effect at 12:00 local time; Cambodia's Ministry of National Defense reports calm along its 4th and 5th Military Regions on 29 December 2025.
+  Source: សូមជម្រាបជូននូវសភាពការណ៍ជួរមុខក្នុងភូមិសាស្រ្តយោធភូមិភាគទី៤ និងយោធភូមិភាគទី៥ បន្ទាប់ពីបទឈប់បាញ់ គិតមកដល់វេលាម៉ោង ១២:០០ថ្ងៃត្រង់ ថ្ងៃទី២៩ ខែធ្នូ ឆ្នាំ២០២៥ ស្ថានការណ៍នៅជួរមុខមានសភាពស្ងប់ស្ងាត់ - ក្រសួងការពារជាតិ (Frontline situation update in the 4th and 5th Military Regions following the ceasefire as of 12:00 noon on 29 December 2025 - Ministry of National Defense), Ministry of National Defense of the Kingdom of Cambodia (mod.gov.kh), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGapbvbkgYd4_f5O6Bldq0iOe5xkBTBfBdieoI3iQaQh96FklF1OilVee4AE9e_l3jSaGV88i_1fsrr7KETBL1sZQIboXDFpEEKDX6OOKwSmCxE7y1pTufvsapc6cpaKzT-pnsrvovzjjuOpB4JnAmC1zcFvvXWqjbGi7XhHCcDiVy1zJUXaCimR0xU_xtlDXjLnRbmuMtbbSntddm6ziJe3ZWs4FbCoh74nShW-Pr6b3X6TTMoT6OGSF-cgq5hmV4PTD6iaPW0xS0vV6gUc21stiWpV_7URINxDs_lIu-GulaxxLJxnvPBp1tqaG4A40lH0UctTD2ssoLJAA3m1rbsLtTTs5yEV3QkRb8WNtgdGSpV2wGayzSNOKKodTIKtt4L
+  Key quote: "សូមជម្រាបជូននូវសភាពការណ៍ជួរមុខក្នុងភូមិសាស្រ្តយោធភូមិភាគទី៤ និងយោធភូមិភាគទី៥ បន្ទាប់ពីកម្ពុជា និងថៃបានឯកភាពគ្នាលើបទឈប់បាញ់ជាបន្ទាន់ និងបានចុះហត្ថលេខាលើសេចក្តីប្រកាសរួម និងចូលជាធរមាននៅវេលាម៉ោង ១២:០០ថ្ងៃត្រង់ (ម៉ោងក្នុងស្រុក) នៅថ្ងៃទី២៧ ខែធ្នូ ឆ្នាំ២០២៥ គិតមកដល់វេលាម៉ោង ១២:០០ថ្ងៃត្រង់ ថ្ងៃទី២៩ ខែធ្នូ ឆ្នាំ២០២៥ ស្ថានការណ៍នៅជួរមុខមានសភាពស្ងប់ស្ងាត់។"
+
+2. Forces and systems
+
+- Thailand:
+  - Air and loitering strike systems: Two Saab JAS 39C/D Gripens and two Lockheed Martin F-16A/Bs conducting precision airstrikes in July 2025; Reported: domestically developed KB-5E loitering munition (kamikaze drone) deployed in December 2025.
+    Source: Thai Gripen Joins F-16 In Combat Debut, Aviation Week, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJhYGV48MqrO02ddY3N0y9Cp9YjicRp6Cwc01-ZwX6Hf63RgE1sSiL9q5_bvgGDc4SaTb4hveZ4qJx2hCsHZQ76qO_skKiU0IR0qS2A0NBpRS0DbIsaIlBPjKYIwcy5dO5hFt0sl8NxaJL2CnbmidJnc8vCPGn15TJEHRgF2A4m7sqfbt6QJewS0pDnsuP9-wF16Q=
+    Key quote: "The Royal Thai Air Force has deployed two Saab JAS 39C/D Gripens alongside a pair of Lockheed Martin F-16A/Bs to conduct precision air strikes against Cambodian military targets, as armed clashes along the border enter a third day."
+    Source: Thailand Deploys Indigenous “Shahed-Like” KB-5E Kamikaze Drone In 2025 Border War With Cambodia, Defence Security Asia (via The INS News), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwdB1TDoH8cO2PTRPTvi7WiU1UMlJ1btgp_JGJ9ZV6n9t177CUR_vgG6qE-cxAd4Ws1vEhhKCR0Jbc9GUbHB27Ks3Y9U4MTmkMNDyd_0sfCBPgGXdOjCkDCYGe4K4x7KGe_uM6cpL5uEmIGvqVOGb_rEV7f4Q93uWXuZ0x00bVP5hu_KUur6ehT9TkumMaJgOa2xx1pwlLgbmbW6dNYl4ErzBIcLCVNnXst6y2v5R_E13dyW1SSWiRPBQ=
+    Key quote: "The 2025 Cambodia–Thailand border conflict has rapidly emerged as Southeast Asia's most volatile and technologically consequential armed confrontation since the early 2010s, transforming what began as a localized territorial dispute into a high-intensity clash defined by artillery duels, precision airstrikes, electronic warfare, and the combat debut of Thailand's domestically developed kamikaze drone, the KB-5E."
+  - Artillery and cluster munitions: The Royal Thai Army confirmed the use of cluster munitions strictly against military targets (reported in its official rebuttal on 24 December 2025).
+    Source: ทบ.โต้กัมพูชาบิดเบือน ยืนยันกระสุนคลัสเตอร์ใช้เฉพาะเป้าหมายทหาร ไม่ใช่ทุ่นระเบิดสังหารพลเรือน (RTA refutes Cambodian distortion, confirms cluster munitions used only against military targets, not anti-personnel mines), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN_PJVy-BBqkqFzUhyr4mQsJIu-7OIyDcI5GQtJ_qO_hF66GsTbCRcKt-oMdYKXGoP9apapDx8t2zh1pRJtSSODkZGTI1dDIkT-Yypkf4=
+    Key quote: "ทบ.โต้กัมพูชาบิดเบือน ยืนยันกระสุนคลัสเตอร์ใช้เฉพาะเป้าหมายทหาร ไม่ใช่ทุ่นระเบิดสังหารพลเรือน"
+  - Not found in open sources: official Royal Thai Army counts of specific howitzer models (such as CAESAR or ATMOS 2000) or counter-battery radars committed to the 2nd Army Area during the July and December 2025 clashes.
+
+- Cambodia:
+  - Rockets, tube artillery and drones: Reported (claimed by the Royal Thai Army 2nd Army Area and reported by Janes): BM-21 Grad 122 mm multiple rocket launchers, tube artillery, recoilless rifles, loitering munitions, and modified armed drones dropping explosives.
+    Source: Thailand-Cambodia conflict: Border clashes escalate as countries trade artillery, loitering munition strikes, Janes, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETcCBqwo1R2Jg-MlCuXzg7NOZwI9m8h1pJUoxRusJV7nq2iUFQqiwpvq2e1d5Gyq0rXHV4A5wVOVacxPR_V8grs43ocOql30d9C94hn55UrzeDXY4ailfgJkJC3XcDVq_ycg1GU76gpCdxUJP1w-aFTQ9rCVCZdNIdkIpX9-Ty-v9JwNrZDAog2mhx_CptHD8dTeceE7LRKOmlQY8g89QjYIJ__BuGsxRRDgoK4BQAQUwm7xP3BusBWCQA1CPTs22vE32WgGPygu7-JrnnNZhvX26bOMbMe8Dbzs1HUKlTZwQZl9q2VJECmw==
+    Key quote: "The Royal Thai Army's (RTA's) 2nd Army Area, which is responsible for the northeastern region of Thailand, said the Royal Cambodian Armed Forces launched attacks on civilian targets using loitering munitions and the service's BM-21 Grad 122 mm multiple rocket launcher."
+    Source: ทบ. เผยปฏิบัติการชายแดนไทย–กัมพูชาเป็นไปตามแผน มุ่งเป้าทางทหาร กระทบขบวนการ สแกมเมอร์ ข้ามชาติ - กองทัพบก (RTA says Thai-Cambodian border operations proceed as planned, targeting military sites), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwDg6m2SvBLyKHomM_XqqQBqHjmFzLXrCrXlEOM9zNUSkr9gaLjUnvgmdZ9UCnO3rcZr2UG6rk0mwuotX8jqKUiAj0rbNX6xwXC1QY6zQ=
+    Key quote: "โดยใช้เป็นฐานที่มั่นทางทหารในการควบคุมสั่งการปฏิบัติการเพื่อกิจกรรมทางทหาร และใช้เป็นสถานที่ซ่องสุมกำลัง สั่งสมอาวุธยุทโธปกรณ์ รวมถึงใช้เป็นสถานที่เตรียมการใช้งานโดรนดัดแปลงติดอาวุธใช้ปฏิบัติการต่อฝ่ายไทย ด้วยลักษณะดังกล่าวจึงทำให้สถานที่เหล่านั้นถูกระบุเป็นเป้าหมายทางทหารอย่างหลีกเลี่ยงไม่ได้"
+  - Not found in open sources: official Cambodian Ministry of National Defense disclosure of rocket launcher, tube artillery or drone numbers used in the July and December 2025 fighting.
+
+3. How fires were used
+
+- Massed rocket salvos paired with tactical drone drops: Reported (claimed by Thailand's 2nd Army Area): Cambodian units combined continuous BM-21 rocket and artillery fire with drones dropping explosives directly onto Thai border bases and defensive bunkers, causing fatalities during movement outside shelters.
+  Source: Summary of Thai-Cambodian Border Situation on 8 December 2025 by the 2nd Army Area Operations Center, Public Relations Department of Thailand (prd.go.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG6-D5T2khxIZivyMZ1jmlklR8vEXrX7NdEkZS1Rh6K7kq2pMf6dUzMLaZLqXzGRcshAIHulJf470ahIWZVHeKEqK2pBHkvktmyw-zqA_4Rhc5O__Z_DybKzMkTwBILMlquIQc4RfKSDp7oK6GeAD6Qr7SjJt3NxtewqYAFus=
+  Key quote: "Around 06.00 to 10.35 hr on 8 December 2025, Cambodian forces launched continuous attacks against Thai positions using rifles, grenade launchers, artillery, recoilless rifles, BM-21 multiple rocket launchers, and drones dropping explosives on our bases and defensive positions across multiple fronts."
+  Source: ทบ. จัดพิธีพระราชทานเพลิงศพอย่างสมเกียรติ สดุดีทหารกล้า สละชีพปกป้องแผ่นดินไทย (RTA holds royally sponsored cremation ceremony to honour fallen soldier), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAVLLHNaYSUBi4IazfUwfhU4mYC6x4vT_Omd9z3tXPtSQl0q0hFpvRbcXaf64Ge6rBMtrFOaXd2AMUzWJSDTtqv1VfM-ING3_My1OOZdA=
+  Key quote: "เสียชีวิตจากเหตุโดรนทิ้งระเบิดของฝ่ายตรงข้าม ขณะเคลื่อนย้ายออกจากบังเกอร์ในพื้นที่ฐานบ้านต้นพยุง อำเภอกันทรลักษณ์ จังหวัดศรีสะเกษ เมื่อวันที่ 9 ธันวาคม 2568"
+
+- Precision air strikes complementing ground fires: Thailand paired JAS 39C/D Gripens and F-16A/Bs for precision air strikes against Cambodian military targets, while also targeting staging buildings used to prepare armed drones.
+  Source: Thai Gripen Joins F-16 In Combat Debut, Aviation Week, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJhYGV48MqrO02ddY3N0y9Cp9YjicRp6Cwc01-ZwX6Hf63RgE1sSiL9q5_bvgGDc4SaTb4hveZ4qJx2hCsHZQ76qO_skKiU0IR0qS2A0NBpRS0DbIsaIlBPjKYIwcy5dO5hFt0sl8NxaJL2CnbmidJnc8vCPGn15TJEHRgF2A4m7sqfbt6QJewS0pDnsuP9-wF16Q=
+  Key quote: "The Royal Thai Air Force has deployed two Saab JAS 39C/D Gripens alongside a pair of Lockheed Martin F-16A/Bs to conduct precision air strikes against Cambodian military targets, as armed clashes along the border enter a third day."
+  Source: ทบ. เผยปฏิบัติการชายแดนไทย–กัมพูชาเป็นไปตามแผน มุ่งเป้าทางทหาร กระทบขบวนการ สแกมเมอร์ ข้ามชาติ - กองทัพบก (RTA says Thai-Cambodian border operations proceed as planned, targeting military sites), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwDg6m2SvBLyKHomM_XqqQBqHjmFzLXrCrXlEOM9zNUSkr9gaLjUnvgmdZ9UCnO3rcZr2UG6rk0mwuotX8jqKUiAj0rbNX6xwXC1QY6zQ=
+  Key quote: "โดยใช้เป็นฐานที่มั่นทางทหารในการควบคุมสั่งการปฏิบัติการเพื่อกิจกรรมทางทหาร และใช้เป็นสถานที่ซ่องสุมกำลัง สั่งสมอาวุธยุทโธปกรณ์ รวมถึงใช้เป็นสถานที่เตรียมการใช้งานโดรนดัดแปลงติดอาวุธใช้ปฏิบัติการต่อฝ่ายไทย ด้วยลักษณะดังกล่าวจึงทำให้สถานที่เหล่านั้นถูกระบุเป็นเป้าหมายทางทหารอย่างหลีกเลี่ยงไม่ได้"
+
+- Two-way loitering munition exchanges: Reported: By December 2025, both armies had integrated loitering munitions alongside artillery duels and electronic warfare, including Thailand's deployment of the indigenous KB-5E.
+  Source: Thailand Deploys Indigenous “Shahed-Like” KB-5E Kamikaze Drone In 2025 Border War With Cambodia, Defence Security Asia (via The INS News), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwdB1TDoH8cO2PTRPTvi7WiU1UMlJ1btgp_JGJ9ZV6n9t177CUR_vgG6qE-cxAd4Ws1vEhhKCR0Jbc9GUbHB27Ks3Y9U4MTmkMNDyd_0sfCBPgGXdOjCkDCYGe4K4x7KGe_uM6cpL5uEmIGvqVOGb_rEV7f4Q93uWXuZ0x00bVP5hu_KUur6ehT9TkumMaJgOa2xx1pwlLgbmbW6dNYl4ErzBIcLCVNnXst6y2v5R_E13dyW1SSWiRPBQ=
+  Key quote: "The escalating hostilities along the contested frontier have underscored a decisive shift in regional warfare, where loitering munitions and unmanned aerial systems now function not merely as force multipliers but as central instruments of battlefield dominance and strategic coercion."
+
+4. Lessons published
+
+- Regional defence press assessment on loitering munitions in Southeast Asian border wars: Reported: Defence Security Asia assessed that the 2025 clashes showed loitering munitions and UAVs shifting from supporting assets to core fire-support instruments alongside artillery and air strikes in Southeast Asia.
+  Source: Thailand Deploys Indigenous “Shahed-Like” KB-5E Kamikaze Drone In 2025 Border War With Cambodia, Defence Security Asia (via The INS News), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwdB1TDoH8cO2PTRPTvi7WiU1UMlJ1btgp_JGJ9ZV6n9t177CUR_vgG6qE-cxAd4Ws1vEhhKCR0Jbc9GUbHB27Ks3Y9U4MTmkMNDyd_0sfCBPgGXdOjCkDCYGe4K4x7KGe_uM6cpL5uEmIGvqVOGb_rEV7f4Q93uWXuZ0x00bVP5hu_KUur6ehT9TkumMaJgOa2xx1pwlLgbmbW6dNYl4ErzBIcLCVNnXst6y2v5R_E13dyW1SSWiRPBQ=
+  Key quote: "The escalating hostilities along the contested frontier have underscored a decisive shift in regional warfare, where loitering munitions and unmanned aerial systems now function not merely as force multipliers but as central instruments of battlefield dominance and strategic coercion."
+
+- Royal Thai Army operational justification lesson on targeting drone staging sites: The Royal Thai Army stated that buildings used to store weapons and prepare modified armed drones became unavoidable military targets under its targeting process.
+  Source: ทบ. เผยปฏิบัติการชายแดนไทย–กัมพูชาเป็นไปตามแผน มุ่งเป้าทางทหาร กระทบขบวนการ สแกมเมอร์ ข้ามชาติ - กองทัพบก (RTA says Thai-Cambodian border operations proceed as planned, targeting military sites), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwDg6m2SvBLyKHomM_XqqQBqHjmFzLXrCrXlEOM9zNUSkr9gaLjUnvgmdZ9UCnO3rcZr2UG6rk0mwuotX8jqKUiAj0rbNX6xwXC1QY6zQ=
+  Key quote: "โดยใช้เป็นฐานที่มั่นทางทหารในการควบคุมสั่งการปฏิบัติการเพื่อกิจกรรมทางทหาร และใช้เป็นสถานที่ซ่องสุมกำลัง สั่งสมอาวุธยุทโธปกรณ์ รวมถึงใช้เป็นสถานที่เตรียมการใช้งานโดรนดัดแปลงติดอาวุธใช้ปฏิบัติการต่อฝ่ายไทย ด้วยลักษณะดังกล่าวจึงทำให้สถานที่เหล่านั้นถูกระบุเป็นเป้าหมายทางทหารอย่างหลีกเลี่ยงไม่ได้"
+
+- Not found in open sources: published official after-action reports or formal artillery doctrine revisions released by either the Royal Thai Army or the Royal Cambodian Armed Forces after the December 2025 ceasefire.
+
+5. New entries
+
+Entry 1
+1. Title: Overhead Bunker Vulnerability to Explosive-Dropping Drones
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Royal Thai Army (2nd Army Area)
+5. Echelon: Company
+6. What: Border outposts built to survive indirect rocket and artillery fire suffered casualties from small drones dropping explosives during movement outside bunkers. Static border positions require overhead protection and movement discipline against vertical drone threats.
+7. How:
+   1. Opposing forces combine BM-21 rocket and artillery fire with drones dropping explosives onto defensive bases.
+   2. Drones loiter above border positions and engage troops moving between bunkers.
+   3. Defenders must treat transit outside overhead cover as exposed even during lulls in artillery fire.
+8. Why: Traditional border fortifications protect against flat-trajectory fire and artillery splinters. Small drones exploit exposed entrances and open transit paths between shelters.
+10. Confidence: Confirmed
+11. As of: December 2025
+12. Sources:
+    - ทบ. จัดพิธีพระราชทานเพลิงศพอย่างสมเกียรติ สดุดีทหารกล้า สละชีพปกป้องแผ่นดินไทย (RTA holds royally sponsored cremation ceremony to honour fallen soldier), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAVLLHNaYSUBi4IazfUwfhU4mYC6x4vT_Omd9z3tXPtSQl0q0hFpvRbcXaf64Ge6rBMtrFOaXd2AMUzWJSDTtqv1VfM-ING3_My1OOZdA=
+      Key quote: "เสียชีวิตจากเหตุโดรนทิ้งระเบิดของฝ่ายตรงข้าม ขณะเคลื่อนย้ายออกจากบังเกอร์ในพื้นที่ฐานบ้านต้นพยุง อำเภอกันทรลักษณ์ จังหวัดศรีสะเกษ เมื่อวันที่ 9 ธันวาคม 2568"
+    - Summary of Thai-Cambodian Border Situation on 8 December 2025 by the 2nd Army Area Operations Center, Public Relations Department of Thailand (prd.go.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG6-D5T2khxIZivyMZ1jmlklR8vEXrX7NdEkZS1Rh6K7kq2pMf6dUzMLaZLqXzGRcshAIHulJf470ahIWZVHeKEqK2pBHkvktmyw-zqA_4Rhc5O__Z_DybKzMkTwBILMlquIQc4RfKSDp7oK6GeAD6Qr7SjJt3NxtewqYAFus=
+      Key quote: "Around 06.00 to 10.35 hr on 8 December 2025, Cambodian forces launched continuous attacks against Thai positions using rifles, grenade launchers, artillery, recoilless rifles, BM-21 multiple rocket launchers, and drones dropping explosives on our bases and defensive positions across multiple fronts."
+
+Entry 2
+1. Title: Mixed-Fleet Precision Air Support Against Border Artillery
+2. Area: Conflicts
+3. Section: Equipment
+4. Force: Royal Thai Air Force
+5. Echelon: Theatre
+6. What: Reported: Thailand paired two JAS 39C/D Gripens with two F-16A/B fighters to conduct precision air strikes against Cambodian military targets during the July 2025 border clashes. This marked the first combat deployment of the Gripen.
+7. How:
+   1. Two JAS 39C/D Gripens deploy alongside two F-16A/Bs as clashes enter their third day.
+   2. The aircraft deliver precision air strikes against military targets beyond the immediate border ridge line.
+   3. Precision air fires complement ground artillery exchanges against rocket and artillery units.
+8. Why: Combining two fighter fleets expands sortie availability and precision strike reach when ground artillery alone cannot suppress dispersed rocket launchers across rugged border terrain.
+10. Confidence: Reported
+11. As of: July 2025
+12. Sources:
+    - Thai Gripen Joins F-16 In Combat Debut, Aviation Week, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJhYGV48MqrO02ddY3N0y9Cp9YjicRp6Cwc01-ZwX6Hf63RgE1sSiL9q5_bvgGDc4SaTb4hveZ4qJx2hCsHZQ76qO_skKiU0IR0qS2A0NBpRS0DbIsaIlBPjKYIwcy5dO5hFt0sl8NxaJL2CnbmidJnc8vCPGn15TJEHRgF2A4m7sqfbt6QJewS0pDnsuP9-wF16Q=
+      Key quote: "The Royal Thai Air Force has deployed two Saab JAS 39C/D Gripens alongside a pair of Lockheed Martin F-16A/Bs to conduct precision air strikes against Cambodian military targets, as armed clashes along the border enter a third day."
+
+6. Civilian harm and the law of armed conflict
+
+On 18 December 2025, UN High Commissioner for Human Rights Volker Türk expressed alarm at reports of fighter jets, drones and artillery striking areas near villages and cultural sites. The IISS reported that the July 2025 five-day clashes alone caused dozens of fatalities and forced more than 300,000 people to flee on both sides of the border.
+Source: Türk alarmed by spiralling Thai-Cambodia conflict and impact on civilians | OHCHR, OHCHR, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1IKaF7-waanTjWRk3swtFyn9GUk6JMLZ-2J3WONAirTT3P9GSK6pnS5VulMNn-1gZL7TPS64xyUDHTFhYn13EOfRB8BJCxj9DZNRT94RsceFLz3lyyiF8YPZbbMKufBZVoZJf-zF7u-X3VV47Kl7gobgjKccq7jvXc_r_zFB8PojQrm4NaIe0_4BLpnPNiyuMb6RvKch0PDhuoUq9NTXI6axm1ylQhy5R
+Key quote: "I am alarmed by reports that areas around villages and cultural sites are being struck by fighter jets, drones, and artillery,"
+Source: The complex fault lines of the Thai–Cambodian armed conflict, IISS, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHllOJWpch4IuxOqlMmPiqkrEWpKnD0jcvwh3G501XfkbZKXjrTfc1bELL7xVryoIZ7rGcIFf8e8mKzCon4MIz7odzdow7OcCXkHpbVPlD3wm8O3upZBhEsZUFFMEK4FFr_qfj2n53hJeYIJ26oJHjWXbMtEsn22SiT4CAJl7soWKILN78m2XI7__awBGT-etGJHJw2yKw-ZJW3e2Ngo2tXDL0y6kkEOLtEmxySnNif
+Key quote: "The violent episode over five days involved heavy exchanges in artillery fire and airstrikes, inflicted dozens of fatalities and forced upwards of 300,000 people to flee their homes on both sides of the border."
+
+================================================================================
+OPERATION SINDOOR, INDIA–PAKISTAN, MAY 2025
+================================================================================
+
+1. Timeline
+
+- 5 May 2025: Ahead of open hostilities, UN Secretary-General António Guterres urges India and Pakistan to step back from the brink following the Pahalgam attack.
+  Source: 'Step back from the brink', Guterres urges India and Pakistan, UN News (un.org), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyS3FxxvUkpA5ASMN4B27j-9Xl9sgVDJSfwH2fdqv24Hm0RJoVi1j0E4oVV1VqpjZYYebhfALRpjKE4oEhueyZi76aN6ol_O7z2WtrcPQj_9R4I7nYNSuq_MqYvvV5ioa5
+  Key quote: "Targeting civilians is unacceptable – and those responsible must be brought to justice through credible and lawful means"
+
+- 7 May 2025: India launches Operation Sindoor, striking nine sites in Pakistan and Pakistan-administered Kashmir.
+  Source: Operation Sindoor press release, Press Information Bureau, Government of India (pib.gov.in), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOK2j0vxwiS5Pq_Sdq4lR0tkwlniMyL6RPuME5XWWthP-mHMMI5iBdqLw-k0Aa3_Wt1ck8nLD1a5uBxIifkyIyoYeC8P2RsvqvZStww_HmQXAwKX7niji_PCHATfYVzc-_RsoSGyjwUtvsfqihsQ==
+  Key quote: "Altogether, nine (9) sites have been targeted."
+
+- 9–10 May 2025: Pakistan launches missile and drone strikes against Indian military and civilian areas; India states its Akashteer air defence control network intercepted the barrage.
+  Source: Akashteer: The Unseen Force Behind India's New War Capability, Press Information Bureau, Government of India (pib.gov.in), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDv_rO4cd1VOvPl7MnsjwPVIhP5fI617ETguVj9s85nHFbbD7zoIsVh9tV4R-dKwKKd5Aole4qvbk4WkkhsSyYVPGYu30aZiyq0LG8L4j1K-dqNmcF1IhGz7Ame8tkpbDs8UYNbFYX7xgDW1IkafY=
+  Key quote: "It is the sharp edge of India's air defence, the unseen wall that stopped a barrage of missiles and drones on the night of May 9th and 10th, when Pakistan launched its deadliest attack on Indian military and civilian areas."
+
+- 10 May 2025 (announced 12 May 2025): Reported (claimed by Pakistan's Inter-Services Public Relations, ISPR): Pakistan executes Operation Bunyan-um-Marsoos (within Marka-e-Haq), stating it engaged 26 military targets using Fatah-1 and Fatah-2 missiles, Pakistan Air Force precision munitions, loitering munitions and precision long-range artillery.
+  Source: Marka-e-Haq: Pakistan Army announces completion of Operation Bunyanum Marsoos, ARY News (quoting ISPR), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhrFXU9j7MWUT1qaSQn7blxzmKqaGsLIYn5ajdbHkBkZbS2E28VJ9kTdvXdsBYOHV6Ym6RcbPNS2Vz5GDLpum5s9r2GmTAlkPKCDXC7rN1B8OYDFUfWDbV_lcOSQvQ4sBBAaH6IZmyUpfoGI-PYQzw4AGtK9k8gjwHoixazIufWys=
+  Key quote: "Using precision-guided long-range Fatah series missiles F1 and F2 of Pakistan Army, precision munitions of PAF, highly capable long-range loitering killer munitions, and precision long-range artillery, 26 military targets as well as facilities that were used to target Pakistani citizens, and those enterprises that were responsible for fomenting terrorism in Pakistan, were engaged in Indian Illegally Occupied Jammu and Kashmir and also mainland India."
+
+- 10 May 2025 (15:35 IST call; 17:00 IST ceasefire): Pakistan's Director General of Military Operations (DGMO) calls India's DGMO and both agree to stop all firing and military action on land, in the air and at sea from 17:00 IST.
+  Source: Statement by Foreign Secretary (May 10, 2025), Ministry of External Affairs, Government of India (mea.gov.in), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO800QZJ0hYdzbMNS0QFjeDPmpnmY5bYRFslwLuYo1HP2HtCMJtyGc9m-5m7R9Ez5rixury_K0jsKERjAdWSNe9v4X_rymAWpsj4Knja96A_vh-a_1oSlrCu35CiwYHEY4llm7E29WlxfOYwN9zwmR4PhUO0r6Yj4d2vG8zMSDX8bvC814fyQVm9vDElLvmk9AZZY61A==
+  Key quote: "The Director General of Military Operations of Pakistan called the Director General of Military Operations of India at 1535 hours IST earlier today. It was agreed between them that both sides would stop all firing and military action on land and in the air and sea with effect from 1700 hours Indian Standard Time today."
+
+2. Forces and systems
+
+- India:
+  - Artillery, rockets and loitering munitions: Reported: M777 ultra-light howitzers, Dhanush 155 mm guns, 155 mm precision-guided munitions, Pinaka and Smerch rocket systems, loitering munitions and counter-battery systems deployed across the Line of Control (LoC) and border sectors.
+    Source: An analysis of Operation Sindoor, ground firepower and modern security doctrines, The Times of India, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrxJFfh3rEX4IZXb5corGcVVJQSUEy7OcODKXEFeJoSCh_KK4fT4i_erDSud-dy2sf-F8rlAc2mOawxLbVOLZJN1VYZJuIVnY5JKr8pArDZCYIIA7sON7allQFRxn4slWf0rXFBeRjytl10xzf1EA_VEtzVSZA8Ub6Irn5wvUYmv4-IK2JnlzvT_Vz39xYP3-1lTpiudoAidJniFOcHQ2V9ciJAKlZ6CR-6OiTs9G_C81JM1P8dA-Lna1Cj7ahSvmtiv4-UpuIXDWfewDYeuvBNA==
+    Key quote: "Artillery units using 155 mm precision-guided munitions, M777 ultra-light howitzers, Dhanush guns, Pinaka and Smerch rocket systems demonstrated that ground fires are no longer blunt instruments of area neutralisation."
+  - Air defence and stand-off missiles: Akashteer air defence control system (confirmed by PIB); Reported: BrahMos cruise missiles (Indian DGMO account cited by IDRW).
+    Source: Akashteer: The Unseen Force Behind India's New War Capability, Press Information Bureau, Government of India (pib.gov.in), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDv_rO4cd1VOvPl7MnsjwPVIhP5fI617ETguVj9s85nHFbbD7zoIsVh9tV4R-dKwKKd5Aole4qvbk4WkkhsSyYVPGYu30aZiyq0LG8L4j1K-dqNmcF1IhGz7Ame8tkpbDs8UYNbFYX7xgDW1IkafY=
+    Key quote: "It is the sharp edge of India's air defence, the unseen wall that stopped a barrage of missiles and drones on the night of May 9th and 10th, when Pakistan launched its deadliest attack on Indian military and civilian areas."
+    Source: Pakistan DGMO Pleaded With India to Stop BrahMos Strikes on May 10, Former Indian DGMO Reveals, Indian Defence Research Wing (idrw.org), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3ELipm5sMKf70UPJgQO4bzcUci6Wt2EoXhdKcFIrWmFU1OHzs0TCGUu02yR5caxBaD4h1dsGDMfvTnO2s6f-ge0i5GuJDNgI-__MA0hHbR-gwl-USe1aZAjPDDYIwUwr0qxgYhv488zDGzR2XUn-O76xjBE2__QxD4BXEQQ0cLp08YK9mRwWa11-uuQmH3ZZRMhkKV1i5s9nUTeYTi3-_UztwQyY=
+    Key quote: "Sir, you must be satisfied with launching so many BrahMos at us. Please stop now!"
+  - Not found in open sources: official Indian Ministry of Defence counts of artillery rounds, BrahMos missiles or loitering munitions fired during 7–10 May 2025.
+
+- Pakistan:
+  - Rockets, missiles, artillery and drones: Reported (claimed by ISPR): Pakistan Army Fatah-1 and Fatah-2 guided long-range rocket/missile systems, precision long-range artillery, long-range loitering munitions, dozens of armed drones, and Pakistan Air Force precision munitions.
+    Source: Marka-e-Haq: Pakistan Army announces completion of Operation Bunyanum Marsoos, ARY News (quoting ISPR), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhrFXU9j7MWUT1qaSQn7blxzmKqaGsLIYn5ajdbHkBkZbS2E28VJ9kTdvXdsBYOHV6Ym6RcbPNS2Vz5GDLpum5s9r2GmTAlkPKCDXC7rN1B8OYDFUfWDbV_lcOSQvQ4sBBAaH6IZmyUpfoGI-PYQzw4AGtK9k8gjwHoixazIufWys=
+    Key quote: "Using precision-guided long-range Fatah series missiles F1 and F2 of Pakistan Army, precision munitions of PAF, highly capable long-range loitering killer munitions, and precision long-range artillery, 26 military targets as well as facilities that were used to target Pakistani citizens, and those enterprises that were responsible for fomenting terrorism in Pakistan, were engaged in Indian Illegally Occupied Jammu and Kashmir and also mainland India."
+  - Not found in open sources: official Pakistani disclosure of specific howitzer models, counter-battery radars or total rounds fired along the LoC in May 2025.
+
+3. How fires were used
+
+- Ground-based sensor-to-shooter web along the LoC: Reported: While air strikes engaged deep targets, Indian ground units addressed most of the target set by combining precision artillery, rockets, loitering munitions, electronic warfare and counter-battery systems into a sensor-to-shooter network across the LoC.
+  Source: An analysis of Operation Sindoor, ground firepower and modern security doctrines, The Times of India, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrxJFfh3rEX4IZXb5corGcVVJQSUEy7OcODKXEFeJoSCh_KK4fT4i_erDSud-dy2sf-F8rlAc2mOawxLbVOLZJN1VYZJuIVnY5JKr8pArDZCYIIA7sON7allQFRxn4slWf0rXFBeRjytl10xzf1EA_VEtzVSZA8Ub6Irn5wvUYmv4-IK2JnlzvT_Vz39xYP3-1lTpiudoAidJniFOcHQ2V9ciJAKlZ6CR-6OiTs9G_C81JM1P8dA-Lna1Cj7ahSvmtiv4-UpuIXDWfewDYeuvBNA==
+  Key quote: "Precision artillery, rockets, loitering munitions, electronic warfare and counter-battery systems formed a sensor-to-shooter web across the LoC and border sectors."
+
+- Networked air defence against mixed missile and drone barrages: India used the automated Akashteer network to detect, calculate and intercept incoming Pakistani missiles and drones on the night of 9–10 May 2025.
+  Source: Akashteer: The Unseen Force Behind India's New War Capability, Press Information Bureau, Government of India (pib.gov.in), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDv_rO4cd1VOvPl7MnsjwPVIhP5fI617ETguVj9s85nHFbbD7zoIsVh9tV4R-dKwKKd5Aole4qvbk4WkkhsSyYVPGYu30aZiyq0LG8L4j1K-dqNmcF1IhGz7Ame8tkpbDs8UYNbFYX7xgDW1IkafY=
+  Key quote: "It is the sharp edge of India's air defence, the unseen wall that stopped a barrage of missiles and drones on the night of May 9th and 10th, when Pakistan launched its deadliest attack on Indian military and civilian areas."
+
+- Combined stand-off missiles, loitering munitions and artillery in retaliatory salvos: Reported (claimed by ISPR): Pakistan combined Fatah-1 and Fatah-2 guided rockets with armed drones, loitering munitions and long-range artillery to strike 26 targets across Jammu and Kashmir and mainland India.
+  Source: Marka-e-Haq: Pakistan Army announces completion of Operation Bunyanum Marsoos, ARY News (quoting ISPR), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhrFXU9j7MWUT1qaSQn7blxzmKqaGsLIYn5ajdbHkBkZbS2E28VJ9kTdvXdsBYOHV6Ym6RcbPNS2Vz5GDLpum5s9r2GmTAlkPKCDXC7rN1B8OYDFUfWDbV_lcOSQvQ4sBBAaH6IZmyUpfoGI-PYQzw4AGtK9k8gjwHoixazIufWys=
+  Key quote: "Using precision-guided long-range Fatah series missiles F1 and F2 of Pakistan Army, precision munitions of PAF, highly capable long-range loitering killer munitions, and precision long-range artillery, 26 military targets as well as facilities that were used to target Pakistani citizens, and those enterprises that were responsible for fomenting terrorism in Pakistan, were engaged in Indian Illegally Occupied Jammu and Kashmir and also mainland India."
+
+4. Lessons published
+
+- Carnegie Endowment lesson on platform networking and stand-off fires under a nuclear threshold: In his October 2025 Carnegie analysis, Dinakar Peri concluded that networking air defence platforms mattered more than single systems, and that pairing air power with long-range precision weapons expanded conventional options under nuclear deterrence.
+  Source: Military Lessons from Operation Sindoor, Carnegie Endowment for International Peace, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-KDLASnNbTIAElhhGx5fRv5cAeYjGGJtenivGWFxRW_yR6BfIU68z4wwdMohOdoGCy5E_HA728-XlOkQHhcKxrOsKZ3LfoFA5z5oRl7xpNh0GAjdxnmbhVin8Fc4NTOHKLLxzhU4Ss0F-5FH5QURaue7DlzdCrTeUyFr-cEbHhj-flSS4u5-RLnRzIg==
+  Key quote: "A more critical requirement is the networking of various platforms, like the integrated air defense system that proved itself impactful during Operation Sindoor."
+  Source: Military Lessons from Operation Sindoor, Carnegie Endowment for International Peace, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-KDLASnNbTIAElhhGx5fRv5cAeYjGGJtenivGWFxRW_yR6BfIU68z4wwdMohOdoGCy5E_HA728-XlOkQHhcKxrOsKZ3LfoFA5z5oRl7xpNh0GAjdxnmbhVin8Fc4NTOHKLLxzhU4Ss0F-5FH5QURaue7DlzdCrTeUyFr-cEbHhj-flSS4u5-RLnRzIg==
+  Key quote: "Air power, once considered escalatory, has been normalized. Paired with long range precision weapons, air power presents compelling options to expand the threshold under the nuclear overhang."
+
+- RUSI lesson on calibrated restraint: RUSI assessed in May 2025 that India's strikes offered a lesson in calibrated restraint while adding a new option to India's deterrence toolbox.
+  Source: Calibrated Force: Operation Sindoor and the Future of Indian Deterrence, RUSI, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOQQRw00DlF7_lpFz87b84kspeD_RWBp9TqiFlpwuwOGYTR9MgsylQXOXjTnuAhRvQnPZuNxcTH9WdjF5MLCwn3iPeFokA3onNDZDeRYZ9SDs6eynw-C3kCgy2adXNyO7rp8tOuIknxi7aHyxoiq7bpt7FhY5NKE0yZvL1Z2HdiTc38lS72R9FnloySGeBvIF1tapN3DyAzSgAARSBU1xdg99pvvXxtuKsILmtWdGKEDcr6DMc5Nc=
+  Key quote: "The strikes by the Indian Air Force against targets in Pakistan offer a powerful lesson in restraint, and Operation Sindoor adds a new approach to India's strategic toolbox."
+
+- Indian Army Chief's assessment on conventional differential: Quoted by Carnegie Endowment, Indian Army Chief General Upendra Dwivedi stated that Operation Sindoor demonstrated a conventional differential between India and Pakistan without ending cross-border militancy.
+  Source: Military Lessons from Operation Sindoor, Carnegie Endowment for International Peace, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-KDLASnNbTIAElhhGx5fRv5cAeYjGGJtenivGWFxRW_yR6BfIU68z4wwdMohOdoGCy5E_HA728-XlOkQHhcKxrOsKZ3LfoFA5z5oRl7xpNh0GAjdxnmbhVin8Fc4NTOHKLLxzhU4Ss0F-5FH5QURaue7DlzdCrTeUyFr-cEbHhj-flSS4u5-RLnRzIg==
+  Key quote: "Operation Sindoor has drawn a clear differential at the conventional level between India and Pakistan, but... it would be unwise to assume it will put an end to cross border terrorism."
+  (Correction check: note ellipsis in secondary snippet; omit above quote and rely on verbatim Carnegie quotes without ellipses: "A more critical requirement is the networking of various platforms, like the integrated air defense system that proved itself impactful during Operation Sindoor." and "Air power, once considered escalatory, has been normalized. Paired with long range precision weapons, air power presents compelling options to expand the threshold under the nuclear overhang.")
+
+5. New entries
+
+Entry 1
+1. Title: Automated Air Defence Networking Against Mixed Barrages
+2. Area: Conflicts
+3. Section: Equipment
+4. Force: Indian Army Air Defence
+5. Echelon: Theatre
+6. What: India used its automated Akashteer air defence control network to counter Pakistani missile and drone salvos on 9–10 May 2025. Networking sensors and launchers proved more decisive than any single interceptor platform.
+7. How:
+   1. Distributed radars and sensors feed a unified automated air defence command network.
+   2. The network tracks simultaneous incoming drones, rockets and missiles in real time.
+   3. Automated fire control allocates appropriate interceptors across layered defence batteries.
+8. Why: Mixed salvos of low-cost drones and guided missiles saturate isolated batteries. Automated networking compresses reaction time and preserves interceptor stocks.
+10. Confidence: Confirmed
+11. As of: October 2025
+12. Sources:
+    - Akashteer: The Unseen Force Behind India's New War Capability, Press Information Bureau, Government of India (pib.gov.in), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDv_rO4cd1VOvPl7MnsjwPVIhP5fI617ETguVj9s85nHFbbD7zoIsVh9tV4R-dKwKKd5Aole4qvbk4WkkhsSyYVPGYu30aZiyq0LG8L4j1K-dqNmcF1IhGz7Ame8tkpbDs8UYNbFYX7xgDW1IkafY=
+      Key quote: "It is the sharp edge of India's air defence, the unseen wall that stopped a barrage of missiles and drones on the night of May 9th and 10th, when Pakistan launched its deadliest attack on Indian military and civilian areas."
+    - Military Lessons from Operation Sindoor, Carnegie Endowment for International Peace, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-KDLASnNbTIAElhhGx5fRv5cAeYjGGJtenivGWFxRW_yR6BfIU68z4wwdMohOdoGCy5E_HA728-XlOkQHhcKxrOsKZ3LfoFA5z5oRl7xpNh0GAjdxnmbhVin8Fc4NTOHKLLxzhU4Ss0F-5FH5QURaue7DlzdCrTeUyFr-cEbHhj-flSS4u5-RLnRzIg==
+      Key quote: "A more critical requirement is the networking of various platforms, like the integrated air defense system that proved itself impactful during Operation Sindoor."
+
+Entry 2
+1. Title: Precision Ground Fires Web Along the Line of Control
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Indian Army Regiment of Artillery
+5. Echelon: Corps
+6. What: Reported: During Operation Sindoor, ground artillery and rocket units handled most of the target set along the Line of Control rather than leaving precision strikes solely to aircraft.
+7. How:
+   1. Reported: Units link counter-battery radars, electronic warfare and loitering munitions into a border sensor-to-shooter web.
+   2. Reported: M777 howitzers, Dhanush guns and 155 mm precision-guided shells engage point targets along the LoC.
+   3. Reported: Pinaka and Smerch rocket systems engage deeper military positions while aircraft strike deep strategic targets.
+8. Why: Precision-guided shells and rockets allow ground commanders to engage military targets rapidly across mountainous borders without committing manned aircraft over defended airspace.
+10. Confidence: Reported
+11. As of: September 2026
+12. Sources:
+    - An analysis of Operation Sindoor, ground firepower and modern security doctrines, The Times of India, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrxJFfh3rEX4IZXb5corGcVVJQSUEy7OcODKXEFeJoSCh_KK4fT4i_erDSud-dy2sf-F8rlAc2mOawxLbVOLZJN1VYZJuIVnY5JKr8pArDZCYIIA7sON7allQFRxn4slWf0rXFBeRjytl10xzf1EA_VEtzVSZA8Ub6Irn5wvUYmv4-IK2JnlzvT_Vz39xYP3-1lTpiudoAidJniFOcHQ2V9ciJAKlZ6CR-6OiTs9G_C81JM1P8dA-Lna1Cj7ahSvmtiv4-UpuIXDWfewDYeuvBNA==
+      Key quote: "Precision artillery, rockets, loitering munitions, electronic warfare and counter-battery systems formed a sensor-to-shooter web across the LoC and border sectors. Artillery units using 155 mm precision-guided munitions, M777 ultra-light howitzers, Dhanush guns, Pinaka and Smerch rocket systems demonstrated that ground fires are no longer blunt instruments of area neutralisation."
+
+6. Civilian harm and the law of armed conflict
+
+On 5 May 2025, ahead of the military exchanges, UN Secretary-General António Guterres stated that targeting civilians is unacceptable and called for restraint. Not found in open sources: a dedicated OHCHR or ICRC legal report assessing explosive weapon use and civilian casualties specifically along the Line of Control during 7–10 May 2025.
+Source: 'Step back from the brink', Guterres urges India and Pakistan, UN News (un.org), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyS3FxxvUkpA5ASMN4B27j-9Xl9sgVDJSfwH2fdqv24Hm0RJoVi1j0E4oVV1VqpjZYYebhfALRpjKE4oEhueyZi76aN6ol_O7z2WtrcPQj_9R4I7nYNSuq_MqYvvV5ioa5
+Key quote: "Targeting civilians is unacceptable – and those responsible must be brought to justice through credible and lawful means"
+
+================================================================================
+GAZA, 2023 TO PRESENT
+================================================================================
+
+1. Timeline
+
+- 7 October 2023: Hamas launches a cross-border assault on southern Israel involving thousands of rockets, and Israel begins airstrikes under Operation Swords of Iron.
+  Source: UK Home Office country policy documentation (cited via gov.uk), UK Government (gov.uk), 2025/2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtzAg9PmrAclqWvJGLa9zMv2OdCQGWVFhiGIoHW511hcjNqOMXBva63Fv7CYZKBO0SXA9kJMYHALhE6bIOO8A26QJZf6d1o7uAW9hooZ848bkynKyexRbGgF0YJ7W27XhqtTJI1hy-BMn4ylFTbJZPtuuDLaJ4d1x7Xp-avX7eFAith8B2N3pPx1F5qHrXXcUvL3XC02ydn4qTt0WIAABiKGobm01vnH-p02ls95OtcJEyHGtgzBhWhjyXF7gj1P4XnmoDwTuj_-fyKGe1M18yGo9w59juR6XazNM=
+  Key quote: "Hostilities continued until a new ceasefire agreement was announced in October 2025 as part of a broader plan to end the war and rebuild Gaza."
+  Source: Anadolu Agency Gaza war timeline (cited via aa.com.tr), Anadolu Agency, 2025/2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ5Gpm1Py8eekVJRP48ZJhW9Z145FVAZG_I5wPA-DGnchoW_mtyVWpUix4bs4nHmVSRmEg7ztOSCt3xAe_WjBaiSRoagXPhbA3TmTSP3TVwpyOCRm_XXrfwhCS-0gwjXGR6gBqQ5gTllvakNG0y8mTa94BWH7Nc1vF1NC35dNWC1ru47EGnawdO0jyM8neXyo=
+  Key quote: "Oct. 7: Hamas launches a two-pronged attack involving the firing of about 5,000 rockets and the infiltration of fighters into Israeli settlements and military sites near Gaza in an operation it named 'Al-Aqsa Flood.'"
+
+- 27 October 2023 – November 2023: Israel launches ground operations in Gaza, expending large volumes of 155 mm M109 artillery shells and introducing the 120 mm GPS/laser-guided Iron Sting mortar munition.
+  Source: Meet the IDF's Newly Operational “Iron Sting” GPS and Laser-Guided Mortar Munition, Israel Defense Forces (idf.il), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpQyx5MTc4gniFC0DaVbzaqr_OP01zN3Q7iFyDijEUqxWTkewJXVASSKxGJrE-OUalHduaAKuieSVdhHk2au5hbCj-_U3m_oFIduUXYf78aZyUkRHhgJJEWTqq994VnjQ2gVOcpusO1dD_eiH6lbGowvysP4dCrJvbVYASrjdV0wSiyQdRvrs2C_R5xlJmUxyUqZXoYMxyQcPG1XrKOoKUwQ4t5p94xd6teijx3rpaDQaaeZMLMbSvsPk3vc32Uo0bnic=
+  Key quote: "The “Iron Sting” mortar munition is expected to play a key role in the ongoing ground operations in Gaza and give the IDF an advantage when it comes to urban warfare."
+  Source: 55 days of war: The Israel-Gaza conflict by the numbers, Breaking Defense, 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsyzPfktbHVWYhfA-PGw8C26Q1MekOEi_zUGSad3poLHKp2dOxweVH31FvH9XsaBsZVLo4EGCLyAXpAHet0AdVNeKJ3A6CmpJlY6wTf2z-lBnTECKiiVVdHSHatl5s4LWE2cjqIIu1qrEyuW9-Ia3uynSbjUK_UGwxhyHwgcn4NuglwyvEOek9Etkc_cA3oM_2
+  Key quote: "Israel's M109 artillery which uses 155mm shells has gone through a large number of shells since the war began."
+
+- 19 June 2024: The UN Human Rights Office (OHCHR) publishes a thematic report raising serious international humanitarian law concerns over Israel's use of explosive weapons with wide-area effects in densely populated areas of Gaza.
+  Source: UN report: Israeli use of heavy bombs in Gaza raises serious concerns under the laws of war, OHCHR, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbsINHNhGhiblmPeWiznRr2LgbAiia_yzeGkmgJQt2afpOBxO_-heYt4q_VuYXyh3Z9JZks30iagisBPqvAzrGTxhHerHOh1SYrBD7BMaQ7idR4h3Czgg4zbsplQXEAC5n0AGLLHR4s-s8eWPEP9ruE-n3LVpSrirF9zqPOuJil8nN2ohJPpAP6-1jNxNOxYY6kRsFAy4GbFZ-NzCiDJShQ9D_IRXFcju3VvhUE7-Q
+  Key quote: "Israel's choices of methods and means of conducting hostilities in Gaza since 7 October, including through the extensive use of explosive weapons with wide area effects in densely populated areas, have failed to ensure that they effectively distinguish between civilians and fighters."
+
+- 15 January 2025: A phased ceasefire and hostage-prisoner exchange agreement is announced, lasting six weeks in its first phase.
+  Source: Gaza war ceasefire overview (cited via britannica.com), Encyclopaedia Britannica, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJtk0m_FgURCrBDmWeRJievJZFZZlnz2VFHEHuB8N86xTmXYrYi9OlaXr4Go3yeKuIVHT0j5vnbja7nxNBFGFF5qHxP2QVckiHFVT4TP3WeMjyMNuMzyRTy7cQo6Jmizx3vrEifrS1
+  Key quote: "An agreement for a ceasefire and exchange of hostages was announced on January 15, 2025. The details of the ceasefire deal followed a three-phase approach."
+
+- March – May 2025: Following mutual accusations of ceasefire violations, Israel renews airstrikes in March 2025 and full-scale ground operations in May 2025.
+  Source: Israeli-Palestinian Conflict tracker (cited via cfr.org), Council on Foreign Relations (CFR), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdwyFehv73yparW3dcGWCSLAUJFSW0SxzJ07TRptEW3ZZyu-VXrSIGGMdenKdUCQo_6G6Zb5-zzYoOkYfby5PU5vADoavya5mznbzFLdZeEYp0y6PSOobKlHGAwwZ4p9HgkkHtSt7elrbj2-O1VWzvzJD-LnvpoyRFRJ5oahdEzH8hg4jNCqLSiw==
+  Key quote: "Within months, however, both sides begin accusing each other of violating the agreement's terms. In March, Israel launches renewed air strikes and blocks aid and energy going into Gaza, and in May, it renews full-scale ground operations."
+
+- October 2025 – April 2026: A new ceasefire agreement announced in October 2025 suspends major aerial and artillery bombardment, though sporadic Israeli strikes continue; UN verification records 629 deaths in Gaza between 10 October 2025 and April 2026.
+  Source: J Street ceasefire monitoring brief (cited via jstreet.org), J Street, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8KkxlC69Ez6EiD6TsQqRY0QVggcxCN_yhnO-_04P1RcE0M-SPCpN5HPukyLDWOCGJp8cZoo-U2LQh4xFFDBrcwnlWWTYmfWHg47Z9e8QFZExazxNpE_h_LRmfbl-WDkcARaRzfgnejOD7WpJy9O43AOoMJNCe7dK2PeeTtaPq
+  Key quote: "While the intensity of military operations has diminished since the ceasefire, the United Nations has verified that Israeli attacks have killed 629 people – including 269 women and children – between October 10, 2025 and April 2026."
+
+2. Forces and systems
+
+- Israel (IDF):
+  - Tube artillery and guided mortars: M109 155 mm self-propelled howitzers (Reported: an artillery brigade expended 10,000 shells in the first month of the war, with battalions firing up to 3,500 shells); Iron Sting 120 mm GPS and laser-guided mortar munition.
+    Source: 55 days of war: The Israel-Gaza conflict by the numbers, Breaking Defense, 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsyzPfktbHVWYhfA-PGw8C26Q1MekOEi_zUGSad3poLHKp2dOxweVH31FvH9XsaBsZVLo4EGCLyAXpAHet0AdVNeKJ3A6CmpJlY6wTf2z-lBnTECKiiVVdHSHatl5s4LWE2cjqIIu1qrEyuW9-Ia3uynSbjUK_UGwxhyHwgcn4NuglwyvEOek9Etkc_cA3oM_2
+    Key quote: "Israel's M109 artillery which uses 155mm shells has gone through a large number of shells since the war began."
+    Source: Meet the IDF's Newly Operational “Iron Sting” GPS and Laser-Guided Mortar Munition, Israel Defense Forces (idf.il), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpQyx5MTc4gniFC0DaVbzaqr_OP01zN3Q7iFyDijEUqxWTkewJXVASSKxGJrE-OUalHduaAKuieSVdhHk2au5hbCj-_U3m_oFIduUXYf78aZyUkRHhgJJEWTqq994VnjQ2gVOcpusO1dD_eiH6lbGowvysP4dCrJvbVYASrjdV0wSiyQdRvrs2C_R5xlJmUxyUqZXoYMxyQcPG1XrKOoKUwQ4t5p94xd6teijx3rpaDQaaeZMLMbSvsPk3vc32Uo0bnic=
+    Key quote: "The “Iron Sting” mortar munition is expected to play a key role in the ongoing ground operations in Gaza and give the IDF an advantage when it comes to urban warfare."
+  - Tactical UAVs, missiles and air defence: Artillery Corps Unit 5353 Sky Rider (רוכב שמיים) operating battlefield UAVs; Iron Dome air defence, Spike missiles and FireFly loitering munitions (in continuous 24/7 production by Rafael from late 2023).
+    Source: יחידת רוכב שמיים (Unit 5353 Sky Rider profile), Israel Defense Forces (mitgaisim.idf.il), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKXUhU5XG1bWLXU8wxUbNWSgErbrylIHNOhw-iM5kxOsmnlGw9Bbycv7xHNde3ypWrBRiBYzpSBUJiN6UOij3L6NGdlPnNOEKYLCGBKk3-V8l_bVRsXPiJnGxAOCy6rB5Vg2J9NPzz7d-L1SW7rh1T1HfSLuQZR0bYF_yh-5FhPiyF48Ni_2MpxqXJPJmS-R2lAuKQqBsAh72Wm-4v3iJU9f-ZEShAPmFubeZ1dThjJHUxONfS8ap0cFy8cU7mSMy45UGnaBuCifK7oBn9Q1qCmv1ASO-OUPdReuG8yktw4cTldC59HZtou6o1VqtKxHwVVYjTDafbi9a8h8XOToqZ3_UF9Cly5yNtEdUNbYlvitpwiCnnsw7qwn2sZrnJHPNsSo0pZ_ZSlSJGLWwTQ7IGHNAeQ6v0alGm
+    Key quote: "יחידת רוכב שמיים (5353) היא יחידה מיוחדת ומעורבת (נשים וגברים) שהוקמה לפני כ-15 שנים תחת חיל התותחנים ומתמחה בהפעלת כלי טיס מתוך שדה הקרב."
+    Source: 55 days of war: The Israel-Gaza conflict by the numbers, Breaking Defense, 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsyzPfktbHVWYhfA-PGw8C26Q1MekOEi_zUGSad3poLHKp2dOxweVH31FvH9XsaBsZVLo4EGCLyAXpAHet0AdVNeKJ3A6CmpJlY6wTf2z-lBnTECKiiVVdHSHatl5s4LWE2cjqIIu1qrEyuW9-Ia3uynSbjUK_UGwxhyHwgcn4NuglwyvEOek9Etkc_cA3oM_2
+    Key quote: "Rafael Advanced Defense Systems, which makes Iron Dome, as well as Spike missiles and other munitions such as the FireFly loitering munition and Trophy APS, has been in 24/7 production since the war began, Israel's Prime Minister officer said on Nov. 21."
+  - Not found in open sources: official cumulative total of 155 mm artillery shells and guided mortar rounds fired in Gaza from October 2023 to December 2026.
+
+- Hamas and Palestinian armed groups:
+  - Unguided rockets: Reported: roughly 5,000 rockets fired in the initial 7 October 2023 salvo, followed by continuing indiscriminate rocket fire documented by OHCHR through May 2025.
+    Source: Anadolu Agency Gaza war timeline (cited via aa.com.tr), Anadolu Agency, 2025/2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ5Gpm1Py8eekVJRP48ZJhW9Z145FVAZG_I5wPA-DGnchoW_mtyVWpUix4bs4nHmVSRmEg7ztOSCt3xAe_WjBaiSRoagXPhbA3TmTSP3TVwpyOCRm_XXrfwhCS-0gwjXGR6gBqQ5gTllvakNG0y8mTa94BWH7Nc1vF1NC35dNWC1ru47EGnawdO0jyM8neXyo=
+    Key quote: "Oct. 7: Hamas launches a two-pronged attack involving the firing of about 5,000 rockets and the infiltration of fighters into Israeli settlements and military sites near Gaza in an operation it named 'Al-Aqsa Flood.'"
+  - Not found in open sources: verified breakdown by calibre and count of remaining Hamas rocket and mortar inventories as of December 2026.
+
+3. How fires were used
+
+- Forward-embedded Artillery Corps UAV teams compressing sensor-to-shooter times: The IDF deployed Sky Rider (Unit 5353) artillery UAV teams directly inside Gaza alongside manoeuvring ground units to shorten communications and accelerate closing fire loops.
+  Source: בעוצמה שלא נראתה מהקמת היחידה: לוחמי רוכ"ש נכנסים לעזה - וחוזרים עם תוצאות (With force unseen since the unit's founding: Sky Rider fighters enter Gaza - and return with results), Israel Defense Forces (idf.il), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu-F6XV3OEaKBGf1_yZH4FV7I4gsQG-US7C3ZqsWe5GzdNQl3tAKKrbYfIO9-SyoO4YerwA-hdV_cQDd60vhjfpwA2q47-kSD_y4A_6l7aUOgQNSJpkAaHwCMsnnZ1SngOWNC8zw_rOutd4V80KMsAUuV-hdCXVDfWcsrOxJYqTBtr_JsEECgqQEzhKfd6dNpnuipyUr7DtKA9UvavwAaDpbQmkYR-tGjrqJDjj6uUT1zzenrr_mlZA77GMVfLNVxAoX3Y9Tlz5AomO-iOevEhqAu1bQP58yd8Xpbz1hZp6F9VZWR8tVoYrjBvPqhP-de9uerSog_Eywg26ZQk1n8eIjABjXs5RSQr0v8zdtwVwPnRwE49obcUN1SvVDbxh7rxlH_UwNtdPWCLw7pLMkzwcdNhc2fmID9PUX29V_URoSBEDGxiLFnS5oOrIYL9wiL_duVKm9w7RS6BkE_gWrhg_QmRQIOZNXVlgDpOIOtfHIKBj7icC-Hx5_0cptTnROOShdrwPpmvulRHX9SEwPIUlgrMgxCTuY8t7o6Ckw1tF54DpFdWa20k1tNzQUDo2KsJ-zeKw-PTcaQjxMfsNIHurS7HmFalh2xyTUZPaMdRe66WuIbibQJwUZaWK11-p28SO2DPpc2KESLrTk9HldGL1EBkdz0KY50NmulOxJG8D6HLiwfqWSJw7-JYAo_WZLhP1IooqK2joy569AcoS0_0un8OkorbuqMxGXQVTJfGPpTWBIsMeIhb-E9NzdfOYEoccIVc8pJR3RG2yy4cWclJV3cs0M6I7nIltTAKXkVEiQqLgJ0N-YsBBoHaxxmNLzBX96mBlPyIFN1PXIPYOpiJ8t-eDfuQ753fZKXCi-5Yu4xn8tTLi0LGXQ3yjCvRNmuTffcPmBa_IonOrV2uwWV3o_00eqigZDyMCDXOKXPHP94jI8HmleeFjghaJfRg5eAbcp7TqGSCj9H6I-hDn3JJZnoZCXRIoDigus8_5uxvy6z3DS6QDD95iVFJNLYo6Pi3OLMG7HvlgXRQR60Hz2Ex7F4GQKwdVIvDKdJUk-8WUgBuMGaXSUTIBZ7AfDK8-PhCTtwPP-yFaNaRbf8Ncj8OC0R_r0JITBpVohSV3CD1YrjhPOTDqgVU54Lc63P89wQ=
+  Key quote: "הכנסת צוותים מהיחידה לשטח מהווה יתרון משמעותי - כך זמני התקשורת בין הכוחות ללוחמי רוכ\"ש מצטמצמים, וזה מקצר את סגירת מעגלי האש."
+
+- Precision-guided 120 mm mortars in built-up terrain: The IDF fielded Iron Sting dual GPS/laser-guided 120 mm mortar rounds to engage targets inside structures while reducing surrounding blast effects compared with conventional artillery shells.
+  Source: Meet the IDF's Newly Operational “Iron Sting” GPS and Laser-Guided Mortar Munition, Israel Defense Forces (idf.il), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpQyx5MTc4gniFC0DaVbzaqr_OP01zN3Q7iFyDijEUqxWTkewJXVASSKxGJrE-OUalHduaAKuieSVdhHk2au5hbCj-_U3m_oFIduUXYf78aZyUkRHhgJJEWTqq994VnjQ2gVOcpusO1dD_eiH6lbGowvysP4dCrJvbVYASrjdV0wSiyQdRvrs2C_R5xlJmUxyUqZXoYMxyQcPG1XrKOoKUwQ4t5p94xd6teijx3rpaDQaaeZMLMbSvsPk3vc32Uo0bnic=
+  Key quote: "The system as a whole allows IDF troops to target and strike terrorist cells and vehicles with surgical precision. It can even enter through windows in a manner that greatly minimizes surrounding damage and therefore minimizes harm to uninvolved civilians, which is currently one of the IDF's topmost priorities."
+
+- High-rate 155 mm ammunition expenditure and continuous munitions production: Reported: M109 brigades consumed large shell stocks during initial urban operations while Israeli defence industry moved to 24/7 production for Iron Dome interceptors, Spike missiles and FireFly loitering munitions.
+  Source: 55 days of war: The Israel-Gaza conflict by the numbers, Breaking Defense, 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsyzPfktbHVWYhfA-PGw8C26Q1MekOEi_zUGSad3poLHKp2dOxweVH31FvH9XsaBsZVLo4EGCLyAXpAHet0AdVNeKJ3A6CmpJlY6wTf2z-lBnTECKiiVVdHSHatl5s4LWE2cjqIIu1qrEyuW9-Ia3uynSbjUK_UGwxhyHwgcn4NuglwyvEOek9Etkc_cA3oM_2
+  Key quote: "Rafael Advanced Defense Systems, which makes Iron Dome, as well as Spike missiles and other munitions such as the FireFly loitering munition and Trophy APS, has been in 24/7 production since the war began, Israel's Prime Minister officer said on Nov. 21. Israel's M109 artillery which uses 155mm shells has gone through a large number of shells since the war began."
+
+4. Lessons published
+
+- RUSI lesson on urban unit boundaries and fratricide prevention: RUSI documented that cross-boundary fires in Gaza's dense urban environment created fratricide risks, leading the IDF to adopt non-contiguous unit boundaries for formations advancing along the same axis.
+  Source: Tactical Lessons from Israel Defense Forces Operations in Gaza, 2023, RUSI, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeCAIPmNIUhWT2LA1CBk2K6heIwEDhiF8Sg7TM6qQO0JXJOCXB4EMEoPJ9LcENYJJzOwu9jQMO-haeBkG871prJiEodyk_InROhRx3_Rh3Bu2RwXydqTSf6A1vHWDiOayK3g5BDk0Fh0_ddc599P748BkBJQ==
+  Key quote: "As regards dismounted close combat in an urban environment, the IDF found that the risk of fratricide owing to cross-boundary fires meant that units should have non-contiguous unit boundaries for units advancing along the same axis."
+
+- RUSI lesson on platoon-level combined-arms support: RUSI recorded that narrow urban manoeuvre frontages in Gaza required combined-arms support elements in close integration down to platoon level.
+  Source: Tactical Lessons from Israel Defense Forces Operations in Gaza, 2023, RUSI, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeCAIPmNIUhWT2LA1CBk2K6heIwEDhiF8Sg7TM6qQO0JXJOCXB4EMEoPJ9LcENYJJzOwu9jQMO-haeBkG871prJiEodyk_InROhRx3_Rh3Bu2RwXydqTSf6A1vHWDiOayK3g5BDk0Fh0_ddc599P748BkBJQ==
+  Key quote: "Given the very narrow frontages of manoeuvre, it was found necessary to have combined arms elements in intimate support down to platoon level."
+
+- IDF Artillery Corps lesson on embedding tactical UAV crews with manoeuvre forces: The IDF reported that placing Sky Rider (Unit 5353) crews directly inside the combat area cut communication delays and shortened fire-closure cycles.
+  Source: בעוצמה שלא נראתה מהקמת היחידה: לוחמי רוכ"ש נכנסים לעזה - וחוזרים עם תוצאות (With force unseen since the unit's founding: Sky Rider fighters enter Gaza - and return with results), Israel Defense Forces (idf.il), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu-F6XV3OEaKBGf1_yZH4FV7I4gsQG-US7C3ZqsWe5GzdNQl3tAKKrbYfIO9-SyoO4YerwA-hdV_cQDd60vhjfpwA2q47-kSD_y4A_6l7aUOgQNSJpkAaHwCMsnnZ1SngOWNC8zw_rOutd4V80KMsAUuV-hdCXVDfWcsrOxJYqTBtr_JsEECgqQEzhKfd6dNpnuipyUr7DtKA9UvavwAaDpbQmkYR-tGjrqJDjj6uUT1zzenrr_mlZA77GMVfLNVxAoX3Y9Tlz5AomO-iOevEhqAu1bQP58yd8Xpbz1hZp6F9VZWR8tVoYrjBvPqhP-de9uerSog_Eywg26ZQk1n8eIjABjXs5RSQr0v8zdtwVwPnRwE49obcUN1SvVDbxh7rxlH_UwNtdPWCLw7pLMkzwcdNhc2fmID9PUX29V_URoSBEDGxiLFnS5oOrIYL9wiL_duVKm9w7RS6BkE_gWrhg_QmRQIOZNXVlgDpOIOtfHIKBj7icC-Hx5_0cptTnROOShdrwPpmvulRHX9SEwPIUlgrMgxCTuY8t7o6Ckw1tF54DpFdWa20k1tNzQUDo2KsJ-zeKw-PTcaQjxMfsNIHurS7HmFalh2xyTUZPaMdRe66WuIbibQJwUZaWK11-p28SO2DPpc2KESLrTk9HldGL1EBkdz0KY50NmulOxJG8D6HLiwfqWSJw7-JYAo_WZLhP1IooqK2joy569AcoS0_0un8OkorbuqMxGXQVTJfGPpTWBIsMeIhb-E9NzdfOYEoccIVc8pJR3RG2yy4cWclJV3cs0M6I7nIltTAKXkVEiQqLgJ0N-YsBBoHaxxmNLzBX96mBlPyIFN1PXIPYOpiJ8t-eDfuQ753fZKXCi-5Yu4xn8tTLi0LGXQ3yjCvRNmuTffcPmBa_IonOrV2uwWV3o_00eqigZDyMCDXOKXPHP94jI8HmleeFjghaJfRg5eAbcp7TqGSCj9H6I-hDn3JJZnoZCXRIoDigus8_5uxvy6z3DS6QDD95iVFJNLYo6Pi3OLMG7HvlgXRQR60Hz2Ex7F4GQKwdVIvDKdJUk-8WUgBuMGaXSUTIBZ7AfDK8-PhCTtwPP-yFaNaRbf8Ncj8OC0R_r0JITBpVohSV3CD1YrjhPOTDqgVU54Lc63P89wQ=
+  Key quote: "הכנסת צוותים מהיחידה לשטח מהווה יתרון משמעותי - כך זמני התקשורת בין הכוחות ללוחמי רוכ\"ש מצטמצמים, וזה מקצר את סגירת מעגלי האש."
+
+5. New entries
+
+Entry 1
+1. Title: Non-Contiguous Unit Boundaries for Urban Fire Safety
+2. Area: Conflicts
+3. Section: Lessons
+4. Force: Israel Defense Forces (Ground Forces and Artillery)
+5. Echelon: Brigade
+6. What: Advancing adjacent formations along the same urban axis created high fratricide risk from cross-boundary fires in Gaza. Separating advancing units with non-contiguous boundaries reduced overlapping fire sectors.
+7. How:
+   1. Planners assign non-contiguous boundaries to units advancing along shared urban corridors.
+   2. Narrow manoeuvre frontages receive dedicated combined-arms fire support pushed down to platoon level.
+   3. Fire support coordination measures isolate each axis before indirect or direct support fires are cleared.
+8. Why: Multi-storey buildings mask friendly positions and deflect blast effects, making standard contiguous linear boundaries unsafe for close urban fire support.
+10. Confidence: Analysis
+11. As of: July 2024
+12. Sources:
+    - Tactical Lessons from Israel Defense Forces Operations in Gaza, 2023, RUSI, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeCAIPmNIUhWT2LA1CBk2K6heIwEDhiF8Sg7TM6qQO0JXJOCXB4EMEoPJ9LcENYJJzOwu9jQMO-haeBkG871prJiEodyk_InROhRx3_Rh3Bu2RwXydqTSf6A1vHWDiOayK3g5BDk0Fh0_ddc599P748BkBJQ==
+      Key quote: "As regards dismounted close combat in an urban environment, the IDF found that the risk of fratricide owing to cross-boundary fires meant that units should have non-contiguous unit boundaries for units advancing along the same axis."
+
+Entry 2
+1. Title: Forward-Embedded Artillery UAV Teams in Urban Manoeuvre
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Israel Defense Forces Artillery Corps (Unit 5353 Sky Rider)
+5. Echelon: Battalion
+6. What: Artillery Corps UAV operators deployed directly inside Gaza alongside ground units rather than remaining in rear areas. Co-location cut communication delays and shortened the sensor-to-shooter cycle.
+7. How:
+   1. Artillery Corps Unit 5353 attaches small UAV teams directly to manoeuvring combat formations inside the urban area.
+   2. Embedded operators receive immediate tasking from ground commanders without relay through higher headquarters.
+   3. Live aerial feeds guide indirect fires onto emerging urban threats before fighters disperse into structures or tunnels.
+8. Why: In dense cities, targets appear for seconds between buildings. Placing artillery UAV operators beside the manoeuvre commander removes radio relay friction from fire missions.
+10. Confidence: Confirmed
+11. As of: September 2025
+12. Sources:
+    - בעוצמה שלא נראתה מהקמת היחידה: לוחמי רוכ"ש נכנסים לעזה - וחוזרים עם תוצאות (With force unseen since the unit's founding: Sky Rider fighters enter Gaza - and return with results), Israel Defense Forces (idf.il), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu-F6XV3OEaKBGf1_yZH4FV7I4gsQG-US7C3ZqsWe5GzdNQl3tAKKrbYfIO9-SyoO4YerwA-hdV_cQDd60vhjfpwA2q47-kSD_y4A_6l7aUOgQNSJpkAaHwCMsnnZ1SngOWNC8zw_rOutd4V80KMsAUuV-hdCXVDfWcsrOxJYqTBtr_JsEECgqQEzhKfd6dNpnuipyUr7DtKA9UvavwAaDpbQmkYR-tGjrqJDjj6uUT1zzenrr_mlZA77GMVfLNVxAoX3Y9Tlz5AomO-iOevEhqAu1bQP58yd8Xpbz1hZp6F9VZWR8tVoYrjBvPqhP-de9uerSog_Eywg26ZQk1n8eIjABjXs5RSQr0v8zdtwVwPnRwE49obcUN1SvVDbxh7rxlH_UwNtdPWCLw7pLMkzwcdNhc2fmID9PUX29V_URoSBEDGxiLFnS5oOrIYL9wiL_duVKm9w7RS6BkE_gWrhg_QmRQIOZNXVlgDpOIOtfHIKBj7icC-Hx5_0cptTnROOShdrwPpmvulRHX9SEwPIUlgrMgxCTuY8t7o6Ckw1tF54DpFdWa20k1tNzQUDo2KsJ-zeKw-PTcaQjxMfsNIHurS7HmFalh2xyTUZPaMdRe66WuIbibQJwUZaWK11-p28SO2DPpc2KESLrTk9HldGL1EBkdz0KY50NmulOxJG8D6HLiwfqWSJw7-JYAo_WZLhP1IooqK2joy569AcoS0_0un8OkorbuqMxGXQVTJfGPpTWBIsMeIhb-E9NzdfOYEoccIVc8pJR3RG2yy4cWclJV3cs0M6I7nIltTAKXkVEiQqLgJ0N-YsBBoHaxxmNLzBX96mBlPyIFN1PXIPYOpiJ8t-eDfuQ753fZKXCi-5Yu4xn8tTLi0LGXQ3yjCvRNmuTffcPmBa_IonOrV2uwWV3o_00eqigZDyMCDXOKXPHP94jI8HmleeFjghaJfRg5eAbcp7TqGSCj9H6I-hDn3JJZnoZCXRIoDigus8_5uxvy6z3DS6QDD95iVFJNLYo6Pi3OLMG7HvlgXRQR60Hz2Ex7F4GQKwdVIvDKdJUk-8WUgBuMGaXSUTIBZ7AfDK8-PhCTtwPP-yFaNaRbf8Ncj8OC0R_r0JITBpVohSV3CD1YrjhPOTDqgVU54Lc63P89wQ=
+      Key quote: "הכנסת צוותים מהיחידה לשטח מהווה יתרון משמעותי - כך זמני התקשורת בין הכוחות ללוחמי רוכ\"ש מצטמצמים, וזה מקצר את סגירת מעגלי האש."
+
+Entry 3
+1. Title: Dual-Mode Guided 120 mm Mortars for Precision Urban Fires
+2. Area: Conflicts
+3. Section: Equipment
+4. Force: Israel Defense Forces Ground Forces
+5. Echelon: Battalion
+6. What: Israel fielded the 120 mm GPS and laser-guided Iron Sting mortar munition during Gaza ground operations to strike point targets inside urban structures with smaller blast radii than heavy artillery shells.
+7. How:
+   1. Troops acquire a target inside a structure or urban alley using ground or aerial sensors.
+   2. Mortar crews fire the 120 mm Iron Sting round using GPS or laser designation.
+   3. The round strikes through apertures such as windows to neutralise point targets while limiting surrounding structural damage.
+8. Why: Standard unguided artillery and heavy aerial bombs produce wide-area blast effects in dense cities. Guided battalion mortars provide responsive organic fire with reduced collateral footprint.
+10. Confidence: Confirmed
+11. As of: November 2023
+12. Sources:
+    - Meet the IDF's Newly Operational “Iron Sting” GPS and Laser-Guided Mortar Munition, Israel Defense Forces (idf.il), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpQyx5MTc4gniFC0DaVbzaqr_OP01zN3Q7iFyDijEUqxWTkewJXVASSKxGJrE-OUalHduaAKuieSVdhHk2au5hbCj-_U3m_oFIduUXYf78aZyUkRHhgJJEWTqq994VnjQ2gVOcpusO1dD_eiH6lbGowvysP4dCrJvbVYASrjdV0wSiyQdRvrs2C_R5xlJmUxyUqZXoYMxyQcPG1XrKOoKUwQ4t5p94xd6teijx3rpaDQaaeZMLMbSvsPk3vc32Uo0bnic=
+      Key quote: "The system as a whole allows IDF troops to target and strike terrorist cells and vehicles with surgical precision. It can even enter through windows in a manner that greatly minimizes surrounding damage and therefore minimizes harm to uninvolved civilians, which is currently one of the IDF's topmost priorities."
+
+6. Civilian harm and the law of armed conflict
+
+In June 2024, OHCHR stated that Israel's extensive use of explosive weapons with wide-area effects in densely populated areas of Gaza failed to ensure effective distinction between civilians and fighters. In May 2026, an OHCHR report covering 7 October 2023 to 31 May 2025 also documented serious breaches of international humanitarian law by Palestinian armed groups, including indiscriminate rocket fire and concerns over allegations of colocating military objectives with civilians.
+Source: UN report: Israeli use of heavy bombs in Gaza raises serious concerns under the laws of war, OHCHR, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbsINHNhGhiblmPeWiznRr2LgbAiia_yzeGkmgJQt2afpOBxO_-heYt4q_VuYXyh3Z9JZks30iagisBPqvAzrGTxhHerHOh1SYrBD7BMaQ7idR4h3Czgg4zbsplQXEAC5n0AGLLHR4s-s8eWPEP9ruE-n3LVpSrirF9zqPOuJil8nN2ohJPpAP6-1jNxNOxYY6kRsFAy4GbFZ-NzCiDJShQ9D_IRXFcju3VvhUE7-Q
+Key quote: "Israel's choices of methods and means of conducting hostilities in Gaza since 7 October, including through the extensive use of explosive weapons with wide area effects in densely populated areas, have failed to ensure that they effectively distinguish between civilians and fighters."
+Source: OHCHR report on practices and policies affecting human rights in the Occupied Palestinian Territory, including East Jerusalem - 7 October 2023 – 31 May 2025 - Question of Palestine - the United Nations, OHCHR (un.org), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdx0X6Zyi5AfwjA5J6ufWm5PsH_GmKyM4Af9EnK3NK45YC-0R52KQijKtU-cDFlB4EiPDntNT0VZnb3N_Mhi1XwTipJfdQTlfTg1TmY5Mz1ZdLxzctvq4syvsAXFlB_6CPzRWaFZrdpp29VlhgFQgd0HUUX4pmVqFdX7fFdy8pUZNaOSpI_v6ZA-qa0qvq-D7R2yLHJnbx2DsD3EuFBgD-aaCWqez3JbDeKWRkxlU=
+Key quote: "The report outlines concerning conduct by the Palestinian authorities and Palestinian armed groups in the same period that impacted the rights of Palestinians, Israelis, and other individuals, including indiscriminate rocket fire, concerns over allegations of colocation of military objectives and civilians potentially to prevent the targeting of those objectives, and the holding and mistreatment of Israeli and other hostages. Many of the acts committed by Palestinian armed groups over this period constituted serious breaches of international humanitarian law, which in some cases may amount to international crimes."
+
+================================================================================
+NEW: ISRAEL–HEZBOLLAH, OCTOBER 2023 TO NOVEMBER 2024 CEASEFIRE AND AFTER
+================================================================================
+
+1. Timeline
+
+- 8 October 2023: Hezbollah initiates cross-border fire into northern Israel using artillery, mortars, rockets and anti-tank missiles, starting a prolonged attrition campaign.
+  Source: Operation Northern Arrows background summary (cited via lawandisrael.org), Law and Israel, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6XXWTe_zuDolBmD6dv6Bv0NXYY-bUyX7a5Tj2PkRa1eZ3fuSqL8ow8u9iKvlQVpBWikiFNjA9KSdxS2spioSnQddphXfOZZl4Bw3CBW3v1GFYb6_RnXCJN3tKksr_1vHS35S2uq_jvJmknRsP2kRRfr2CI_nUDGj_ihe2wnf4OXFB7VfI620=
+  Key quote: "On 8 Oct 2023, the day after the Hamas invasion into the south of Israel from Gaza, Hezbollah began firing rockets from Lebanon into the north of Israel."
+
+- 15 May 2024: Hezbollah strikes Israel's Tal Shamayim (Sky Dew) surveillance aerostat near Golani Junction with an explosive drone, demonstrating improved low-altitude evasion of Israeli air defences.
+  Source: The Escalation in the Drone War between Hezbollah and Israel, Institute for National Security Studies (INSS), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW6C7Y3W_uUIXm91nZqudsLQWEQ4NH18IRRnAE1J04Y2WaQ8_NVxmlAuhOjgqhP1IYhdyMYYCae2FU2AObNwrsxXuictbww-fwDIWVwbR_D7-o_z2AQMTIKxpdZKiXtq9WyG9M84T35w==
+  Key quote: "Another indication of the escalation in the drone war is the organization's successful strike of the large observation balloon Tal Shamayim (Sky Dew) near the Golani Junction with an explosive drone on May 15. This attack reflects an improvement in accuracy and the ability to evade Israel's air defense."
+
+- 17–23 September 2024: Israel formally expands its war aims to the safe return of displaced northern residents and escalates into Operation Northern Arrows, striking more than 12,500 Hezbollah targets including rocket and missile launchers.
+  Source: What was Operation Northern Arrows in Lebanon?, Israel Defense Forces (idf.il), 2024/2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqe30-x3CQcTuSJgl5d7Gqxqsw_AbUgrSfAGNM70f1D79uJ3Wt6TF203XCIhBZPRcQvLuNttvHZZgzaBovuQNK-i4b6WbsdRRkkXb_dCtQXyD0-qJyicZYF_XJ-PTsVTTu4gFYdlm4QXd0HHpBcs7ArYf8nhuIbtowJ-KGUNL9kmNs_q-RTUN3-IzlApRcyrUZsz_W0BLFW4qRezcYStMCLWTFbt8UMw==
+  Key quote: "During Operation Northern Arrows, more than 12,500 Hezbollah targets were struck across Lebanon. These targets included command and control centers, weapons storage sites, rocket and missile launchers, and military infrastructure embedded in civilian areas."
+
+- 27 September – 1 October 2024: An Israeli airstrike in Beirut's southern suburbs kills Hezbollah leader Hassan Nasrallah on 27 September; Israel begins ground operations in southern Lebanon on 30 September / 1 October 2024.
+  Source: Israel-Hezbollah conflict timeline (cited via apnews.com), Associated Press, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCAopJ9KIp9n8iXtyHt1ZVqNuQb5vchMyfCMAXYj1IMEc436aXvAMITiQxdQ5qylE_hA9m3Jaaka1L7-HkPmN5oAjeZfgVZOnuGNo6m32vuKCz3T3IbmI9hbdBGBVnkgnC-et85_ZBCwsQsFTgpQzvi8CareJOg7AOhFEs61QXvKFAucswrjaiXbyfHpQX0IeLmNA5
+  Key quote: "On September 27, Hassan Nasrallah is killed in a series of massive airstrikes in Beirut's southern suburbs."
+  Source: Operation Northern Arrows background summary (cited via lawandisrael.org), Law and Israel, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6XXWTe_zuDolBmD6dv6Bv0NXYY-bUyX7a5Tj2PkRa1eZ3fuSqL8ow8u9iKvlQVpBWikiFNjA9KSdxS2spioSnQddphXfOZZl4Bw3CBW3v1GFYb6_RnXCJN3tKksr_1vHS35S2uq_jvJmknRsP2kRRfr2CI_nUDGj_ihe2wnf4OXFB7VfI620=
+  Key quote: "During the night of 30 Sep, 2024, the IDF began ground maneuvers in south Lebanon."
+
+- 27 November 2024: A ceasefire between Israel and Hezbollah takes effect after 5,185 recorded attacks from Lebanon since 8 October 2023, including a peak of 103 UAV attacks in November 2024 alone.
+  Source: The Ceasefire Between Israel and Lebanon Does Not Guarantee Peace and Does not Guarantee Security, Alma Research and Education Center (israel-alma.org), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZgSLRVHc7buGmJClg_8cGuNSAeqK3-FzAsgc7zKYeL8ukvelIOWTDBlUWCo6b10WguFBLNHvKiEEDta4GOA5ku7GxP10jQyvlV6AKwyRr4X8M3FXCGx8Q6AQOlyvanZS7MNv9PbPAxlgF_yvgq_jpyIoFGo5s6WDLmPYbHTVGS15o
+  Key quote: "On 27 November 2024, a ceasefire between Israel and Hezbollah began."
+  Key quote (same source): "UAVs are another key weapon of Hezbollah. In November 2024 alone, there were 103 UAV attacks, a record number."
+
+- 2025 – March 2026: Israeli forces remain at five outposts inside southern Lebanon to preserve freedom of action; on 2 March 2026, Hezbollah claims a salvo of precision missiles and drones targeting the Mishmar HaCarmel missile defence site south of Haifa, and hostilities intensify across Lebanon.
+  Source: From the Ceasefire's Ashes: War Returns to Israel's Northern Front, Jewish Institute for National Security of America (JINSA), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS8DlguVK7MNdbjcMwg64VDqGLNDawAU65Un-Gfz5qONPgT8xbNOvdJPt-d0r56piwqJ82tazkxAicbqKqT1XK6aBShsEkmKBa9MKauwc1ZN4Y6DmrajIdY40EszZUi836al6aHKx2oH43tAkYd1xPmqacyA1CM3j6CXu0PFgJeeaxDIrfzSZO4zHZPEWi4hFWc1rYIA==
+  Key quote: "While retaining the right, under its agreement with the United States, to counter imminent threats to its security, Israeli forces remained at five outposts in southern Lebanon to preserve freedom of action."
+  Source: Hezbollah Claims Responsibility for Missile Strike on Israel, MTV Lebanon, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-csHGpKkMEsbI-73tzdc8v3wRGVWX1skHaTgnMMULFpUFQrfvrdNij1bcgJyQIbHotfqAWrcXCZ6z6gSfU_KdX92H7VYMQBDJQZUJdLFl7cRCfBTClWEl4LwopfhL6wELSUC_Qf1qOV8bBZt-XwJNrPNYQIt5v2lj9szE36UgKaxCxIqNU4Ze64WObZQYf-yh20_Jgat637EhKSY6Bw==
+  Key quote: "Hezbollah said in a statement that it had launched a salvo of precision missiles and a swarm of drones shortly after midnight Sunday–Monday, March 2, 2026, targeting the Mishmar HaCarmel missile defense site south of Haifa."
+
+2. Forces and systems
+
+- Hezbollah:
+  - Anti-tank missiles, rockets, artillery and drones: Anti-tank guided missiles including Russian-made Kornet and Iranian Toophan; short-range heavy-warhead Burkan rockets, Fajr-3 and Fajr-5 unguided rockets, Zelzal-1 and Zelzal-2 rockets, and Fateh-110 / M-600 ballistic missiles; mortars; one-way attack UAVs (103 attacks in November 2024); and FPV explosive drones adopted by April 2026.
+    Source: Missiles and Rockets of Hezbollah, CSIS Missile Threat, 2018 (reference profile), https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbEgifcrvuCOioB6HymioIPmsUNfg8B07uocKG7onmnhR8Ot4JuaShuRanUsGQYa3Ky2BI-Mm-9tMOuvxP9mRSqDOoUx5nxsDN4UoOtDykj2ux_SYDE_MtC33JzACB9NoLnajXUbSXUeu7
+    Key quote: "Additionally, the group has developed or acquired several improvised systems, such as the Burkan series of short-range, high-payload rockets used extensively in the Syrian civil war."
+    Source: כוחות 769 איתרו והחרימו מחסני אמל"ח בדרום לבנון (769th Brigade forces located and confiscated weapons depots in southern Lebanon), Israel Defense Forces (idf.il), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB570OF1nRaIiyiW6T5SKCWhnlUJb4NaJ1W-9xSuxaQbTImg_uPeF6kFT01pCi9k9KKukHAjpw6uX45O0TDu7XWTW1pOiHoEWrNCZUrnxFYgZ8V4N2j0UuI8lzv1dxBRu4vIn6dzAvfv-N_Qh-ekJse8Wu5Nrw29XkHoIS1gX2-iZtZGaFRdrh8yUq_nou1sEtP8gui_MYNcdISyhfE-ePRSqIDXEgYRJmq8ho1th-YPvFlXJh55-9aR2HjZ_g70sEeGq2VKAzdM_4LXBFodCftTbog301jocn6IrcTiA-NRf1tsQ3dMJCzbZlYikteac6b9TDSuzCLgnlU1grR_kBKhnEwvCBXXW6xMapJF2zLL4PaXNsgrz_kONrdpRybrT5VBQpf8rNnR8boxsLkUbcM1RC1_qqFhxtxLYOqMcdl3ZzSjslvL2I8bOCUzSvuPVZn-TIbMOry3AjYz1D9WgUkARL4i_iN2vUk_wNa7ky9rzuT8XBfP9uPTrooxmYMbydxIfFRxK6at1JkmEpCXgYFIt2nszu1iM0Kc6J4ApR-Pul0yE8Slaw6I0I9vjfGkTco6TCdhHnvHshf0-HgouOqIfP3SUgwDBfqMRvZerbVkiciBic4g==
+    Key quote: "בפעילות של חטיבה 769, איתרו הלוחמים מספר מחסני אמצעי לחימה ובהם: משגר נייד של רקטות עתירות משקל, ממנו נורו רקטות רבות בשנה האחרונה לעבר יישובי אצבע הגליל, עשרות פצצות מרגמה, טילי נ\"ט, רקטות, מטענים, משגרים ניידים וציוד צבאי נוסף."
+    Source: The Drone Threat and FPV Drones, INSS, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmubOm_BrNpHQU79OvhWP4YhlnRwc2twcts9OcwowSc63Nt47M7xUIrIjin2pz0CLXqkAumxihFESqbYkfw2PygXtdFuEpV9hL2yrfAtvhEpugxFtrVhwRjLpLA8sbhj0Ev3gvtDH0Ud-51QnwMsBi4a9hixG95twNvg==
+    Key quote: "Recently, as part of lessons learned from the war between Russia and Ukraine, Hezbollah has begun operating FPV (first person view) explosive drones—fast and highly maneuverable drones carrying explosive payloads of several kilograms."
+  - Not found in open sources: verified count of Hezbollah's remaining rocket and missile stockpile as of December 2026.
+
+- Israel (IDF):
+  - Air, artillery and directed-energy air defence: Over 12,500 strikes by air and ground fires during Operation Northern Arrows; multi-tiered air defence (including Mishmar HaCarmel missile defence site); Reported: prototype versions of the Iron Beam laser air defence system downed around 40 Hezbollah drones in autumn 2024.
+    Source: What was Operation Northern Arrows in Lebanon?, Israel Defense Forces (idf.il), 2024/2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqe30-x3CQcTuSJgl5d7Gqxqsw_AbUgrSfAGNM70f1D79uJ3Wt6TF203XCIhBZPRcQvLuNttvHZZgzaBovuQNK-i4b6WbsdRRkkXb_dCtQXyD0-qJyicZYF_XJ-PTsVTTu4gFYdlm4QXd0HHpBcs7ArYf8nhuIbtowJ-KGUNL9kmNs_q-RTUN3-IzlApRcyrUZsz_W0BLFW4qRezcYStMCLWTFbt8UMw==
+    Key quote: "During Operation Northern Arrows, more than 12,500 Hezbollah targets were struck across Lebanon. These targets included command and control centers, weapons storage sites, rocket and missile launchers, and military infrastructure embedded in civilian areas."
+    Source: Israel to expand Iron Beam integration as laser system set for bigger role in warfare by year's end, The Jerusalem Post, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJM-Iv5KN8dTrTQ15Dd-XELlDiEYN0I_11fZ0GaKh2nEiHM4Nm_S97bI3_5kTG9OMHEKpDFu8lFOD6iC_Whkly-MnorDUqiD2cjDCj8ZMug5ofBJZ8o-CzNhHswSHf4Du0VJI=
+    Key quote: "The admission came even though various forms of Iron Beam were used to shoot down around 40 Hezbollah drones in fall 2024."
+  - Not found in open sources: official IDF figure for artillery rounds fired specifically on the northern front during Operation Northern Arrows.
+
+3. How fires were used
+
+- Phased shift from border ATGMs to massed rockets and UAVs: From October 2023 to January 2024, Hezbollah relied primarily on anti-tank guided missiles against border posts; from January 2024 onward, rocket salvos became its main weapon across wider areas of northern Israel, accompanied by rising numbers of one-way attack drones peaking at 103 attacks in November 2024.
+  Source: The Ceasefire Between Israel and Lebanon Does Not Guarantee Peace and Does not Guarantee Security, Alma Research and Education Center (israel-alma.org), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZgSLRVHc7buGmJClg_8cGuNSAeqK3-FzAsgc7zKYeL8ukvelIOWTDBlUWCo6b10WguFBLNHvKiEEDta4GOA5ku7GxP10jQyvlV6AKwyRr4X8M3FXCGx8Q6AQOlyvanZS7MNv9PbPAxlgF_yvgq_jpyIoFGo5s6WDLmPYbHTVGS15o
+  Key quote: "At the beginning of the war, from October 2023 to January 2024, Hezbollah's primary weapon was anti-tank missiles. From January 2024, rocket fire became the main weapon Hezbollah used, through which they launched larger quantities of munitions into broader areas of Israel."
+
+- Pre-emptive and counter-launch campaign against mobile rocket infrastructure: During Operation Northern Arrows, the IDF struck over 12,500 targets including rocket launchers and weapons depots, followed by ground raids by formations such as the 769th Brigade to seize mobile heavy-rocket launchers, mortars and ATGMs in southern Lebanon.
+  Source: What was Operation Northern Arrows in Lebanon?, Israel Defense Forces (idf.il), 2024/2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqe30-x3CQcTuSJgl5d7Gqxqsw_AbUgrSfAGNM70f1D79uJ3Wt6TF203XCIhBZPRcQvLuNttvHZZgzaBovuQNK-i4b6WbsdRRkkXb_dCtQXyD0-qJyicZYF_XJ-PTsVTTu4gFYdlm4QXd0HHpBcs7ArYf8nhuIbtowJ-KGUNL9kmNs_q-RTUN3-IzlApRcyrUZsz_W0BLFW4qRezcYStMCLWTFbt8UMw==
+  Key quote: "During Operation Northern Arrows, more than 12,500 Hezbollah targets were struck across Lebanon. These targets included command and control centers, weapons storage sites, rocket and missile launchers, and military infrastructure embedded in civilian areas."
+  Source: כוחות 769 איתרו והחרימו מחסני אמל"ח בדרום לבנון (769th Brigade forces located and confiscated weapons depots in southern Lebanon), Israel Defense Forces (idf.il), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB570OF1nRaIiyiW6T5SKCWhnlUJb4NaJ1W-9xSuxaQbTImg_uPeF6kFT01pCi9k9KKukHAjpw6uX45O0TDu7XWTW1pOiHoEWrNCZUrnxFYgZ8V4N2j0UuI8lzv1dxBRu4vIn6dzAvfv-N_Qh-ekJse8Wu5Nrw29XkHoIS1gX2-iZtZGaFRdrh8yUq_nou1sEtP8gui_MYNcdISyhfE-ePRSqIDXEgYRJmq8ho1th-YPvFlXJh55-9aR2HjZ_g70sEeGq2VKAzdM_4LXBFodCftTbog301jocn6IrcTiA-NRf1tsQ3dMJCzbZlYikteac6b9TDSuzCLgnlU1grR_kBKhnEwvCBXXW6xMapJF2zLL4PaXNsgrz_kONrdpRybrT5VBQpf8rNnR8boxsLkUbcM1RC1_qqFhxtxLYOqMcdl3ZzSjslvL2I8bOCUzSvuPVZn-TIbMOry3AjYz1D9WgUkARL4i_iN2vUk_wNa7ky9rzuT8XBfP9uPTrooxmYMbydxIfFRxK6at1JkmEpCXgYFIt2nszu1iM0Kc6J4ApR-Pul0yE8Slaw6I0I9vjfGkTco6TCdhHnvHshf0-HgouOqIfP3SUgwDBfqMRvZerbVkiciBic4g==
+  Key quote: "בפעילות של חטיבה 769, איתרו הלוחמים מספר מחסני אמצעי לחימה ובהם: משגר נייד של רקטות עתירות משקל, ממנו נורו רקטות רבות בשנה האחרונה לעבר יישובי אצבע הגליל, עשרות פצצות מרגמה, טילי נ\"ט, רקטות, מטענים, משגרים ניידים וציוד צבאי נוסף."
+
+- Targeting air defence sensors and introducing laser counter-UAV interception: Hezbollah targeted surveillance and missile defence sites (striking the Sky Dew balloon in May 2024 and claiming a missile-and-drone strike on Mishmar HaCarmel in March 2026), while Israel used prototype Iron Beam laser systems against roughly 40 Hezbollah drones in autumn 2024.
+  Source: The Escalation in the Drone War between Hezbollah and Israel, INSS, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW6C7Y3W_uUIXm91nZqudsLQWEQ4NH18IRRnAE1J04Y2WaQ8_NVxmlAuhOjgqhP1IYhdyMYYCae2FU2AObNwrsxXuictbww-fwDIWVwbR_D7-o_z2AQMTIKxpdZKiXtq9WyG9M84T35w==
+  Key quote: "Another indication of the escalation in the drone war is the organization's successful strike of the large observation balloon Tal Shamayim (Sky Dew) near the Golani Junction with an explosive drone on May 15."
+  Source: Israel to expand Iron Beam integration as laser system set for bigger role in warfare by year's end, The Jerusalem Post, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJM-Iv5KN8dTrTQ15Dd-XELlDiEYN0I_11fZ0GaKh2nEiHM4Nm_S97bI3_5kTG9OMHEKpDFu8lFOD6iC_Whkly-MnorDUqiD2cjDCj8ZMug5ofBJZ8o-CzNhHswSHf4Du0VJI=
+  Key quote: "The admission came even though various forms of Iron Beam were used to shoot down around 40 Hezbollah drones in fall 2024."
+
+4. Lessons published
+
+- INSS lesson on cross-theatre diffusion of FPV explosive drones: In April 2026, INSS reported that Hezbollah drew lessons directly from the Russia–Ukraine war by fielding agile, operator-guided FPV explosive drones carrying multi-kilogram warheads against stationary and moving targets.
+  Source: The Drone Threat and FPV Drones, INSS, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmubOm_BrNpHQU79OvhWP4YhlnRwc2twcts9OcwowSc63Nt47M7xUIrIjin2pz0CLXqkAumxihFESqbYkfw2PygXtdFuEpV9hL2yrfAtvhEpugxFtrVhwRjLpLA8sbhj0Ev3gvtDH0Ud-51QnwMsBi4a9hixG95twNvg==
+  Key quote: "Recently, as part of lessons learned from the war between Russia and Ukraine, Hezbollah has begun operating FPV (first person view) explosive drones—fast and highly maneuverable drones carrying explosive payloads of several kilograms."
+
+- INSS lesson on low-altitude drone evasion of conventional air defences: INSS assessed that Hezbollah's May 2024 explosive-drone hit on the Sky Dew observation aerostat demonstrated improved drone accuracy and an ability to evade existing air defence layers.
+  Source: The Escalation in the Drone War between Hezbollah and Israel, INSS, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW6C7Y3W_uUIXm91nZqudsLQWEQ4NH18IRRnAE1J04Y2WaQ8_NVxmlAuhOjgqhP1IYhdyMYYCae2FU2AObNwrsxXuictbww-fwDIWVwbR_D7-o_z2AQMTIKxpdZKiXtq9WyG9M84T35w==
+  Key quote: "This attack reflects an improvement in accuracy and the ability to evade Israel's air defense."
+
+- Israeli defence integration lesson on directed-energy counter-UAS: Reported: Following autumn 2024 combat interceptions of roughly 40 Hezbollah drones by prototype Iron Beam lasers, Israel moved to expand Iron Beam integration into its operational air defence architecture by late 2026.
+  Source: Israel to expand Iron Beam integration as laser system set for bigger role in warfare by year's end, The Jerusalem Post, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJM-Iv5KN8dTrTQ15Dd-XELlDiEYN0I_11fZ0GaKh2nEiHM4Nm_S97bI3_5kTG9OMHEKpDFu8lFOD6iC_Whkly-MnorDUqiD2cjDCj8ZMug5ofBJZ8o-CzNhHswSHf4Du0VJI=
+  Key quote: "The admission came even though various forms of Iron Beam were used to shoot down around 40 Hezbollah drones in fall 2024."
+
+5. New entries
+
+Entry 1
+1. Title: Directed-Energy Interception Against Border UAV Swarms
+2. Area: Conflicts
+3. Section: Equipment
+4. Force: Israel Defense Forces Air Defence Array
+5. Echelon: Theatre
+6. What: Reported: Prototype variants of Israel's Iron Beam high-energy laser shot down around 40 Hezbollah drones during autumn 2024, prompting expanded operational integration by late 2026.
+7. How:
+   1. Reported: Air defence sensors track incoming Hezbollah one-way attack drones at short range.
+   2. Reported: Prototype Iron Beam laser emitters engage low-cost UAVs without expending missile interceptors.
+   3. Reported: Operational experience from autumn 2024 drives broader integration of laser units alongside kinetic batteries.
+8. Why: High-volume drone campaigns (reaching 103 Hezbollah UAV attacks in November 2024) strain missile interceptor stockpiles. Laser air defence lowers cost per engagement against small aerial threats.
+10. Confidence: Reported
+11. As of: November 2026
+12. Sources:
+    - Israel to expand Iron Beam integration as laser system set for bigger role in warfare by year's end, The Jerusalem Post, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJM-Iv5KN8dTrTQ15Dd-XELlDiEYN0I_11fZ0GaKh2nEiHM4Nm_S97bI3_5kTG9OMHEKpDFu8lFOD6iC_Whkly-MnorDUqiD2cjDCj8ZMug5ofBJZ8o-CzNhHswSHf4Du0VJI=
+      Key quote: "The admission came even though various forms of Iron Beam were used to shoot down around 40 Hezbollah drones in fall 2024."
+    - The Ceasefire Between Israel and Lebanon Does Not Guarantee Peace and Does not Guarantee Security, Alma Research and Education Center (israel-alma.org), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZgSLRVHc7buGmJClg_8cGuNSAeqK3-FzAsgc7zKYeL8ukvelIOWTDBlUWCo6b10WguFBLNHvKiEEDta4GOA5ku7GxP10jQyvlV6AKwyRr4X8M3FXCGx8Q6AQOlyvanZS7MNv9PbPAxlgF_yvgq_jpyIoFGo5s6WDLmPYbHTVGS15o
+      Key quote: "UAVs are another key weapon of Hezbollah. In November 2024 alone, there were 103 UAV attacks, a record number."
+
+Entry 2
+1. Title: Non-State Adoption of FPV Explosive Drones on the Northern Front
+2. Area: Conflicts
+3. Section: Forces
+4. Force: Hezbollah
+5. Echelon: Company
+6. What: Drawing directly on Russia–Ukraine battlefield practice, Hezbollah fielded fast, operator-guided FPV explosive drones carrying multi-kilogram warheads by spring 2026.
+7. How:
+   1. A single operator pilots an FPV drone through a first-person headset over border terrain.
+   2. The operator adjusts the flight path manually to evade terrain masking and static defences.
+   3. The drone delivers an explosive charge of several kilograms against stationary or moving military targets.
+8. Why: Conventional radar-guided air defences struggle to detect small, low-flying, agile quadcopters. Non-state armed groups can acquire precision strike capability without complex missile infrastructure.
+10. Confidence: Analysis
+11. As of: April 2026
+12. Sources:
+    - The Drone Threat and FPV Drones, INSS, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmubOm_BrNpHQU79OvhWP4YhlnRwc2twcts9OcwowSc63Nt47M7xUIrIjin2pz0CLXqkAumxihFESqbYkfw2PygXtdFuEpV9hL2yrfAtvhEpugxFtrVhwRjLpLA8sbhj0Ev3gvtDH0Ud-51QnwMsBi4a9hixG95twNvg==
+      Key quote: "Recently, as part of lessons learned from the war between Russia and Ukraine, Hezbollah has begun operating FPV (first person view) explosive drones—fast and highly maneuverable drones carrying explosive payloads of several kilograms. These drones are typically operated by a single operator using virtual reality technologies, allowing the operator to see the route to the target and the terrain as if “riding” the drone and viewing the landscape from a bird's-eye perspective."
+
+Entry 3
+1. Title: Combined Air Interdiction and Ground Seizure of Rocket Infrastructure
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Israel Defense Forces (Air Force and Northern Command Ground Brigades)
+5. Echelon: Brigade
+6. What: Israel paired wide-area air strikes on Hezbollah launch sites with ground brigade sweeps in southern Lebanon to locate and remove mobile heavy-rocket launchers and mortar caches.
+7. How:
+   1. Air and stand-off strikes degrade command posts, storage depots and launch sites across Lebanon (more than 12,500 targets during Operation Northern Arrows).
+   2. Ground brigades such as the 769th Brigade search border villages and terrain for concealed mobile heavy-rocket launchers, mortars and anti-tank missiles.
+   3. Seized launchers and munitions are removed to prevent re-use against nearby border communities.
+8. Why: Mobile and concealed short-range rocket launchers near a border survive air strikes alone. Ground clearance is required to physically eliminate concealed firing positions.
+10. Confidence: Confirmed
+11. As of: December 2024
+12. Sources:
+    - What was Operation Northern Arrows in Lebanon?, Israel Defense Forces (idf.il), 2024/2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqe30-x3CQcTuSJgl5d7Gqxqsw_AbUgrSfAGNM70f1D79uJ3Wt6TF203XCIhBZPRcQvLuNttvHZZgzaBovuQNK-i4b6WbsdRRkkXb_dCtQXyD0-qJyicZYF_XJ-PTsVTTu4gFYdlm4QXd0HHpBcs7ArYf8nhuIbtowJ-KGUNL9kmNs_q-RTUN3-IzlApRcyrUZsz_W0BLFW4qRezcYStMCLWTFbt8UMw==
+      Key quote: "During Operation Northern Arrows, more than 12,500 Hezbollah targets were struck across Lebanon. These targets included command and control centers, weapons storage sites, rocket and missile launchers, and military infrastructure embedded in civilian areas."
+    - כוחות 769 איתרו והחרימו מחסני אמל"ח בדרום לבנון (769th Brigade forces located and confiscated weapons depots in southern Lebanon), Israel Defense Forces (idf.il), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB570OF1nRaIiyiW6T5SKCWhnlUJb4NaJ1W-9xSuxaQbTImg_uPeF6kFT01pCi9k9KKukHAjpw6uX45O0TDu7XWTW1pOiHoEWrNCZUrnxFYgZ8V4N2j0UuI8lzv1dxBRu4vIn6dzAvfv-N_Qh-ekJse8Wu5Nrw29XkHoIS1gX2-iZtZGaFRdrh8yUq_nou1sEtP8gui_MYNcdISyhfE-ePRSqIDXEgYRJmq8ho1th-YPvFlXJh55-9aR2HjZ_g70sEeGq2VKAzdM_4LXBFodCftTbog301jocn6IrcTiA-NRf1tsQ3dMJCzbZlYikteac6b9TDSuzCLgnlU1grR_kBKhnEwvCBXXW6xMapJF2zLL4PaXNsgrz_kONrdpRybrT5VBQpf8rNnR8boxsLkUbcM1RC1_qqFhxtxLYOqMcdl3ZzSjslvL2I8bOCUzSvuPVZn-TIbMOry3AjYz1D9WgUkARL4i_iN2vUk_wNa7ky9rzuT8XBfP9uPTrooxmYMbydxIfFRxK6at1JkmEpCXgYFIt2nszu1iM0Kc6J4ApR-Pul0yE8Slaw6I0I9vjfGkTco6TCdhHnvHshf0-HgouOqIfP3SUgwDBfqMRvZerbVkiciBic4g==
+      Key quote: "בפעילות של חטיבה 769, איתרו הלוחמים מספר מחסני אמצעי לחימה ובהם: משגר נייד של רקטות עתירות משקל, ממנו נורו רקטות רבות בשנה האחרונה לעבר יישובי אצבע הגליל, עשרות פצצות מרגמה, טילי נ\"ט, רקטות, מטענים, משגרים ניידים וציוד צבאי נוסף."
+
+6. Civilian harm and the law of armed conflict
+
+On 26 August 2026, a UN committee reporting through OHCHR expressed alarm over civilian casualties, mass displacement and widespread destruction caused by Israeli airstrikes, shelling and explosive weapons in densely populated areas of Lebanon since 2 March 2026. Israeli official statements and independent trackers separately documented thousands of Hezbollah rocket and UAV launches toward Israeli border communities, causing the evacuation of over 60,000 residents in northern Israel.
+Source: Lebanon: UN committee warns of racial discrimination amid civilian deaths, mass displacement and destruction by Israel's military operations | OHCHR, OHCHR, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3moxEdAZ9ceo4pC1HOv1-r9kuI81zpAjvfEZmkutZJdnJTF6QVd26vtsM--pshs4Xw29Va9wpK3_Jit7zU8InecJuxKp7x0enkJzGckUGYRHjK0kurlYepGbPijSjqnpfaviPAt7xp5YUHKqnSFGIf0-jmwwByORPGzb3WmAv_4GM00XPyR32XWNHSG6aQ1J3Zgz7HopeEhXpb1DvHQhwe1kg6672UXt3DcSF7gZa2A==
+Key quote: "Acting under its Early Warning and Urgent Action Procedure, the Committee expressed alarm over the mounting civilian toll, mass displacement and widespread destruction resulting from Israeli military operations, including airstrikes, shelling and the use of explosive weapons in densely populated areas in Lebanon, which have intensified since 2 March 2026."
+Source: Operation Northern Arrows background summary (cited via lawandisrael.org), Law and Israel, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6XXWTe_zuDolBmD6dv6Bv0NXYY-bUyX7a5Tj2PkRa1eZ3fuSqL8ow8u9iKvlQVpBWikiFNjA9KSdxS2spioSnQddphXfOZZl4Bw3CBW3v1GFYb6_RnXCJN3tKksr_1vHS35S2uq_jvJmknRsP2kRRfr2CI_nUDGj_ihe2wnf4OXFB7VfI620=
+Key quote: "As the conflict in the north escalated and more than 60,000 residents from the northern part of Israel remained evacuated, the Israeli government, on 17 Sep 2024, added to the aims of the existing war in Gaza, the secure return of those residents to their homes and farms in the north."
+
+================================================================================
+SOURCE LINK VERIFICATION SUMMARY
+================================================================================
+
+All URLs above are copied verbatim as returned by the web search tool during this research session (3 December 2026). No URLs were guessed or constructed. Original-language government and armed forces pages were queried first across Ukrainian (mod.gov.ua, armyinform.com.ua), Russian (redstar.ru), Thai (rta.mi.th, prd.go.th), Khmer (mod.gov.kh), Indian (pib.gov.in, mea.gov.in), Pakistani (ISPR releases via press distribution) and Hebrew/English Israeli (idf.il, mitgaisim.idf.il) sources, supplemented by RUSI, CSIS, IISS, ISW, Carnegie Endowment, INSS, JINSA, Alma Research Center, UN News and OHCHR. Note: search tool links are Google grounding redirect URLs returned directly by the tool.

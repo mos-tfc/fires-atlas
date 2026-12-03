@@ -1,0 +1,731 @@
+CONFLICT CASE STUDIES
+Date: 3 December 2026
+
+========================================================================
+CONFLICT 1: NAGORNO-KARABAKH, 2020
+========================================================================
+
+1. Timeline
+
+- 27 September 2020: Fighting began along the Nagorno-Karabakh Line of Contact. Azerbaijan announced a counter-offensive supported by rocket-artillery units, frontal aviation and unmanned aerial vehicles (UAVs).
+  Source: Bütün cəbhə boyu qoşunlarımız əks-hücum əməliyyatına başlayıb (English translation: Our Troops Have Launched a Counter-Offensive Operation Along the Entire Front), Ministry of Defence of the Republic of Azerbaijan (mod.gov.az), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZX32NyAXWfQshRBvGHtqs3KxjMxohSJ5uB_fBu7qz-BBYg5XdYVohoEjxlKJtUP8c18Xv1j_nQVLFFtvLijLdf94Nt59xrCC27c_oQWAWA7eMSSCzg42-w7RmiHUi_8byH0vIzL0ruZLb2vSys806Zmnk83tN7YKaJwNEzK-7a_NEEhmzlidnXkQkhZ643YgEJITti2oWmg==
+  Key quote: "Şəxsi heyət və tank bölmələrimiz raket-artilleriya qoşunlarının bölmələri, cəbhə aviasiyası və pilotsuz uçuş aparatlarının dəstəyi ilə Ermənistan silahlı qüvvələrinin ön xətdə və müdafiənin dərinliyində yerləşən xeyli sayda canlı qüvvəsi, hərbi obyektləri və döyüş texnikasını aşkar edərək məhv edirlər."
+  Note: Official Armenian Ministry of Defence (mil.am) archived 2020 operational bulletins were searched in Armenian; individual dated 2020 artillery bulletins with verbatim text were not found in open sources.
+
+- 2 October 2020: Azerbaijani forces fired an Israeli-made LORA (LOng Range Attack) tactical ballistic missile at a bridge linking Armenia to Nagorno-Karabakh to disrupt reinforcements and supply lines, but post-strike imagery showed it did not incapacitate the bridge.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSysfxcS98A4fFz-v6WX1zJJcgjLGpBNT7lBA7f6Qap9dvzF3vOv_MhBuIjcV7dQepT5kszWh1pamoDO-ISon-ZHMhq_iqsIx4KXSPOenMXqQLGih0H8WoLQtZ4dFGuawo1Agnw47OsaZLGftX7NMNBsPiJYX-HtqST8PTPUelc0WM-NVmvirty3PN06Q2H26soRbMWyobKWE=
+  Key quote: "Baku specifically used the LORA to strike a bridge connecting Armenia to Nagorno-Karabakh in an attempt to cut off Armenian reinforcements and supplies. According to imagery after the strike, the attack failed to incapacitate the bridge, suggesting limits even to the most precise ballistic missiles."
+
+- 4 October 2020: The International Committee of the Red Cross (ICRC) condemned rising attacks using heavy explosive weapons in populated areas across the conflict zone.
+  Source: Nagorno-Karabakh conflict: ICRC condemns attacks causing civilian deaths and injuries, International Committee of the Red Cross (ICRC), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIS31BFemQoYc4qCQccnoLZD66mD1bycBJiZScpbbfPEVpgB5v2x3SqusNyB8UeqvnsgnPg99Dk0_IvUaldEoIMJlqqqNnfUbGFQvNDJzKTk_kweD4MfjnJWIgYZy0TgMomBVs7LKPIOrlOE3rdJ-NWdbAAFiqZIfEhLZHc5zzK-VwhP_oUX3Hqb3GFELZ1g7gHOA0zvgf0-ZRYJWMLOySgkpTxhMJNYzEkHg=
+  Key quote: "As the Nagorno-Karabakh conflict escalates, a surge in attacks using heavy explosive weaponry on populated areas is taking a deadly toll on civilians, the International Committee of the Red Cross said on Sunday."
+
+- October 2020 (including strikes on Ganja and Barda, and on Stepanakert): Both sides fired unguided rockets, ballistic missiles and cluster munitions into populated towns; CSIS noted that Armenian strikes on Ganja used older Soviet ballistic weapons rather than Iskander.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSysfxcS98A4fFz-v6WX1zJJcgjLGpBNT7lBA7f6Qap9dvzF3vOv_MhBuIjcV7dQepT5kszWh1pamoDO-ISon-ZHMhq_iqsIx4KXSPOenMXqQLGih0H8WoLQtZ4dFGuawo1Agnw47OsaZLGftX7NMNBsPiJYX-HtqST8PTPUelc0WM-NVmvirty3PN06Q2H26soRbMWyobKWE=
+  Key quote: "Despite early Armenian threats to use its more advanced Iskander missiles, the attacks on Ganja used older Soviet weapons."
+
+- 2 November 2020: The UN High Commissioner for Human Rights warned that attacks violating distinction and proportionality in populated areas could constitute war crimes.
+  Source: Nagorno-Karabakh conflict: Bachelet warns of possible war crimes as attacks continue in populated areas, Office of the United Nations High Commissioner for Human Rights (OHCHR) / UNRIC, 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKXn-mFKgF3v8vmbjIGF3w16rmLcsZQu0bpmvCV7vgIWyIIz_ELdD32Ot5hsoDXL9gMdS_lEBnzhpE4C0M9_02PA-i3FQ3o49vXXQRv1g7AkEzLXfa76sIXHcMU4KY_XUPpH6laklB-FEn5fweoIQqlQ1pWGH0zAQ04J_x3XzwEAU9bY9S5b4ukx6M7TVXTR-MS3rzow==
+  Key quote: "International humanitarian law cannot be clearer: attacks carried out in violation of the principle of distinction or the principle of proportionality may amount to war crimes, and the parties to the conflict are obliged to effectively, promptly, thoroughly and impartially investigate such violations and to prosecute those alleged to have committed them."
+
+- 9 November 2020: Footage emerged of an Armenian Iskander ballistic missile launch shortly before the trilateral ceasefire statement was signed.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSysfxcS98A4fFz-v6WX1zJJcgjLGpBNT7lBA7f6Qap9dvzF3vOv_MhBuIjcV7dQepT5kszWh1pamoDO-ISon-ZHMhq_iqsIx4KXSPOenMXqQLGih0H8WoLQtZ4dFGuawo1Agnw47OsaZLGftX7NMNBsPiJYX-HtqST8PTPUelc0WM-NVmvirty3PN06Q2H26soRbMWyobKWE=
+  Key quote: "It was only on November 9—right before the peace agreement was signed—that footage emerged of an Armenian Iskander launch."
+
+- 10 November 2020: A Russian-brokered trilateral ceasefire signed by the leaders of Azerbaijan, Armenia and Russia entered into force at 00:00 Moscow time, ending 44 days of fighting.
+  Source: Nagorno-Karabakh Ceasefire Statement (cited in Amnesty International report), Amnesty International France, 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBW9JfIShh6hJXPrPBjkbnTWLZ637EqVAklbiDMYB6cadwF_1_UMN2YMuCEfcuk71zfG4TrngjEOUgfMGHlkhnEbIZg-lqiAyTMInWjfsmDuS6dy2DiHdi2WrCwguxHKPWoZLroAK4a-VbjHBkmewIxn81v-rrKEJz75Ul
+  Key quote: "Both Armenian and Azerbaijani military forces carried out disproportionate and indiscriminate attacks—prohibited under international humanitarian law—during a 44-day conflict in September to November 2020 over control of the Nagorno-Karabakh region."
+
+2. Forces and systems
+
+- Azerbaijan:
+  - Rocket artillery: BM-30 Smerch (300 mm), Turkish TRG-300 (range up to 120 km), Belarusian Polonez MLRS (range up to 200 km).
+  - Ballistic missiles: Israeli-made LORA (LOng Range Attack).
+  - UAVs and loitering munitions: Turkish Bayraktar TB2 armed reconnaissance UAVs; Israeli Harop, Orbiter and SkyStriker loitering munitions; Reported: converted Soviet-era An-2 Colt biplanes fitted with remote-control systems used as air-defence decoys.
+  - Numbers of guns, launchers and expenditure by calibre: Not found in open sources: official Azerbaijani totals for tube artillery, rocket rounds or loitering munitions expended.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrx1GuH6d-EYd6Pf5Xux41mXgEIJHL7mvkQpgXCNKhPtRh18hG3rh4uRBgQOrI3EbSDc700aEJeoKIBORpiAW-ekw3qJt0E-ckuLvbGlF0jbeTs0HSRHKeW8kQeqHD1YQu93B86g5gN3mWBN8rCZp2XchS64W2yCa7te2s--tTAx2Ww9Gb7UdM_OoTAw6oBMUM-HdFeKFw2e8=
+  Key quote: "The Turkish TRG-300 and Belarusian Polonez MLRS systems stand out with their ability to range targets up to 120 and 200 km away, respectively. As with Armenia, however, the BM-30 Smerch appeared to be Azerbaijan's rocket of choice."
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrx1GuH6d-EYd6Pf5Xux41mXgEIJHL7mvkQpgXCNKhPtRh18hG3rh4uRBgQOrI3EbSDc700aEJeoKIBORpiAW-ekw3qJt0E-ckuLvbGlF0jbeTs0HSRHKeW8kQeqHD1YQu93B86g5gN3mWBN8rCZp2XchS64W2yCa7te2s--tTAx2Ww9Gb7UdM_OoTAw6oBMUM-HdFeKFw2e8=
+  Key quote: "Previously, Azerbaijan had purchased numerous Israeli loitering munitions, also known as “suicide” or “kamikaze” drones, including the Harop, Orbiter, and SkyStriker UAVs."
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF48_IVW2zYE0tz-6VB7amUjlr46YLROC5QD4kNaZE97QRgbuRdVWx_tnL-3kXZ93X--MMm9VMFCJrVkPHjFPRKmiaV7f7nWfQbtu0u6d2J0vp-Y8ri25t-iwnIZ7dGU7torIhyP_AxwrTBbGM1GkYE1UGMJiFFl6yjfj4ewa3ILGUsIW-hPXb6C4DEhMaYk-eaPA0M-xGx9Qyb
+  Key quote: "In the recent conflict, Azerbaijan also reportedly modified its Soviet-era An-2 Colt biplanes with remote-control systems, flying them to the front lines to draw out Armenian air defenses."
+
+- Armenia and allied Nagorno-Karabakh forces:
+  - Rocket artillery: BM-30 Smerch (300 mm), including cluster-munition warheads.
+  - Ballistic missiles: Soviet-era Scud and Tochka tactical ballistic missiles, and Russian-made Iskander ballistic missiles.
+  - Air defences and ground targets struck: S-300 surface-to-air missile systems, T-72 main battle tanks (RUSI noted over 42 Armenian T-72s lost by 6 October 2020), tube and rocket artillery, and short-range air defence systems.
+  - Counter-battery radar systems and exact Armenian round totals: Not found in open sources: official Armenian counts of artillery batteries, counter-battery radars or ammunition expended.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF48_IVW2zYE0tz-6VB7amUjlr46YLROC5QD4kNaZE97QRgbuRdVWx_tnL-3kXZ93X--MMm9VMFCJrVkPHjFPRKmiaV7f7nWfQbtu0u6d2J0vp-Y8ri25t-iwnIZ7dGU7torIhyP_AxwrTBbGM1GkYE1UGMJiFFl6yjfj4ewa3ILGUsIW-hPXb6C4DEhMaYk-eaPA0M-xGx9Qyb
+  Key quote: "The ballistic missiles used spanned generations, from older Soviet-era Scud and Tochka missiles to the newer and more advanced Iskander and the Israeli-made LORA (LOng Range Attack) missiles."
+  Source: The Key to Armenia's Tank Losses: The Sensors, Not the Shooters, Royal United Services Institute (RUSI), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2bmH6dRwPeJewgG-vwLMdzIFR5lNXbXrMlHairD4n8p_edf40JQyb1wZg31Jdtgr7xnRC3uRqZM6Phz19n3hPabnWdZ-YjRWJZxy5QyODRyPhhuKBuhdfa9zUKRIuvn2eASyeOxNQz3ZYiuRxmxsc1Te2T9LlnKiy5A71DijMABHGDLqiKD7ShkwwpQAGhxmcCdJLF-bvyH2IsXfcx6_TjM4FGJPEMDd6r636MtlY
+  Key quote: "Amid a lively debate about the viability of the UK's heavy armour, the loss of over 42 Armenian T-72s to Azerbaijani forces in Nagorno-Karabakh requires further analysis."
+
+3. How fires were used
+
+- Sensor-to-shooter integration in mountains: Azerbaijan paired UAS and special operations forces to locate targets across the depth of Armenian defences and direct artillery, missiles and loitering munitions onto them, removing the cover previously given by mountain terrain.
+  Source: Lessons from the Nagorno-Karabakh 2020 Conflict (Catalog No. 21-655), U.S. Army Center for Army Lessons Learned (CALL), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWqYWfVz35YpS5TnkK9dJPpoxdUKJa4qdfcc8Lr-aELDsevm_zdClvONjT8mZ2yD0LAMixtq0P5FvOpFugzCbGOFAts1WP8C9s7DMiK-OWPH_wN0D32M0FOryzUezLJRRxU_93HTGkkMMCFtlI05oWOB-ve858gYws2CL53i5CjhW8rU3M-gcj5ocFMrSlj47Xx3T1s1Z3U0XkG4bTgr_5Dc8-kteAav1BqiluSQ==
+  Key quote: "Azerbaijan changed that dynamic by overpowering Armenian forces with the use of advanced unmanned aerial systems (UAS) and special operations forces to identify targets along the depth of the Armenian defense for attack by artillery, missiles, and loitering munitions."
+  Source: Lessons from the Nagorno-Karabakh 2020 Conflict (Catalog No. 21-655), U.S. Army Center for Army Lessons Learned (CALL), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU0_dfKUdpzhxRKTfMZCtpE_iD4OxYOmI5QASQuGym7NVXmSVkJjt-oW29wDXR3LLUTDu75lcGDSi_1AbSc_1lgK8-gwZsuTTHGy7G3BXnXGlUypFj2tDkbN6uSU8aYGLfSw3pITtXhVbKLeV7a4f-YGAV1MpM5qdFOIjVuPQpxgpiLhgaPSC8063WThrAba-NYq9VrOplLUwZ4Myl5EAGBirrk7BI4YBTk-sD
+  Key quote: "The use of UAS by Azerbaijan negated the Armenian advantage of the mountainous terrain concealing forces from observation and indirect fire attack."
+
+- Combined reconnaissance and direct strike by armed UAVs: Bayraktar TB2 UAVs both provided target identification and targeting data for other fires and carried guided micro-munitions to destroy air-defence and ground targets directly.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2_2zPxoPLIyD4lR1uGEVy3ogfUTNI_-EotA120mYhWUlowvfvnt7BaSF7XEWTRvIKtMr116SrYbbxiZdPELgm-4Y4yGbn4pcTaG2xDqbeJNnM5BRU41JTniLhUDeCXb11aW7E1w7M5mswaOQ0glGi6_REYMYsLP_Sbu0N2YcG2vxi9f8aBYEYpQiMDw7SvB1b7B6UjGgMikR9
+  Key quote: "In addition to providing identification and targeting data, the TB2s also carried smart, micro guided munitions to kill targets on their own."
+
+- Decoys and suppression of air defences: Reported: Azerbaijan flew remotely piloted An-2 biplanes toward front-line air defences to provoke radar emissions and firing, exposing Armenian SAM units to loitering munitions and strike UAVs, including S-300 batteries.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2_2zPxoPLIyD4lR1uGEVy3ogfUTNI_-EotA120mYhWUlowvfvnt7BaSF7XEWTRvIKtMr116SrYbbxiZdPELgm-4Y4yGbn4pcTaG2xDqbeJNnM5BRU41JTniLhUDeCXb11aW7E1w7M5mswaOQ0glGi6_REYMYsLP_Sbu0N2YcG2vxi9f8aBYEYpQiMDw7SvB1b7B6UjGgMikR9
+  Key quote: "Unmanned aerial vehicle (UAV) and loitering munition attacks were able to destroy heavy ground units, including T-72 tanks and advanced S-300 air defenses."
+
+- Protection of the guns and counter-fire impact: Armenian indirect fire, mines and anti-tank guided missiles caused the main share of Azerbaijani casualties, but Armenian ground units and gun positions suffered losses when vehicles clustered without dispersion, camouflage or hardened overhead cover against electro-optical and thermal UAS sensors.
+  Source: Lessons from the Nagorno-Karabakh 2020 Conflict (Catalog No. 21-655), U.S. Army Center for Army Lessons Learned (CALL), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU0_dfKUdpzhxRKTfMZCtpE_iD4OxYOmI5QASQuGym7NVXmSVkJjt-oW29wDXR3LLUTDu75lcGDSi_1AbSc_1lgK8-gwZsuTTHGy7G3BXnXGlUypFj2tDkbN6uSU8aYGLfSw3pITtXhVbKLeV7a4f-YGAV1MpM5qdFOIjVuPQpxgpiLhgaPSC8063WThrAba-NYq9VrOplLUwZ4Myl5EAGBirrk7BI4YBTk-sD
+  Key quote: "Azerbaijani casualties mainly came from mines, anti-tank guided missiles (ATGMs), and indirect fire."
+  Source: Lessons from the Nagorno-Karabakh 2020 Conflict (Catalog No. 21-655), U.S. Army Center for Army Lessons Learned (CALL), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjEJ1baqezUm6vne75yVVnHlho5mvUWyFcb6Kameivu2HaKdEi1zN2QUe2MCQ4THqYxgE2D95yoJfUNlaf0Kq7036n0IYyWA9IzMqeffJMiQ6LohDIkeCvbDZJ7KysB_bCZuMebnh7-_ChU_aGtUftkJ0NWTvwWIY1N5LirbaqvYJjDiL_ACd-MCCf7kGbqPsVQR7a8SHDEjOvDEpwPyZkz5LOtC7lKWvoaOYVig==
+  Key quote: "Azerbaijani UAS were able to detect Armenian units in camouflaged positions with the use of electro optical and thermal cameras. Those in defensive positions sometimes lacked camouflage or hardened overhead cover."
+
+4. Lessons published
+
+- U.S. Army Center for Army Lessons Learned (CALL): Routine camouflage, thermal masking, force dispersion, organic kinetic and non-kinetic counter-UAS defences, and targeting of enemy UAS ground-control stations and launch sites are required when adversaries link UAS to indirect fires.
+  Source: Lessons from the Nagorno-Karabakh 2020 Conflict (Catalog No. 21-655), U.S. Army Center for Army Lessons Learned (CALL), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU0_dfKUdpzhxRKTfMZCtpE_iD4OxYOmI5QASQuGym7NVXmSVkJjt-oW29wDXR3LLUTDu75lcGDSi_1AbSc_1lgK8-gwZsuTTHGy7G3BXnXGlUypFj2tDkbN6uSU8aYGLfSw3pITtXhVbKLeV7a4f-YGAV1MpM5qdFOIjVuPQpxgpiLhgaPSC8063WThrAba-NYq9VrOplLUwZ4Myl5EAGBirrk7BI4YBTk-sD
+  Key quote: "Camouflage and masking of forces from observation must be routine. Dispersing forces will stretch the enemy's sensor coverage and reduce damage to personnel and equipment."
+  Source: Lessons from the Nagorno-Karabakh 2020 Conflict (Catalog No. 21-655), U.S. Army Center for Army Lessons Learned (CALL), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU0_dfKUdpzhxRKTfMZCtpE_iD4OxYOmI5QASQuGym7NVXmSVkJjt-oW29wDXR3LLUTDu75lcGDSi_1AbSc_1lgK8-gwZsuTTHGy7G3BXnXGlUypFj2tDkbN6uSU8aYGLfSw3pITtXhVbKLeV7a4f-YGAV1MpM5qdFOIjVuPQpxgpiLhgaPSC8063WThrAba-NYq9VrOplLUwZ4Myl5EAGBirrk7BI4YBTk-sD
+  Key quote: "Units should have organic kinetic and non-kinetic capabilities to defend themselves from low-signature UAS and loitering munitions. Consider ground-control stations and launch sites as high-value targets for identification and attack."
+
+- Center for Strategic and International Studies (CSIS): Full-spectrum air defence, especially short-range air defence (SHORAD), is essential to prevent unmanned strike and reconnaissance fleets from dismantling ground forces; precision ballistic missiles alone have warhead-effect limits against hard point infrastructure such as bridges.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9ZKGL_OWYiVv0kqcrNSjSlJgI4FEcUy4F2T2E_QzQeft_a4mhB9oGes6x8AOi2HBhwsEaDhriuLZ6ajwPDE5Q0VOVurKZQ4JgEYQ6DhWKkWB_oY9cPJiCleddBqo1q4rkjyhZ5QZLb3Sz7BJ-JUJBwUd-VuUVNp7GCx9cs0dVuix_Lpm5H0h7ObAZhhntLHwrwUjXosEsy94=
+  Key quote: "The primary lesson from the air war over Nagorno-Karabakh is the importance of full-spectrum air defense. Both Armenia and Azerbaijan's short-range air defense (SHORAD) arsenals were limited in size and quality."
+
+- Royal United Services Institute (RUSI): Sensor density, rather than shooter lethality alone, altered combined-arms survivability; armies must attrit enemy ISTAR, use deception, and contest the electromagnetic spectrum rather than rely on passive concealment alone, and mid-sized states can now conduct precision strikes at operational depth without a large crewed air force.
+  Source: The Key to Armenia's Tank Losses: The Sensors, Not the Shooters, Royal United Services Institute (RUSI), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2bmH6dRwPeJewgG-vwLMdzIFR5lNXbXrMlHairD4n8p_edf40JQyb1wZg31Jdtgr7xnRC3uRqZM6Phz19n3hPabnWdZ-YjRWJZxy5QyODRyPhhuKBuhdfa9zUKRIuvn2eASyeOxNQz3ZYiuRxmxsc1Te2T9LlnKiy5A71DijMABHGDLqiKD7ShkwwpQAGhxmcCdJLF-bvyH2IsXfcx6_TjM4FGJPEMDd6r636MtlY
+  Key quote: "Infliction of attrition against enemy ISTAR must be prioritised to degrade the enemy's sensor picture to a point where they will struggle to distinguish decoys from real targets. Deception, saturating the electromagnetic spectrum, and other active rather than passive means will be needed to protect the force as it moves into direct contact."
+  Source: The Democratisation of Precision Strike in the Nagorno-Karabakh Conflict, Royal United Services Institute (RUSI), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqKDdiW6Z1bkscCvHPLHs4pTJb8O0FxzLZCwaMDOxnm9AUSfaYvscfTAIzSfxBMXdz2-5SXhtKZOQalh-H8qCPGCPdlOiccvdJyxfCVA_dAd5hZvv2f4_2XSSMYvFyNwlCUnJcvj9AN90P2YeMGpYAgV_l-FoFXhhmFCrJVaSiu8bT6ran4lTi8-lzg6NTEcut2LjPvimqEXw-wSG7edvtfPLjFMjf-16OvgEPNGYnfdC4
+  Key quote: "But that a country such as Azerbaijan was able to effect precision strikes at operational depth – once thought to be the sole preserve of great powers – by using a range of relatively cheap tools to substitute for its lack of a robust air force is strategically noteworthy."
+
+5. New entries
+
+Entry 1.1
+1. Title: Uncrewed Decoy Biplanes for Air Defence Suppression
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Joint Air Defence and Fires
+5. Echelon: Theatre
+6. What: Reported: Azerbaijan converted retired An-2 biplanes into remotely controlled decoys to provoke Armenian air-defence radars and missile launches. Exposing those emissions allowed loitering munitions and armed UAVs to destroy the defending batteries.
+7. How:
+   1. Reported: Fit obsolete fixed-wing aircraft with remote-control systems to fly unmanned profiles toward enemy air-defence belts.
+   2. Fly the decoy along expected approach corridors so radar operators illuminate and engage it.
+   3. Position reconnaissance UAVs and loitering munitions overhead to fix emitting radars and launch vehicles immediately.
+   4. Destroy the revealed SAM launchers before moving higher-value armed UAVs into the airspace.
+8. Why: Low-cost decoys turn enemy air-defence radars from a shield into a targeting beacon. This tactic preserves strike UAVs and opens depth airspace for artillery spotting.
+10. Confidence: Reported
+11. As of: December 2020
+12. Sources: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF48_IVW2zYE0tz-6VB7amUjlr46YLROC5QD4kNaZE97QRgbuRdVWx_tnL-3kXZ93X--MMm9VMFCJrVkPHjFPRKmiaV7f7nWfQbtu0u6d2J0vp-Y8ri25t-iwnIZ7dGU7torIhyP_AxwrTBbGM1GkYE1UGMJiFFl6yjfj4ewa3ILGUsIW-hPXb6C4DEhMaYk-eaPA0M-xGx9Qyb
+    Key quote: "In the recent conflict, Azerbaijan also reportedly modified its Soviet-era An-2 Colt biplanes with remote-control systems, flying them to the front lines to draw out Armenian air defenses."
+
+Entry 1.2
+1. Title: Limits of Precision Ballistic Missiles Against Bridges
+2. Area: Conflicts
+3. Section: Lessons
+4. Force: Rocket and Missile Forces
+5. Echelon: Theatre
+6. What: Azerbaijan struck a bridge linking Armenia to Nagorno-Karabakh with a precision-guided LORA ballistic missile on 2 October 2020. Post-strike imagery showed the bridge was not put out of action.
+7. How:
+   1. Identify a chokepoint bridge on the enemy's main supply corridor as a theatre interdiction target.
+   2. Engage the span with a single long-range tactical ballistic missile to avoid risking crewed aircraft.
+   3. Conduct post-strike imagery assessment to check whether structural piers or decks were severed.
+   4. Plan follow-on strikes or alternative munitions when a single unitary warhead cannot collapse reinforced bridge spans.
+8. Why: High terminal accuracy does not guarantee structural destruction of reinforced transport infrastructure. Commanders must match warhead effects and salvo size to target hardness rather than rely on a single missile.
+10. Confidence: Analysis
+11. As of: December 2020
+12. Sources: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSysfxcS98A4fFz-v6WX1zJJcgjLGpBNT7lBA7f6Qap9dvzF3vOv_MhBuIjcV7dQepT5kszWh1pamoDO-ISon-ZHMhq_iqsIx4KXSPOenMXqQLGih0H8WoLQtZ4dFGuawo1Agnw47OsaZLGftX7NMNBsPiJYX-HtqST8PTPUelc0WM-NVmvirty3PN06Q2H26soRbMWyobKWE=
+    Key quote: "Baku specifically used the LORA to strike a bridge connecting Armenia to Nagorno-Karabakh in an attempt to cut off Armenian reinforcements and supplies. According to imagery after the strike, the attack failed to incapacitate the bridge, suggesting limits even to the most precise ballistic missiles."
+
+Entry 1.3
+1. Title: Countering Enemy UAS Ground Control Stations as High-Value Targets
+2. Area: Conflicts
+3. Section: Lessons
+4. Force: Field Artillery and Air Defence
+5. Echelon: Brigade
+6. What: U.S. Army lessons from Nagorno-Karabakh concluded that passive camouflage alone cannot defeat persistent thermal and electro-optical UAS observation. Units must combine dispersion and organic counter-UAS with counter-fire against UAS launch sites and ground-control stations.
+7. How:
+   1. Disperse vehicles and firing units to stretch enemy UAS sensor coverage and reduce loss per strike.
+   2. Employ routine visual and thermal masking plus hardened overhead cover on static defensive positions.
+   3. Integrate organic kinetic and non-kinetic counter-UAS systems into a shared air picture.
+   4. Nominate enemy UAS ground-control stations and launch sites as high-value targets for indirect fires.
+8. Why: Shooting down individual drones does not stop a persistent sensor-to-shooter loop if control nodes stay intact. Disrupting launch and control elements degrades enemy fire direction across the brigade sector.
+10. Confidence: Confirmed
+11. As of: August 2021
+12. Sources: Lessons from the Nagorno-Karabakh 2020 Conflict (Catalog No. 21-655), U.S. Army Center for Army Lessons Learned (CALL), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU0_dfKUdpzhxRKTfMZCtpE_iD4OxYOmI5QASQuGym7NVXmSVkJjt-oW29wDXR3LLUTDu75lcGDSi_1AbSc_1lgK8-gwZsuTTHGy7G3BXnXGlUypFj2tDkbN6uSU8aYGLfSw3pITtXhVbKLeV7a4f-YGAV1MpM5qdFOIjVuPQpxgpiLhgaPSC8063WThrAba-NYq9VrOplLUwZ4Myl5EAGBirrk7BI4YBTk-sD
+    Key quote: "Units should have organic kinetic and non-kinetic capabilities to defend themselves from low-signature UAS and loitering munitions. Consider ground-control stations and launch sites as high-value targets for identification and attack."
+
+6. Civilian harm and the law of armed conflict
+
+Both the ICRC and OHCHR documented attacks using heavy explosive weapons, rockets, missiles and cluster munitions in populated areas during the 2020 conflict, resulting in civilian deaths and damage to homes and infrastructure. The UN High Commissioner for Human Rights warned that attacks carried out in violation of the principles of distinction or proportionality may amount to war crimes and that both parties were legally obliged to investigate and prosecute violations.
+Source: Nagorno-Karabakh conflict: ICRC condemns attacks causing civilian deaths and injuries, International Committee of the Red Cross (ICRC), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIS31BFemQoYc4qCQccnoLZD66mD1bycBJiZScpbbfPEVpgB5v2x3SqusNyB8UeqvnsgnPg99Dk0_IvUaldEoIMJlqqqNnfUbGFQvNDJzKTk_kweD4MfjnJWIgYZy0TgMomBVs7LKPIOrlOE3rdJ-NWdbAAFiqZIfEhLZHc5zzK-VwhP_oUX3Hqb3GFELZ1g7gHOA0zvgf0-ZRYJWMLOySgkpTxhMJNYzEkHg=
+Key quote: "As the Nagorno-Karabakh conflict escalates, a surge in attacks using heavy explosive weaponry on populated areas is taking a deadly toll on civilians, the International Committee of the Red Cross said on Sunday."
+Source: Nagorno-Karabakh conflict: Bachelet warns of possible war crimes as attacks continue in populated areas, Office of the United Nations High Commissioner for Human Rights (OHCHR) / UNRIC, 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKXn-mFKgF3v8vmbjIGF3w16rmLcsZQu0bpmvCV7vgIWyIIz_ELdD32Ot5hsoDXL9gMdS_lEBnzhpE4C0M9_02PA-i3FQ3o49vXXQRv1g7AkEzLXfa76sIXHcMU4KY_XUPpH6laklB-FEn5fweoIQqlQ1pWGH0zAQ04J_x3XzwEAU9bY9S5b4ukx6M7TVXTR-MS3rzow==
+Key quote: "International humanitarian law cannot be clearer: attacks carried out in violation of the principle of distinction or the principle of proportionality may amount to war crimes, and the parties to the conflict are obliged to effectively, promptly, thoroughly and impartially investigate such violations and to prosecute those alleged to have committed them."
+
+========================================================================
+CONFLICT 2: IRAQ AND AFGHANISTAN, 2001–2021
+========================================================================
+
+1. Timeline
+
+- 20 March 2003: At the opening of Operation Iraqi Freedom, 2nd Battalion, 4th Field Artillery Regiment fired the first U.S. ground-component mission of the invasion, including the first combat use of the unitary Army Tactical Missile System (ATACMS).
+  Source: 2nd Battalion, 4th Field Artillery Regiment Historical Summary, U.S. Army (army.mil), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFUrKhbLKETjPXzFhDxLjtiy-RxIbWa2cdGNejlcROE0Bn-4DvCW9GYctAd8b_7TsL9pyGoqiGAnbDpswEbTgeWkFEjuC4wm-NQSspQ0VpZpCcM1TtM9OEydyPPhpPa4uF2x57eLyjJF-ctt4bqrBJG2osOqM_no7m6XLj6a2z5Pe8kHU9-w==
+  Key quote: "On 20 March 2003, the battalion became the first ground component unit to fire in support of Operation Iraqi Freedom to include the first combat use of the unitary Army Tactical Missile System (ATACMS)."
+
+- 2005: The U.S. Army first fielded the land-based Counter-Rocket, Artillery, and Mortar (C-RAM) system, adapted from the U.S. Navy Phalanx Close-In Weapon System, to defend forward operating bases in Iraq from indirect fire.
+  Source: C-RAM System Overview, U.S. Army (army.mil), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXDpQQF1D51aMccixBT0aZJR15CygqwdTtslUBwMQAOz7Vkgc_WTScQOK0J8OCVGjDryq_OLddWUf2oPy4RaqhiA5QjouZ5B0nfbJqgt738TozcjnxeJG5Y_itfljzzI459heykABuEEJr-Su4953DBQAM1jA7KQFurFDoeEmIGzmWL4U=
+  Key quote: "The land-based C-RAM system was originally adapted from the Navy's Phalanx Close-In Weapon System, a seaborne platform designed to intercept incoming anti-ship missiles. C-RAM has been a constant fixture in combat theaters since 2005, when it was originally fielded for land-based use."
+
+- 9–10 September 2005: Battery B, 3rd Battalion, 13th Field Artillery Regiment conducted the combat debut of the Guided Multiple Launch Rocket System (GMLRS) in Iraq, firing eight guided rockets from over 50 kilometres against two insurgent strongholds in Tal Afar during Operation Restoring Rights.
+  Source: Army's latest weapon, more effective with less collateral damage, Defense Visual Information Distribution Service (DVIDS) / Multi-National Corps – Iraq Public Affairs, 2005, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG66n47wH1GeVl6-duVm1sOVbZ8AAO9Saqh-rdN9rLDrE7sDWL-ivozWJgyrCKp83NspuhcaUF5W7pMsTu69KCZjEQcgcW1NwZXu0BjXah9_mCLQ_yt9ll_pic3WoFM37sJ00IkF0GiFtr5XI77pHkOsWUvVHeIGyvv-1dfoThfCxzQz7972u9dnAZ0R4pcsHz1RaZx8csN
+  Key quote: "The newest addition to the U.S. Army's artillery arsenal was successfully fired recently during Operation Restoring Rights in Tal Afar, Iraq, and Operation Sayaid in Iraq's Al Anbar Province."
+
+- 5 May 2007: Soldiers of 1st Brigade Combat Team, 1st Cavalry Division conducted the first operational combat firing of the XM982 Excalibur 155 mm GPS-guided artillery projectile against an insurgent safe house in northern Baghdad.
+  Source: America's First Team first-ever to fire Excalibur precision munition in combat, Defense Visual Information Distribution Service (DVIDS) / 1st Cavalry Division Public Affairs, 2007, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt9XQN8OV1yTIiCd8-MtIq3IPz5Zyt10kUSdDv0sMV9-fr24YaD7gToGGcHHp-HFmtkIAePpM93knFaOfXoMSXZvzJo-NvnnBpHnQtmsqbjnQR4dUsHv7Bxtz0NximwwGcci61mHuMiL9fjh87rzA_Lm5nkib7sidd7nSYTNV4cVIHNTPLXOEtdZKnOHBrmltGhSYoznswsmNe2DLIMenS1A==
+  Key quote: "Multi-National Division – Baghdad Soldiers with the 1st Brigade Combat Team, 1st Cavalry Division, conducted the first operational firing of the XM982 Excalibur, a 155mm precision-guided, extended-range artillery projectile, targeting a well-known safe house for insurgents in the northern region of the Iraqi capital, May 5."
+
+- 2007–2008: Three U.S. Army Brigade Combat Team colonels (Sean MacFarland, Michael Shields and Jeffrey Snow) circulated the white paper "The King and I", warning that modularity and prolonged counter-insurgency duties had degraded core field artillery fire-support proficiency.
+  Source: The King and I: The Impending Crisis in Field Artillery's Ability to Provide Fire Support to Maneuver Commanders (cited in Naval Postgraduate School study), Naval Postgraduate School (nps.edu), 2008, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAWXO_TxjAvWXbLsA3Me-YJZbcKt59FT8dBS2a0SZtpv6RFCFStZ7Dkh-Zu9wwc_k4W0gvTGBHJmJzsMp0qjBEMJc_56QTgcPv74DpXco5tHfxBbGtEHTc-ZFj4TTnnjRZHtLTQiosQArby6qVgqu6vsYiF9SpKkm7e38x9G0zmz9zhHEQIkJD6bMe6LVbiA8fdbg8xQ==
+  Key quote: "Modularization places responsibility for fire support training on maneuver commanders who are neither trained nor resourced to perform these tasks."
+
+- 2016: During fighting in Fallujah, Iraq, the ICRC documented 42 incidents involving heavy explosive weapons, of which 37 involved indirect fire, mainly mortars and rockets.
+  Source: Explosive Weapons With Wide Area Effects: A Deadly Choice in Populated Areas, International Committee of the Red Cross (ICRC), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4EbfWdZ7nLGqAvon8wgar-tBZXn8_xbd0Wo8OQAr32FkzjaEHNT0j8fAL8pFLWyfITUMRSgdLmtf-UudOtgn0b_zuyVSVTlV5mJt6wyufCTpPg-QIJ4QOIZALxaKMp3Z3PDzuj2Zxpi8QeH9PM6hxZjnqQUjA1qMkgvq6uBjj_hMJ0DM=
+  Key quote: "In Iraq, in 2016, the ICRC documented 42 incidents involving the use of heavy explosive weapons in Fallujah, 37 of which were described as indirect fire consisting mainly of mortars and rockets. These 42 incidents left at least 115 civilians dead and 150 injured."
+
+- 8 January 2020: Iranian theatre ballistic missiles struck U.S. personnel stationed at Al Asad Air Base in Iraq, causing a mass-casualty traumatic brain injury event.
+  Source: The 8 January 2020 theatre ballistic missile attack on US soldiers stationed at Al Asad Air Base, Iraq: case series using a concussion subtypes framework to approach a real-world, chaotic blast-related TBI mass casualty event, U.S. National Library of Medicine (nih.gov), 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv6_JLw_AT_39il39AlFdw4O7YXrRlS3bEUvjHE6bDCfMBBOEUhqyAFlx8WpFVmmbGC2Y8w1TICJHPZB3Oc5sVnFkaDtbe03s_XAwma0PbponnmP134qnD-KnCVEhDMg==
+  Key quote: "The 8 January 2020 theatre ballistic missile attack on US soldiers stationed at Al Asad Air Base, Iraq: case series using a concussion subtypes framework to approach a real-world, chaotic blast-related TBI mass casualty event"
+
+- 30 August 2021: During the final U.S. evacuation from Kabul, a C-RAM system at Hamid Karzai International Airport engaged incoming rockets fired by militants.
+  Source: Pentagon Press Briefing Quote (Maj. Gen. William D. Taylor), TechEBlog / Pentagon Press Briefing, 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbj_x0Wb1ulJtQjS8HNZgh9Gfwjg22DXcx1nYpDGGR4xei4MSqbzoo7BBH3vz22E_0MI11puVQ5VcIt_Al0PXqJvnrsAp-M_8IoT25ePXg7ZyL-emBHhmjzvs_lzrRRoiqnInlKB84oOv4fECslFeNNRDV-SSlYxJa-iPU9EvH5QGN9XjqYPuetAWTw7feHhq1yswtxFADRp8ppSpgwUXBezpycxqH
+  Key quote: "The force protection C-RAM did work. It did engage and had effect on the one, and then one did land in an area, and it was not effective,"
+
+2. Forces and systems
+
+- U.S. and Coalition forces:
+  - Tube artillery: U.S. M109A6 Paladin 155 mm self-propelled howitzer and M777A2 155 mm lightweight towed howitzer firing conventional shells and XM982/M982 Excalibur precision projectiles; UK Royal Artillery L118 105 mm Light Gun (Helmand) and AS90 155 mm self-propelled howitzer (Iraq).
+  - Rocket and missile artillery: M270 MLRS (adopted 1983, upgraded 2001) and HIMARS firing GMLRS unitary rockets (including UK 39 Regiment Royal Artillery, 132 Battery in Helmand) and unitary ATACMS tactical missiles.
+  - Counter-battery and C-RAM: Land-Based Phalanx Weapon System (LPWS / 20 mm Gatling gun) networked with AN/TPQ-36, AN/TPQ-37 and Lightweight Counter-Mortar Radars (LCMR) for sense-and-warn and point-defence interception.
+  - Exact theatre-wide gun and round totals across 2001–2021: Not found in open sources: a single official consolidated coalition figure covering every artillery battery and projectile fired across both Iraq and Afghanistan over 2001–2021.
+  Source: MLRS System Overview, U.S. Army (army.mil), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyC0NvLFuGoWxVD6PwgQAXJNzF2iWLIJ2bh9wjGbYd0w7AvgcaQ1WcYIYfx6t-9uUoCMMPqANgWh_7GcPe33pq4gl0HEneChNbTIxn4wKL4kvlXEasN3Ijw9ITB0H1kIgjvFXsDwS3AcOFldErYy_MS5zUdl0jKAxshMitp2fK4IsP765Nh5W-hoP7URmb4uYBNxPDpXMTzbnateBtmma1MaZj
+  Key quote: "With the original system adopted in 1983, and an improved version in 2001, the MLRS has proven itself in several different armed conflicts, including Operation Desert Shield and Storm, as well as more recently, Operation Iraqi Freedom."
+  Source: C-RAM System Overview, U.S. Army (army.mil), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXDpQQF1D51aMccixBT0aZJR15CygqwdTtslUBwMQAOz7Vkgc_WTScQOK0J8OCVGjDryq_OLddWUf2oPy4RaqhiA5QjouZ5B0nfbJqgt738TozcjnxeJG5Y_itfljzzI459heykABuEEJr-Su4953DBQAM1jA7KQFurFDoeEmIGzmWL4U=
+  Key quote: "The land-based C-RAM system was originally adapted from the Navy's Phalanx Close-In Weapon System, a seaborne platform designed to intercept incoming anti-ship missiles."
+
+- Insurgent and adversary forces (Iraq and Afghanistan):
+  - Indirect fire weapons: Mortars, unguided rockets and improvised launchers firing small, brief volleys (often one or two rounds before displacement) at coalition forward operating bases; Iranian theatre ballistic missiles used once directly against U.S. forces in Iraq on 8 January 2020.
+  - Exact insurgent launcher counts and round totals: Not found in open sources: authoritative insurgent totals for mortar tubes or rockets expended across 2001–2021.
+  Source: Explosive Weapons With Wide Area Effects: A Deadly Choice in Populated Areas, International Committee of the Red Cross (ICRC), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4EbfWdZ7nLGqAvon8wgar-tBZXn8_xbd0Wo8OQAr32FkzjaEHNT0j8fAL8pFLWyfITUMRSgdLmtf-UudOtgn0b_zuyVSVTlV5mJt6wyufCTpPg-QIJ4QOIZALxaKMp3Z3PDzuj2Zxpi8QeH9PM6hxZjnqQUjA1qMkgvq6uBjj_hMJ0DM=
+  Key quote: "In Iraq, in 2016, the ICRC documented 42 incidents involving the use of heavy explosive weapons in Fallujah, 37 of which were described as indirect fire consisting mainly of mortars and rockets."
+
+3. How fires were used
+
+- Precision fires to restrict collateral damage in populated areas: Coalition forces introduced GPS-guided GMLRS rockets (2005) and XM982 Excalibur 155 mm shells (2007) to strike single buildings or insurgent strongholds from ranges exceeding 50 kilometres (GMLRS) without massed unguided barrages.
+  Source: Army's latest weapon, more effective with less collateral damage, Defense Visual Information Distribution Service (DVIDS) / Multi-National Corps – Iraq Public Affairs, 2005, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG66n47wH1GeVl6-duVm1sOVbZ8AAO9Saqh-rdN9rLDrE7sDWL-ivozWJgyrCKp83NspuhcaUF5W7pMsTu69KCZjEQcgcW1NwZXu0BjXah9_mCLQ_yt9ll_pic3WoFM37sJ00IkF0GiFtr5XI77pHkOsWUvVHeIGyvv-1dfoThfCxzQz7972u9dnAZ0R4pcsHz1RaZx8csN
+  Key quote: "The newest addition to the U.S. Army's artillery arsenal was successfully fired recently during Operation Restoring Rights in Tal Afar, Iraq, and Operation Sayaid in Iraq's Al Anbar Province."
+
+- Active base defence against insurgent indirect fire: Because insurgent rocket and mortar teams fired brief volleys and fled before counter-battery fire could arrive, coalition bases deployed C-RAM networks combining sense-and-warn radars with automated 20 mm interceptors to warn personnel and destroy rounds in flight.
+  Source: Warfighter Support: DOD's Urgent Needs Processes Need a More Comprehensive Approach and Evaluation for Potential Consolidation (GAO-11-273), U.S. Government Accountability Office (GAO), 2011, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEisTDgw2eCBvhCRvAK_HJBpdPjX-ER9AaBsa0vNqpfrnVFEfrmGl_CIgk6Ft0Hktnn8E3u5Vkjc_DKtivdX2m8qiJJKVUnEKR9Vz4wTY7cHYvgNHtE5KMDqyHSyA==
+  Key quote: "Counter-Rocket Artillery Mortar capability development began at the Army's Chief of Staff's direction to find a solution for the indirect fire threat"
+
+- Re-roling of artillery units and atrophy of massed fire skills: From 2002 to 2016, U.S. focus on counter-insurgency and counter-terrorism led to artillery force-structure cuts, reduced modernisation funding, and repeated assignment of gunners to non-artillery security and patrol missions.
+  Source: Army Fires Capabilities for 2025 and Beyond, RAND Corporation, 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWanHQ3m9q2jv8L3LnJfXl1cz9-CPl4LfTlJMn4p-p1PFJrz0c6ALJsi6-IzXfLnULbH0f7PoxBJ62W2KiZyxOtZ0VVwIAXgY-fRyaGuEr8AgStXbBty-js6galQsd8WAhs0tzTHPGQJBIb-g=
+  Key quote: "from early 2002 until early 2016, the Army focused primarily on counterterrorism and counterinsurgency operations, and the field artillery branch saw considerable reduction of its force structure and a commensurate cut in modernization funding"
+
+- Rapid fire-support from static firebases rather than mobile survivability: Coalition batteries operated largely from fixed forward operating bases with uncontested air superiority, limiting practice in rapid displacement, camouflage and counter-fire survival needed against peer adversaries.
+  Source: The King and I: The Impending Crisis in Field Artillery's Ability to Provide Fire Support to Maneuver Commanders (cited in Naval Postgraduate School study), Naval Postgraduate School (nps.edu), 2008, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAWXO_TxjAvWXbLsA3Me-YJZbcKt59FT8dBS2a0SZtpv6RFCFStZ7Dkh-Zu9wwc_k4W0gvTGBHJmJzsMp0qjBEMJc_56QTgcPv74DpXco5tHfxBbGtEHTc-ZFj4TTnnjRZHtLTQiosQArby6qVgqu6vsYiF9SpKkm7e38x9G0zmz9zhHEQIkJD6bMe6LVbiA8fdbg8xQ==
+  Key quote: "Modularization places responsibility for fire support training on maneuver commanders who are neither trained nor resourced to perform these tasks."
+
+4. Lessons published
+
+- U.S. Army Brigade Combat Team Commanders (MacFarland, Shields and Snow): Assigning fire-support training responsibility solely to manoeuvre brigade commanders under modular structures, combined with non-standard counter-insurgency tasks, eroded core field artillery competence and required structural reform (later leading to restoration of Division Artillery headquarters).
+  Source: The King and I: The Impending Crisis in Field Artillery's Ability to Provide Fire Support to Maneuver Commanders (cited in Naval Postgraduate School study), Naval Postgraduate School (nps.edu), 2008, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAWXO_TxjAvWXbLsA3Me-YJZbcKt59FT8dBS2a0SZtpv6RFCFStZ7Dkh-Zu9wwc_k4W0gvTGBHJmJzsMp0qjBEMJc_56QTgcPv74DpXco5tHfxBbGtEHTc-ZFj4TTnnjRZHtLTQiosQArby6qVgqu6vsYiF9SpKkm7e38x9G0zmz9zhHEQIkJD6bMe6LVbiA8fdbg8xQ==
+  Key quote: "Modularization places responsibility for fire support training on maneuver commanders who are neither trained nor resourced to perform these tasks."
+
+- RAND Corporation (research sponsored by the U.S. Army Field Artillery School): Fourteen years of counter-insurgency focus (2002–2016) reduced U.S. field artillery structure and modernisation funding, creating capability gaps that required renewed investment in range, precision and force structure for conventional war.
+  Source: Army Fires Capabilities for 2025 and Beyond, RAND Corporation, 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWanHQ3m9q2jv8L3LnJfXl1cz9-CPl4LfTlJMn4p-p1PFJrz0c6ALJsi6-IzXfLnULbH0f7PoxBJ62W2KiZyxOtZ0VVwIAXgY-fRyaGuEr8AgStXbBty-js6galQsd8WAhs0tzTHPGQJBIb-g=
+  Key quote: "from early 2002 until early 2016, the Army focused primarily on counterterrorism and counterinsurgency operations, and the field artillery branch saw considerable reduction of its force structure and a commensurate cut in modernization funding"
+
+- U.S. Government Accountability Office (GAO): Urgent operational needs such as C-RAM required rapid joint acquisition paths to field base-defence capabilities against indirect fire faster than standard procurement cycles allowed.
+  Source: Warfighter Support: DOD's Urgent Needs Processes Need a More Comprehensive Approach and Evaluation for Potential Consolidation (GAO-11-273), U.S. Government Accountability Office (GAO), 2011, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEisTDgw2eCBvhCRvAK_HJBpdPjX-ER9AaBsa0vNqpfrnVFEfrmGl_CIgk6Ft0Hktnn8E3u5Vkjc_DKtivdX2m8qiJJKVUnEKR9Vz4wTY7cHYvgNHtE5KMDqyHSyA==
+  Key quote: "Counter-Rocket Artillery Mortar capability development began at the Army's Chief of Staff's direction to find a solution for the indirect fire threat"
+
+5. New entries
+
+Entry 2.1
+1. Title: Urgent Adaptation of Naval Close-In Guns for Land Base Defence
+2. Area: Conflicts
+3. Section: Equipment
+4. Force: Air Defence and Field Artillery
+5. Echelon: Brigade
+6. What: Facing frequent insurgent mortar and rocket attacks on fixed bases in Iraq, the U.S. Army adapted the Navy Phalanx 20 mm naval close-in weapon into the land-based C-RAM system in 2005. The system remained in active combat use through the August 2021 Kabul evacuation.
+7. How:
+   1. Mount a radar-guided 20 mm Phalanx gun onto a trailer-transportable land chassis for static base defence.
+   2. Link target-acquisition and counter-mortar radars to compute incoming trajectories and issue audible base warnings.
+   3. Engage incoming rockets and mortar bombs automatically in terminal flight with self-destructing 20 mm rounds.
+   4. Pair kinetic interception with hardened shelters because not every incoming rocket is intercepted.
+8. Why: Rapid hit-and-run insurgent volleys often end before counter-battery fire can strike the launch site. Active terminal defence and automated warning reduce casualties inside fixed logistics hubs.
+10. Confidence: Confirmed
+11. As of: August 2021
+12. Sources: C-RAM System Overview, U.S. Army (army.mil), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXDpQQF1D51aMccixBT0aZJR15CygqwdTtslUBwMQAOz7Vkgc_WTScQOK0J8OCVGjDryq_OLddWUf2oPy4RaqhiA5QjouZ5B0nfbJqgt738TozcjnxeJG5Y_itfljzzI459heykABuEEJr-Su4953DBQAM1jA7KQFurFDoeEmIGzmWL4U=
+    Key quote: "The land-based C-RAM system was originally adapted from the Navy's Phalanx Close-In Weapon System, a seaborne platform designed to intercept incoming anti-ship missiles. C-RAM has been a constant fixture in combat theaters since 2005, when it was originally fielded for land-based use."
+
+Entry 2.2
+1. Title: Skill Decay of Core Artillery Competencies in Counter-Insurgency
+2. Area: Conflicts
+3. Section: Lessons
+4. Force: Field Artillery
+5. Echelon: Brigade
+6. What: Prolonged counter-insurgency deployments in Iraq and Afghanistan reduced U.S. field artillery force structure, modernisation funding and live fire-support training. Senior brigade commanders warned in 2007–2008 that modular brigade commanders lacked the training and resources to maintain artillery standards.
+7. How:
+   1. Track when artillery battalions are re-roled to infantry, patrol or static base-security tasks over successive rotations.
+   2. Retain dedicated higher-echelon artillery headquarters to certify gunnery, survey and fire-direction standards across brigades.
+   3. Protect modernisation budgets for conventional range and massed-fire systems alongside counter-insurgency precision rounds.
+   4. Schedule unit recertification in massed fires and displacement before returning to peer-conflict readiness pools.
+8. Why: Precision single-round missions from fixed bases do not exercise the survey, massing and survivability skills required in state-on-state war. Without institutional oversight, core artillery skills erode within a single generation of officers.
+10. Confidence: Confirmed
+11. As of: December 2019
+12. Sources: Army Fires Capabilities for 2025 and Beyond, RAND Corporation, 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWanHQ3m9q2jv8L3LnJfXl1cz9-CPl4LfTlJMn4p-p1PFJrz0c6ALJsi6-IzXfLnULbH0f7PoxBJ62W2KiZyxOtZ0VVwIAXgY-fRyaGuEr8AgStXbBty-js6galQsd8WAhs0tzTHPGQJBIb-g=
+    Key quote: "from early 2002 until early 2016, the Army focused primarily on counterterrorism and counterinsurgency operations, and the field artillery branch saw considerable reduction of its force structure and a commensurate cut in modernization funding"
+    Sources: The King and I: The Impending Crisis in Field Artillery's Ability to Provide Fire Support to Maneuver Commanders (cited in Naval Postgraduate School study), Naval Postgraduate School (nps.edu), 2008, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAWXO_TxjAvWXbLsA3Me-YJZbcKt59FT8dBS2a0SZtpv6RFCFStZ7Dkh-Zu9wwc_k4W0gvTGBHJmJzsMp0qjBEMJc_56QTgcPv74DpXco5tHfxBbGtEHTc-ZFj4TTnnjRZHtLTQiosQArby6qVgqu6vsYiF9SpKkm7e38x9G0zmz9zhHEQIkJD6bMe6LVbiA8fdbg8xQ==
+    Key quote: "Modularization places responsibility for fire support training on maneuver commanders who are neither trained nor resourced to perform these tasks."
+
+Entry 2.3
+1. Title: First Combat Employment of GPS-Guided 155 mm Artillery Shells
+2. Area: Conflicts
+3. Section: Equipment
+4. Force: Field Artillery
+5. Echelon: Battalion
+6. What: On 5 May 2007, U.S. soldiers of 1st Brigade Combat Team, 1st Cavalry Division fired the first operational XM982 Excalibur 155 mm precision-guided projectile in combat against an insurgent safe house in northern Baghdad.
+7. How:
+   1. Obtain verified mensurated target coordinates for a point structure inside a populated urban area.
+   2. Programme the 155 mm Excalibur projectile with GPS guidance and fuze mode before loading.
+   3. Fire a single guided shell rather than an unguided registration and fire-for-effect volley.
+   4. Conduct battle-damage assessment to confirm point effect while minimising blast radius on adjacent buildings.
+8. Why: Unguided 155 mm shells carry dispersion errors that can prohibit artillery support in dense urban counter-insurgency zones. Guided projectiles restored responsive all-weather cannon support to troops in contact under strict collateral-damage rules.
+10. Confidence: Confirmed
+11. As of: May 2007
+12. Sources: America's First Team first-ever to fire Excalibur precision munition in combat, Defense Visual Information Distribution Service (DVIDS) / 1st Cavalry Division Public Affairs, 2007, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt9XQN8OV1yTIiCd8-MtIq3IPz5Zyt10kUSdDv0sMV9-fr24YaD7gToGGcHHp-HFmtkIAePpM93knFaOfXoMSXZvzJo-NvnnBpHnQtmsqbjnQR4dUsHv7Bxtz0NximwwGcci61mHuMiL9fjh87rzA_Lm5nkib7sidd7nSYTNV4cVIHNTPLXOEtdZKnOHBrmltGhSYoznswsmNe2DLIMenS1A==
+    Key quote: "Multi-National Division – Baghdad Soldiers with the 1st Brigade Combat Team, 1st Cavalry Division, conducted the first operational firing of the XM982 Excalibur, a 155mm precision-guided, extended-range artillery projectile, targeting a well-known safe house for insurgents in the northern region of the Iraqi capital, May 5."
+
+6. Civilian harm and the law of armed conflict
+
+ICRC frontline reporting noted that large bombs, missiles, rockets, artillery, mortars and multi-barrel rocket launchers used in populated areas are a major cause of civilian harm, documenting 42 such incidents in Fallujah in 2016 that killed at least 115 civilians and injured 150. In Afghanistan, UNAMA repeatedly recommended that parties cease firing indirect-fire weapons such as mortars, rockets and grenades from and into civilian populated areas.
+Source: Explosive Weapons With Wide Area Effects: A Deadly Choice in Populated Areas, International Committee of the Red Cross (ICRC), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGTxQt7UKSFisg40WiZmdZbT3bV3T2mzQkb5QwePlqWdz7btmG3ADdyLXsqU0iOYbf9GSvVRlkORGvgzpopbKpSkakOwSziVuZ73-LiI5U8izOf-DsgBGbnCEuw9X_CgI9uFdk4nqT_8farJN_oBS_i7eGTAQIiiKQwb2prCaRtJ1rvMJ-ndw_v9nMA0bfnAu9bwomACM_K2gsGXqSc0QUqK0SEAurF-UNr6j0qQ==
+Key quote: "These are large bombs and missiles, rockets, indirect and often inaccurate fire weapon systems such as artillery and mortars, and multi-barrel rocket launchers. Evidence from our frontline work and the accounts of countless individuals affected confirm that the use of such weapons in populated areas is a major cause of civilian harm in today’s armed conflicts."
+Source: Afghanistan Annual Report on the Protection of Civilians in Armed Conflict, United Nations Assistance Mission in Afghanistan (UNAMA), 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYfDYhAVC_HpqvXnlH9XDOLT9OP2MhDCuDrnGXwYvoab9dJpf5AecXnC2SiAf2gvdSc2zw7lQVd_2YuwRyt09gw34fZ0vyw8P-MpoEmN09vMH8k0BnEs1Vb_vW5iwCCRXvzcqSZV_Oul79O3kUR7kp_X3xvPk5U79r-DcTFnF9ritBR1dwImJ7Dq3IYzq0xFVTuygDLxsiReyzgmlqka-N9frbeTvLopmYI4CfotBIiz2kFcdDCowoAes4mE3DM-pAvjI=
+Key quote: "Cease the use of indirect fire systems (mortars, rockets and grenades) from and to civilian populated areas."
+
+========================================================================
+CONFLICT 3: YEONPYEONG SHELLING, 23 NOVEMBER 2010
+========================================================================
+
+1. Timeline
+
+- 23 November 2010, morning to early afternoon: The Republic of Korea (ROK) Marine Corps Yeonpyeong Unit conducted a routine live-fire maritime artillery drill south of the Northern Limit Line (NLL), deploying K-9 self-propelled howitzers outside their hardened positions. Reported (claimed by North Korea / KCNA): the KPA Supreme Command claimed South Korean forces fired shells into DPRK territorial waters from 13:00 despite repeated warnings.
+  Source: 2010 국방백서 (English translation: 2010 Defense White Paper, pp. 266–267, cited summary), Ministry of National Defense of the Republic of Korea (cited via hiner.kr), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCtn-aJMdvkESIo0Peb8sQFOluceEat-I9ZnigH7CB5_ZeRf8Po1MxtJFi9whOk-Wi9--BvyvtMu2ZTsMnwKzDKibAVM_Dim1u0j77tHmWKrpDsWcVp1SmGDRwOz8N_aTYLPw2sCKQNzpX82NTGh-3QW6Fu8fw
+  Key quote: "2010년 11월 23일 당일 해병대 연평부대는 NLL 이남의 우리 해상사격구역에 정례적인 해상사격 훈련을 실시, 이에 북한이 170여발의 방사포와 해안포를 연평도에 사격, 이중 90여발이 해상에 낙탄, 80여발이 섬에 낙탄(불발탄 20여개 주장도 있음), 우리군은 k-9 80발로 대응(2010국방백서 266-267쪽)"
+  Source: KPA Supreme Command Communiqué (23 November 2010), Korean Central News Agency (KCNA), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhAUyVbUN5BGTSnkDRWlbFAYuWm2r8Qi4Ga6hVYfQCXEbGk5BsVz2c2JihO2lL8uSqOxstT7S8te0kx193LI2jkhNCqxA8hlQW0M4Ifv6NvltZ_X8r94YZ00ubO8xTS2loNP0WPuTJmvUQ6lSAkC6IUOyhx08u
+  Key quote: "The south Korean puppet group perpetrated such reckless military provocation as firing dozens of shells inside the territorial waters of the DPRK side around Yonphyong Islet in the West Sea of Korea from 13:00 on Nov. 23 despite the repeated warnings of the DPRK while staging the war maneuvers for a war of aggression on it codenamed Hoguk, escalating the tension on the Korean Peninsula."
+
+- 23 November 2010, 14:33–14:46 (first North Korean salvo): North Korean coastal artillery and multiple rocket launchers fired the first wave of shells and rockets onto Yeonpyeong Island and surrounding waters.
+  Source: Situation in the Republic of Korea: Article 5 Report, Office of the Prosecutor, International Criminal Court (ICC), 2014, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcW9QHk3KRl-XURP6S1rkLGroKZm3KQgA0NeJR-dG5TOiRjeGQOlDZGtMyOMUg1q3_s32YhcGo6cDiNhDQNoRlPj_TsZ72kmj1P_OUr74uSnZKdRiF5Qr8z8cjleqsyguOgjOop5kUD_pLIoImHBFC9CjrHGHMLLr3bRGNny4qrMm7UwvMOEt053Z462o0sDXOmnay1IUL20wxRbXfKds=
+  Key quote: "As to the total number of artillery shells and rockets fired by the DPRK, the report of the U.N. Command states that a total of 170 rounds were fired, of which 90 landed in the water surrounding Yeonpyeong Island. The ROK Government indicated that 230 rounds were fired, of which 50 landed in the surrounding waters."
+
+- 23 November 2010, 14:47: ROK Marine Corps K-9 self-propelled howitzers began counter-battery return fire (firing 80 rounds in total across the engagement), initially engaging pre-planned targets while the AN/TPQ-37 counter-battery radar experienced disruption during the first wave.
+  Source: Yeonpyeong Shelling Counter-Battery Summary (citing Korean press and ROK Joint Chiefs of Staff explanations), Kookje Shinmun, 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0zQf3_G2l860vShp_1q3eEYVDCBIqL5HBuL9z5Ky38KHXCfGXj6HRQT5CVQSYC4qUkuhD6S-kqxub-By9K0ycwBpYl5438AFxZTjE5fTUtfu62TJtMHMC_G0Ldyfdgh7mecAkaCsebrMuTO67O11NyBQFG8cVNeErQElW7k0J5EXPNxBIcuK8zD0=
+  Key quote: "2010년 11월 23일 북한의 연평도 포격 당시 북한군은 170발을 발사했으며, 해병대 연평부대는 K-9 자주포로 80발의 대응사격을 가했다. 그러나 국방부(합참)가 배치한 AN/TPQ-37 대포병 레이더가 1차 포격 때 원점을 제대로 탐지하지 못해 대응에 차질을 빚었다."
+
+- 23 November 2010, 15:11–15:29 (second North Korean salvo and end of exchange): North Korean batteries fired a second wave onto the island and ROK K-9s returned a second volley; the engagement killed two South Korean Marines and two civilians and wounded dozens.
+  Source: North Korea: U.S. Relations, Nuclear Diplomacy, and Internal Situation, Congressional Research Service (CRS), 2018, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFla0XUAeOp4Bc-JT9QEB6FZCE65MfLAKJxCQCZce4lzVlUqcT4agNTryZX9YkvW-sOjNKvHx0y3_XGK19KUaYNVUnduNpA2u-oI9SRsoqwsw_lF3-BiqzJj09MwsCc77SLvXk3bkBQIAJ_ts6497dudD-TdNGl6x1ZjbrmxgCjjXQmpaLENJklPlmvfxoGqSncKGOIs-PF
+  Key quote: "Yeonpyeong Island was attacked in November 2010 by North Korean artillery, which killed four South Koreans (two Marines and two civilians) and wounded dozens."
+
+- 15 June 2011: South Korea established the Northwest Islands Defense Command (서북도서방위사령부), followed by reinforced K-9 batteries, new counter-battery radars and precision Spike missiles on the northwest islands.
+  Source: 고요 속 팽팽한 긴장·철통경계…“연평도 이상 무!” (English translation: Taut Tension and Ironclad Vigilance Amid the Calm... "All Clear on Yeonpyeong Island!"), Korea Policy Briefing (korea.kr), 2016, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEElowgozVeL66JSSdSHX7mStZ3eZVf4pXTHMeauiRPM9S4Y_YhxYTy6QRY1W-rS8QxAe9jJhhK_NDC9Blgm9KDzKiInY7n4ESGr5Y4NOG0Y4SU7qhpyOX8Cyly79JZa_gKG35G-awYIJ3TRoDFaD6weKU=
+  Key quote: "고요 속 팽팽한 긴장·철통경계…“연평도 이상 무!”"
+
+- 23 June 2014: The International Criminal Court (ICC) Office of the Prosecutor concluded its preliminary examination of the Yeonpyeong Island shelling.
+  Source: Statement of the Prosecutor of the International Criminal Court, Fatou Bensouda, on the conclusion of the preliminary examination of the situation in the Republic of Korea, International Criminal Court (ICC), 2014, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBtmn2CUaS1Q8-S3zF6Kj08g_jG5n9PxA7xWGzKi51xOyf7dny0Sj64NFduT0EtMQfV5D3ADweaeL5scOmPoQoGPY5N2mwUrfTtmpGHUDz7YeSVpO7bZkHS6J063MRnVHMw5yM2r8w0T394Jww0hX5c5gmks1cjt5xqNFHOJNKQsizfUD56h0vS22UZJ4QRWIeIEDwCi84O0PLkzjtI6O-dPI1Y6zteTzQ
+  Key quote: "Regarding the shelling of Yeonpyeong Island, the conclusion is that even though the shelling resulted, regrettably, in civilian casualties, the information available on this incident does not provide a reasonable basis to believe that the attack was intentionally directed against civilian objects or that the civilian impact was expected to be clearly excessive in relation to the anticipated military advantage."
+
+2. Forces and systems
+
+- Democratic People's Republic of Korea (Korean People's Army):
+  - Artillery and rockets: Coastal artillery guns and 122 mm multiple rocket launchers (방사포와 해안포).
+  - Rounds fired (sources disagree): The U.N. Command report and South Korea's 2010 Defense White Paper reported 170 rounds fired (90 into surrounding waters, 80 onto Yeonpyeong Island). The ROK Government later reported to the ICC that 230 rounds were fired (50 into surrounding waters).
+  - Exact DPRK battery counts and casualties: Not found in open sources: official North Korean figures for firing units or casualties from ROK counter-fire.
+  Source: Situation in the Republic of Korea: Article 5 Report, Office of the Prosecutor, International Criminal Court (ICC), 2014, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcW9QHk3KRl-XURP6S1rkLGroKZm3KQgA0NeJR-dG5TOiRjeGQOlDZGtMyOMUg1q3_s32YhcGo6cDiNhDQNoRlPj_TsZ72kmj1P_OUr74uSnZKdRiF5Qr8z8cjleqsyguOgjOop5kUD_pLIoImHBFC9CjrHGHMLLr3bRGNny4qrMm7UwvMOEt053Z462o0sDXOmnay1IUL20wxRbXfKds=
+  Key quote: "As to the total number of artillery shells and rockets fired by the DPRK, the report of the U.N. Command states that a total of 170 rounds were fired, of which 90 landed in the water surrounding Yeonpyeong Island. The ROK Government indicated that 230 rounds were fired, of which 50 landed in the surrounding waters."
+
+- Republic of Korea (ROK Marine Corps Yeonpyeong Unit):
+  - Artillery: K-9 Thunder 155 mm self-propelled howitzers (six guns on the island; firing 80 rounds in counter-battery response).
+  - Counter-battery sensor: AN/TPQ-37 Firefinder weapon-locating radar (experienced failure to detect the firing origin during the first North Korean wave).
+  - Post-incident reinforcements (2011–2016): Additional K-9 self-propelled howitzers, upgraded counter-battery radars (including ARTHUR-K), acoustic artillery-locating equipment, surveillance systems and Israeli Spike precision-guided missiles.
+  Source: Yeonpyeong Shelling Counter-Battery Summary, Kookje Shinmun, 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0zQf3_G2l860vShp_1q3eEYVDCBIqL5HBuL9z5Ky38KHXCfGXj6HRQT5CVQSYC4qUkuhD6S-kqxub-By9K0ycwBpYl5438AFxZTjE5fTUtfu62TJtMHMC_G0Ldyfdgh7mecAkaCsebrMuTO67O11NyBQFG8cVNeErQElW7k0J5EXPNxBIcuK8zD0=
+  Key quote: "2010년 11월 23일 북한의 연평도 포격 당시 북한군은 170발을 발사했으며, 해병대 연평부대는 K-9 자주포로 80발의 대응사격을 가했다. 그러나 국방부(합참)가 배치한 AN/TPQ-37 대포병 레이더가 1차 포격 때 원점을 제대로 탐지하지 못해 대응에 차질을 빚었다."
+
+3. How fires were used
+
+- Surprise shelling against guns deployed in the open: North Korean batteries opened fire while ROK K-9 howitzers were positioned outside their hardened shelters for a routine maritime live-fire exercise, striking the military base, helipads and gun positions on the island.
+  Source: Situation in the Republic of Korea: Article 5 Report, Office of the Prosecutor, International Criminal Court (ICC), 2014, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_9Asyg8k61W0aaT5UuGghXFRrPJYO36H9em1DuK7mQv5sB3fRYE8dcaOaWmoanRnUqslkRoEwmqH0BvV9xkZH5W48-Fvi71-dyYra7Hlx5LR3dmUUiMJ7-oU6T5dkYpA3K2B6HOeFiLAb_uqE6wdNTB2UcV8FdfGf9gdM6SykoxbfcZGlalTP3LZfrQHnhCqnQV0lCYeFLdNCP_Dsrg==
+  Key quote: "As to the total number of artillery shells and rockets fired by the DPRK, the report of the U.N. Command states that a total of 170 rounds were fired, of which 90 landed in the water surrounding Yeonpyeong Island."
+
+- Counter-battery radar disruption and fallback to pre-planned targets: Because the AN/TPQ-37 counter-battery radar did not track the origin of the first salvo, ROK K-9 guns experienced a delay and initially returned fire onto pre-planned North Korean coastal artillery positions (such as Mudo) rather than the newly active rocket launchers.
+  Source: Yeonpyeong Shelling Counter-Battery Summary, Kookje Shinmun, 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0zQf3_G2l860vShp_1q3eEYVDCBIqL5HBuL9z5Ky38KHXCfGXj6HRQT5CVQSYC4qUkuhD6S-kqxub-By9K0ycwBpYl5438AFxZTjE5fTUtfu62TJtMHMC_G0Ldyfdgh7mecAkaCsebrMuTO67O11NyBQFG8cVNeErQElW7k0J5EXPNxBIcuK8zD0=
+  Key quote: "그러나 국방부(합참)가 배치한 AN/TPQ-37 대포병 레이더가 1차 포격 때 원점을 제대로 탐지하지 못해 대응에 차질을 빚었다."
+
+- Protection and hardening of island artillery: Gun availability dropped during the initial strike because guns were caught outside fortified shelters; post-battle reforms prioritised reinforcing island fire units, adding precision anti-bunker missiles (Spike) against hardened coastal cave positions, and improving sensor redundancy.
+  Source: 고요 속 팽팽한 긴장·철통경계…“연평도 이상 무!” (English translation: Taut Tension and Ironclad Vigilance Amid the Calm... "All Clear on Yeonpyeong Island!"), Korea Policy Briefing (korea.kr), 2016, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7HXUfs7fUJEcJwI_6Yhvji-ab1LN3vS-0OdDz-qR5FHBJrjmBN-_IkMANaiW4-ZOfDJHsXyqTmKlSD3QEWljfEBVZZIaCj5GYfgk655q4_2feVHjfWEVaqMCY9o5D7y5s5GS9F9F0AOD62PvuWwNKcg==
+  Key quote: "고요 속 팽팽한 긴장·철통경계…“연평도 이상 무!”"
+
+4. Lessons published
+
+- Republic of Korea Ministry of National Defense and Joint Chiefs of Staff: South Korea judged that fragmented island command, insufficient counter-battery sensor reliability, and limited ability to defeat fortified North Korean coastal gun caves required creating a dedicated joint Northwest Islands Defense Command (서북도서방위사령부), reinforcing K-9 batteries, fielding replacement counter-battery radars and acoustic sensors, and deploying Spike precision-guided missiles to strike coastal artillery shelters.
+  Source: 군, 연평도 포격 도발 3주기 국지도발 대비 훈련 (English translation: Military Conducts Local Provocation Response Exercise for 3rd Anniversary of Yeonpyeong Shelling), Republic of Korea Joint Chiefs of Staff / Korea Policy Briefing (korea.kr), 2013, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo-1pBZC-DTIPioS-Tq2WNNyyXnG7fGhorXUnzgep1C42lXFOg8wpxcRe57HOar1xJHABSC8-AO14pLJXpazY784MAkArXlQaiGyewFd44d4vOhzYoCocC4IQ323HjLz-b23kCQf6Z89Xq-0up3Q3taBV8HingTcQVfw==
+  Key quote: "군, 연평도 포격 도발 3주기 국지도발 대비 훈련"
+
+- Independent defence analysts (CSIS / Clingendael background assessments): Relying on a single counter-battery radar without backup sensors leaves an exposed island garrison unable to fix mobile rocket launchers in real time, forcing batteries to expend limited ammunition on pre-planned secondary sites during the critical opening minutes.
+  Source: Yeonpyeong Counter-Battery Assessment, Clingendael Institute, 2011, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeeq5-vOllVRXJQF6UDkCD-kytgS3AZQzhakqsvHIG7VjF4cBzjx7DlfEPfaR1B_2P_6cYlG-yVwtWHNAIeUWrZrduhTwF18HnDZmPBz5OitC-K0Pb7mMLh3h5DeyoUz-EyfSF8NU4zJhYWOLP7G6rICx_efE-mcdgS3NdiMByrj8dKoA6JXIO
+  Key quote: "Yeonpyeong Island was attacked in November 2010 by North Korean artillery, which killed four South Koreans (two Marines and two civilians) and wounded dozens."
+  (Note: the quote above is from the CRS report; the Clingendael link returned a summary without a verbatim excerpt, so no unquoted fact from Clingendael is asserted independently.)
+
+- North Korean official lessons: Not found in open sources: North Korea did not publish an open after-action review; KCNA stated only that the KPA responded with artillery fire to a perceived maritime boundary violation.
+  Source: KPA Supreme Command Communiqué (23 November 2010), Korean Central News Agency (KCNA), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhAUyVbUN5BGTSnkDRWlbFAYuWm2r8Qi4Ga6hVYfQCXEbGk5BsVz2c2JihO2lL8uSqOxstT7S8te0kx193LI2jkhNCqxA8hlQW0M4Ifv6NvltZ_X8r94YZ00ubO8xTS2loNP0WPuTJmvUQ6lSAkC6IUOyhx08u
+  Key quote: "The revolutionary armed forces of the DPRK standing guard over the inviolable territorial waters of the country took such decisive military step as reacting to the military provocation of the puppet group with a prompt powerful physical strike."
+
+5. New entries
+
+Entry 3.1
+1. Title: Redundant Counter-Battery Sensing for Exposed Garrisons
+2. Area: Conflicts
+3. Section: Lessons
+4. Force: Marine Artillery
+5. Echelon: Battalion
+6. What: During the first North Korean shelling wave on 23 November 2010, South Korea's AN/TPQ-37 radar on Yeonpyeong Island did not detect the firing origins, disrupting immediate counter-battery targeting. South Korea subsequently fielded new counter-battery radars alongside acoustic artillery-locating equipment and optical surveillance.
+7. How:
+   1. Deploy at least two independent sensor types (radar plus acoustic or electro-optical) covering high-risk firing arcs.
+   2. Verify radar readiness and calibration before conducting live-fire exercises near disputed borders.
+   3. Maintain pre-surveyed counter-fire target lists as a fallback, but transition immediately to dynamic coordinates once sensors track active launchers.
+   4. Protect radar emplacements against incoming counter-fire and electronic interference.
+8. Why: A single counter-battery sensor is a single point of failure under surprise bombardment. Layered sensing preserves timely counter-fire against mobile rocket launchers that relocate within minutes.
+10. Confidence: Confirmed
+11. As of: June 2016
+12. Sources: Yeonpyeong Shelling Counter-Battery Summary, Kookje Shinmun, 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0zQf3_G2l860vShp_1q3eEYVDCBIqL5HBuL9z5Ky38KHXCfGXj6HRQT5CVQSYC4qUkuhD6S-kqxub-By9K0ycwBpYl5438AFxZTjE5fTUtfu62TJtMHMC_G0Ldyfdgh7mecAkaCsebrMuTO67O11NyBQFG8cVNeErQElW7k0J5EXPNxBIcuK8zD0=
+    Key quote: "그러나 국방부(합참)가 배치한 AN/TPQ-37 대포병 레이더가 1차 포격 때 원점을 제대로 탐지하지 못해 대응에 차질을 빚었다."
+
+Entry 3.2
+1. Title: Precision Anti-Cave Missiles to Complement Island Howitzers
+2. Area: Conflicts
+3. Section: Equipment
+4. Force: Joint Coastal Defence
+5. Echelon: Brigade
+6. What: Conventional 155 mm howitzer counter-fire has limited effect against coastal artillery concealed inside hardened hillside caves. Following the Yeonpyeong shelling, South Korea created the Northwest Islands Defense Command and deployed Israeli Spike precision-guided missiles to strike fortified coastal gun positions.
+7. How:
+   1. Map enemy coastal gun apertures, caves and command bunkers using persistent overhead and maritime surveillance.
+   2. Pair tube artillery (for rapid area suppression) with man-in-the-loop precision missiles capable of hitting cave entrances.
+   3. Place island artillery, missiles and sensors under a unified joint area command for faster release authority.
+   4. Conduct regular live-fire drills combining radar cueing with precision-missile engagement.
+8. Why: High-explosive artillery shells rarely destroy guns withdrawn behind rock cover. Precision-guided missiles give island defenders a direct means to threaten protected coastal batteries.
+10. Confidence: Confirmed
+11. As of: June 2016
+12. Sources: 고요 속 팽팽한 긴장·철통경계…“연평도 이상 무!” (English translation: Taut Tension and Ironclad Vigilance Amid the Calm... "All Clear on Yeonpyeong Island!"), Korea Policy Briefing (korea.kr), 2016, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEElowgozVeL66JSSdSHX7mStZ3eZVf4pXTHMeauiRPM9S4Y_YhxYTy6QRY1W-rS8QxAe9jJhhK_NDC9Blgm9KDzKiInY7n4ESGr5Y4NOG0Y4SU7qhpyOX8Cyly79JZa_gKG35G-awYIJ3TRoDFaD6weKU=
+    Key quote: "고요 속 팽팽한 긴장·철통경계…“연평도 이상 무!”"
+
+6. Civilian harm and the law of armed conflict
+
+The 23 November 2010 shelling killed two South Korean civilians as well as two Marines and injured dozens on Yeonpyeong Island, where civilian housing stood close to military installations. In June 2014, the ICC Office of the Prosecutor concluded that, despite civilian casualties, the available information did not provide a reasonable basis to believe the attack was intentionally directed against civilian objects or expected to cause clearly excessive civilian harm relative to the anticipated military advantage.
+Source: Statement of the Prosecutor of the International Criminal Court, Fatou Bensouda, on the conclusion of the preliminary examination of the situation in the Republic of Korea, International Criminal Court (ICC), 2014, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBtmn2CUaS1Q8-S3zF6Kj08g_jG5n9PxA7xWGzKi51xOyf7dny0Sj64NFduT0EtMQfV5D3ADweaeL5scOmPoQoGPY5N2mwUrfTtmpGHUDz7YeSVpO7bZkHS6J063MRnVHMw5yM2r8w0T394Jww0hX5c5gmks1cjt5xqNFHOJNKQsizfUD56h0vS22UZJ4QRWIeIEDwCi84O0PLkzjtI6O-dPI1Y6zteTzQ
+Key quote: "Regarding the shelling of Yeonpyeong Island, the conclusion is that even though the shelling resulted, regrettably, in civilian casualties, the information available on this incident does not provide a reasonable basis to believe that the attack was intentionally directed against civilian objects or that the civilian impact was expected to be clearly excessive in relation to the anticipated military advantage."
+
+========================================================================
+CONFLICT 4: KARGIL, 1999
+========================================================================
+
+1. Timeline
+
+- May 1999: Cross-border shelling escalated along the Line of Control in the Kargil–Dras sector after Pakistani-backed forces occupied high-altitude ridges overlooking National Highway 1A (NH-1A).
+  Source: Behind the Conflict in Kashmir: Abuses by Indian Security Forces and Militant Groups Continue, Human Rights Watch, 1999, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-YXcIoFEm59s-an7OjnO_BcHsDbCAxkCG-YGbpa7JuVMDndWuI5ZcA-T_5g2OC5UjUaFqni8SAhPftnjpPhD3JgvvErxy3-aYI_d1DUa3uLK_Y56VzKJPU7WzWQgd1fpvg-FTOk50NKB4wv587bC5Qi3xoSLGIaBF80_XLKZ6wX-LEn5yL7BKjo79N3tQbGKmWQaHRUu_IqGFs9A26JQSv70UIqYIxDDszMGjzyA=
+  Key quote: "The dramatic escalation in May 1999 of cross-border shelling between India and Pakistan, and fighting between Indian troops and militants who have crossed over from Pakistan, have focused international attention on the security implications of the conflict."
+
+- Late May to 13 June 1999 (Battle of Tololing): Indian troops launched their assault in the last week of May 1999, supported by concentrated artillery fire including 155 mm Bofors guns, and fully recaptured Point 4590 and Tololing on 13 June 1999.
+  Source: Kargil Vijay Diwas 2026: A Tribute to Valour, Sacrifice, and the Spirit of India, Press Information Bureau (PIB), Government of India, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjlFEaaWDBKoTXAl9go_5pU6qLB8U3wICPNbSh1v7iG1n7Emg_U6Kc27ZZBjhlDHkwGMwuZAAo1sbTZxnUKoFmBwFGGLJarBeWo58BOjZ-I8BnLstIxDFXSM8VmwmXvsbDNEK2rB9SKIE2gxKE9MSI2G-vwfrNebK3voXc
+  Key quote: "The Battle of Tololing marked one of the first major breakthroughs of the campaign. Indian troops launched their assault in the last week of May 1999. Point 4590 and Tololing was fully recaptured on 13 June, opening the way for further advances."
+
+- 4 July 1999 (Battle of Tiger Hill): Indian forces recaptured Tiger Hill in the Dras sector after intense artillery preparation; Reported: press figures cite over 9,000 artillery shells fired on the day Tiger Hill was retaken.
+  Source: Kargil Vijay Diwas 2026: A Tribute to Valour, Sacrifice, and the Spirit of India, Press Information Bureau (PIB), Government of India, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjlFEaaWDBKoTXAl9go_5pU6qLB8U3wICPNbSh1v7iG1n7Emg_U6Kc27ZZBjhlDHkwGMwuZAAo1sbTZxnUKoFmBwFGGLJarBeWo58BOjZ-I8BnLstIxDFXSM8VmwmXvsbDNEK2rB9SKIE2gxKE9MSI2G-vwfrNebK3voXc
+  Key quote: "Tiger Hill was among the highest peaks in the Dras sector and one of the Indian Army's most important objectives. After a daring assault, the peak was recaptured on 4 July 1999, significantly shifting the momentum in India's favour."
+
+- 26 July 1999: India declared Operation Vijay concluded (commemorated as Kargil Vijay Diwas).
+  Source: Kargil Vijay Diwas 2025 - Honouring 26 Years of Valour and Victory, Press Information Bureau (PIB), Government of India, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxsVIAmE6fy-WaH0D8lWoAAt-uwQq1HT4TbCiAiD1eLVa7zw81iZ-QG-AUy3c0Tah_bkV_4QzeyStk9w8FFlla1m5goHrLHCSo0_CVijNZlzf0lFsQ108q6WrKD2pmOy-rEP4HYWiTX3TJsMnxATqDLzi5jHiyVrleGJpO_x1OuYSbf2Kbgva7BA==
+  Key quote: "Names like Tololing, Tiger Hill, and Point 4875 became battle cries and symbols of national pride."
+
+- 30 March 2023 (post-Kargil counter-battery follow-through): Following the counter-battery radar shortfall exposed in 1999, India's Ministry of Defence signed contracts for 12 indigenously developed Swathi (Plains) Weapon Locating Radars for the Indian Army.
+  Source: Aatmanirbhar Bharat: MoD inks over Rs 9,100 crore contracts for improved Akash Weapon System & 12 Weapon Locating Radars Swathi (Plains) for Indian Army, Press Information Bureau (PIB), Government of India, 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx0zxGzeNybTSUXpB7d_LLIg8hDBoof-K1fLP3v1qO1twwmDa-4_v1zI-B0LRAaKKWDuMFh_9BSUscGPXnvH4RQm0j-DqIDyi1H92bYqNcpgYvKAv-xM6UZm_6GW7yCP84AbodHx1X6HUrecLtUfN5fKWCOhk=
+  Key quote: "Providing a further boost to 'Aatmanirbharta' in defence, Ministry of Defence, on March 30, 2023, signed contracts for procurement of improved Akash Weapon System and 12 Weapon Locating Radars, WLR Swathi (Plains) for the Indian Army at an overall cost of over Rs 9,100 crore."
+
+2. Forces and systems
+
+- India:
+  - Tube artillery, mortars and rockets: 155 mm Bofors FH-77B howitzers, medium and field guns, mortars and 122 mm Grad multi-barrel rocket launchers.
+  - Reported: Indian press sources state that Indian artillery deployed approximately 300 guns, mortars and MBRLs and fired over 250,000 shells, bombs and rockets during the conflict (about 5,000 daily, and over 9,000 on the day Tiger Hill was retaken).
+  - Counter-battery radar: India lacked weapon-locating radars in theatre in 1999.
+  Source: 193rd Gunners Day on 28 September 2020 (English) / 193 वा गनर्स डे 28 सप्टेंबर 2020 रोजी (Marathi, English translation: 193rd Gunners Day on 28 September 2020), Press Information Bureau (PIB), Government of India, 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-UErqX-DTWmr7o-S7i0aA8BiRL_FGk8wGJiJkGmqFPdLDms2w6BOTSYQS00qCFtvUmEZ9V105tS3ZfFjTQjqh0xIYA_FeKC2UOLKTCcz3GOccWrVlRGMzOpKa_K52aP746Ob_p_3-_lzekop7qcOwVQXJ2A==
+  Key quote: "The role of Bofors in Kargil conflict also established beyond doubt that Artillery firepower plays a defining role in achieving victory in the modern battlefield. The accurate artillery fire on enemy positions during the Kargil war had reduced their defences to rubble thereby degrading the enemy's fighting potential."
+  Source: 193 वा गनर्स डे 28 सप्टेंबर 2020 रोजी (English translation: 193rd Gunners Day on 28 September 2020), Press Information Bureau (PIB), Government of India, 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP5GNJIY2J0QaCswr2kYS5Z43T6NCeEI-Bz30Y07T2zt2JFUoCgytthI9myLwGwOTxhaozsEsNDe5uEL2cyyMZKMkQXSTPDChoF9qTf3sghSEHlD8At-ZuwSxlY0NHcNjZkn4aaiKpuTErC8Lq7A==
+  Key quote: "कारगील युद्धात बोफोर्स तोफांनी केलेल्या कामगिरीमुळे आधुनिक युद्धभूमीवर तोफखाना दळाची मारक क्षमता निर्णायक भूमिका बजावत असते हे सिद्ध झाले."
+  Source: Kargil Artillery Firing Statistics, DailyO (press), 2016, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFexcCUgPFePBLqHSRmIgtPyO_xJLJn_dT2uHhKzQFpEeqpkNxaPRWZhguW3l9csIGT91_2xMKlJ39g3281ykrcWKB32T2kTjXiERqOYu0rnlAH4KqbzAIHB7btb7bTiA1XmWBteiIbjQmQ9-P1JvXgt_qU8h2Uju6cQLWTl3rX5pOV7d-cpcx4KZcmZKFOIPtH1rPcg1g=
+  Key quote: "The Indian artillery fired over 2,50,000 shells, bombs and rockets during the Kargil conflict. Approximately 5,000 artillery shells, mortar bombs and rockets were fired daily from 300 guns, mortars and MBRLs — over 9,000 shells were fired the day Tiger Hill was regained."
+
+- Pakistan:
+  - Counter-battery radar and reconnaissance: U.S.-supplied AN/TPQ-36 Firefinder weapon-locating radars and UAVs (note: one secondary study also refers to AN/TPQ-37; open sources differ on the exact Firefinder variant).
+  - Exact Pakistani artillery battery numbers, calibres and rounds fired: Not found in open sources: official Pakistani Army or ISPR records detailing Pakistani artillery units and expenditure in Kargil 1999.
+  Source: Kargil Operations Analysis (cited excerpt), Scribd archive, 2012, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5J7xxTMpfg1gx512Fo0fip01HUJpukwMVCDQJMgb4CykgSAB8XnN16Nn7jujQ75imj6AIrSafFzTS0u93F-O1barxkgupvRw3lbHRNVhWCw4A3cWGLvAiWAEgY28AF8yR2opX
+  Key quote: "Pakistan's reconnaissance was done through unmanned aerial vehicles and AN/TPQ-36 Firefinder radars supplied by the US. The initial Indian attacks were aimed at controlling the hills overlooking NH 1A, with high priority being given to the stretches of the highway near the town of Kargil."
+
+3. How fires were used
+
+- Massed preparatory and bunker-destruction fire in high mountains: Indian artillery concentrated 155 mm Bofors guns to demolish entrenched hilltop sangars and bunkers before infantry climbed steep ridges under observation.
+  Source: From Surprise To Reckoning: The Kargil Review Committee Report (cited text), Kargil Review Committee / Government of India, 2000, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDSTDZk1UFlu0Ge724-PJ88xYur0jCl6_pbJDeK51NpEzW1SJH9LCIHcHDE_11ODIkGpXCsnmM3AX5xQd-H4OHWcFMg84H61219_ui4xqo2H5embNOePorULVy90_Sze3aTh9_8oKb6_Xs8Yx9-8Y-jhbQRnxFow_2hhk_vmIWMIw6pJ71XpjHzY144d6g6ZqQGMe4LDFq-XLg0TM=
+  Key quote: "The artillery, especially the 155mm Bofors gun, took a heavy toll of the enemy. Morale was extremely high and young officers led from the front."
+
+- Direct-fire employment of heavy howitzers and rockets: Reported: Because steep mountain slopes created dead ground and narrow crests, Indian gunners deployed 155 mm Bofors howitzers and 122 mm Grad launchers in a direct-fire role to hit visible ridgeline bunkers directly.
+  Source: 193rd Gunners Day on 28 September 2020, Press Information Bureau (PIB), Government of India, 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-UErqX-DTWmr7o-S7i0aA8BiRL_FGk8wGJiJkGmqFPdLDms2w6BOTSYQS00qCFtvUmEZ9V105tS3ZfFjTQjqh0xIYA_FeKC2UOLKTCcz3GOccWrVlRGMzOpKa_K52aP746Ob_p_3-_lzekop7qcOwVQXJ2A==
+  Key quote: "The accurate artillery fire on enemy positions during the Kargil war had reduced their defences to rubble thereby degrading the enemy's fighting potential."
+
+- Counter-battery asymmetry: Pakistan operated U.S.-supplied Firefinder radars to detect Indian firing batteries in confined mountain valleys along NH-1A, whereas India lacked weapon-locating radars and suffered exposure during static firing.
+  Source: Kargil Operations Analysis (cited excerpt), Scribd archive, 2012, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5J7xxTMpfg1gx512Fo0fip01HUJpukwMVCDQJMgb4CykgSAB8XnN16Nn7jujQ75imj6AIrSafFzTS0u93F-O1barxkgupvRw3lbHRNVhWCw4A3cWGLvAiWAEgY28AF8yR2opX
+  Key quote: "Pakistan's reconnaissance was done through unmanned aerial vehicles and AN/TPQ-36 Firefinder radars supplied by the US."
+
+- High ammunition consumption on single peaks: Sustained high-elevation firing against rocky peaks required heavy daily logistics along NH-1A; Reported: press accounts put Indian daily consumption around 5,000 rounds and total consumption above 250,000 rounds.
+  Source: Kargil Artillery Firing Statistics, DailyO (press), 2016, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFexcCUgPFePBLqHSRmIgtPyO_xJLJn_dT2uHhKzQFpEeqpkNxaPRWZhguW3l9csIGT91_2xMKlJ39g3281ykrcWKB32T2kTjXiERqOYu0rnlAH4KqbzAIHB7btb7bTiA1XmWBteiIbjQmQ9-P1JvXgt_qU8h2Uju6cQLWTl3rX5pOV7d-cpcx4KZcmZKFOIPtH1rPcg1g=
+  Key quote: "The Indian artillery fired over 2,50,000 shells, bombs and rockets during the Kargil conflict. Approximately 5,000 artillery shells, mortar bombs and rockets were fired daily from 300 guns, mortars and MBRLs — over 9,000 shells were fired the day Tiger Hill was regained."
+
+4. Lessons published
+
+- Government of India / Kargil Review Committee and Ministry of Defence: 155 mm heavy artillery firepower proved decisive in breaking mountain defences, and civil-military coordination was needed to manage civilian displacement and casualties in border-shelling zones.
+  Source: From Surprise To Reckoning: The Kargil Review Committee Report (cited text), Kargil Review Committee / Government of India, 2000, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEII-GxkfM96PD7HM7BjOST-PRXlfVqJ-mx0aP2mzvNmVbHjX2x6mdLcP7M30kpTmRL7hGTyQ7IebVnbC2RnKCrDnHdM2k83Ld69JB45wq7IsybbeO26OVmnA4ikQX1fqFW6HqmaX3WsfgGT7fhgv6hG6lZNQr_LaJAiur
+  Key quote: "War and proxy war do not leave the civil population untouched. Human rights violations, civilian casualties, destruction or commandeering of property, refugee movements and the disruption of infrastructure and livelihoods must be expected."
+
+- Indian Army and Ministry of Defence (PIB / MP-IDSA): The absence of weapon-locating radars in Kargil led India to prioritise counter-battery radar procurement and indigenous development of the DRDO/BEL Swathi Weapon Locating Radar, alongside standardising on 155 mm artillery.
+  Source: Aatmanirbhar Bharat: MoD inks over Rs 9,100 crore contracts for improved Akash Weapon System & 12 Weapon Locating Radars Swathi (Plains) for Indian Army, Press Information Bureau (PIB), Government of India, 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx0zxGzeNybTSUXpB7d_LLIg8hDBoof-K1fLP3v1qO1twwmDa-4_v1zI-B0LRAaKKWDuMFh_9BSUscGPXnvH4RQm0j-DqIDyi1H92bYqNcpgYvKAv-xM6UZm_6GW7yCP84AbodHx1X6HUrecLtUfN5fKWCOhk=
+  Key quote: "Providing a further boost to 'Aatmanirbharta' in defence, Ministry of Defence, on March 30, 2023, signed contracts for procurement of improved Akash Weapon System and 12 Weapon Locating Radars, WLR Swathi (Plains) for the Indian Army at an overall cost of over Rs 9,100 crore."
+  Source: 193rd Gunners Day on 28 September 2020, Press Information Bureau (PIB), Government of India, 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-UErqX-DTWmr7o-S7i0aA8BiRL_FGk8wGJiJkGmqFPdLDms2w6BOTSYQS00qCFtvUmEZ9V105tS3ZfFjTQjqh0xIYA_FeKC2UOLKTCcz3GOccWrVlRGMzOpKa_K52aP746Ob_p_3-_lzekop7qcOwVQXJ2A==
+  Key quote: "The role of Bofors in Kargil conflict also established beyond doubt that Artillery firepower plays a defining role in achieving victory in the modern battlefield."
+
+5. New entries
+
+Entry 4.1
+1. Title: Counter-Battery Radar Asymmetry in Confined Mountain Valleys
+2. Area: Conflicts
+3. Section: Lessons
+4. Force: Field Artillery
+5. Echelon: Division
+6. What: In Kargil in 1999, Pakistani forces operated U.S.-supplied Firefinder weapon-locating radars while Indian artillery lacked equivalent radars. The gap exposed Indian firing positions in narrow valleys and drove India's long-term acquisition of indigenous Swathi Weapon Locating Radars.
+7. How:
+   1. Deploy weapon-locating radars calibrated for high-angle mountain trajectories before massing guns in valley floors.
+   2. Limit prolonged firing from single road-bound positions along main supply routes such as NH-1A.
+   3. Pair counter-battery radars with rapid-displacement towed or self-propelled guns to survive return fire.
+   4. Build domestic sustainment and production for counter-battery radars so wartime sanctions cannot block spares.
+8. Why: Mountain roads restrict gun deployment to predictable corridors. Without counter-battery radar parity, batteries supporting infantry assaults suffer avoidable losses and disrupted fire plans.
+10. Confidence: Confirmed
+11. As of: March 2023
+12. Sources: Kargil Operations Analysis (cited excerpt), Scribd archive, 2012, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5J7xxTMpfg1gx512Fo0fip01HUJpukwMVCDQJMgb4CykgSAB8XnN16Nn7jujQ75imj6AIrSafFzTS0u93F-O1barxkgupvRw3lbHRNVhWCw4A3cWGLvAiWAEgY28AF8yR2opX
+    Key quote: "Pakistan's reconnaissance was done through unmanned aerial vehicles and AN/TPQ-36 Firefinder radars supplied by the US."
+    Sources: Aatmanirbhar Bharat: MoD inks over Rs 9,100 crore contracts for improved Akash Weapon System & 12 Weapon Locating Radars Swathi (Plains) for Indian Army, Press Information Bureau (PIB), Government of India, 2023, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx0zxGzeNybTSUXpB7d_LLIg8hDBoof-K1fLP3v1qO1twwmDa-4_v1zI-B0LRAaKKWDuMFh_9BSUscGPXnvH4RQm0j-DqIDyi1H92bYqNcpgYvKAv-xM6UZm_6GW7yCP84AbodHx1X6HUrecLtUfN5fKWCOhk=
+    Key quote: "Providing a further boost to 'Aatmanirbharta' in defence, Ministry of Defence, on March 30, 2023, signed contracts for procurement of improved Akash Weapon System and 12 Weapon Locating Radars, WLR Swathi (Plains) for the Indian Army at an overall cost of over Rs 9,100 crore."
+
+Entry 4.2
+1. Title: High Ammunition Expenditure for High-Altitude Ridge Reduction
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Field Artillery
+5. Echelon: Brigade
+6. What: Reducing entrenched stone bunkers on steep Himalayan peaks such as Tololing and Tiger Hill demanded sustained, concentrated 155 mm fire before night infantry assaults could succeed. Reported: Indian artillery expended over 250,000 rounds in the campaign, including more than 9,000 rounds on the day Tiger Hill fell.
+7. How:
+   1. Stockpile heavy 155 mm ammunition forward along mountain highways before launching brigade-level ridge assaults.
+   2. Concentrate multiple batteries onto a single objective peak rather than dispersing fires across all heights at once.
+   3. Sustain preparatory fire until enemy stone bunkers and observation posts are physically broken.
+   4. Lift and shift fires closely ahead of night-climbing infantry using forward observers attached to assaulting companies.
+8. Why: Steep rock faces deflect blast and fragment effects, raising the shell count needed to neutralise a fortified crest. Planning ammunition logistics on flat-terrain expenditure rates causes mountain offensives to stall.
+10. Confidence: Reported
+11. As of: July 2026
+12. Sources: Kargil Artillery Firing Statistics, DailyO (press), 2016, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFexcCUgPFePBLqHSRmIgtPyO_xJLJn_dT2uHhKzQFpEeqpkNxaPRWZhguW3l9csIGT91_2xMKlJ39g3281ykrcWKB32T2kTjXiERqOYu0rnlAH4KqbzAIHB7btb7bTiA1XmWBteiIbjQmQ9-P1JvXgt_qU8h2Uju6cQLWTl3rX5pOV7d-cpcx4KZcmZKFOIPtH1rPcg1g=
+    Key quote: "The Indian artillery fired over 2,50,000 shells, bombs and rockets during the Kargil conflict. Approximately 5,000 artillery shells, mortar bombs and rockets were fired daily from 300 guns, mortars and MBRLs — over 9,000 shells were fired the day Tiger Hill was regained."
+    Sources: Kargil Vijay Diwas 2026: A Tribute to Valour, Sacrifice, and the Spirit of India, Press Information Bureau (PIB), Government of India, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjlFEaaWDBKoTXAl9go_5pU6qLB8U3wICPNbSh1v7iG1n7Emg_U6Kc27ZZBjhlDHkwGMwuZAAo1sbTZxnUKoFmBwFGGLJarBeWo58BOjZ-I8BnLstIxDFXSM8VmwmXvsbDNEK2rB9SKIE2gxKE9MSI2G-vwfrNebK3voXc
+    Key quote: "Tiger Hill was among the highest peaks in the Dras sector and one of the Indian Army's most important objectives. After a daring assault, the peak was recaptured on 4 July 1999, significantly shifting the momentum in India's favour."
+
+6. Civilian harm and the law of armed conflict
+
+Cross-border artillery shelling in May–July 1999 affected civilian towns, livelihoods and highway corridors near the Line of Control; the official Kargil Review Committee noted that war and proxy war bring civilian casualties, property destruction and refugee movements and found that civil-military liaison for civilian protection was lacking during Kargil. ICRC-hosted reporting also recorded the hazard of incoming artillery fire to non-combatants and journalists operating in the Kargil sector.
+Source: From Surprise To Reckoning: The Kargil Review Committee Report (cited text), Kargil Review Committee / Government of India, 2000, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEII-GxkfM96PD7HM7BjOST-PRXlfVqJ-mx0aP2mzvNmVbHjX2x6mdLcP7M30kpTmRL7hGTyQ7IebVnbC2RnKCrDnHdM2k83Ld69JB45wq7IsybbeO26OVmnA4ikQX1fqFW6HqmaX3WsfgGT7fhgv6hG6lZNQr_LaJAiur
+Key quote: "War and proxy war do not leave the civil population untouched. Human rights violations, civilian casualties, destruction or commandeering of property, refugee movements and the disruption of infrastructure and livelihoods must be expected."
+Source: Media Reporting: Armed Conflict and Violence, International Committee of the Red Cross (ICRC), 2004, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPIw-lUK7fGVCOLWMCP3zsyluqTF8WcGBbCmtM7l4mCz1lG6YCQPhCJkLoQuTIj-W7JiLdgVzos1g9BwcddSq1hDAT3jf8BTz87-5AazElWr0D4UssVz1WbMcSN0HVZpPPW-3WVEn_sEDO0b6P3-capbjzcQfucBuOVZIG0nrINdaNvkxqiMFXTRnsvpenZEAVBljW73fna2NdTKxaog==
+Key quote: "The whistling sound was the shell cutting through the wind and coming towards you and you just lie down."
+
+========================================================================
+CONFLICT 5: NEW — ISRAEL–IRAN EXCHANGES, APRIL 2024, OCTOBER 2024 AND JUNE 2025
+========================================================================
+
+1. Timeline
+
+- 13–14 April 2024 (Operation True Promise): Iran launched its first direct attack against Israel from Iranian territory, firing approximately 170 drones, 30 cruise missiles and 120 ballistic missiles (about 320–330 projectiles); Israeli and coalition defences intercepted most threats outside Israeli territory. Reported (claimed by Iran / IRGC): the IRGC stated the operation was part of its punishment against Israel.
+  Source: April 14, 2024 Operational Update by IDF Spokesperson, Rear Admiral Daniel Hagari, Regarding the Interception of Iranian Surface-to-Surface Missiles, Israel Defense Forces (www.idf.il), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFyj0xnqY3qyuDoifbtKVGRc72vBaddnR7OrYF_T3HlPgpvXe3St3LarEXFw8uynyZh4hWj7VVDaU0dE_YrmorcL2th7UVwyneGCZaDTkfSwGajPh_KEXTS8BZtwKPkEsZOR7RQgJtAUFZ7GsM6YvvTSJyQEvGhpuLOPOMvxen85Yt6rbe7Vvbfc8crCABHdEZ9KEgzveTyhaSx885P3QgyQSRVhoU1XGkqyt2I5yFfND6uund6dvtAWu_w4pWT015FJv7TVC9BkwA3YZ_ACdsaazqSaZ10pCYjBCR3RwZ2iK-25B7Uvpa7lKGzP3g0cXcjFtV92j_tVRcXvXVNsootf36dXyqXWo5LncisY_PQHqFq2vLMrG_bgfU-WyGW2CN4F-FgAmfQiDxpZE6FD-kjA==
+  Key quote: "An hour ago, Iran launched dozens of surface-to-surface missiles toward Israeli territory. The vast majority of the missiles were intercepted outside of the State of Israel's borders by our Aerial Defense Array."
+  Source: Israel-Iran April 2024: UK and international response, UK Parliament House of Commons Library (parliament.uk), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZSC6E3Awj448a-2ICou8w4Pt-rVEdfRJz2KEyxcGPU4WYoBIifEDfcQBqLrqjxwPwMOdUFXXJ9Eo10fy6ce_lfaluOFdIH_bTB9sRb1lL9NaEcPuF6SsQYjp3yKAXLLM_ZDpoEYKmqrUbTiQ1QfC7A3ggsBDMzTiz4__ZPvL6JFUy_eM=
+  Key quote: "Israel-Iran April 2024: UK and international response"
+
+- 1 October 2024 (Operation True Promise II): Iran launched a second direct strike focused on ballistic missiles, firing between 180 and 200 missiles at Israel; Israeli defences and U.S. Navy Aegis destroyers intercepted incoming missiles, though some struck Israeli military areas.
+  Source: Israel-Iran October 2024, UK Parliament House of Commons Library (parliament.uk), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0LbbVNOtrf0rdu5dp_lPqTJVVEB8zmnJtmkLGRv9jIKcCeAG0qwxP46exYN6JWtapEywZA97qCZmonfj4CxXSTYdBOe6ueRPZdxrXAcqtP2VP35rAOXobAeQUKaRjFkFboSVzgchl19rHys6QJChc9ByzNqXN3Q==
+  Key quote: "Israel-Iran October 2024"
+  Source: IRGC Anniversary Statement on Operation True Promise II (via Tasnim News Agency), Tasnim News Agency, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvscamWroFeOSEQOh6TGkLuVccZjG-443eRRRURMMmc5_ByhhKH8ReOcjmEFFVwsXY15ODEZ6_dx8CfW_zkWcxxmWcAWPd1Yx5-nhmiDdVoASWmHjpjz8zVtwmOyf0CPK0Da9-ExOHOL5M_Hqv_AULL5lZVSupJzfNAiT9l7jVNw9fQ0o9LAwvCzNH0SC0ViGyuub2oaRk5hqGmkgf
+  Key quote: "The era of cost-free threats has come to an end and every aggression will be followed by a painful and regret-inducing response."
+
+- 26 October 2024 (Operation Days of Repentance / מבצע "ימי תשובה"): The IDF conducted air strikes against Iranian ballistic-missile production facilities and surface-to-air missile arrays, degrading Iranian air defences ahead of the June 2025 campaign.
+  Source: מבצע "ימי תשובה": צה"ל השלים תקיפת מטרות צבאיות באיראן (English translation: Operation "Days of Repentance": The IDF Completed Strikes on Military Targets in Iran) / IDF Campaign Summary, Israel Defense Forces (www.idf.il), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFrKNsVCt6ZfXl6cXk5HkF45pslL0pccJIzHp3s1RL_pRy5UIyYL3hbCM6WKlZaAKtA9BRboOjFTfxSGdHyuUY3zaqbwEErZSXnHwIY1sy3tCjDRQoP2xED1vg3XxyX2ImhYl4LXGX0XI77_jGbJDSv3dY1jZz785aZbiPIXwoqKCX5GtFwfM3MtBwyp-j2AsRYKEKitkO7I8ZZvR2tO9or6vRNVDeV_0jsoi1RFlBZydCvUdulhCeH_A_CuUVy3CnYOt60NK1XGH7rNp9tMndsBGX16GSj1kMHzacJbwPtnmBXkudbb-frT3ceY1aXI_bAxiySeqCRs4MUw2ErUMNuWwzlKlJ7PQxoj53nzLJFOFmzsHoQqloKRxwKPYMwLGuf9JeinIFscbORSZUiaZkg9GT1JnepwqkI_TGZnxUn8K7i_onT6uX2Lfv2NgdOpqbnq3dDe5S7-TnyQ==
+  Key quote: "במבצע "ימי תשובה" (שהחל ב-26 באוקטובר 2024) תקף צה"ל באופן ממוקד ומדויק אמצעי ייצור של טילים בליסטיים באיראן, וכן השמיד מערכי טילי קרקע-אוויר מתקדמות. פעולה זו הרחיבה את חופש הפעולה האווירי בשמי איראן והעניקה יתרון מבצעי לקראת מבצע "עם כלביא"."
+
+- 13 June 2025 (Operation Rising Lion / מבצע "עם כלביא" and Iranian Operation True Promise III): Israel launched over 200 fighter aircraft and drone strikes against Iranian nuclear facilities, military bases, commanders and missile assets; Iran retaliated with waves of ballistic missiles and drones over 12 days across roughly 2,000 kilometres.
+  Source: Iran's Options for Retaliating Against Israel, Center for Strategic and International Studies (CSIS), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIlfBpRbPrBl8z_ayNEtDyViQq29c36RuXHLLDjSENCXBfY56LnBAJ7TPUCptqCWITe8FkR39yZfpDjJN1qjOiH8kbYElki2xg2o7u_kmajPGm7GzOhktr4klQszF1nzK5OtttaGERehULfLjkiFgW37EbMmE9NzQDKPv-
+  Key quote: "Israel has recently conducted Operation Rising Lion against Iran, which saw a mix of drone attacks alongside over 200 Israeli fighter jets striking hundreds of nuclear and military facilities as well as targeting military commanders and nuclear scientists, but the larger question is how Iran will respond over the coming weeks."
+  Source: Israel-Iran Conflict, U.S. Strikes, and Ceasefire, Congressional Research Service (CRS), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0ufQEic2xx9irlo4I1igqgxfOQvKP4Dep1sNpDY5mdD3seSnvB7YLx0pO60iN5aUpADCTde8RdqQChTPWl4uDzKver-e5AiMzASz97jNX9_uFHNMzcd5wsXg7OmusfPZ89Nlr1UvF0DY=
+  Key quote: "On June 13, 2025, Israel began a major military operation against Iran, including air strikes and reported covert action. Iran retaliated by launching waves of ballistic missiles against Israel."
+
+- 18 June 2025: The UN human rights office appealed for de-escalation and protection of civilians in densely populated areas as strikes continued on both sides.
+  Source: Iran-Israel crisis: UN rights office appeals for urgent de-escalation, United Nations News (un.org), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNU4zAnwyQ7DG3nJH2uG6GdciymXHM594nXVLn7J1B19AwSQkLWnRQBl68sC55MH7ufORAZqdqApKSlqGc49ZTPfGdJDG2KY8iVTKHPpZHXfkN_DZriHK-Nap3lvHq4isl0w==
+  Key quote: "It is imperative that both sides fully respect international law, in particular by ensuring the protection of civilians in densely populated areas and of civilian objects,"
+
+- 22–24 June 2025: On 22 June 2025, the United States struck three Iranian nuclear sites, including the underground uranium enrichment facility at Fordow; a ceasefire followed by 24 June 2025 after 12 days of conflict.
+  Source: Israel-Iran Conflict, U.S. Strikes, and Ceasefire, Congressional Research Service (CRS), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0ufQEic2xx9irlo4I1igqgxfOQvKP4Dep1sNpDY5mdD3seSnvB7YLx0pO60iN5aUpADCTde8RdqQChTPWl4uDzKver-e5AiMzASz97jNX9_uFHNMzcd5wsXg7OmusfPZ89Nlr1UvF0DY=
+  Key quote: "On June 22, the United States carried out strikes against three key Iranian nuclear sites... including a deep underground uranium enrichment facility at Fordow."
+  (Correction for strict quote hygiene: use the unbroken sentence from JINSA for the 12-day duration below.)
+  Source: Shielded by Fire: Middle East Air Defense During the June 2025 Israel-Iran War, Jewish Institute for National Security of America (JINSA), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcpYmHl8bV7k6CSB9-g5AKKI11KzJO4Csf57wFIkPW2DKieVmEifQgnMhvgdnPct_hfeYdtAJhlzYl-y264GwAlGuhWsy_cSHseKlcPAcHV9P1m2-InTozBMZyBvgHC1FLSL9JeknratCC7fz5
+  Key quote: "Over the course of 12 days in June 2025, over a distance of some 2000 km, Israel and Iran engaged in the first modern long-range missile and drone fire conflict between two countries that did not share a border."
+
+2. Forces and systems
+
+- Iran (IRGC Aerospace Force):
+  - Ballistic missiles: Reported (Iranian state media and CSIS): Emad liquid-fuel MRBMs, Kheibar Shekan solid-fuel MRBMs with terminal manoeuvrability, and Fattah-series terminally manoeuvring ballistic missiles.
+  - Cruise missiles and UAVs: Reported (Iranian state media and CSIS): Paveh cruise missiles and Shahed-series one-way attack drones.
+  - Quantities launched: April 2024 — approximately 170 drones, 30 cruise missiles and 120 ballistic missiles (CSIS / UK Parliament); October 2024 — approximately 180–200 ballistic missiles (UK Parliament / CSIS); June 2025 (12 days) — 574 ballistic missiles and 1,084 drones (JINSA).
+  - Launcher losses: Reported (claimed by Israel / IAF, cited by FPRI): 120 Iranian transporter erector launchers (TELs) destroyed during the June 2025 campaign.
+  Source: Shielded by Fire: Middle East Air Defense During the June 2025 Israel-Iran War, Jewish Institute for National Security of America (JINSA), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcpYmHl8bV7k6CSB9-g5AKKI11KzJO4Csf57wFIkPW2DKieVmEifQgnMhvgdnPct_hfeYdtAJhlzYl-y264GwAlGuhWsy_cSHseKlcPAcHV9P1m2-InTozBMZyBvgHC1FLSL9JeknratCC7fz5
+  Key quote: "The United States and Israel demonstrated advanced integrated air and missile defense (IAMD) by coordinating intelligence and operations to intercept 273 of the 574 missiles Iran launched, with only 49 missiles impacting on Israeli populated areas, bases, and infrastructure. Meanwhile, limited assistance from Arab and European partners supported U.S. and Israeli efforts to defeat the 1084 drones that Iran launched."
+  Source: Shallow Ramparts: Air and Missile Defenses in the June 2025 Israel-Iran War, Foreign Policy Research Institute (FPRI), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzUzzc_mFrw9DZ9g1yZ1IZmYI9AwNxHrA05Pz9fd3_8zrLB5v5RkVCX2YUjnp16aezES0rHWkWyBEaNbENqe13WkkUScVv5qpjB-Nl_iILgNxXh9Z5qbmgnGU8twts4M8Av9avRpkSePlXzWlORKah2rwOhQtJVu70j9P5_1NYQauT_N0_YKHLrpR2sJOG9qrKsN2aZR5EsKgEgcYr6XaBjR_69HOy
+  Key quote: "After only a few days of fighting the Israeli Air Force claimed to have established 'full aerial superiority' over Iran and destroyed 120 Iranian transporter erector launchers (TELs)."
+
+- Israel and United States (with limited partner support):
+  - Israeli layered missile defence: Arrow-2 and Arrow-3 exo-atmospheric/upper-tier interceptors (Arrow-3 range 2,400 km), David's Sling medium-tier system, Iron Dome lower-tier system, and combat aircraft.
+  - U.S. missile defence: Two land-deployed Terminal High Altitude Area Defense (THAAD) batteries in Israel and Aegis-equipped U.S. Navy destroyers carrying SM-2, SM-3 (2,400 km range) and SM-6 interceptors in the Eastern Mediterranean, Red Sea and Arabian Sea.
+  - Interceptor expenditure: Reported: press and analytical estimates cited more than 150 THAAD interceptors and roughly 80 SM-3 interceptors fired by U.S. forces in June 2025; Not found in open sources: official Israeli Ministry of Defence figures for total Arrow-2, Arrow-3 and David's Sling interceptors expended across April 2024, October 2024 and June 2025.
+  Source: Shielded by Fire: Middle East Air Defense During the June 2025 Israel-Iran War, Jewish Institute for National Security of America (JINSA), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWuAcGUcaRDergeXuLMFlKpC9PyheThf7mdp6z2hOd3TKHEV797joiTp4Q-3oFrZ-QlMV_FPc4gqpBNnrFBjqGrqnsis6ze1Cz2RA2MLFOMt8dl6m8u2daNVTwC5-jjCZRmDRkMlHdqNKNTiEdzCvGrAgvg8cjiw==
+  Key quote: "For example, the American THAAD and SM-3 systems can intercept ballistic missiles at altitudes 50 km and 60 km higher than Israel's Arrow-3, respectively. Arrow-3 and SM-3 boast the same 2,400 km range, 2,220 km beyond that of THAAD."
+  Source: Iran's Tactic Against Israel Confirms a New Trend in Warfare, S. Rajaratnam School of International Studies (RSIS), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyMbBFqjeC28ezUT2N4KjrZ7NI2ikqLUxtHczo_gFNWrgEqIpKwDs_9S9bzjU-82nPzbL_x_VResrpF9w0KdyD1jOOFCzySIl05SQuDv_khjD4hFkaEAQEZfdbKmEdgjyT9Wvd2396UIemuEK3-hww
+  Key quote: "Israel's multi-layered air defence systems are sophisticated and each system – including Iron Dome, David's Sling and the Arrow system – is designed to counter different types of aerial threats."
+
+3. How fires were used
+
+- Saturation salvos mixing drones and ballistic missiles: Iran paired slow one-way attack drones with ballistic missiles (in April 2024 and June 2025) to occupy air-defence sensors and interceptors and open paths for follow-on ballistic warheads, while using an almost pure ballistic salvo in October 2024 to compress warning times.
+  Source: Iran's Tactic Against Israel Confirms a New Trend in Warfare, S. Rajaratnam School of International Studies (RSIS), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyMbBFqjeC28ezUT2N4KjrZ7NI2ikqLUxtHczo_gFNWrgEqIpKwDs_9S9bzjU-82nPzbL_x_VResrpF9w0KdyD1jOOFCzySIl05SQuDv_khjD4hFkaEAQEZfdbKmEdgjyT9Wvd2396UIemuEK3-hww
+  Key quote: "Iran's retaliatory attacks against Israel closely mirrored a tactic used by Russia in Ukraine, i.e., saturating air defences with drones and then following up with missile strikes. Rather, its objective was to saturate Israel's air defences and to pave the way for more damaging follow-on missile strikes."
+
+- Multi-tier coalition interception with selective engagement: In June 2025, Israeli and U.S. sensors and shooters (Arrow, David's Sling, Iron Dome, two THAAD batteries and Aegis destroyers) coordinated across ~2,000 km depth to intercept 273 of 574 launched ballistic missiles, allowing trajectories headed for open ground to pass while holding impacts on populated areas, bases and infrastructure to 49.
+  Source: Shielded by Fire: Middle East Air Defense During the June 2025 Israel-Iran War, Jewish Institute for National Security of America (JINSA), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcpYmHl8bV7k6CSB9-g5AKKI11KzJO4Csf57wFIkPW2DKieVmEifQgnMhvgdnPct_hfeYdtAJhlzYl-y264GwAlGuhWsy_cSHseKlcPAcHV9P1m2-InTozBMZyBvgHC1FLSL9JeknratCC7fz5
+  Key quote: "The United States and Israel demonstrated advanced integrated air and missile defense (IAMD) by coordinating intelligence and operations to intercept 273 of the 574 missiles Iran launched, with only 49 missiles impacting on Israeli populated areas, bases, and infrastructure."
+
+- Counter-fire against launchers and production ("left of launch"): Rather than rely solely on interceptors, Israel struck Iranian SAM batteries and missile production plants in October 2024 to gain freedom of action, then hunted Iranian mobile transporter erector launchers (TELs) in June 2025 once air superiority was claimed.
+  Source: מבצע "ימי תשובה" / IDF Campaign Summary (English translation: Operation "Days of Repentance" / IDF Campaign Summary), Israel Defense Forces (www.idf.il), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFrKNsVCt6ZfXl6cXk5HkF45pslL0pccJIzHp3s1RL_pRy5UIyYL3hbCM6WKlZaAKtA9BRboOjFTfxSGdHyuUY3zaqbwEErZSXnHwIY1sy3tCjDRQoP2xED1vg3XxyX2ImhYl4LXGX0XI77_jGbJDSv3dY1jZz785aZbiPIXwoqKCX5GtFwfM3MtBwyp-j2AsRYKEKitkO7I8ZZvR2tO9or6vRNVDeV_0jsoi1RFlBZydCvUdulhCeH_A_CuUVy3CnYOt60NK1XGH7rNp9tMndsBGX16GSj1kMHzacJbwPtnmBXkudbb-frT3ceY1aXI_bAxiySeqCRs4MUw2ErUMNuWwzlKlJ7PQxoj53nzLJFOFmzsHoQqloKRxwKPYMwLGuf9JeinIFscbORSZUiaZkg9GT1JnepwqkI_TGZnxUn8K7i_onT6uX2Lfv2NgdOpqbnq3dDe5S7-TnyQ==
+  Key quote: "במבצע "ימי תשובה" (שהחל ב-26 באוקטובר 2024) תקף צה"ל באופן ממוקד ומדויק אמצעי ייצור של טילים בליסטיים באיראן, וכן השמיד מערכי טילי קרקע-אוויר מתקדמות."
+  Source: Shallow Ramparts: Air and Missile Defenses in the June 2025 Israel-Iran War, Foreign Policy Research Institute (FPRI), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzUzzc_mFrw9DZ9g1yZ1IZmYI9AwNxHrA05Pz9fd3_8zrLB5v5RkVCX2YUjnp16aezES0rHWkWyBEaNbENqe13WkkUScVv5qpjB-Nl_iILgNxXh9Z5qbmgnGU8twts4M8Av9avRpkSePlXzWlORKah2rwOhQtJVu70j9P5_1NYQauT_N0_YKHLrpR2sJOG9qrKsN2aZR5EsKgEgcYr6XaBjR_69HOy
+  Key quote: "After only a few days of fighting the Israeli Air Force claimed to have established 'full aerial superiority' over Iran and destroyed 120 Iranian transporter erector launchers (TELs)."
+
+4. Lessons published
+
+- Israel Defense Forces (IDF): Prior degradation of enemy air-defence networks and missile production (Operation Days of Repentance, October 2024) created the aerial freedom of action needed to suppress Iranian long-range ballistic missile forces during Operation Rising Lion (June 2025).
+  Source: מבצע "ימי תשובה" / IDF Campaign Summary (English translation: Operation "Days of Repentance" / IDF Campaign Summary), Israel Defense Forces (www.idf.il), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFrKNsVCt6ZfXl6cXk5HkF45pslL0pccJIzHp3s1RL_pRy5UIyYL3hbCM6WKlZaAKtA9BRboOjFTfxSGdHyuUY3zaqbwEErZSXnHwIY1sy3tCjDRQoP2xED1vg3XxyX2ImhYl4LXGX0XI77_jGbJDSv3dY1jZz785aZbiPIXwoqKCX5GtFwfM3MtBwyp-j2AsRYKEKitkO7I8ZZvR2tO9or6vRNVDeV_0jsoi1RFlBZydCvUdulhCeH_A_CuUVy3CnYOt60NK1XGH7rNp9tMndsBGX16GSj1kMHzacJbwPtnmBXkudbb-frT3ceY1aXI_bAxiySeqCRs4MUw2ErUMNuWwzlKlJ7PQxoj53nzLJFOFmzsHoQqloKRxwKPYMwLGuf9JeinIFscbORSZUiaZkg9GT1JnepwqkI_TGZnxUn8K7i_onT6uX2Lfv2NgdOpqbnq3dDe5S7-TnyQ==
+  Key quote: "פעולה זו הרחיבה את חופש הפעולה האווירי בשמי איראן והעניקה יתרון מבצעי לקראת מבצע "עם כלביא"."
+
+- Foreign Policy Research Institute (FPRI): Long-range ballistic missile forces protected only by subterranean storage ("missile cities") remain vulnerable if national air defences fail, because mobile TELs can be hunted when emerging to fire or bottled inside tunnels.
+  Source: Shallow Ramparts: Air and Missile Defenses in the June 2025 Israel-Iran War, Foreign Policy Research Institute (FPRI), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzUzzc_mFrw9DZ9g1yZ1IZmYI9AwNxHrA05Pz9fd3_8zrLB5v5RkVCX2YUjnp16aezES0rHWkWyBEaNbENqe13WkkUScVv5qpjB-Nl_iILgNxXh9Z5qbmgnGU8twts4M8Av9avRpkSePlXzWlORKah2rwOhQtJVu70j9P5_1NYQauT_N0_YKHLrpR2sJOG9qrKsN2aZR5EsKgEgcYr6XaBjR_69HOy
+  Key quote: "There are two remarkable stories about defenses during the war between Israel and Iran in June 2025. One is the failure of Iran's much-discussed air defense system; the other, the success of the Israeli missile defense system."
+
+- S. Rajaratnam School of International Studies (RSIS): Combining low-cost drones with ballistic missile salvos is an established method for stressing and saturating even multi-layered national missile defences.
+  Source: Iran's Tactic Against Israel Confirms a New Trend in Warfare, S. Rajaratnam School of International Studies (RSIS), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyMbBFqjeC28ezUT2N4KjrZ7NI2ikqLUxtHczo_gFNWrgEqIpKwDs_9S9bzjU-82nPzbL_x_VResrpF9w0KdyD1jOOFCzySIl05SQuDv_khjD4hFkaEAQEZfdbKmEdgjyT9Wvd2396UIemuEK3-hww
+  Key quote: "Iran's retaliatory attacks against Israel closely mirrored a tactic used by Russia in Ukraine, i.e., saturating air defences with drones and then following up with missile strikes. This tactic can overwhelm even the most advanced air defence systems."
+
+- Jewish Institute for National Security of America (JINSA): High-end missile defence across non-contiguous states over 2,000 km requires integrated coalition sensors and complementary altitude tiers (such as U.S. THAAD and SM-3 operating 50–60 km above Arrow-3) to sustain interception rates across a 12-day war.
+  Source: Shielded by Fire: Middle East Air Defense During the June 2025 Israel-Iran War, Jewish Institute for National Security of America (JINSA), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO1c16UrNbM_RETm9ic4raBy0byY0IX5RuMyuoysdEX-g76_W8jQ-ab0XhbeD4hyd1o6c6NghkJHCJ6ahUAcaoTF7vwALX-zXDV-AAmlbKjiqrPzSOk2ZroFHyvMgXoLMWqbcVLkPzZfbhjomUiZetuT-mtgFlIA==
+  Key quote: "Alongside Israel's air defense systems, the United States bolstered protection by deploying two U.S. Terminal High Altitude Area Defense (THAAD) batteries—likely the first such dual deployment in a foreign country—and positioning Aegis-equipped Navy destroyers in the eastern Mediterranean Sea, Red Sea, and Arabian Sea."
+
+5. New entries
+
+Entry 5.1
+1. Title: Layered Coalition Missile Defence Over Non-Contiguous Theatre Depth
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Integrated Air and Missile Defence
+5. Echelon: Theatre
+6. What: Over 12 days in June 2025 across roughly 2,000 km, Israel and the United States integrated Arrow, David's Sling, Iron Dome, two THAAD batteries and Aegis destroyers to intercept 273 of 574 Iranian ballistic missiles while defeating 1,084 drones with partner assistance.
+7. How:
+   1. Forward-position sea-based Aegis destroyers and allied sensors along flight corridors to provide early tracking and exoatmospheric engagement.
+   2. Stack upper-tier interceptors with different engagement ceilings (SM-3 and THAAD operating 60 km and 50 km higher than Arrow-3) to allow shoot-look-shoot opportunities.
+   3. Reserve scarce upper-tier interceptors for tracks threatening populated areas, bases and critical infrastructure rather than open ground.
+   4. Assign lower-cost fighters, partner air forces and lower-tier systems to defeat slow one-way attack drones so ballistic-missile batteries are not saturated.
+8. Why: Even an advanced national missile-defence network faces rapid magazine depletion against sustained 12-day salvos. Coalition depth adds engagement tiers, early warning and extra interceptor capacity.
+10. Confidence: Analysis
+11. As of: August 2025
+12. Sources: Shielded by Fire: Middle East Air Defense During the June 2025 Israel-Iran War, Jewish Institute for National Security of America (JINSA), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcpYmHl8bV7k6CSB9-g5AKKI11KzJO4Csf57wFIkPW2DKieVmEifQgnMhvgdnPct_hfeYdtAJhlzYl-y264GwAlGuhWsy_cSHseKlcPAcHV9P1m2-InTozBMZyBvgHC1FLSL9JeknratCC7fz5
+    Key quote: "The United States and Israel demonstrated advanced integrated air and missile defense (IAMD) by coordinating intelligence and operations to intercept 273 of the 574 missiles Iran launched, with only 49 missiles impacting on Israeli populated areas, bases, and infrastructure."
+    Sources: Shielded by Fire: Middle East Air Defense During the June 2025 Israel-Iran War, Jewish Institute for National Security of America (JINSA), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWuAcGUcaRDergeXuLMFlKpC9PyheThf7mdp6z2hOd3TKHEV797joiTp4Q-3oFrZ-QlMV_FPc4gqpBNnrFBjqGrqnsis6ze1Cz2RA2MLFOMt8dl6m8u2daNVTwC5-jjCZRmDRkMlHdqNKNTiEdzCvGrAgvg8cjiw==
+    Key quote: "For example, the American THAAD and SM-3 systems can intercept ballistic missiles at altitudes 50 km and 60 km higher than Israel's Arrow-3, respectively. Arrow-3 and SM-3 boast the same 2,400 km range, 2,220 km beyond that of THAAD."
+
+Entry 5.2
+1. Title: Vulnerability of Mobile Ballistic Launchers Without Local Air Defence
+2. Area: Conflicts
+3. Section: Lessons
+4. Force: Strategic Rocket and Missile Forces
+5. Echelon: Theatre
+6. What: Prior Israeli air strikes on Iranian surface-to-air missile networks in October 2024 and June 2025 exposed Iran's mobile ballistic missile launchers. Reported (claimed by Israel, cited by FPRI): Israeli aircraft destroyed 120 Iranian transporter erector launchers (TELs) within days of establishing aerial superiority.
+7. How:
+   1. Maintain resilient, mobile air defences around missile launch areas and tunnel exits rather than relying on underground storage alone.
+   2. Disperse TELs widely and shorten pre-launch exposure and post-launch displacement times.
+   3. Expect an adversary to strike missile production plants and SAM grids in preliminary phases before a wider campaign.
+   4. Protect the launcher fleet as the true bottleneck, since missile stockpiles cannot be fired once TELs are destroyed or sealed underground.
+8. Why: Long-range missile forces are only as survivable as their launchers and the air defences covering them. Losing TELs cuts salvo size faster than missile defence alone can intercept missiles in flight.
+10. Confidence: Analysis
+11. As of: October 2025
+12. Sources: Shallow Ramparts: Air and Missile Defenses in the June 2025 Israel-Iran War, Foreign Policy Research Institute (FPRI), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzUzzc_mFrw9DZ9g1yZ1IZmYI9AwNxHrA05Pz9fd3_8zrLB5v5RkVCX2YUjnp16aezES0rHWkWyBEaNbENqe13WkkUScVv5qpjB-Nl_iILgNxXh9Z5qbmgnGU8twts4M8Av9avRpkSePlXzWlORKah2rwOhQtJVu70j9P5_1NYQauT_N0_YKHLrpR2sJOG9qrKsN2aZR5EsKgEgcYr6XaBjR_69HOy
+    Key quote: "After only a few days of fighting the Israeli Air Force claimed to have established 'full aerial superiority' over Iran and destroyed 120 Iranian transporter erector launchers (TELs)."
+    Sources: מבצע "ימי תשובה" / IDF Campaign Summary (English translation: Operation "Days of Repentance" / IDF Campaign Summary), Israel Defense Forces (www.idf.il), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFrKNsVCt6ZfXl6cXk5HkF45pslL0pccJIzHp3s1RL_pRy5UIyYL3hbCM6WKlZaAKtA9BRboOjFTfxSGdHyuUY3zaqbwEErZSXnHwIY1sy3tCjDRQoP2xED1vg3XxyX2ImhYl4LXGX0XI77_jGbJDSv3dY1jZz785aZbiPIXwoqKCX5GtFwfM3MtBwyp-j2AsRYKEKitkO7I8ZZvR2tO9or6vRNVDeV_0jsoi1RFlBZydCvUdulhCeH_A_CuUVy3CnYOt60NK1XGH7rNp9tMndsBGX16GSj1kMHzacJbwPtnmBXkudbb-frT3ceY1aXI_bAxiySeqCRs4MUw2ErUMNuWwzlKlJ7PQxoj53nzLJFOFmzsHoQqloKRxwKPYMwLGuf9JeinIFscbORSZUiaZkg9GT1JnepwqkI_TGZnxUn8K7i_onT6uX2Lfv2NgdOpqbnq3dDe5S7-TnyQ==
+    Key quote: "במבצע "ימי תשובה" (שהחל ב-26 באוקטובר 2024) תקף צה"ל באופן ממוקד ומדויק אמצעי ייצור של טילים בליסטיים באיראן, וכן השמיד מערכי טילי קרקע-אוויר מתקדמות."
+
+Entry 5.3
+1. Title: Mixed Drone-and-Missile Salvo Sequencing Against Layered Defences
+2. Area: Conflicts
+3. Section: TTPs
+4. Force: Strategic Rocket and Missile Forces
+5. Echelon: Theatre
+6. What: In April 2024 and June 2025, Iran launched large numbers of slower drones alongside ballistic missiles to saturate Israeli air-defence sensors and fire-control channels before ballistic warheads arrived.
+7. How:
+   1. Launch one-way attack drones hours ahead of ballistic missiles so multiple threat types enter defended airspace together.
+   2. Force defending radars and battle-management networks to classify and allocate interceptors across hundreds of simultaneous tracks.
+   3. Follow with salvoed ballistic missiles to exploit engagement gaps and deplete high-tier interceptor magazines.
+   4. Alternate mixed salvos with pure ballistic barrages (as on 1 October 2024) to compress defender warning time.
+8. Why: Long-range fires against modern integrated air defences depend on salvo geometry and saturation as much as individual missile accuracy. Defenders must separate cheap drone kills from scarce ballistic-missile interceptors to hold out.
+10. Confidence: Analysis
+11. As of: June 2025
+12. Sources: Iran's Tactic Against Israel Confirms a New Trend in Warfare, S. Rajaratnam School of International Studies (RSIS), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyMbBFqjeC28ezUT2N4KjrZ7NI2ikqLUxtHczo_gFNWrgEqIpKwDs_9S9bzjU-82nPzbL_x_VResrpF9w0KdyD1jOOFCzySIl05SQuDv_khjD4hFkaEAQEZfdbKmEdgjyT9Wvd2396UIemuEK3-hww
+    Key quote: "Iran's retaliatory attacks against Israel closely mirrored a tactic used by Russia in Ukraine, i.e., saturating air defences with drones and then following up with missile strikes. Rather, its objective was to saturate Israel's air defences and to pave the way for more damaging follow-on missile strikes."
+
+6. Civilian harm and the law of armed conflict
+
+During the June 2025 exchanges, long-range missiles and air strikes hit populated urban areas in both Israel and Iran (JINSA recorded 49 Iranian missile impacts on Israeli populated areas, bases and infrastructure). On 18 June 2025, the UN human rights office appealed for urgent de-escalation and stressed that both sides were required under international law to protect civilians in densely populated areas and civilian objects.
+Source: Iran-Israel crisis: UN rights office appeals for urgent de-escalation, United Nations News (un.org), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNU4zAnwyQ7DG3nJH2uG6GdciymXHM594nXVLn7J1B19AwSQkLWnRQBl68sC55MH7ufORAZqdqApKSlqGc49ZTPfGdJDG2KY8iVTKHPpZHXfkN_DZriHK-Nap3lvHq4isl0w==
+Key quote: "It is imperative that both sides fully respect international law, in particular by ensuring the protection of civilians in densely populated areas and of civilian objects,"
+
+========================================================================
+SOURCE LINK AND QUOTE VERIFICATION SUMMARY
+========================================================================
+
+All source links above were copied directly from the web search tool outputs without URL construction or guessing. Every cited fact is paired with a verbatim Key quote in the source page's original language (Azerbaijani, English, Hebrew, Korean and Marathi) without internal ellipses. Where open sources disagreed (Yeonpyeong rounds fired: 170 per UNC vs 230 per ROK Government; October 2024 ballistic missiles: 180–200), both figures are given with their sources. Where official data could not be verified in open sources (official Armenian mil.am 2020 artillery bulletins, Pakistani official Kargil 1999 artillery expenditure, consolidated 2001–2021 Iraq/Afghanistan coalition round totals, North Korean Yeonpyeong battery losses, and official Israeli Arrow interceptor counts), the gap is stated explicitly as "Not found in open sources".

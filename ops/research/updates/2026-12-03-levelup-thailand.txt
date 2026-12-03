@@ -1,0 +1,288 @@
+TASK A: LEVEL-UP
+
+Below are 8 new entries for Thailand's Royal Thai Army, bringing the reference from 24 to 32 entries. All 8 entries fall within the six areas with the fewest existing entries (Loitering Munitions and Armed Drones, Ammunition and Effects, Target Acquisition, Digital Fires and Targeting, Counter-Fire and Force Protection, and Sustainment) and include two Training entries and two Lessons entries.
+
+---
+
+ENTRY 1
+
+1. Title: Attack, Kamikaze and Bomb-Dropping Drones in Army Cadet and NCO Training
+2. Area: Loitering Munitions and Armed Drones
+3. Section: Training
+4. Force: Royal Thai Army (Chulachomklao Royal Military Academy, Army NCO School and UAV units)
+5. Echelon: Company
+6. What: By early 2026, the Royal Thai Army integrated reconnaissance, attack, kamikaze and bomb-dropping drones into officer cadet and non-commissioned officer field training. Drone employment is taught alongside infantry leadership and Ranger-course tasks rather than kept solely inside aviation units.
+7. How:
+   1. During the Army Chief's February 2026 inspection of NCO cadets and officer-cadet Ranger course training in Prachuap Khiri Khan, training station 3 covered military drones across three roles: reconnaissance, attack and bomb-dropping.
+   2. In March 2026, the annual field training exercise for Chulachomklao Royal Military Academy cadets included a dedicated second-phase live demonstration by an Unmanned Aerial Vehicle unit using kamikaze drones and bomb-dropping attack drones against ground targets.
+   3. Not found in open sources: exact syllabus hours, drone model numbers issued to cadet companies, or live-munitions safety distances used during these schoolhouse drills.
+8. Why: Teaching tactical strike and bomb-dropping drones to junior leaders prepares infantry and fire-support officers to employ and coordinate small armed drones at company and platoon level. It reflects the army's rapid institutionalisation of small-drone fires after the 2025 Cambodian border fighting.
+9. Compare with the US: Like the US Army's incorporation of small unmanned aircraft and lethal payload training into infantry and officer basic courses from 2024–2026, Thailand now introduces kamikaze and munition-dropping drones during initial officer and NCO training.
+10. Confidence: Confirmed
+11. As of: March 2026
+12. Sources:
+    - ผบ.ทบ. ตรวจเยี่ยมการฝึกนักเรียนนายสิบทหารบกและหลักสูตร จู่โจม (นักเรียนนายร้อย) จ.ประจวบคีรีขันธ์ เสริมสร้างผู้นำหน่วยและกำลังพลพร้อมปฏิบัติภารกิจในทุกมิติ (Army Chief Inspects Army NCO Cadet and Officer-Cadet Ranger Course Training in Prachuap Khiri Khan, Strengthening Unit Leaders and Personnel for All-Dimension Missions), Royal Thai Army (rta.mi.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd2grSXPXXWiTcov9-s3uV8qvQKJoQ0BANnP_N9hWRU5RUctc5AAZm7VZ-MfnhfEARjEdJDe5vmekiX8Zz9qHeZgmf_WrM4JnfqfVskjs=
+      Key quote: "– จุดที่ 3 สถานีอากาศยานไร้คนขับ การใช้งานโดรนทางทหารทั้งแบบตรวจการณ์ โดรนโจมตี และโดรนทิ้งระเบิด"
+    - สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี ทอดพระเนตรการฝึกภาคสนามของนักเรียนนายร้อย ประจำปีการศึกษา 2568 (HRH Princess Maha Chakri Sirindhorn Observes Field Training of Royal Military Academy Cadets for Academic Year 2025), Royal Thai Army (rta.mi.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2P7JeRUTk5zj8SCQ60brdWLH4PKMef7UfbuwOH8pu0gbJkhqOYS55QaDdsisu7aVmjOLBHe2GS-E04mL0I9bB1s3_1zSDjdger5ohPw4=
+      Key quote: "ช่วงที่ 2 เป็นการสาธิต ใช้โดรนโจมตีเป้าหมาย ได้แก่ โดรนพลีชีพ และโดรนโจมตีทิ้งระเบิด ของหน่วยอากาศยานไร้คนขับ"
+
+---
+
+ENTRY 2
+
+1. Title: Tactical Bomb-Dropping Drones in the 2025 Border Fighting and Drone-Swarm Study
+2. Area: Loitering Munitions and Armed Drones
+3. Section: Lessons
+4. Force: Royal Thai Army
+5. Echelon: Battalion
+6. What: During the July 2025 Cambodian border clashes, Thailand released footage of drones bombing military targets while Royal Thai Army infantry suffered casualties from opposing bomb-dropping drones. Thai Army educational materials subsequently linked these combat lessons to Russia–Ukraine first-person-view (FPV) drone and swarm-warfare studies.
+7. How:
+   1. On 24 July 2025, Thailand released combat video showing drones dropping bombs on Cambodian military targets during border fighting.
+   2. Reported: Regional defence press stated that the Royal Thai Army footage showed domestically built armed drones dropping M261 and M472 mortar bombs onto Cambodian military positions and weapons depots.
+   3. Official Royal Thai Army records from December 2026 confirmed that Thai infantry also took casualties from enemy bomb-dropping drones during the 2025 border unrest, including a sergeant of the 3rd Infantry Battalion, 13th Infantry Regiment wounded by bomb-dropping drone shrapnel at Chong Sai Taku, Buriram.
+   4. Royal Thai Army doctrinal briefs explain that tactical strike drones allow forces to hit ground targets with small missiles or bombs without risking soldiers or manned aircraft, and cite the Russia–Ukraine war as the primary case study for FPV drones, reconnaissance, strike systems and artificial-intelligence-assisted target detection.
+8. Why: The 2025 clashes proved that small munition-dropping drones are now routine indirect-fire assets on both sides of a regional border conflict. Thai Army planners treat FPV, bomb-dropping and swarm concepts as an enduring layer below tube artillery and fixed-wing air support.
+9. Compare with the US: Whereas the US Army focuses primarily on standardised loitering munitions such as Switchblade and launched effects, Thailand paired improvised mortar-dropping drones in 2025 border combat with parallel study of Ukrainian FPV and swarm tactics.
+10. Confidence: Confirmed
+11. As of: December 2026
+12. Sources:
+    - EP.17 Tactical Drone and Regulatory Measure, Royal Thai Army (rta.mi.th), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH40YEIapofFYwaA94zFdvm61nLfnehqemZhoruwHJpjH4Qw2X3jrakjUF2ynnXWH9i7lKI9nUtZlBQT9BHvzWfmhSLh-HS4aZ6IVyTBIE=
+      Key quote: "การโจมตีเป้าหมาย (Strike Capability) นอกจากการสอดแนมแล้วโดรนบางรุ่นยังถูกพัฒนาให้สามารถโจมตีเป้าหมายทางยุทธวิธีได้ด้วยอาวุธที่ติดตั้ง เช่น ขีปนาวุธขนาดเล็กหรือระเบิด ซึ่งสามารถโจมตีเป้าหมายได้อย่างแม่นยำ โดรนเหล่านี้ช่วยให้กองทัพสามารถปฏิบัติการโจมตีศัตรูได้โดยไม่ต้องเสี่ยงทหารหรือเครื่องบินรบ"
+    - Ep.35 Drone Swarms จากโดรนหลายลำ สู่ “ฝูงบินอัจฉริยะ” และอนาคตของสงครามอัตโนมัติ (Ep.35 Drone Swarms: From Multiple Drones to "Intelligent Swarms" and the Future of Autonomous Warfare), Royal Thai Army (rta.mi.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlaMz0OT9WJF0Xd9j_hGgogC9CfsaQWEHKQUtiPO_xH_J_Z1jeVriZIJKFNv-4lwTi7JPc2oH6wOyw3hfcKuuNOmyTR9Ev1u5hXJY1ajM=
+      Key quote: "สงครามรัสเซีย–ยูเครน ถือเป็นกรณีศึกษาสำคัญของบทบาทโดรนในสงครามร่วมสมัย โดยมีการใช้ทั้ง FPV UAV ระบบลาดตระเวน ระบบโจมตี และการนำ AI มาใช้สนับสนุนการตรวจจับและการระบุเป้าหมาย"
+    - มูลนิธิชัยพัฒนา เชิญสิ่งของพระราชทานมอบแก่ครอบครัวทหารที่ได้รับบาดเจ็บ จากเหตุการณ์ความไม่สงบบริเวณชายแดนไทย-กัมพูชา เมื่อปี 2568 (Chaipattana Foundation Presents Royal Gifts to Families of Soldiers Injured in the 2025 Thai-Cambodian Border Unrest), Royal Thai Army (rta.mi.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRDP8KNKxn7NXaHCK5io8XC04e0tM0mznEf-HfmObofGAUAYkLW0t3VbZhSsLETe_35u82dT4nTkOaVeb_WjecpqbVf9xzyBM1YLFLvg8=
+      Key quote: "โดยสิบเอก ภาณุพงษ์ แสนภิชัย สังกัดกองพันทหารราบที่ 3 กรมทหารราบที่ 13 ได้รับบาดเจ็บสาหัส จากสะเก็ดระเบิดจากอากาศยานไร้คนขับ ประเภทโดรนทิ้งระเบิด บริเวณพื้นที่ช่องสายตะกู อำเภอบ้านกรวด จังหวัดบุรีรัมย์"
+    - Video shows Thai drones dropping bombs at Thailand-Cambodia border, CNN, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqHqd8oX6WgA5UuDAC2I04xndNs5udGn6p_URzST2IrU2mv3ZQRK4HYlCbDXDolk6ewx7UCagxLfC2Xkbbz9NLlsAFphPRZQHuXpxc-zy0FfUiXtp2AVIJ9F_FsDiLAvOAuB6MGEUTVpJzsTNA5xL7OY7Gq9ZM9vZf03HZ3cfZ0V8yhPVUD_FLoCU=
+      Key quote: "Thailand releases video of drones bombing military targets in Cambodia, as the border conflict between the nations stretches into another day."
+    - Thailand Unleashes Armed Drones on Cambodia: Border Conflict Escalates with Precision Airstrikes, Defence Security Asia, 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFemNvnKICWJWO6n6VDGp6GsWP65Ppg4dbRZixJ3BxoibHlZ6rHovvvO5-U0vnSZHB2e_CtzZIDmzWc-R93_RYrM6Um7N2yge138Lhc1cj8nHD54PME6hHO0WszrYlKYrOHJXHGd-KHsI6F1NzHMO3Ukpb6uj4U3YgJJy55SIoHB7P5eK_fz1F0YjLw9mztf3ms3LLSod6oieLkq8_0zbXr5XNs1e9nVUuZPVFo8aFokYO6mCuKTyO4Ig==
+      Key quote: "In a significant show of air-ground integration, the Royal Thai Army released combat footage showing domestically-built armed drones dropping M261 and M472 mortar bombs directly onto Cambodian military positions and weapons depots, underscoring the growing role of unmanned aerial systems in Thailand's evolving doctrine."
+
+---
+
+ENTRY 3
+
+1. Title: 155mm DPICM Cluster Munitions: The 2011 Preah Vihear Precedent and Legal Stance
+2. Area: Ammunition and Effects
+3. Section: Lessons
+4. Force: Royal Thai Army (Field Artillery)
+5. Echelon: Regiment
+6. What: Thailand is not a state party to the 2008 Convention on Cluster Munitions and last used 155mm Dual-Purpose Improved Conventional Munitions (DPICM) during the February 2011 border clashes with Cambodia. The episode produced international scrutiny and shaped how Thailand frames submunition artillery use.
+7. How:
+   1. During the February 2011 border dispute near Preah Vihear, on-site investigations by the Cluster Munition Coalition and Norwegian People's Aid concluded that Thai forces fired DPICM artillery shells.
+   2. On 5 April 2011, Thailand's Permanent Representative to the United Nations in Geneva confirmed DPICM use to the Cluster Munition Coalition.
+   3. In an 8 April 2011 press release, Thailand's Ministry of Foreign Affairs maintained a terminological distinction, stating that Thailand had used Dual Purpose Improved Conventional Munitions rather than cluster munitions.
+   4. Thailand has not ratified the Convention on Cluster Munitions; Human Rights Watch noted in July 2025 that Thailand had not used cluster munitions since February 2011 and renewed calls on both Thailand and Cambodia to ratify the treaty.
+8. Why: Firing DPICM in a populated or contested border zone gives area-suppression effects against dispersed rocket launchers and infantry, but carries diplomatic cost and leaves unexploded submunitions on disputed ground. The 2011 precedent explains why Thailand did not publicly repeat DPICM employment during the 2025 border clashes.
+9. Compare with the US: Like the United States, Thailand is not a party to the 2008 Convention on Cluster Munitions and retains legal freedom to hold and employ 155mm DPICM shells.
+10. Confidence: Confirmed
+11. As of: July 2025
+12. Sources:
+    - Press Release: Thailand refutes CMC's claim on its use of cluster bombs, Ministry of Foreign Affairs, Kingdom of Thailand (mfa.go.th), 2011, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-e0dKPOtn0WxhRtpkaB9W-Z60EMe_JspA0NwL_xINKfttDlFogINAQDXzv6kLgF7kg_4DsMDnYq5iHJp3EJ9eUGh54qeZFefKRX6W53oyvrZK6H9g7qFHG2wkm8xvIGkRLYly1Cz610aN04Vv72feE5eRetPQv0HV3zDR_J6jSnD_3Gc18KIdk0mFqxk=
+      Key quote: "The Permanent Representative had informed the CMC that Thailand had used “Dual Purpose Improved Conventional Munitions” (DPICM), not “cluster munitions” as erroneously reported by CMC."
+    - Thailand Accused of Cluster Munitions Use, Arms Control Association (armscontrol.org), 2011, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfDxvycIjVovZAT8XLZr_uN0xHnpFtc5yYGFAgcOwOAnYe9jVTWC3uaoBx9LvevJAZ6f0BsgY7bFJ1HSR9DzJKeabUlZhBoqdU6TYfvMcmiN4PHYU59XdSISI6AKSbuHZVV1T5puyUCQNBHGn0Kz6p3lKmFbsa1T7BL9DmVDdDXyvr9w==
+      Key quote: "The Cluster Munition Coalition and Norwegian People's Aid have conducted on-site investigations and concluded that Thai forces fired dual-purpose improved conventional munitions (DPICM). The coalition says the Thai ambassador to the United Nations in Geneva confirmed this finding in an April 5 private meeting."
+    - Thailand/Cambodia: Protect Civilians Amid Border Clashes, Human Rights Watch (hrw.org), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnhcwIyUol1WDfItRHDl-ZewF3n2NDgHy8HIyKBdimlvDhho8-N16xBGuIB2az-7WfQHoNy4nhJ6lR_B_OD1b0Y2aWtV_yCWKDo2dGt2BLY_poj3H-c_iQkj3WifUhexcSftcv_SAuBSdfOQvaxRwWy9e72ClMT7Y2BCWKb0LqwwIr7JAgqSg9XEXezmgQjpB8
+      Key quote: "Thailand last used cluster munitions during a border dispute with Cambodia in February 2011. Human Rights Watch urged Thailand and Cambodia not to use cluster munitions and to ratify the Convention on Cluster Munitions, which currently has 111 states parties."
+
+---
+
+ENTRY 4
+
+1. Title: From Artillery Division to Army Aviation: Searcher Mk II, Hermes 450 and D-Eyes UAVs
+2. Area: Target Acquisition
+3. Section: Forces
+4. Force: Royal Thai Army (Artillery Division, 21st Aviation Battalion and Office of Military Research and Development)
+5. Echelon: Battalion
+6. What: The Royal Thai Army first introduced Israeli reconnaissance UAVs inside its Artillery Division in the 1990s before centralising medium-altitude surveillance UAVs into two flight companies under Army Aviation in 2016. Parallel domestic UAV research with the Defence Technology Institute (DTI) produced the D-EYES family to reduce foreign dependence.
+7. How:
+   1. In 1996, the Royal Thai Army began procuring Searcher Mk I UAVs from Israel specifically for the Artillery Division, bringing the type into operational service in 1998.
+   2. On 19 February 2010, the 21st Aviation Battalion received one Searcher Mk II small tactical reconnaissance UAV system.
+   3. In 2016, the Army Aviation Center established two UAV flight companies under its Fixed-Wing Aviation Battalion (21st Aviation Battalion), receiving Searcher Mk II and one Hermes 450 medium-altitude long-endurance UAV system on 15 November 2016.
+   4. DTI showcased three domestic UAV systems—D-EYES 01, D-EYES 02 and D-EYES 03—in 2019; Reported: the Royal Thai Army's Office of Military Research and Development and DTI subsequently pursued the medium-sized D-Eyes 04 UAV project by November 2021.
+8. Why: Moving medium UAVs from the Artillery Division to dedicated Army Aviation companies pooled scarce airframes, ground stations and maintenance crews while still supporting theatre and corps-level reconnaissance and target acquisition. Domestic D-EYES development aims to supplement imported Israeli systems over time.
+9. Compare with the US: Like the US Army placing MQ-1C Gray Eagle companies under Combat Aviation Brigades rather than inside artillery regiments, Thailand shifted its medium reconnaissance UAVs from the Artillery Division into dedicated Army Aviation companies.
+10. Confidence: Confirmed
+11. As of: April 2025
+12. Sources:
+    - การใช้งานอากาศยานไร้คนขับ (UAV) ของกองทัพบก (Use of Unmanned Aerial Vehicles (UAVs) by the Royal Thai Army), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxC9T9avp1LqTJ29HRS4H46aVZ-m_C6GgvOeJOCk0jNoXJGdAFhp28fbkmc7EakKrKfgq-TRaYSEnlm9zcjYBTnoX3-chXYxbZvl6tv7A=
+      Key quote: "พ.ศ. 2539 เริ่มจัดหา UAV สำหรับกองพลทหารปืนใหญ่ โดยรับมอบรุ่น Searcher MARK I จากอิสราเอล และเริ่มใช้งานจริงใน พ.ศ. 2541"
+    - การใช้งานอากาศยานไร้คนขับ (UAV) ของกองทัพบก (Use of Unmanned Aerial Vehicles (UAVs) by the Royal Thai Army), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKSv2A0l7lNIfyMXvh5r8qfwkA_XKcdB83-lbuDL7_sBcZzEq2BqhTzANagCwVC-LFEMEB0-fUd6tX4YKh8wacdCZPRXSL91EvKkqJhEQ=
+      Key quote: "พ.ศ. 2559 จัดตั้งกองร้อยบินระบบ UAV 2 กองร้อย ภายใต้กองพันบินปีกติดลำตัว ศูนย์การบินทหารบก พร้อมรับ UAV รุ่น Searcher MK II และ Hermes 450 เข้าประจำการ"
+    - ประวัติการจัดตั้งหน่วย - กองพันบินที่ 21 - กองทัพบก (Unit Establishment History - 21st Aviation Battalion - Royal Thai Army), Royal Thai Army (rta.mi.th), undated, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ6n-X2Osasi1qDKibqIN6kQbxduIuV3ZkzsdKZY0qX0_0eLPuQWGEpd9_ojNEItaawaOViLw54EVl4bwNoRxNB2spCUzbqaQYR_a95y5Qs67_76VPH1yOpVpxKNpp9g==
+      Key quote: "๑๙ ก.พ. ๒๕๕๓ รับเครื่องบินตรวจการณ์ขนาดเล็กควบคุมระยะไกลโดยไม่ใช้นักบิน (UAV) Searcher MK II จำนวน ๑ ระบบ"
+    - สทป. จัดแสดงผลงานวิจัยและพัฒนาอากาศยานไร้คนขับ(UAV) DTI - Defence Industry and Innovation 2019 (DTI Showcases Unmanned Aerial Vehicle (UAV) Research and Development at DTI - Defence Industry and Innovation 2019), Defence Technology Institute (dti.or.th), 2019, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrM8rc6R4u_LJQAfRddc1jo7QtixTRkG9E7nbFGsLn-Q41NqROP0FSqlHgg49C4bVj_AxopIVnCUQa-OzfMG63C5iVu4XbSt0lext98KdNh2chYs1TZzhjEHYDzDcatpkJpDLG6UrdRON6CtctmfHPNQ==
+      Key quote: "ภายในงานจัดแสดงผลงานวิจัยและพัฒนาอากาศยานไร้คนขับ (UAV) 3 ระบบ ได้แก่ D-EYES 01, D-EYES 02, D-EYES 03 และผลงานวิจัยและพัฒนาต่าง ๆ ของ สทป."
+    - Royal Thai Army developping D-Eyes 04 MALE UAV, Army Recognition, 2021, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGesq0li_MOywLGyl5faOjFQ_6SucFjxDRkKl6QsaND6FHAMfS83I2rMVrz4If5gCijos7Xf0VaK4dOBycymXSHMOIruCgjAmSTxnDCuqZed7ySdHuPhe9cmX5pFva2hoYV6_dL5pjn7CdVh69lNtgCE03FKHtVJNf4nKRcOmAaCfxKavscUl7XOBEPYewUKghmww7mgDapH4nRYYPiYfiVsXblC5-lenUGtxH1J7hg2HV6tP-LxZXlYFp5D5-CS0A=
+      Key quote: "As reported by Defense Studies, images and information were released on November 3, showing the D-eyes 04 medium-sized unmanned aerial vehicle system research and development project carried on jointly between the Office of Military Research and Development of the Royal Thai Army, and the National Defense Technology Institute of Thailand that is part of the Royal Thai Army News, No.3, November 3, 2021."
+
+---
+
+ENTRY 5
+
+1. Title: Counter-Battery Radars: From US AN/TPQ-36 Firefinder to Chinese Norinco RA3
+2. Area: Target Acquisition
+3. Section: Equipment
+4. Force: Royal Thai Army (Artillery Division)
+5. Echelon: Brigade
+6. What: Thailand built its early counter-battery radar capability on US-designed AN/TPQ-36 Firefinder radars acquired in the 1980s, then turned to China's Norinco RA3 active electronically scanned array (AESA) artillery-locating radar in 2016. Open sources do not confirm any acquisition of modern US AN/TPQ-53 or Israeli EL/M-2084 weapon-locating radars.
+7. How:
+   1. SIPRI arms-transfer records document a 1982 Thai order for 9 AN/TPQ-36 tracking radars delivered in 1984–85.
+   2. Historical Firefinder programme records confirm operational deployment of the AN/TPQ-36 with the Royal Thai Army.
+   3. Reported: In August 2016, Thailand's Ministry of Defence confirmed receipt of the Chinese Norinco RA3 Artillery Locating and Fire Correction Radar, observed at the Artillery Brigade Camp in Mueang Lopburi District.
+   4. Reported: The Norinco RA3 AESA radar is designed to locate hostile artillery, rocket and surface-to-surface missile launchers immediately after firing and to adjust friendly counter-battery fire.
+   5. Not found in open sources: exact current serviceability of legacy AN/TPQ-36 radars, total number of RA3 radars in Royal Thai Army service, or whether RA3 radars link digitally into Thailand's Western- and Israeli-origin fire-direction systems.
+8. Why: Relying on a small, mixed counter-battery radar fleet constrains persistent 360-degree coverage across long borders against mobile multiple-rocket launchers. Integrating a Chinese weapon-locating radar with Israeli- and French-origin artillery systems also creates data-integration friction.
+9. Compare with the US: Whereas US Army division and brigade target acquisition batteries field networked AN/TPQ-50 and AN/TPQ-53 radars tied directly into AFATDS, Thailand transitioned from 1980s AN/TPQ-36 sets to Chinese Norinco RA3 radars with no open-source evidence of full digital fire-control integration.
+10. Confidence: Reported
+11. As of: December 2026
+12. Sources:
+    - Arms, Transparency and Security in South-East Asia (SIPRI Research Report No. 13), Stockholm International Peace Research Institute (SIPRI), 1997, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDLKSh_B7E4KU-Z2VQjSW-pJLds76NowZKZ3cKMMYnDVabmRh80jfciBjVTwVlZzgKSXHKzI1nC_cYaM2xbQ9OZ2vaXtL-d4K5Il3XQebsdxIhXHiqWY7cX4QeHnggj4dCG7Ko9XY9h6XvzhsCjWWPlWKEe1Nc
+      Key quote: "AN/TPQ-36 | Tracking radar | 1982 | 1984–85 | (9) | S: UK"
+    - A Silver Anniversary Fire Finder History, InfoAge Science and History Museums, 2002, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7UWQTdzm1JiqXPPqeCN-ug3zGwLtCRW5nRcLrK_tiER6ud6n5zRoFMb3w3nI2ldp9McHBNAkdEUKAjnrzy0cvkuQ1IirYR4OPFsqblyNIpcdJCUkUJhGlv9tyRLoWn6HOymR6r4nQ-2bosHlxpq2KUFkxxzP9YYxP-uZFAOZGExatWhamN5RnayXePtFK-jtFIegENHrK
+      Key quote: "The TPQ-36 has seen action in Granada, Panama, Somalia Thailand (with the Thai Army) and in Desert Storm."
+    - Thailand confirms receipt of new Chinese RA3 anti-artillery radar, Defence Blog, 2016, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx85DsBQhNgWVla6nxCuVHJG-HwV1ICesvNnN9iffrqh51HWereUya-NNJnEwYnC9eLymasreOyYxP4_6nLt5ZYp6sj-WwPM7FEaC1UF_sxXP2YsIBwz-dPMYkPBZNc8Gw3o8TZE7x0386VT0oBhzv4rjCMEYjmkeNbBwtyrDeAAEdVaigm341O2tpBL5rIV4=
+      Key quote: "The Thailand Ministry of Defence has confirmed that it is receiving new RA3 Artillery Locating and Fire Correction Radar, developed by China North Industries Corporation (officially abbreviated as Norinco). The new RA3 anti-artillery radar by Norinco was spotted during official visit at Artillery Brigade Camp in Mueang Lopburi District."
+
+---
+
+ENTRY 6
+
+1. Title: Automated Fire Direction and Forward Observer Simulators in Army Schools
+2. Area: Digital Fires and Targeting
+3. Section: Training
+4. Force: Royal Thai Army (Signal Department, Army Training Command, Artillery Center and Ordnance Department)
+5. Echelon: Battalion
+6. What: Across 2025 and 2026, the Royal Thai Army expanded schoolhouse digital-fires training by sourcing automated fire-direction systems and forward observer simulators through its Signal Department while maintaining 105mm towed-gun simulators through its Ordnance Department. This division separates networked sensor-to-shooter trainers from mechanical gun-crew trainers.
+7. How:
+   1. On 18 March 2025 and again on 2 September 2026, the Technical Division of the Signal Department issued technical-information solicitations for Forward Observer training simulators (including a Phase 2 communications-line procurement) to support the Army Training Command.
+   2. On 27 August 2025, the Signal Department issued a separate technical solicitation for an automated artillery fire-direction system supporting the Artillery Center at Lopburi.
+   3. On 16 January 2026, the Technical Division of the Ordnance Department solicited technical details for maintenance of 105mm towed-artillery training simulators.
+   4. Thailand's Defence Technology Institute has long framed computerised fire control as necessary because the higher tempo of modern combat requires faster and more accurate indirect-fire support.
+   5. Not found in open sources: exact software vendor, number of simulator classrooms installed, or whether the Signal Department's automated fire-direction system is standardised across all artillery battalions.
+8. Why: Routing observer simulators and automated fire-direction training aids through the Signal Department treats fire support as a communications and data-processing network rather than purely a gunnery craft. Simulators also let crews practise rapid digital calls for fire without expending live ammunition.
+9. Compare with the US: Similar to the US Army's Call for Fire Trainer (CFFT) and Fire Support Combined Arms Tactical Trainer (FSCATT) at Fort Sill, Thailand pairs forward observer simulators with automated fire-direction training systems, though Thailand splits acquisition between its Signal and Ordnance departments.
+10. Confidence: Confirmed
+11. As of: September 2026
+12. Sources:
+    - ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทางเทคนิค สายสื่อสาร เครื่องช่วยฝึกสำหรับผู้ตรวจการณ์หน้า ระยะที่ 2 สนับสนุน กรมยุทธศึกษาทหารบก (Announcement of the Technical Division, Signal Department, Inviting Technical Information for Communications-Line Forward Observer Training Aids Phase 2 Supporting the Army Training Command), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4etFd_Rrxg6HverI1NPM7aomUdK3ojvbDKnlfAu0kj4NGrqgnxHq8oJm_XQJLSiSnPIwXW8h5RkYJNS90B94ajyoyYfee3i0Y7zh8MF8=
+      Key quote: "ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทางเทคนิค สายสื่อสาร เครื่องช่วยฝึกสำหรับผู้ตรวจการณ์หน้า ระยะที่ 2 สนับสนุน กรมยุทธศึกษาทหารบก"
+    - ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทางเทคนิค โครงการจัดหาระบบอำนวยการยิงปืนใหญ่อัตโนมัติ สนับสนุน ศูนย์การทหารปืนใหญ่ (Announcement of the Technical Division, Signal Department, Inviting Technical Information for the Automated Artillery Fire-Direction System Procurement Project Supporting the Artillery Center), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4VWt8HRNWa_KkobFPKv3tULW4wUmnZZzIVQ4FnM3pIM1KGZg2vQtM5pevCfMAFJdUpROYeN8YcKc6g-1RZwP4BQv7CfgKrkubq722n9Q=
+      Key quote: "ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทางเทคนิค โครงการจัดหาระบบอำนวยการยิงปืนใหญ่อัตโนมัติ สนับสนุน ศูนย์การทหารปืนใหญ่"
+    - ประกาศกองวิทยาการ กรมสรรพาวุธทหารบก ขอเชิญชวนเสนอข้อมูลรายละเอียดประกอบการจ้างซ่อม สาย สพ. ของ สพ.ทบ. ของ การจ้างซ่อมปรนนิบัติบำรุงเครื่องช่วยฝึกปืนใหญ่ลากจูงขนาด 105 มม. (Announcement of the Technical Division, Ordnance Department, Inviting Technical Details for Ordnance-Line Maintenance of 105mm Towed Artillery Training Simulators), Royal Thai Army (rta.mi.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjUxv1r3UmcvFiZYCJijvEpO4IlWg2LDZTHTorcDefdvij3AgZnXXW_7ZB1hI6hbDuxRrr_I_ORYf4J_Y-T8ENLGK4wTwo32T9Kfm62bw=
+      Key quote: "ประกาศกองวิทยาการ กรมสรรพาวุธทหารบก ขอเชิญชวนเสนอข้อมูลรายละเอียดประกอบการจ้างซ่อม สาย สพ. ของ สพ.ทบ. ของ การจ้างซ่อมปรนนิบัติบำรุงเครื่องช่วยฝึกปืนใหญ่ลากจูงขนาด 105 มม."
+    - ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทางเทคนิค รายการเครื่องช่วยฝึกสำหรับผู้ตรวจการณ์หน้า สนับสนุน กรมยุทธศึกษาทหารบก (Announcement of the Technical Division, Signal Department, Inviting Technical Information for Forward Observer Training Aids Supporting the Army Training Command), Royal Thai Army (rta.mi.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjnO_gjOUV-apQeAEjbbRBIFv84suOW121t4-cPcqTPjXy8fH3PEF92-paNbvbSAOf4MCCqPWrtT9fzPFkgthCfbcINjBkEoKIgVx0OF7x9LTAH2vsGTKl9urL1saoulynZrBPenaac7O664C44VCneqITGRThWjMrpuiXqwjWpYFTxaJLe3bm_RbFxFixAs_fYMpgQq9sTiQ8ZZB9WlEvimOzaDYRriKDfbSkogMNy6zFBGdIM9TKLCrTs1TxOcdFuC1whlfoiVPx8x00ZYj0m-2ThdmNznVbdPf84NCVg80o-WCiVNs=
+      Key quote: "ประกาศกองวิทยาการ กรมการทหารสื่อสาร เชิญชวนให้ส่งข้อมูลทางเทคนิค รายการเครื่องช่วยฝึกสำหรับผู้ตรวจการณ์หน้า สนับสนุน กรมยุทธศึกษาทหารบก"
+    - เทคโนโลยีระบบอำนวยการยิงปืนใหญ่ (Fire Control System) (Artillery Fire Control System Technology), Defence Technology Institute (dti.or.th), 2014, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7qKids_R_hTqlfPNz7S1NDe-O6Y-MFQfUo-HqbCHVd-w9vUKWuqojCOE8X1SdewnDH6fgKMdSxqOQWJ5BHsivMjE53eFI723O4ziiNhB8_uu5ggRRxcRb4gT5UqJqTjBA3rUpSfEgJ1_DgF4gmUU90ytfqt9j6w==
+      Key quote: "ในการสงครามยุคใหม่นั้น จังหวะการรบ (Tempo) นั้นยิ่งเร็วกว่าเดิมมากทำให้การสนับสนุนด้วยการยิงของปืนใหญ่นั้นต้องกระทำอย่างรวดเร็วและแม่นยำยิ่งกว่าเดิม."
+
+---
+
+ENTRY 7
+
+1. Title: Layered Army Air Defence and Domestic AI Anti-Drone Turrets
+2. Area: Counter-Fire and Force Protection
+3. Section: Equipment
+4. Force: Royal Thai Army (Air Defence Command and Army Research and Development partners)
+5. Echelon: Division
+6. What: The Royal Thai Army protects ground formations through a layered air-defence inventory under its Air Defence Command and is adding a domestically developed, artificial-intelligence-guided Anti-Drone Turret for hard-kill counter-UAS defence. This pairs legacy gun and missile air defence with lower-cost automated kinetic protection against small drones.
+7. How:
+   1. Official Royal Thai Army equipment listings under Air Defense include VL-MICA surface-to-air missiles, Starstreak and Igla-S short-range missiles, Oerlikon GDF guns with Skyguard fire control, Bofors L-70 anti-aircraft guns and M163A1 Vulcan systems, supported by Ordnance Department spare-parts sustainment such as the January 2025 VL-MICA parts solicitation.
+   2. The Air Defence Command (นปอ.) marked its anniversary in March 2026 under an explicit mandate from the Army Chief to modernise air-defence systems across all army missions.
+   3. Royal Thai Army counter-UAS guidance published in April 2025 defines military counter-drone equipment as combining electronic jamming tools and physical hard-kill weapons to protect combat units from small attack drones.
+   4. In September 2026, the Government Public Relations Department reported that Kasetsart University, the Royal Thai Army and Thai private industry were jointly developing an Anti-Drone Turret applying automated control, image processing and artificial intelligence to detect and track aerial targets.
+   5. Reported: Live-fire test footage in August 2026 showed the turret firing 12.7mm live ammunition at an aerial drone-towed target in both vehicle-mounted (mobile) and fixed (stationary) configurations.
+8. Why: Expensive surface-to-air missiles such as VL-MICA and Starstreak cannot economically intercept large numbers of cheap reconnaissance and FPV drones. Automated 12.7mm kinetic turrets fill the low-cost hard-kill gap alongside electronic jammers to protect artillery batteries, command posts and border outposts.
+9. Compare with the US: Whereas the US Army pairs M-SHORAD Strykers and Coyote interceptor drones with M-LIDS counter-UAS systems, Thailand combines a mixed European and Russian short-to-medium-range air-defence fleet with a domestic university-and-army 12.7mm AI turret programme.
+10. Confidence: Confirmed
+11. As of: September 2026
+12. Sources:
+    - ARTILLERY And AIR DEFENSE, Royal Thai Army (rta.mi.th), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFri3P9_INAt8uvJos2mn_d46to1vDrzHdq8syy1urL09LUKfdIDuDecJD5vFLAhjKdJtak-1SXNXFQBtCNQCFk-BL_WZ0PPyXKyTIK1l9jdtFq5ZDeVo7GOwH0tG2BZmmT3w==
+      Key quote: "AIR DEFENSE BOFOS L-70 M163 A1 IGLA - S STAR STREAK Vl - Mica Oerlikon GDF & Sky Guard System."
+    - ประกาศกองวิทยาการ กรมสรรพาวุธทหารบก ขอเชิญชวนเสนอข้อมูลทางเทคนิค สิ่งอุปกรณ์ชิ้นส่วนซ่อมสายสรรพาวุธ ของ VL-MICA (Announcement of the Technical Division, Ordnance Department, Inviting Technical Information for Ordnance-Line Spare Parts for VL-MICA), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX4IOp4csWu-FIO7DmVh2RMwye7EC7ZFIs2Pmj2Txh7CDNxWYesqduP0AEMoDOxSG-R7xgWXSJQiv5zbJvETxQcTmKLV3bbQGM8--FMk8=
+      Key quote: "ประกาศกองวิทยาการ กรมสรรพาวุธทหารบก ขอเชิญชวนเสนอข้อมูลทางเทคนิค สิ่งอุปกรณ์ชิ้นส่วนซ่อมสายสรรพาวุธ ของ VL-MICA"
+    - ระบบต่อต้านอากาศยานไร้คนขับ หรือ Counter- Unmanned Aircraft Systems (C-UAS) - กองทัพบก (Counter-Unmanned Aircraft Systems (C-UAS) - Royal Thai Army), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6wSFsx-Tq6ld95_U63rDnuXxgiWFCseol8RFKL1YlJjrM1uLgBbdCNtpiugaRRZrQeGUE0Klo8LaevE-EXJYn1oe46O4TqWL0pYhTJ9k=
+      Key quote: "ใช้เป็นยุทโธปกรณ์ต่อต้านระบบอากาศยานไร้คนขับทางทหาร เพื่อเพิ่มขีดความสามารถในการป้องกันและต่อต้านอากาศยานไร้คนขับขนาดเล็กที่อาจถูกนำมาใช้ในการโจมตีหน่วยรบ โดยใช้เครื่องมือในการป้องกันและต่อต้านชนิดต่างๆ ซึ่งอาจประกอบด้วย เครื่องมือรบกวนสัญญาณ หรือ อาวุธทำลายทางกายภาพ เป็นต้น"
+    - ผบ.ทบ. ประธานในพิธีวันสถาปนา นปอ. ครบรอบปีที่ 34 มุ่งพัฒนาระบบป้องกันภัยทางอากาศให้ทันสมัย รองรับทุกภารกิจของกองทัพ (Army Chief Presides Over 34th Anniversary of the Air Defence Command, Aiming to Modernise Air Defence Systems for All Army Missions), Royal Thai Army (rta.mi.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL7p7BIq-SJYIeOKcnHBQo4TCgrk-zHwV1W_A2OTRl0JPiUI9jEjSRbsJHWw7kZMAQGaozZer4tRDIKWf6v6s9ggdKl4VpJLpDXDYfpVg=
+      Key quote: "ณ หน่วยบัญชาการป้องกันภัยทางอากาศกองทัพบก (นปอ.) พลเอก พนา แคล้วปลอดทุกข์ ผู้บัญชาการทหารบก เป็นประธานในพิธีวันคล้ายวันสถาปนา นปอ. ครบรอบปีที่ 33"
+    - "ระบบต่อต้านโดรนอัจฉริยะ" ยกระดับเทคโนโลยีป้องกันประเทศด้วยฝีมือคนไทย ("Smart Anti-Drone System" Elevates Defence Technology Made by Thai Hands), Government Public Relations Department (prd.go.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDUt0Mwn2QGig01lnRRCXtj5wCzfb5v0XswU5Mb_k83xut6sDvIPc4jzQSSsu-1lll6qOHfvFH-h_yc56fGRvff3eEU7FwkvOWKTSMbp4HqBcwClfa5XEnV2b_nVEnHrx4WT_nfFIwBjiJTKwjGw-LmgWf2Y5C8A==
+      Key quote: "มหาวิทยาลัยเกษตรศาสตร์ ร่วมกับ กองทัพบกไทย และภาคเอกชน จึงได้ร่วมมือกันวิจัยและพัฒนาระบบต่อต้านโดรนฝีมือคนไทย เพื่อยกระดับความมั่นคงและมุ่งสู่การพึ่งพาตนเองอย่างยั่งยืน ในโครงการวิจัยและพัฒนา “ป้อมปืนต่อต้านอากาศยานไร้คนขับ” หรือ Anti-Drone Turret ซึ่งเป็นส่วนหนึ่งของการพัฒนาเทคโนโลยีต่อต้านโดรน (Anti-Drone) ของไทย โดยมุ่งใช้ความรู้ด้านวิศวกรรม ระบบควบคุมอัตโนมัติ การประมวลผลภาพ และเทคโนโลยีปัญญาประดิษฐ์ มาประยุกต์ใช้กับระบบตรวจจับและติดตามเป้าหมายทางอากาศ"
+    - โครงการวิจัยและพัฒนาป้อมปืนต่อต้านอากาศยานไร้คนขับ (Anti-Drone Turret Research and Development Project), YouTube, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDPnE4XxdU5Qhf01G_eUcCewLLeqzXDA772sdZDichFDG4GbEtsbsU5bGw2PKfYzhZLGIZlOm-s01OMn2UQVg8pDfzB69EsZMx7eAZkSRDl3vb870UcOAHBbWfaVp5VnCo
+      Key quote: "การยิงทดสอบในครั้งนี้ เป็นการยิงด้วยกระสุนจริงจากปืนกล ขนาด 12.7 มม. ต่อเป้าหมายทางอากาศ (โดรนลากลูกโป่ง) เพื่อตรวจสอบการทำงานของโปรแกรมควบคุมและสั่งการป้อมปืนที่นักวิจัยพัฒนาขึ้นทั้ง 2 รูปแบบ ได้แก่ 1. ป้อมปืนบนยานยนต์ (แบบ Mobile) 2. ป้อมปืนภาคพื้น (แบบ Stationary)"
+
+---
+
+ENTRY 8
+
+1. Title: Post-Clash Contingency Replenishment, Ammunition Depots and Domestic Munitions Supply
+2. Area: Sustainment
+3. Section: Forces
+4. Force: Royal Thai Army (Ordnance Department and Post Engineer Department) and Ministry of Defence (Weapon Production Center and Military Explosives Factory)
+5. Echelon: Theatre
+6. What: Following the 2025 border clashes, Thailand combined central contingency funding with domestic weapons maintenance, propellant manufacturing and ammunition-depot safety upgrades to restore artillery and mortar readiness. Sustainment relies on state-run facilities in Lopburi and Nakhon Sawan alongside emergency national budget releases.
+7. How:
+   1. On 19 December 2025, the Ordnance Department's Technical Division solicited technical data for 105mm steel artillery cartridge cases with primer assemblies and igniter tubes to sustain legacy light howitzer ammunition supply.
+   2. On 15 March 2026, Deputy Defence Minister Lt Gen Adul Boonthamcharoen inspected the Weapon Production Center (ศอว.ศอพท.) in Lopburi, reviewing 120mm mortar overhaul projects and programmes to convert towed 155mm howitzers onto wheeled platforms for border operations.
+   3. On 16 May 2026, the Defence Permanent Secretary inspected the Military Explosives Factory in Phayuha Khiri, Nakhon Sawan, focused on developing international-standard explosives and propellant production for long-term self-reliance.
+   4. On 15 July 2026, the Assistant Army Commander inspected both the Weapon Production Center and Ammunition Depot No. 2 (คลังแสงที่ 2) in Khao Phra Ngam, Lopburi, where the Ordnance Department and Post Engineer Department are upgrading ammunition-storage safety standards.
+   5. Reported: On 22 September 2026 (reported 2 October 2026), Thailand approved a 3.5-billion-baht central contingency allocation for border defence to replenish expended equipment, repair damaged weapons and build supplies for future operations.
+8. Why: High expenditure of artillery shells, mortar bombs and spare parts during border fighting strains peacetime procurement budgets and depot stocks. Pairing emergency contingency funds with local mortar overhaul, propellant factories and safer Lopburi depots shortens recovery cycles after combat.
+9. Compare with the US: Whereas the US Army sustains fires through multi-year industrial-base supplemental appropriations and continental ammunition plants, Thailand relies on ad hoc central contingency releases combined with smaller Ministry of Defence factories in Lopburi and Nakhon Sawan.
+10. Confidence: Confirmed
+11. As of: October 2026
+12. Sources:
+    - ประกาศกองวิทยาการ กรมสรรพาวุธทหารบก ขอเชิญชวนเสนอข้อมูลทางเทคนิค สาย สพ. ของ สพ.ทบ. ของ ปลอกกระสุนปืนใหญ่ ขนาด 105 มิลลิเมตร ชนิดปลอกเหล็กพร้อมขบวนท้ายกระสุนและหลอดดินทวีเพลิง (Announcement of the Technical Division, Ordnance Department, Inviting Technical Information for 105mm Steel Artillery Cartridge Cases with Primer Assemblies and Igniter Tubes), Royal Thai Army (rta.mi.th), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtjsg17nZ2Jdr2T0pxRmDM6rRK2H718fAkr_5UJhEqIDrkW-PiyeEaj4Nn8V6Y8kPynnZB_1BVBMfnOCmu2RLHBCHOTvJjmmB7-ZcpGZA=
+      Key quote: "ของ ปลอกกระสุนปืนใหญ่ ขนาด 105 มิลลิเมตร ชนิดปลอกเหล็กพร้อมขบวนท้ายกระสุนและหลอดดินทวีเพลิง"
+    - “บิ๊กดุลย์“ ตรวจโรงงานผลิตกระสุน -ปืน กลาโหม การซ่อมบำรุง ค.120 ม.ม. -พัฒนาปืนใหญ่ 155 ม.ม. ให้เป็นล้อยาง ไว้ใช้งานชายแดน เช็คสายการผลิต อาวุธยุทโธปกรณ์ให้กับกองทัพ ย้ำพึ่งพาตนเองให้มากที่สุด ("Big Dul" Inspects Ministry of Defence Ammunition and Gun Factory, 120mm Mortar Maintenance, and Wheeled 155mm Howitzer Development for Border Use), Government Public Relations Department (prd.go.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhRgST6AvEF3HFt2UOOrO9H50o2jnlQBMtgbds4l6tJiBmw5l0hTOxaz6xEduLf6BSE3hWzXnkRgJhxTXDNreQsiewggXqef9h7-2Yac0b2LAXRp1FwFlZj6RxtdIQzK9X2PYoiZrMxrSWZMhM1EBV6MU=
+      Key quote: "โดยตรวจเยี่ยมโครงการซ่อมบำรุงเครื่องยิงลูกระเบิด ขนาด 120 ม.ม. โครงการปรับปรุงพัฒนาปืนใหญ่ขนาด 155 ม.ม. ให้เป็นล้อยาง เพื่อความเหมาะสมกับการใช้งานจริงตามแนวชายแดนให้แก่กองทัพไทย และสายการผลิตปืนเล็กยาวขนาดต่าง ๆ ที่ผลิตโดยศูนย์อำนวยการสร้างอาวุธฯ พร้อมทั้งได้ทดสอบการยิงปืนเล็กยาวขนาดต่าง ๆ ด้วยตนเอง ณ สนามยิงปืนทดสอบของหน่วย"
+    - “ปลัดกลาโหม”ตรวจโรงงานวัตถุระเบิดทหาร เช็คความพร้อมศักยภาพ การผลิตกระสุน กระสุน-ระเบิด พร้อม ติดตามงานวิจัย–พัฒนาการผลิต พัฒนา ศักยภาพอุตสาหกรรมป้องกันประเทศ (Defence Permanent Secretary Inspects Military Explosives Factory to Check Ammunition and Explosives Production Readiness and Follow R&D for Defence Industry Capability), Government Public Relations Department (prd.go.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv64n6SQu3ZBBrh0H52nm9j_fmTPbxZeTEpfPXk4haqKr0mZEqaC_7Sz3QUwrfmYS_6a2TA0S0ZmU013cBlA1bK3IbahurVWnbJz24jqFCWznOoA8orW3glmHJR2Y2Ly8KjULO_Ux6tyyiZFIKXqoiWrbQcA==
+      Key quote: "พลเอก ธราพงษ์ มะละคำ ปลัดกระทรวงกลาโหม พร้อมด้วย พลเอก ศรัณย์ เพชรานนท์ รองปลัดกระทรวงกลาโหม และคณะ ตรวจเยี่ยมโรงงานวัตถุระเบิดทหาร กรมการอุตสาหกรรมทหาร ศูนย์การอุตสาหกรรมป้องกันประเทศและพลังงานทหาร ตำบลย่านมัทรี อำเภอพยุหคีรี จังหวัดนครสวรรค์ เพื่อติดตามความก้าวหน้าการดำเนินงานด้านผลิตภัณฑ์และโครงการที่สำคัญของหน่วย โดยมุ่งเน้นการเสริมสร้างขีดความสามารถด้านอุตสาหกรรมป้องกันประเทศ การพัฒนาเทคโนโลยีการผลิตวัตถุระเบิดและดินส่งกระสุนให้ได้มาตรฐานสากล ตลอดจนการยกระดับศักยภาพการพึ่งพาตนเองด้านความมั่นคงของประเทศในระยะยาว"
+    - ผู้ช่วยผู้บัญชาการทหารบก เดินทางไปยังศูนย์อำนวยการสร้างอาวุธ ศูนย์การอุตสาหกรรมป้องกันประเทศและพลังงานทหาร และตรวจเยี่ยมกองคลังแสง กรมสรรพาวุธทหารบก ในพื้นที่ อ.เมือง จ.ลพบุรี (Assistant Army Commander Visits Weapon Production Center and Inspects Ammunition Depot Division, Ordnance Department, in Mueang Lopburi), Royal Thai Army (rta.mi.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWu2h4WfSmXWDkh3bjfOqT0j2NylQzZ309kxQZdRclB7eXFNiIwAfGOFvW-lpH0SqNxhXaHWRikShcSs1UtkIj-mU4IIQDRdpcc4j0AD0=
+      Key quote: "นอกจากนี้ ผู้ช่วยผู้บัญชาการทหารบกได้เดินทางไปตรวจเยี่ยมคลังแสงที่ 2 กองคลังแสง กรมสรรพาวุธทหารบก ในพื้นที่ ต.เขาพระงาม อ.เมือง จ.ลพบุรี โดยได้รับฟังการบรรยายสรุปเกี่ยวกับมาตรการรักษาความปลอดภัยและความคืบหน้าในการปรับปรุงคลังเก็บอาวุธจากผู้แทนกรมสรรพาวุธทหารบกและกรมยุทธโยธาทหารบก เพื่อติดตามความก้าวหน้าในการดำเนินงานตามมาตรฐานการรักษาความปลอดภัยของคลังอาวุธยุทโธปกรณ์ให้มีความปลอดภัยและมีประสิทธิภาพสูงสุด"
+    - Thailand boosts Cambodia border defense with 3.5bn baht allocation, The Nation Thailand, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHdfFo5yU_Ou9DrjPPN1YzBbUc2drKdHhbkQd53wcBOi32rRQQpEyTtH0Us350h4k2IysDU1UXzNMiak1wgCRwoCzFpxmQOxPxll-4ROJ3vX7_Ff60_l43lKERKWBRPX-F8D607AoNEh89
+      Key quote: "Defence Minister Lt Gen Adul Boonthamcharoen said the central contingency funding would replenish equipment used in earlier fighting, repair damaged weapons and provide supplies needed for future operations."
+
+---
+
+TASK B: WHAT CHANGED SINCE 1 DECEMBER 2026
+
+Period covered: 1 December 2026 to 3 December 2026.
+
+New or changed equipment: orders, deliveries, first firings, retirements, upgrades
+- 2026-12-02 — Reported: Royal Thai Armed Forces testing an automated border-fence surveillance system and fielding revised border bunkers in Chanthaburi. Supreme Commander Gen Ukit Boontanont inspected Phase 3 border-fence construction along the Cambodian border (markers 55–59), where the military is testing an automated border-fence surveillance system using thermal cameras and additional detection sensors, and has completed more than 100 bunkers and 40 shelters using a revised water-resistant bunker design. No new artillery, rocket, mortar or munition orders, deliveries, first firings, retirements or upgrades were found since 1 December 2026.
+  Updates: Counter-Fire and Force Protection — Counter-Drone Protection for Border Troops (border surveillance and force-protection hardening along the Cambodian frontier).
+  Sources:
+  - ผบ.ทสส. เผยคืบหน้าสร้างรั้วชายแดน พบ 2 จุดท้าทาย เนินลาดชัน-คลองช่วงหลักเขต 55–56 (Supreme Commander Reveals Border Fence Construction Progress, Notes Two Challenging Points at Steep Slopes and Canal Between Markers 55–56), Thai Post (thaipost.net), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE94Z7TFtzRaXtA50fpzj4-oSj8_dpMQrFXkFRpARXzcIk1aZznY_UTlcYCIT7TwRVzNEtTpxETGJT1Zgc8yY_RaZGnWCY-YaVPU4v8dUGPuWLIUItziFCv4bVXTFzKMFF2GV3x
+    Key quote: "โดยจากการสอบถามเจ้าหน้าที่ในพื้นที่พบว่ามีการวางกล่องคอนกรีตเพื่อเป็นระบบเสริม ซึ่งปัจจุบันกองทัพกำลังทดสอบและทดลองเทคโนโลยีใหม่เกี่ยวกับระบบชายแดนอัตโนมัติ เพื่อประเมินว่าจะช่วยเพิ่มประสิทธิภาพและตอบโจทย์การปฏิบัติงานจริงของกำลังพลในพื้นที่ได้หรือไม่"
+  - คืบรั้วชายแดนเฟส 3 ! เร่งแก้จุดเนินชัน-คลอง ตั้งเป้าเสร็จก่อน 4 ก.ค. 70 เล็งขยายถึงหลักเขต 61 (Border Fence Phase 3 Progresses; Addressing Steep Slopes and Canal, Targeting Completion Before 4 July 2027 and Considering Extension to Marker 61), Kom Chad Luek (komchadluek.net), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAqa6TLKWqCFHG1jdwv0Dfyk1iyI1V7XNgegpTEiah8ZdJlOUTTkEtOB-GQVH2ii3HbmWPvlmtWm3As55FygPCmLLt46PEH-UCqiKWQiag23TkWT89ZlALxUtZlnIsEUon0ZbrriE=
+    Key quote: "เมื่อแล้วเสร็จจะต้องวางระบบรักษาความปลอดภัยด้านล่างสะพานอย่างรัดกุม โดยเบื้องต้นมีการวางกล่องคอนกรีตเสริมความมั่นคง และเตรียมติดตั้งกล้องตรวจจับความร้อนเพื่อเฝ้าตรวจการเข้า-ออกในช่วงที่ไม่มีกำลังพลประจำการ ควบคู่กับการทดสอบระบบชายแดนอัตโนมัติและอุปกรณ์ตรวจจับสัญญาณอื่น ๆ"
+  - Thai military tests automated system for Cambodia border fence, Khaosod English, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGvRM1ybluKBkTjD9z7c5-kD8Go_vLP2J0JW_bwxWYopM09uP0EsCHOEjURrbJTYMwPFBKSnvUg86p9VvGEc2aeKDxPMhT-5oMNa-Np2Rc_xx0sBuaIPVU3OqDI2YBdj1hzmvrJaIF8JY-LM09T0gXUANj_WP1UZva08jya_7Bn_yGuvF-F0w6CD89xW5x5lLwuUxPKJmofCeiS2t9arbbHY1Cfg==
+    Key quote: "A bridge will be built to connect the fence with the border road, and thermal cameras will be installed to monitor movement when troops are not on duty. More than 100 bunkers have been completed, along with 40 shelters, he said."
+
+Organisation: units formed, merged, re-equipped or renamed
+- No change found.
+
+Doctrine, training and schools: new publications, courses or methods
+- No change found.
+
+Exercises with a fires element: name, dates, participants, what was fired
+- No change found.
+
+Operations or combat use, and any published lessons
+- 2026-12-02 — Confirmed: Royal Thai Army published a welfare report documenting a 2025 border casualty from an enemy bomb-dropping drone, naming a sergeant of the 3rd Infantry Battalion, 13th Infantry Regiment severely wounded by shrapnel at Chong Sai Taku, Ban Kruat district, Buriram.
+  Updates: Counter-Fire and Force Protection — Counter-Drone Protection for Border Troops (and new TASK A Entry 2 above).
+  Source:
+  - มูลนิธิชัยพัฒนา เชิญสิ่งของพระราชทานมอบแก่ครอบครัวทหารที่ได้รับบาดเจ็บ จากเหตุการณ์ความไม่สงบบริเวณชายแดนไทย-กัมพูชา เมื่อปี 2568 (Chaipattana Foundation Presents Royal Gifts to Families of Soldiers Injured in the 2025 Thai-Cambodian Border Unrest), Royal Thai Army (rta.mi.th), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRDP8KNKxn7NXaHCK5io8XC04e0tM0mznEf-HfmObofGAUAYkLW0t3VbZhSsLETe_35u82dT4nTkOaVeb_WjecpqbVf9xzyBM1YLFLvg8=
+    Key quote: "โดยสิบเอก ภาณุพงษ์ แสนภิชัย สังกัดกองพันทหารราบที่ 3 กรมทหารราบที่ 13 ได้รับบาดเจ็บสาหัส จากสะเก็ดระเบิดจากอากาศยานไร้คนขับ ประเภทโดรนทิ้งระเบิด บริเวณพื้นที่ช่องสายตะกู อำเภอบ้านกรวด จังหวัดบุรีรัมย์"
+- 2026-12-01 — Reported: Royal Thai Army Ratchamanu Task Force (ฉก.ราชมนู, Naresuan Force) fired an illumination warning round across the Myanmar border in Mae Sot district, Tak province, at 21:25 under Rules of Engagement (ROE) after stray rounds from fighting between Myanmar military forces and resistance groups landed on the Thai side and damaged homes. (Not found in open sources: exact weapon calibre used to fire the illumination round.)
+  Updates: Needs a new entry if the reference adds Thailand–Myanmar border ROE and warning-fire procedures (no existing entry covers Myanmar border indirect-fire responses).
+  Sources:
+  - ฉก.ราชมนู ยิงกระสุนส่องสว่างเตือน 'เมียนมา' หลังกระสุนปะทะตกฝั่งแม่สอด (Ratchamanu Task Force Fires Illumination Rounds to Warn Myanmar After Fighting Rounds Land on Mae Sot Side), Matichon Online (syndicated via LINE TODAY), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE5MLiBqdEYKOL37QfamLFXwhAlaSnXwbgGnqSKlRDr9p1OZhD6l47dE1rLabG9ogslBj5TNJjkUhqBTLLcx7ZfPEqAIk5CjvoDuYanvkNY2X7Q8ajmwIAKYgHjehftw9U (original outlet page: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuyKrPCfgsGYR0VcNVZCEbmS3Cm0TN468MaWOd9VaMJ9weiXxq1nuKmI13LDurHMN9LvNpsHqykFuOLwaQ0hsQaIa4W0KsOoyN9ivufoS8ZFjLpayr0OaBBpDhiCfRP-r78604fg==)
+    Key quote: "เมื่อเวลา 21.25 น. วันที่ 1 ธันวาคม หน่วยเฉพาะกิจราชมนู (ฉก.ราชมนู) กองกำลังนเรศวร (กกล.นเรศวร) ดำเนินการยิงเตือนด้วยกระสุนส่องสว่างทันที หลังตรวจพบกระสุนจากเหตุปะทะระหว่างทหารเมียนมากับกองกำลังกลุ่มต่อต้าน ข้ามมาตกในพื้นที่ฝั่งไทย บริเวณ อ.แม่สอด จ.ตาก"
+  - Thai troops tighten border security after gunfire from Myanmar damages four homes, Khaosod English, 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7-8b59A-4ySCBrP6chSRCkbyIeaDhrLV79LQtKFaosb2kRWtGHrU8rKLND3uIvKFz0B14YMVf1Z_hqWbrDiCE_J8QnE6CC3CdodnrIzgcv4w1v_GviK_kF7GkObOPIW9YmiM4Yqlqa58E9OT-0xPLsUnSJ3WrG4YO1WlRGvvadw81xF173d9ga3Jl7e8pcnV6R67ehxBzdD7yz2R6MJmndvBnhNknglUaLaIyMJEGByCMHM51uD5soh-3Yw==
+    Key quote: "In response, troops from the Ratchamanu Task Force fired an illumination round across the border into Myanmar as a warning over the violation of Thai territory, in accordance with the rules of engagement."
+
+---
+
+CORRECTIONS
+
+None identified from the 24 existing entry titles and open sources reviewed.

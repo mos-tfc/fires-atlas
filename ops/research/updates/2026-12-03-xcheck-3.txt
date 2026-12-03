@@ -1,0 +1,199 @@
+PAGE 85 | LINK OK | Statement of the Prosecutor of the International Criminal Court, Fatou Bensouda, on the conclusion of the preliminary examination of the situation in the Republic of Korea | International Criminal Court (icc-cpi.int) | June 23, 2014
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNQeBounYDZPQRHkdUMl3hoON3jKEgQBRkXHuy3GoLB9CoBLB406qUui13Aef_fy9rI0EOkRxTdArC3OcUbdI6yxrlnM-KveVtvGs30_beSvWo_SHnK9cr5JU5wgPwBYnj7B8KaT3-QuM7BryvPrpDkOsAtCaQsdmtEFRsJEukbnzoCNi-AsW3SSFkGHvfPCbXxz0zmoTJdRcgT1xFZMeKA3yWmy5aTsao
+Q186 | FOUND (word for word)
+Q197 | FOUND (word for word)
+
+PAGE 86 | LINK OK | 군, 연평도 포격 도발 3주기 국지도발 대비 훈련 | Republic of Korea Joint Chiefs of Staff / Korea Policy Briefing (korea.kr) | November 21, 2013
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExajegJKnf5U3fze-jjboKl6lJQ4wjqjWLCeyPwh0Z4YsUyh6fNvwF00yyoJggwiKhZ0HtYMYCbQ5II1LIkugAiltfIXwd1Ee8dePOC_IVelaiWwaUEUeJRfqwx1u6MyDJZZLu10Y5vuCPVTZ2Cdp5beY=
+Q192 | FOUND (word for word)
+
+PAGE 87 | LINK REDIRECTS TO A DIFFERENT PAGE (shows the May 2018 Clingendael report "Hybrid Conflict: The Roles of Russia, North Korea and China" at Report_Hybrid_Conflict.pdf, not a 2011 "Yeonpyeong Counter-Battery Assessment"; no Clingendael report with that title was found) | Hybrid Conflict: The Roles of Russia, North Korea and China | Clingendael Institute (clingendael.org) | May 2018
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEN3nwP9eK9Yi7pgUyKFOfRGCgkvCb6D_3GrF1bg36nyiQ-Gjq_X6SoruCVJodD1wNp1yB7yPYhsHNNtA0L2O_puDH1Olgee1lcGc48UU_HO_0Oz9ajcC_-u6jCgnq13XwRpXA-D0NhAnj7yDKYolIiAVyaLMjgLrgTrl30dyORMda9SiNzQep
+Q193 | NOT FOUND
+
+PAGE 88 | LINK OK | Behind the Kashmir Conflict: Abuses by Indian Security Forces and Militant Groups Continue | Human Rights Watch (hrw.org) | July 1, 1999
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi7yzyLW2pa2WBbs4tcKjolKJedZKJfGVg6bes9tJ-L1Cc74VJiWnnNH7FwTNXEx7bBdy6T3IanWwCss3z0whMdy8_oCxzgaazbvqm9fIIfWtkNoY5Liohujegv0VkhrHgSEBSPKgoDHMn
+Q198 | FOUND (word for word)
+
+PAGE 89 | LINK OK | Kargil Vijay Diwas 2026 | Press Information Bureau (PIB), Government of India (pib.gov.in) | July 24, 2026
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnRnW0zpV4utD8o-3OKlDJjGEYUtGqJfEYm1B36awlJJa8fOhP1BkwMLEoOsPXhEWecWYbrRoLNs-dSltRFGjnFmCrzegHKMNT-fq4YPYradYSS-bjxSLGS1LoLTv2gzdcNBMuyaeOgvS-GnfsmmVu3gLM4jtGQe08Vdm1
+Q199 | FOUND (word for word)
+Q200 | FOUND (word for word)
+Q217 | FOUND (word for word)
+
+PAGE 90 | LINK OK | Kargil Vijay Diwas 2025: Honouring 26 Years of Valour and Victory | Press Information Bureau (PIB), Government of India (pib.gov.in) | July 25, 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIeAZpe50EuHuqLTUSeHUbR-LX2qiCHFXFENN7Q-a7L2HSTGH5iJbwrji6kqkBwB3QtLy8IcN4ayTIWGPVIj7Nf02CZ2SkYEY4084aElhIBntXTqrfRB-4o0CXKAl8S7KmW3hBbQhArgYn-hRySl6xhiWwXQhsJdxHBbpfPXI2jih96D10mDAwjg==
+Q201 | FOUND (word for word)
+
+PAGE 91 | LINK OK | Aatmanirbhar Bharat: MoD inks over Rs 9100 crore contracts for improved Akash Weapon System & 12 Weapon Locating Radars Swathi (Plains) for Indian Army | Press Information Bureau (PIB), Government of India (pib.gov.in) | March 30, 2023
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV4x9bXT7T9pQZ-GdTeawylnhOpY4b8iaFnD_kj4kiDjQgV5QYjHDg840ixk7Nl7sv1cY6_tkxBdsxPUSirU_osIowlEpeBBiByI1KL5qMMOkM7MswMPi7vyYUC2fqzWO9irO40Lvq2uKQOJ2L9mw=
+Q202 | FOUND (word for word)
+Q212 | FOUND (word for word)
+Q215 | FOUND (word for word)
+
+PAGE 92 | LINK OK | 193rd Gunners Day on 28 September 2020 | Press Information Bureau (PIB), Government of India (pib.gov.in) | September 27, 2020
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPVHQmovuEn2SOmb_28nZh9A0-X8pyT093sxa5YkJTjXaYV_kkFWI9ia7lYNOkdOrobWgC74CcceOknJFSgfZp-PZ_6JRJqi6poT0D8MHYvejzdmeEzcR3oVNztNt5AtzQtBBw3H8ruU0MhHq-QbU=
+Q203 | FOUND (word for word)
+Q208 | FOUND (word for word)
+Q213 | FOUND (word for word)
+
+PAGE 93 | LINK OK | 193 वा गनर्स डे 28 सप्टेंबर 2020 रोजी | Press Information Bureau (PIB), Government of India (pib.gov.in) | September 27, 2020
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjeGNS6vQ97o65uAos8pCU6Tu8sy0tE6PA1c_Q-fh7ObbR6Yy0T2C7DuDNgttR-MCxSSPrXbTERtgAPIEMWtj2Chw1Ckx6N503o__EnFWwLHLe-OK4DwwAfOHpKegl8a7RC4ILtKVLVEbdHzm6iTk=
+Q204 | FOUND (word for word)
+
+PAGE 94 | LINK OK | Shooting Fire in Kargil: When India's determined artillery put the love of Allah in Pakistan's troops | DailyO (dailyo.in) | July 26, 2019
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8w5P72baGjei9eCHKjm2dSYMtOotPY8CLNNeUwNalbYkQDV4sYwIS96jUuNOwW9WGiUizbmCElSUe--kIbYZyxi-tbWhq3HeTZCOUTlcJINm0hite-bl9_dC-do4OHiAeOMTFe035qaueH2XEzA533M0qCRr_77bcLK1aHUx5jb6XsLWlzmdBMV1LzpngLGTrlcW9K7c=
+Q205 | FOUND (word for word)
+Q210 | FOUND (word for word)
+Q216 | FOUND (word for word)
+
+PAGE 95 | LINK OK | Kargil War | Scribd (scribd.com) | December 20, 2008
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoVBoVbvD4PGtVDkBjcaNpIe_X2l8Z-auGSAFs-kHjeyXO_UVfEj7mfAN3jzyskYiOkrhanBs0Wv78DnxN1v_KM80zw19pEqiwVtPKlPVbgdbBSWpMJ5DteQjqsL4WDwhAe7tb
+Q206 | NEAR ("Pakistan's reconnaissance was done through unmanned aerial vehicles and AN/TPQ-36 Firefinder radars supplied by the US.[40]" and "The initial Indian attacks were aimed at controlling the hills overlooking NH 1A, with high priority being given to the stretches of the highway near the town of Kargil." — footnote marker [40] appears after "supplied by the US.")
+Q209 | FOUND (word for word)
+Q214 | FOUND (word for word)
+
+PAGE 96 | LINK OK | From Surprise To Reckoning: The Kargil Review Committee Report | Kargil Review Committee / Government of India (hosted on Scribd, scribd.com) | 2000
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd0vDkkh-cKPCG7JQFY2JW72W-Y1E-V4PmXSThKgac10HI63nJzThtP-dFDgQG1cJNFyfnMYMkg2OsrQUtzpJlW3FdR2ifqBaLBXr_eWu6ojij1q-3U44V8PRO4KnPZ9x3vi7YgB6xfZxXdPjmWQvCa00UnaTY4twhxFWXeYZql-fm6TOikykKEEwf3UbvdpnnbxG57BT7bjMlgdzs
+Q207 | FOUND (word for word)
+
+PAGE 97 | LINK OK | The Kargil Review Committee Report | Kargil Review Committee / Government of India (hosted on claudearpi.net) | February 26, 2000
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcgEqXv6bl3tkwCEQAtK6aWFuQY6qyJODNnNTWjHML9NZkvHv2an4B2kFsk3ysaqv9LwKrBK6AuMjzz54TZFCMkv757C78gvbFsx1RfOnrB_w2fYIAFSGue8Sl9E38bjBUFmmwb33Uh3s7PVfQaduxs0MMylSw7Pz5JJYo
+Q211 | FOUND (word for word)
+Q218 | FOUND (word for word)
+
+PAGE 98 | LINK OK | Media Reporting: Armed Conflict and Violence: South Asian Senior Editors' Conference 2007, Dhaka, Bangladesh | International Committee of the Red Cross (ICRC) and Press Institute of Bangladesh (icrc.org) | 2007
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdwNRTyMZzQP4jyGQSobbfTEpjtj2jdCKAGxB6JrV2ayHhmK1EzluxHmOgXBrqGHN9xm2slZ6MXhTtpvruf0chhq41ND9C9C55QklfwUqQvDoPtF6--elb--0eMqCC66HXFI9Nq2Tiopacei7hplSMBClQ6kAlIY9ohF_MwcFSaSdNOigB1a4mlrc0KNGfySnHP72d183Lzv5RazqU
+Q219 | FOUND (word for word)
+
+PAGE 99 | LINK OK | April 14, 2024 Operational Update by IDF Spokesperson, Rear Admiral Daniel Hagari, Regarding the Interception of Iranian Surface-to-Surface Missiles | Israel Defense Forces (idf.il) | April 14, 2024
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGLeXwWLALiwnzp1SmR4tCA70XjKxih8xhb4dKN0nE_zgblOwicX0GNHAmepK2qe03bNsRgWg70cgEgl6QIfYigUD_LsuXvG_pT02Zs-Lm0BadwOYKdeIG8dLO4_YCiNTIZejpb6aV5W00SJN69dx9ktFI5F-7WQc6eM9TA_myeW-jTm1uM7jCM3DTvzhPzMgM7OzB1xrIBy6B3vDtbFvLHJcqi5U9Gr6n97g0ZFYCHejDXpHs_PETR_L0q0QNB20WL5E1VMBjzZIVItR0rtpQeYZvrl2z_FE_39E3vhbeWSrBaHaaQ4dmWzLhiC0HALgZaLWetaAL26ADpHixa_a-maQ9cRVW-_W1JO2n86M-MFa3rKl5srmnyF6om3d_2rSTqcVdHdvLH69VDB4Q3gcU
+Q220 | FOUND (word for word)
+
+PAGE 100 | LINK OK | Israel-Iran April 2024: UK and international response | UK Parliament House of Commons Library (parliament.uk) | July 25, 2024 (originally published April 23, 2024)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz2_tflrdMchqPEs4aJrEb_NHTDzTzNNdkQ9hYKPvn323hMCOvG6vv2_-tRdA2-pctFgaijhW-AYF7Cf_61yBlwSWBD9dtPF3qH2cEzTAKUoped9fn6nlaqoU29KqNcP0mgoEbEUUeG3QPaFeniZiUQ6zL3pDTfr8=
+Q221 | FOUND (word for word)
+
+PAGE 101 | LINK OK | Israel-Iran October 2024 | UK Parliament House of Commons Library (parliament.uk) | November 5, 2024
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Dt37LMp33SHtAEan8X4VqDzAsM00-HKMj6GAW26xZ-nCq1c2iLcJ2IwiWKpwlyhZFqm3B73loyJ4_DiqfeOz2Zc8duAbbC66iJUsiFSu43K5khUF2px4SRl0V6BelMeEaEZdm9fhUqlT27PQ1yg6bR1d0-qgjTNDNbbHWcLsbZjU
+Q222 | FOUND (word for word)
+
+PAGE 102 | LINK OK | Era of Cost-Free Threats Is Over, IRGC Warns Enemies | Tasnim News Agency (tasnimnews.ir) | October 2, 2026
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR2Lt4EGSaEKFOh1nFGwIhys3Nzmq97lv9NZT6OBMQg7Z9nLSl93VphgojtIcbb-KhRzGrbzCLv3kbx5QQNtfpeC_2nN_mCxCLryVUZESR61mc01r_tpofxE2793i8xZ5yyR4y-WaYuZ_2G71hgEKKk9OvwvueSu0RkruajbyFqhtmyD_8L7sspcvYsxApMYbDPiwup0A2K0Y3QffJ
+Q223 | FOUND (word for word)
+
+PAGE 103 | LINK OK | צפו בתיעודים שנחשפים: שנה למבצע שפגע ביכולות הטילים האיראנים - 'ימי תשובה' | Israel Defense Forces (idf.il) | October 26, 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHegsj65621A3JV43ZhZcXUZio7VZF-a6y6TOykn8Uezzkh0p9vD3Dl9RQMUrONQPLKFGX7tz4Gl3KzxiFdeFNKn-yxJ5FP2G-yQy2Bu48n3y1-t_96XepgzipeW3hZcaGzv_WriUrGLut0gQof2uodRhuWsJzflaC0pswmlzF6_48Q9NNrBeAJKx_TiYoFTnwI0l9AvjgjPyGgPwsN7HO8Pe9Nr6FWrYcAax08kunZhjkljmgagbZ5iPh4J2fYY5YKTFyBtxYsrnGelZTMPFGsVwUuorEBfLEcyXIhe8aD7NOvmq3AXeUN7XVqrIylIZRz6htw08-hSmmNPEr_wy6y5E-BE50p1qy0Fti13-dDXIvImRpHORBakZPryR-RLKiH2SvsTVtz5WcApLKLuBZk5yNbXIPh_Rm7WQoxOULkbxH9vPAjFnvw_0wKer3aLJ41TRJqgDmZ1Ls37Q==
+Q224 | NEAR (במבצע 'ימי תשובה' הותקפו אמצעי ייצור של טילים בליסטיים שנועדו לפגוע במדינת ישראל. בנוסף, צה"ל השמיד מספר מערכי טילי קרקע-אוויר מתקדמות, פעולה אשר הרחיבה את חופש הפעולה האווירי בשמי איראן. יצוין כי הצלחת התקיפה העניקה יתרון מבצעי ליציאה למבצע 'עם כלביא'.)
+Q236 | NEAR (במבצע 'ימי תשובה' הותקפו אמצעי ייצור של טילים בליסטיים שנועדו לפגוע במדינת ישראל. בנוסף, צה"ל השמיד מספר מערכי טילי קרקע-אוויר מתקדמות, פעולה אשר הרחיבה את חופש הפעולה האווירי בשמי איראן.)
+Q238 | NEAR (פעולה אשר הרחיבה את חופש הפעולה האווירי בשמי איראן. יצוין כי הצלחת התקיפה העניקה יתרון מבצעי ליציאה למבצע 'עם כלביא'.)
+Q245 | NEAR (במבצע 'ימי תשובה' הותקפו אמצעי ייצור של טילים בליסטיים שנועדו לפגוע במדינת ישראל. בנוסף, צה"ל השמיד מספר מערכי טילי קרקע-אוויר מתקדמות, פעולה אשר הרחיבה את חופש הפעולה האווירי בשמי איראן.)
+
+PAGE 104 | LINK OK | Iran's Options for Retaliating Against Israel | Center for Strategic and International Studies (CSIS) (csis.org) | June 13, 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTdbXLlwnyXWGwP2i-YO2_6RVulDWiy8OKTjlVYKuo8Ykt6evYYvk9AbYVzd4sz0zO1KK1tdSUs23yE3BXMv3RJMLF6FgWopN52fqQ0AEoTK8xdWsb61S-eLimkaIi_iZcPCc4wEYYNZ12VoiF1tjaYpOd2vPtq5HmJ7Q=
+Q225 | FOUND (word for word)
+
+PAGE 105 | LINK OK | Israel-Iran Conflict, U.S. Strikes, and Ceasefire (CRS Report IF13032) | Congressional Research Service (CRS) / EveryCRSReport.com (everycrsreport.com) | June 13, 2025 – June 26, 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcm8ZpjwYOa0LR2LKOs82KM3_e3xrK8dsd5dgbP0XmN17cseYu_OccxLK6S-bp0bby0fqeHaKvWpTY9He5ZH6dmIClKZ6xHhMG3K0xibKhmOjWaX80YucKt9HRu5_LwnzRivUikUemeQ==
+Q226 | FOUND (word for word)
+Q228 | NEAR (On June 22, the United States carried out strikes against three key Iranian nuclear sites (see Figure 1), including a deep underground uranium enrichment facility at Fordow.)
+
+PAGE 106 | LINK OK | Iran-Israel crisis: UN rights office appeals for urgent de-escalation | United Nations News (news.un.org) | June 18, 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-dIamBgCtqXTLrxBdx6oE8L_SXi2YlAH3u7QSSBlh0wAabfcdpZA_Wrx07U2dDcGjT2B1IJZWAAW5qsG7IIJjLtO1ufj4pmgwD-mqt1W5c_ROMwd5KSOK23wlHt3Zq4kgEg==
+Q227 | FOUND (word for word)
+Q247 | FOUND (word for word)
+
+PAGE 107 | LINK OK | Shielded by Fire: Middle East Air Defense During the June 2025 Israel-Iran War | Jewish Institute for National Security of America (JINSA) (jinsa.org) | August 21, 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoxnMbinkzrwYWaFL9cvGd_FACK34cnb35OUgDd3kmOLWbeGFtY4XKQ1dA551LGVQvSw0waxQoId3zld3yeGzDOmar9JdioOiE5-5yzWxEkUtrD8LqAbhhwxlx9HLk8r7HMcIfvwjeZzMRGPc=
+Q229 | FOUND (word for word)
+Q230 | FOUND (word for word)
+Q235 | FOUND (word for word)
+Q242 | FOUND (word for word)
+
+PAGE 108 | LINK OK | Shallow Ramparts: Air and Missile Defenses in the June 2025 Israel-Iran War | Foreign Policy Research Institute (FPRI) (fpri.org) | October 17, 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPQhoq6zXPmHxrl0221D1rHh2YiEZLaFCayoFRNwoZolq_xrqMEkvhXjypLAj1Qzvc6o29kL89Won0gsj0YGr-O4OLIwOZ-oGwyQP0e5FIgxGTi_cSHnlzJexbCHi2N7FNsvpi7b9fzeQfR9RGXWY9WA7jZmUfVvA3NCo1NlSAUYBMt8ryDOU5TG4MAfvymBWQ2IRbObGGbBDDqd0-BQbEF4Fm1kVr
+Q231 | FOUND (word for word)
+Q237 | FOUND (word for word)
+Q239 | FOUND (word for word)
+Q244 | FOUND (word for word)
+
+PAGE 109 | LINK OK | Shielded by Fire: Middle East Air Defense During the June 2025 Israel-Iran War | Jewish Institute for National Security of America (JINSA) (jinsa.org) | August 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCNixfD9ylF2gEezB-EAFO3SSHJj3_9Z4lGiO7qEZ0nE0UIZBscSQRVgoIQ17xpZYwlfNOYtF1M65Mmgj-k1s0s2fVHoaNI4ZTnonlvEwzUKacANaa_5gVgpvi79oBTAnsoQWjmHpNJq-PzO_oZ8_AXsIn_BM0Jw==
+Q232 | FOUND (word for word)
+Q241 | FOUND (word for word)
+Q243 | FOUND (word for word)
+
+PAGE 110 | LINK OK | Iran's Tactic Against Israel Confirms a New Trend in Warfare (RSIS Commentary CO25137) | S. Rajaratnam School of International Studies (RSIS) (rsis.edu.sg) | June 23, 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp15cIQdb_KhEYzof1t0pE0zL-3Rmvu4zedqyqCj1DmgneuUWcZmTOGvhwx4A4NCC6tLSqwgz9tEA_LpYIg5-Qmct540OquvNs_Zm1L5Ne3JfdCLjtR_h595hMnnVJ9f1YvkaRNfnh6bgUWYb6QnJ-KSHvD7Vo4grSDAKTFLX2aLOZhBkDZtydJbi6QZYluqM_Tmtho4_Cet6o_2Q=
+Q233 | FOUND (word for word)
+Q234 | NEAR (Two non-adjacent sentences joined together; exact passages on the page are: "Iran's retaliatory attacks against Israel closely mirrored a tactic used by Russia in Ukraine, i.e., saturating air defences with drones and then following up with missile strikes. This tactic can overwhelm even the most advanced air defence systems." and "Israel's multi-layered air defence systems are sophisticated and each system – including Iron Dome, David's Sling and the Arrow system – is designed to counter different types of aerial threats. Rather, its objective was to saturate Israel's air defences and to pave the way for more damaging follow-on missile strikes.")
+Q240 | FOUND (word for word)
+Q246 | NEAR (Two non-adjacent sentences joined together; exact passages on the page are: "Iran's retaliatory attacks against Israel closely mirrored a tactic used by Russia in Ukraine, i.e., saturating air defences with drones and then following up with missile strikes. This tactic can overwhelm even the most advanced air defence systems." and "Israel's multi-layered air defence systems are sophisticated and each system – including Iron Dome, David's Sling and the Arrow system – is designed to counter different types of aerial threats. Rather, its objective was to saturate Israel's air defences and to pave the way for more damaging follow-on missile strikes.")
+
+PAGE 111 | LINK OK | 补短、求变、盘活……从基层末端观察新年新气象 | PLA Daily / China Military Online (81.cn) | January 13, 2022
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVJluscB60QQPpnEK4lakbkCpQRR8m3JJbw15ZevsF82pi_TH6cvwIhkHAjcI_rwpQMk3DdAGBxRqmEDhCi4nqo8tcdDWACxNPJPNDc3K30bCL9D1i-8B_kJ3bO05Y
+Q248 | FOUND (word for word)
+
+PAGE 112 | LINK OK | ATP 7-100.3: Chinese Tactics | US Department of the Army (hosted by Australian Army Research Centre, date.army.gov.au) | August 9, 2021
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjY_DBoragLM3fRnZKhgkE7_IjJjCeu78nMFOBAbHU0dtm5b7Q2JI9IFbAfr84Bkda0lh-fVVLfCXUI2PCFDriXNA9q_t0hnTl0p9uwVvOztvK-8N6bVftH1094oA0pst_0NOntaKSJRRHimia-gEtF32ufCksxUrEB1Q=
+Q249 | FOUND (word for word)
+Q252 | FOUND (word for word)
+Q264 | FOUND (word for word)
+
+PAGE 113 | LINK OK | PHZ-11 MLRS in Live-Fire Training Exercise on Plateau | Ministry of National Defense of the People's Republic of China (eng.mod.gov.cn) | November 12, 2026
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYIWkgMJZRPrW3U5AGr42fUlY9pQdFmCCc415kyxtAwLbIeEPfZ3VzT7QmGcWXLOa1rjoHrKPJEwPoCU0GXQnj2S6NP6P2u39fGiGAvjpuETrHxP8PPmgVJKLUOsPS-lt6PY8=
+Q250 | FOUND (word for word)
+
+PAGE 114 | LINK OK | “战神”怒吼，火光冲天！一场跨昼夜火力打击演练拉开战幕 | PLA Daily / China Military Online (81.cn) | July 14, 2021
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZa4YIDEFmfwo_uIuy6NUPH45XYc_JLu8a8611Cxce3deeLAcZlmuSWy1YaWW_WbQ4AY_-HrR9YD0pWDJTeJcaNICKX3e0CvLC59wnqRiIVAldfG42MNcxV-tc1q_JdixFWRBuS2pA-D6AJwrO
+Q251 | FOUND (word for word)
+
+PAGE 115 | LINK OK | PHL-11 Chinese 122mm Multiple Launch Rocket System (MLRS) | US Army TRADOC ODIN (odin.t2com.army.mil) | undated
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaFahwUzoGdetnl05JMVYzQpAjshJHoyEjmDtKdaMuhTC0OHAhCKxgu3MDnEqx4mjNVaFIShuwYl5o_l3jVws4EO9mg6Makd8aaHjQqlu3SwoPgwK7Bs-0_SAl0DjvCa1yO6g=
+Q253 | FOUND (word for word)
+
+PAGE 116 | LINK DEAD (given URL is a vertexaisearch grounding redirect; working direct URL is http://www.81.cn/jqsj/2018-05/30/content_8056272.htm) | 炮兵旅万里机动远程火力群戈壁精准打击太壮观 | China Military Online (81.cn) | May 30, 2018
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgppvXCSe_GyphJYVj21TLRwsE6O1TCt2fpBSQeb7iHNJtETRVLK1fE09IrUapj248rPZUMxAqFLQN6J1OSzydljYjBTabSxyUCs7uqw_M1J8hUqHkHO7hM1WubrAEGu1M2SXNrzYCkDB19A==
+Q254 | FOUND (word for word)
+
+PAGE 117 | LINK OK | 说长论短话“末敏”：谈谈末敏弹的优长与局限 | PLA Daily / China Military Online (81.cn) | October 28, 2022
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgwC2o-YkDJRKWAm5_z6Qyeggn4BXWn_m7hJcHauhRwqojutbXa8rt1qM5xiCJtDE3eVw0GWCaZ76WkjooDysi1Gm2iH0K1hgFh-hakQ6mGbyQmaHwrVwGsEyKr2w=
+Q255 | FOUND (word for word)
+
+PAGE 118 | LINK OK | The Emergence of an Air and Space Superpower: China's Continuing Revolutions | Air University / Wild Blue Yonder (airuniversity.af.edu) | February 17, 2026
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG33jSbAxOJvM0s2XCTrk6CZVcf8XcnfmpAd6PxJIvZPfNbWYBICFVuqBMOa5M7BnzafxpxvPwTnw1wF4LLJCRctkzGfFpFeWEjn_Dx5BRNOQ4jnqv33mzTN11yNqqqCRjmuFxPhE4-jjbsk_LAYBSIt0jL7J3SMYW943Yr8sRIiWPhcpdgJ3TZjZqZ4RspsVPDmyQj-1Ha2yGnf0M24BGyH6tTUXgZYLitVsLrj1y2knLPmcK5eoMiRMfQOLww2iiwqdWa4EBWnzwi5SrpS-lmq9Uweg==
+Q256 | FOUND (word for word)
+
+PAGE 119 | LINK OK | 想要火炮打击又快又准?这群士兵竟练出了"最强大脑" | PLA Daily / China Military Online (81.cn) | November 12, 2024
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVl4OpGlhSGlBydRh6pNrx4haG8N8f0PJl5fEelEjr3-sO84MTwFmhZYuIKIeNB7Drr0YYgheW7sfZtrnUfYh8VwmUDk69gU4zzguJBBMXSePT7GeJAKwJJgf8oP4q
+Q257 | FOUND (word for word)
+
+PAGE 120 | LINK OK | 单兵可携行、适装多平台！走近灵活的一线“哨兵”迷你雷达 | PLA Daily / China Military Online (81.cn) | January 20, 2023
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCfKbJmtfBocELwU_GklQIWM-XK6BIpic2xjNFjzNRqK4iqWbNJo9kl3KODvJ-_AXbNVHiBJSAd4Rp-CayokUcODSOJdvYhhqFIHRrI1RlZ54afrlwClRkpSep2lU=
+Q258 | FOUND (word for word)
+
+PAGE 121 | LINK OK | 战神“克星”在进化——反炮兵雷达的过去、现在和将来 | PLA Daily / China Military Online (81.cn) | March 3, 2023
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7xMjXzqAlfnikNE8GqXsg2XcVfTkNjqX55-4PG3H-GllbeUsDXAUtizhe5tV6lyR_SLgorUJkgZLGYOOhHTKkj-74FGLM0CDXY-3DF4uMX7vGVaWyaYDHhrxznwDI
+Q259 | FOUND (word for word)
+
+PAGE 122 | LINK OK | 军营观察丨让“每一公里”都向胜战延伸 | PLA Daily / China Military Online (81.cn) | December 26, 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8UMhJhE0gGNyteaTrC_BjSWgsZnxt7xhcIZSk1XfECcRwUx2uECIq3VlDnhxMgkQq9_i4IgathmzSTbnTavMPNol-Nl04uFj7FrpE8mB11xRHqQE89u-_9Ow=
+Q260 | FOUND (word for word)
+
+PAGE 123 | LINK OK | 目标超出装备理论射距，他们又该如何打出“满堂彩”？ | PLA Daily / China Military Online (81.cn) | November 3, 2024
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeEgKMVbcdSiak_AJtH91elBYA2qLZ6IEU-7Paqs3-7aB_M_HO1IQtzxaWX-klRtvOcgLqGKwoxlnRvacAQrO1s-C1AVYA0ffv0h1g0P05mYnmrsWgt157D43_fz8=
+Q261 | FOUND (word for word)
+
+PAGE 124 | LINK OK | 西藏军区某旅深挖装备最大潜能，极限射击“一剑封喉” | PLA Daily / China Military Online (81.cn) | October 15, 2020
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6IxlWFu4G4i4Hr4sScaCNTLP9lOSFAtyM0JLzQaUNIE1RM6SNeAQ4KIRD74Hm5VGgH3ZpfCL3VdXc6Oeg3vc6oaiQgcRnVlxqHE4mk9RO899_Sh7Z28P7y3gmLc8=
+Q262 | FOUND (word for word)
+
+PAGE 125 | LINK OK | 锻造攻防兼备的“火力铁拳” | PLA Daily / China Military Online (81.cn) | December 1, 2024
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXBLM-NcFsLqkkcTCrZBL0jkzwyM2Xv8ndpPlvovN3lH_Y92cjow0JB-4ffONsjmbJuNQE30LeeRwZbDrOdVqX0fBhljpr2J6vhlTkqA48RcLWY13NSwkO0TlVlgGs
+Q263 | FOUND (word for word)
+
+PAGE 126 | LINK OK | 强军进行时·军士院校巡礼丨逐梦强军路，我们等你来 | PLA Daily / Ministry of National Defense of the People's Republic of China (mod.gov.cn) | December 1, 2026
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_S-z0zN2AMOkX8M4ztohojExim9EK7nV2jtdsn2tFkd1I-IvM8dhw6BwgIvYiP3PAomxV92ATG86Bre8Zqt9XMQH2Gm1PwOezgIyV7Vq86bsZk5YUztZfH4XNuQBORRKhykUYN7hQjqI=
+Q265 | FOUND (word for word)
+Q266 | FOUND (word for word)
+Q276 | FOUND (word for word)

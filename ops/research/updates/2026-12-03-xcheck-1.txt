@@ -1,0 +1,262 @@
+PAGE 1: Tactical Developments During the Third Year of the Russo–Ukrainian War, RUSI, 2025
+PAGE 1 | LINK OK | Tactical Developments During the Third Year of the Russo–Ukrainian War | Royal United Services Institute (RUSI) | 14 February 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoCPKwrBVnPWyThLaWfQvxc3Lfc1q86Trst-yK1hTmhXaaevy31Rd99Ym3hD20ft9pqeq12htZ5vDkA_1K8vlSRuKHGUlUKxiLUfiwicIggyF3WUDDAP65vDRgIJQ0ME9WDY07QmReHAgKzNs7lpJFivBcEkmgZvjgOdbPkm-b-3H4QUWHl3BDSZULYF0ovuolSH9Z
+Q1 | FOUND (word for word)
+Q16 | FOUND (word for word)
+Q28 | FOUND (word for word)
+Q345 | FOUND (word for word)
+Q382 | FOUND (word for word)
+
+PAGE 2: New Russian 2S44 Giatsint-K self-propelled howitzer spotted at Moscow Parade Rehearsal following first deployment in Ukraine, Army Recognition, 2025
+PAGE 2 | LINK OK | New Russian 2S44 Giatsint-K self-propelled howitzer spotted at Moscow Parade Rehearsal following first deployment in Ukraine | Army Recognition | May 1, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGabFOQ6PNmaoAyPNEWkfjqQYwsE4R5A8Y8UBibeoVQPY-2XAa_rGeDYA3NKoQ5WsLwJZwh8lkOOw6VS6sO8Y_Mvqe_I8HX1pIy9brMUBMnuVHobVQqDPZeDkiDL4687wDNElFOVTBypT8A_fwWUgaq2iY2fabW6hN6mK_-8YpsGFyc7PdScD9eo6GaYuc5x1pCK0H4SpqCaZdyGc6YZJnbdBLM0x85UfkPk-ocO9Z4bS3BkrzqOT1PQ3lb7VFlZ0qQLdxDY2G5kpOC9JyWOvBRszadWmn38pm789_VLKYtKzQHDimZ656Qu3ij30t7Kcp0kKcK5bSeM0kPVv11O_G4CrW2STdji34=
+Q2 | FOUND (word for word)
+Q12 | FOUND (word for word)
+
+PAGE 3: Ukraine hits air bases thousands of miles inside Russia in audacious military operation, CNN, 2025
+PAGE 3 | LINK OK | Ukraine hits air bases thousands of miles inside Russia in audacious military operation | CNN | June 1, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHCsd__7DlXbwwv6yg1DRkY_B1cJuqnPE3LQdMiqGS7oFOsszVig4NsmJlj75ayTzvn9TSVMnGBChvZf8SKIgUWGPSKGqqm9s-pZull7jg492kkTenP8lkZuQCFfWMngTDZLzIGEHiLxJDEkT4ejnrF77LzH_JU2NAGmeHe8x_
+Q3 | FOUND (word for word)
+
+PAGE 4: Денис Шмигаль оголосив про посилення оборонної співпраці з Німеччиною (Denys Shmyhal announced the strengthening of defence cooperation with Germany), Ministry of Defence of Ukraine (mod.gov.ua), 2025
+PAGE 4 | LINK OK | Денис Шмигаль оголосив про посилення оборонної співпраці з Німеччиною | Ministry of Defence of Ukraine (mod.gov.ua) | December 17, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8qR0laeCOl0Usu5mZ9i_AAtyU5MIX1E7k_qwFw6-9yOhJzDwOYmc9agUBWNNnfkHx6XWJMc5sKZBfQtAHADrxuWLadsj3ZM6nZ_GEvjyRgvTepfDEMvkWBaScwdi-yqLn7V-toHOk9NSljuu-s80fRXjM2jqMgrXTTt7JV9K88uOuU1m0Vzj8uWeF_tw4cmtxHB0iy5-H0Ug-kg==
+Q4 | FOUND (word for word)
+Q8 | FOUND (word for word)
+Q25 | FOUND (word for word)
+
+PAGE 5: Russian Offensive Campaign Assessment, January 9, 2026, Institute for the Study of War (ISW), 2026
+PAGE 5 | LINK OK | Russian Offensive Campaign Assessment, January 9, 2026 | Institute for the Study of War (ISW) | January 9, 2026
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH-Q2hj-44SCdrkVZRsYKonkm3Gqk93nUzRXZJpaUySvnemRfo6jo47aZzgik-Q3gg4qJSNtLIBGtGt-7CNGCE4uUGN8YN3NuQ8sX1hEWMu-UzZuiAUbq583DRpaBMZqOBgOF3NAoKMp4G-IIgepOEbrfaebXwLMFgR7d8ZTMavO17prGHT_9r7EGwhPbQrQ__i8ee2VvFelmo_MO3fp0=
+Q5 | FOUND (word for word)
+Q14 | FOUND (word for word)
+
+PAGE 6: Ukraine used Flamingo missiles to hit Russian test range where Oreshnik intercontinental missile system is based, Ukrainska Pravda, 2026
+PAGE 6 | LINK OK | Ukraine's defence forces strike Kapustin Yar test range with Flamingo missiles | Ukrainska Pravda | 5 February 2026
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDag0MLKc_gYQ_zuMHA-nMG2aDWGQiYKs6AQs8UoM7NYNzcLK6_VE7Qr5hGoQfUScdx50skz0QX8GM2wtgK4k3D0GFSoT8CC18RHivmFHPpPTpHydFvQifRq9UMgA53qkopiH0VukZWqZplrw=
+Q6 | FOUND (word for word)
+Q11 | FOUND (word for word)
+Q21 | FOUND (word for word)
+Q29 | FOUND (word for word)
+
+PAGE 7: Protection of Civilians in Armed Conflict — October 2026, OHCHR, 2026
+PAGE 7 | LINK OK | Protection of Civilians in Armed Conflict — October 2026 | UN Human Rights Monitoring Mission in Ukraine (OHCHR) | 16 November 2026
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWLLxTMukNW9BQyVa2cYJKdZ2sCrQ0Tc6X6WFsk0s2BSUBoJdPJFzviU5c259EVo7C99HTyrrX_NPp_8FuIWNNf5J2mBXi7qW6nFum-lOIMZKZej79aeB9z4jhKvNYQ3SkqOenL-J50REeS_6LibddCj8y3o63LYnpXDfN_H_fd99w4xmbaQoXUA==
+Q7 | FOUND (word for word)
+Q30 | FOUND (word for word)
+Q385 | FOUND (word for word)
+
+PAGE 8: «На потоці летять FPV, між ними — ствольна арта»: українські «Паладіни» полюють на танки та склади рф під Харковом ("FPVs fly in a stream, tube artillery in between": Ukrainian Paladins hunt Russian t
+PAGE 8 | LINK OK | «На потоці летять FPV, між ними — ствольна арта»: українські «Паладіни» полюють на танки та склади рф під Харковом | ArmyInform (armyinform.com.ua) | 31 May 2025 (31 Травня 2025)
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMdBSqIgd8hjiJ4Mug2Nq_B4sUYXBYWXiknNNRSxqIcPdA2lznywncuYkilw1TCdKdLUBrVOYjEttz0oB3dMApSsZ0c_nWaHpp8Nwn0lB67f4rR0Q5UVGNXtztLoZlGZrdr569NUDS6MPlyAVh3SAV_LEm-NFrt2YIockeb3ZqgPtI9NEeyluNQmDqCU5bmc1nvACzae65vZlCW5EUTIc_ew11s2bwAWHfmIlMAmpmthUNczi8qYfd3HQeKTDEFLOfQf-dgpb8_oI=
+Q9 | NEAR (На питання про контрбатарейну боротьбу, Лубінець зазначив, що зараз ворог рідше застосовує «Ланцети», але значно активізував використання оптоволоконних FPV-дронів.)
+Q17 | NEAR (На питання про контрбатарейну боротьбу, Лубінець зазначив, що зараз ворог рідше застосовує «Ланцети», але значно активізував використання оптоволоконних FPV-дронів.)
+Q27 | NEAR (На питання про контрбатарейну боротьбу, Лубінець зазначив, що зараз ворог рідше застосовує «Ланцети», але значно активізував використання оптоволоконних FPV-дронів.)
+
+PAGE 9: Extending the Battlespace to Space, CSIS, 2025
+PAGE 9 | LINK OK | Extending the Battlespace to Space | Center for Strategic and International Studies (CSIS) | September 16, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbf6UAlLZ_WUDsWWfI3A3pXxr1xK9i8TsYfkfv53Bpl7wxr7hvvN7Kka2RFVm7KOe2triXKm1oX31HDmbY9T5q3yiudHul0fSVmr04MwpFj5FEsJyaZCtnc1_mxMVJNPbiZOi5IjNaI_A-DhablqwokFfofvnQowg=
+Q10 | FOUND (word for word)
+Q20 | FOUND (word for word)
+Q24 | FOUND (word for word)
+
+PAGE 10: Brothers in Arms: Assessing North Korea's Contribution to Russia's War in Ukraine, RUSI, 2025
+PAGE 10 | LINK OK | Brothers in Arms: Assessing North Korea's Contribution to Russia's War in Ukraine | Royal United Services Institute (RUSI) | May 6, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKQaOXXQvTxihoAyJrPLyKc4yaeabieez6kHlVrohYQVIN1cUG7IYmQ-CjfJOQrR8UmlSyi_pzjHNYmasmlhqbBIElselp75UfJoDeIpUXGyOMa9rKo5rTCPTCjS8fSM7fg8irNZ_QL7rsob1PYGmRHi4VRbVe1w52KK2MRYVlKRvjclPYQ3rq5LoSJ_yeVz09pMwrrMV_tUSqDKPHjVxLQjKESxYFlJQsP7qYXJcOWz3hsOdG_0raUQEXYCJT
+Q13 | FOUND (word for word)
+Q22 | FOUND (word for word)
+
+PAGE 11: Human Domain Lessons from Russia-Ukraine | Conflict in Focus, CSIS, 2025
+PAGE 11 | LINK OK | Human Domain Lessons from Russia-Ukraine | Conflict in Focus | Center for Strategic and International Studies (CSIS) | March 6, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG28wcOg7Wlbqje0-M02SyeOIqwFoE1nwKovJfoF95JZmxTEaljq613Cpy5ye4Sdq1XV5kXm5DZmKd1eleEWO1MMJuUuB1MrXe9o8n3E1oSeuiMyWYBp4x4nwa77bEAMRJmzo9jbyJBKvUDLs_fgfDRTYGLp-AcTQ-7Kk-TVH1a3641iGLgHQ==
+Q15 | FOUND (word for word)
+Q18 | FOUND (word for word)
+Q26 | FOUND (word for word)
+
+PAGE 12: Противника всегда будет ждать неминуемое возмездие - Красная звезда (Inevitable retribution will always await the enemy - Krasnaya Zvezda), Krasnaya Zvezda (redstar.ru), 2025
+PAGE 12 | LINK REDIRECTS TO A DIFFERENT PAGE (shows "Хроника СВО" at http://redstar.ru/hronika-svo-24/, not the separate September 24, 2025 article titled "Противника всегда будет ждать неминуемое возмездие", which does not contain Q19) | Хроника СВО | Krasnaya Zvezda (redstar.ru) | August 31, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPgxYcKGXDy3NzyBCQ1VooiC49jYJ9VnjD7Rd40FEWe3ITz-z_UXWZLu4cQCUmsTMdlEVBf_l3oqdGkixpCfuTJ4gAXDa3IPD8qzpnL2oYuTeNqd4oHbw=
+Q19 | FOUND (word for word)
+
+PAGE 13: Russian Drone Innovations are Likely Achieving Effects of Battlefield Air Interdiction in Ukraine, ISW, 2025
+PAGE 13 | LINK OK | Russian Drone Innovations are Likely Achieving Effects of Battlefield Air Interdiction in Ukraine | Institute for the Study of War (ISW) | August 7, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKnX7vcfZsyCmnWd8GkdSRQbP2mAUIsTBD9Jn7ox1cW-eXdl5RC7kYMfgY6fqW1BwPA5i3_XcxnqSMFkwTWhAmfJz4lV7tUi6ZFYyE9EFmuFitIN37bqHnpeOI3_MVc5Wytp_EFy2PTRsnY78cjrhfgEpIo8bHzFWJ140NpZM2MF-AWa-OohZ82imYLHKyv7ATlHi2cRC9sy2clKPdFLE7x4HmgmOdIBzPNO--cyYjYGY7FwX4Cip9X954QpVefa3XTXly3hC887lSeM2UdQ==
+Q23 | FOUND (word for word)
+
+PAGE 14: The complex fault lines of the Thai–Cambodian armed conflict, International Institute for Strategic Studies (IISS), 2025
+PAGE 14 | LINK OK | The complex fault lines of the Thai–Cambodian armed conflict | International Institute for Strategic Studies (IISS) | August 13, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZGCx8nc6p8y9xP5S80h8fomDKXR7tkf0LCUMOY_HsZMuPnV_tm48qdPnrG6DXtiTULhjk7Tbu9DBbtbFMXPGbv6AzO_wpe3m4BI5XGAURoAZQ7MPZi17ljCmn7Z5Rd-iFQpot7-bB0oGV30huhZPUnjFgXFYbjLnkyG1mMoDqSAs6qs2WK4Qr2heUScZEMODPMnvDMawEfFuIgTHydKL1TcKdD6dZ1Pe3cEZcnNmL
+Q31 | FOUND (word for word)
+Q55 | FOUND (word for word)
+
+PAGE 15: Cambodia Ministry of National Defense spokesperson statement (cited via mod.gov.kh), Ministry of National Defense of the Kingdom of Cambodia, 2025
+PAGE 15 | LINK OK | Statement by the Ministry of National Defense of the Kingdom of Cambodia On Thailand's Aggression Against the Sovereignty and Territorial Integrity of the Kingdom of Cambodia 25 July 2025 | Ministry of National Defense of the Kingdom of Cambodia (mod.gov.kh) | 25 July 2025 (posted 26 July 2025)
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtclfl1liJKGPDrYbm4PrDesQJDbQhvORDRHdWNDfvKUUoOMZmS5yfFTyyAySGnLbHn6yoPKml0VZFfKL3KVlZX89nkeH0QjvWZiKkp0W_swkTdelcwhB9zJCBS50T4u4bMFVoS8quS4_IbV1lMnrCqpAJsIscDrUFRxfVlNabVyVctUt0nFGEiOPeaQ==
+Q32 | FOUND (word for word)
+
+PAGE 16: Thai Gripen Joins F-16 In Combat Debut, Aviation Week, 2025
+PAGE 16 | LINK OK | Thai Gripen Joins F-16 In Combat Debut | Aviation Week | July 27, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg5vrn5dk3xDVc3AH_5ATXqmOT1PGtno_kPd79VfCRGTqemSh5yPewG70BoXWs_R6jZ629RPYerF7zqHuxiHbkQgWjqlRiGMoIq9aU-Pri8VQGaA4Yxq3R-dk2m0fecyCvkNAsYOKtI10e-TV7w0dgMup39jI5o-rALVEin5sXF6rWRuULgDJRQutXIdv3dtjHbRw=
+Q33 | FOUND (word for word)
+Q39 | FOUND (word for word)
+Q46 | FOUND (word for word)
+Q53 | FOUND (word for word)
+
+PAGE 17: Summary of Thai-Cambodian Border Situation on 8 December 2025 by the 2nd Army Area Operations Center, Public Relations Department of Thailand (prd.go.th), 2025
+PAGE 17 | LINK OK | Summary of Thai-Cambodian Border Situation on 8 December 2025 by the 2nd Army Area Operations Center | Public Relations Department of Thailand (thailand.prd.go.th) | 8 December 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFplJ0bdF_wwpwvaSyPsVExCUcDCzZtr7wJZNiNWmgdVJ656L5NYHkaPqe0P3lC_sQP4KN_o_IbqmfCJiKtL4kEgI07NahFqAiPJt5sAh80J4ux8T1knVCx1qEhoF7RZDStAANVpT6awlymuANhVnWOtnR6Jk5FIfjFUPi7MPM=
+Q34 | FOUND (word for word)
+Q44 | FOUND (word for word)
+Q52 | FOUND (word for word)
+
+PAGE 18: Thailand-Cambodia conflict: Border clashes escalate as countries trade artillery, loitering munition strikes, Janes, 2025
+PAGE 18 | LINK OK | Thailand-Cambodia conflict: Border clashes escalate as countries trade artillery, loitering munition strikes | Janes | December 9, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvyL-dOePDclKI9kX1ikLQZftEEYAYF-Aiyn1hOTidH3-c1sMbKF-q9ounX5jXJDqyd6iWsMi5WjpVL2H4ylNQeiglT39WGu1DADf32AwcZ4zv4j_Fu2oiJ8UH4ayHfo1CO95CZviwhFh-1KozZKT0I9Iteeq5VVR7O5p4OeH0Kz_aT-G7aMyfW6B6Vh6ZKtfVG4RU0ExXp3-vjHoJ1DQf7euwvC1VALarJonyOkOJPyjMu-qckoulE2zF9Dif--ovhEjqQwjnX9uz10mh4sd3DE2rh0IJImEnfCoFVN2fBwrqUxQk08OduOw=
+Q35 | FOUND (word for word)
+Q42 | FOUND (word for word)
+
+PAGE 19: ทบ. จัดพิธีพระราชทานเพลิงศพอย่างสมเกียรติ สดุดีทหารกล้า สละชีพปกป้องแผ่นดินไทย (RTA holds royally sponsored cremation ceremony to honour fallen soldier), Royal Thai Army (rta.mi.th), 2025
+PAGE 19 | LINK OK | ทบ. จัดพิธีพระราชทานเพลิงศพอย่างสมเกียรติ สดุดีทหารกล้า สละชีพปกป้องแผ่นดินไทย | Royal Thai Army (rta.mi.th) | 13 December 2025 (13 ธันวาคม 2568)
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4zXFNy2pYWbs8fYfT4NS5nNzCsyLrvNw5nodxzNM2qywUT5Ur3z4RJqpfnhW_PPB7Ssvm8qRz25pO9cVYZkRZfvZBAyQJpf_clJppcHE=
+Q36 | FOUND (word for word)
+Q45 | FOUND (word for word)
+Q51 | FOUND (word for word)
+
+PAGE 20: Türk alarmed by spiralling Thai-Cambodia conflict and impact on civilians | OHCHR, OHCHR, 2025
+PAGE 20 | LINK OK | Türk alarmed by spiralling Thai-Cambodia conflict and impact on civilians | Office of the United Nations High Commissioner for Human Rights (OHCHR) | December 18, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs7JV5xfsxb9FOsYdaE7Al0HVddlMMUtnNBI653rUXVBoyd2HoeWZYB9geRvKdcSCRyLYXP5SB5Pn5Xk1rsQ4lzqJtR5nR8wDw0wTNwGftZrZLu5SZeoYyrkCeYG63TMu3gUdHJpoQ-ZSQO0CMrEVY3IOQ5x3v2BdZ3Br2ulIhJkKDfZfLheRE45wHrp7-1an9gUgiF2WnaUczptoitD2TEpPRvay5ABA=
+Q37 | FOUND (word for word)
+Q54 | FOUND (word for word)
+
+PAGE 21: សូមជម្រាបជូននូវសភាពការណ៍ជួរមុខក្នុងភូមិសាស្រ្តយោធភូមិភាគទី៤ និងយោធភូមិភាគទី៥ បន្ទាប់ពីបទឈប់បាញ់ គិតមកដល់វេលាម៉ោង ១២:០០ថ្ងៃត្រង់ ថ្ងៃទី២៩ ខែធ្នូ ឆ្នាំ២០២៥ ស្ថានការណ៍នៅជួរមុខមានសភាពស្ងប់ស្ងាត់ - ក្រសួងក
+PAGE 21 | LINK OK | សូមជម្រាបជូននូវសភាពការណ៍ជួរមុខក្នុងភូមិសាស្រ្តយោធភូមិភាគទី៤ និងយោធភូមិភាគទី៥ បន្ទាប់ពីបទឈប់បាញ់ គិតមកដល់វេលាម៉ោង ១២:០០ថ្ងៃត្រង់ ថ្ងៃទី២៩ ខែធ្នូ ឆ្នាំ២០២៥ ស្ថានការណ៍នៅជួរមុខមានសភាពស្ងប់ស្ងាត់ | Ministry of National Defense of the Kingdom of Cambodia (mod.gov.kh) | December 29, 2025 (២៩ ខែធ្នូ ឆ្នាំ២០២៥)
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxzUng_1EsIKKnG7ANHxhOS8NvnmTcUkrF2HRTLKOS4egqlJ6MXV_jIDqSxSoP7a46Pf7Xxt_QZXCkeGoMxGQk2Q1puLqNRHcUYa6eTM9ydWFyfSlgnZc6_clbg2DBL3rXwaMX6zdEYoHcmHFjLm_gfXVTD4oV8ZnCiR2pw3r9Io7SVehAdAdEK8hQfuuFV3gFY-p4t8pL22P_Yaib193nwx4sRV5EsZFU8VFktZVNOT1x4a0uAQM5rfVpJiEVetXrRYmtyIV46qI2JZekCJAamCjBdlAduoZ2-hWr-KtuYVFaOHpjKM1SQddwYhDXYTq0cjtBxHAbYuDNvUm4DqPRRFs7TcgHcGu3uL_AYhQFtXFHZh_gbyFZIFQMsAZ_Sw2g
+Q38 | FOUND (word for word)
+
+PAGE 22: Thailand Deploys Indigenous “Shahed-Like” KB-5E Kamikaze Drone In 2025 Border War With Cambodia, Defence Security Asia (via The INS News), 2025
+PAGE 22 | LINK OK | Thailand Deploys Indigenous “Shahed-Like” KB-5E Kamikaze Drone In 2025 Border War With Cambodia | Defence Security Asia (via The INS News) | December 13, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9fSTjUaCyKGYKnR9mciRqubgFAZS6JPkW9eDTl9qaNuonwnk0HZZn1-_OwFFLD7vwar-Gpdvzyd54eYkivc1D1uhA81TfceP1txgSZeovjb7cYxpNQYwzJtTfkq102s0iia_4HmOtpZrn44pQ-rctQg7EBxT-9OhxDqhGyJ9JwNInxDA-AHemyLVLF4bypRLp6Z_dAL-5mJ0VyIHCwaAzXvT9BzVYgQCdvNh2U9cZEfir95kpIKP-EV4=
+Q40 | FOUND (word for word)
+Q48 | FOUND (word for word)
+Q49 | FOUND (word for word)
+
+PAGE 23: ทบ.โต้กัมพูชาบิดเบือน ยืนยันกระสุนคลัสเตอร์ใช้เฉพาะเป้าหมายทหาร ไม่ใช่ทุ่นระเบิดสังหารพลเรือน (RTA refutes Cambodian distortion, confirms cluster munitions used only against military targets, not anti
+PAGE 23 | LINK OK | ทบ.โต้กัมพูชาบิดเบือน ยืนยันกระสุนคลัสเตอร์ใช้เฉพาะเป้าหมายทหาร ไม่ใช่ทุ่นระเบิดสังหารพลเรือน | Royal Thai Army (rta.mi.th) | December 25, 2025 (25 ธันวาคม 2568)
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZyZbg3HdNk17PjoEXsuQAB16m7TDVBAbUJ31N1wKxR04S5LfwbcHIbLP160UWB973g6XGbbUkJiR-qnAgaD9fVgJPMXMBrJQtLhvyQAQ=
+Q41 | FOUND (word for word)
+
+PAGE 24: ทบ. เผยปฏิบัติการชายแดนไทย–กัมพูชาเป็นไปตามแผน มุ่งเป้าทางทหาร กระทบขบวนการ สแกมเมอร์ ข้ามชาติ - กองทัพบก (RTA says Thai-Cambodian border operations proceed as planned, targeting military sites), Roya
+PAGE 24 | LINK OK | ทบ. เผยปฏิบัติการชายแดนไทย–กัมพูชาเป็นไปตามแผน มุ่งเป้าทางทหาร กระทบขบวนการ สแกมเมอร์ ข้ามชาติ | Royal Thai Army (rta.mi.th) | December 20, 2025 (20 ธันวาคม 2568)
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhpsuAZE2wG7qh4R0quPAughX3WJkOGBaEwwNKQzsf242OhX17NatTuOHbxa7K7Sx9_bOreY71dg5DoEbB0Of3xqoYrqRTmB7TRq5cXCY=
+Q43 | FOUND (word for word)
+Q47 | FOUND (word for word)
+Q50 | FOUND (word for word)
+
+PAGE 25: 'Step back from the brink', Guterres urges India and Pakistan, UN News (un.org), 2025
+PAGE 25 | LINK OK | 'Step back from the brink', Guterres urges India and Pakistan | UN News (United Nations) | 5 May 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlbPYDMJzQqXcI9Q-Fnu_FWV5D62qmfKmF7ZReAkSgRNK9SeXr02e-JYQ3Sk3ORDRZk1KpWynpZoMh3bcskehEAldeVfN_nrE8VEGE43jVLsw36wpVSjxmWc-ypIvtUcjJCw==
+Q56 | FOUND (word for word)
+Q75 | FOUND (word for word)
+
+PAGE 26: Operation Sindoor press release, Press Information Bureau, Government of India (pib.gov.in), 2025
+PAGE 26 | LINK OK | OPERATION SINDOOR : INDIAN ARMED FORCES CARRIED OUT PRECISION STRIKE AT TERRORIST CAMPS | Press Information Bureau, Government of India (pib.gov.in) | 07 May 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2gUQgjygwyKok9Scw3615G3del2PfRdNZFH10nH_FyD60iPApThTEWlS42UIx8qwhG_INaeDreL7xdbKOQTIwveDtZa-ZtW6C_n-tedFOSiF-bqg1He7NAgbs7MVcCjXCveLmGlNd4PRBkWN8z-w=
+Q57 | FOUND (word for word)
+
+PAGE 27: Akashteer: The Unseen Force Behind India's New War Capability, Press Information Bureau, Government of India (pib.gov.in), 2025
+PAGE 27 | LINK OK | Akashteer: The Unseen Force Behind India's New War Capability | Press Information Bureau, Government of India (pib.gov.in) | May 16, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdhVtVjL9OiNbD0BU7J8VF7cP8N5oWR2mPKVOnIZDSv1mLliJIaepjvz_GAdh0pStwirpXineJbvznlC-TL6FzZHqBxhMezwyQbhrN7CqX57EJX_1RDYEviXjcvhvAv8n5XQ4A738wzNBHAKaWxeA=
+Q58 | FOUND (word for word)
+Q62 | FOUND (word for word)
+Q66 | FOUND (word for word)
+Q72 | FOUND (word for word)
+
+PAGE 28: Marka-e-Haq: Pakistan Army announces completion of Operation Bunyanum Marsoos, ARY News (quoting ISPR), 2025
+PAGE 28 | LINK OK | Marka-e-Haq: Pakistan Army announces completion of Operation Bunyanum Marsoos | ARY News | May 12, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQIYYruRKAnKWL7cwCG94nWrzEHZ3kso4Ro4lTENDJlWlqpwx_H588BhyYkFy9z1WMf-ShrKrkmKWt_3LK7cuvjKpbXCJErrd1VVzrjZXdvWmmAWgfG9o9Ao8MKHDhj4NCENqLmvXeOcnnmGveq31jjjLjQ5P2aHEng2Fw8EhJPjA=
+Q59 | FOUND (word for word)
+Q64 | FOUND (word for word)
+Q67 | FOUND (word for word)
+
+PAGE 29: Statement by Foreign Secretary (May 10, 2025), Ministry of External Affairs, Government of India (mea.gov.in), 2025
+PAGE 29 | LINK DEAD (missing .htm extension; working URL: https://www.mea.gov.in/Speeches-Statements.htm?dtl/39489/Statement+by+Foreign+Secretary+May+10+2025 or https://www.mea.gov.in/press-releases.htm?dtl/39489/Statement_by_Foreign_Secretary_May_10_2025) | Statement by Foreign Secretary (May 10, 2025) | Ministry of External Affairs, Government of India (mea.gov.in) | May 10, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX_69TDYb7tpJyadZ63AB1Tf1VR3uVEnsHwA_zfYgY31t70O1bvG9sqI0yG-cXl2aJD3syveHN0nFvBBa8D5PN3A1G3zqXRhLMOgu86x2UXsH4j8nH-2wDY0cG2OL5e4sMQAhnX_oi5iOtTiOSx2yLBmHMsUlyu9ySeHdWh1bgREm3WhEnEbPK2rdaqUqp-D6GFwAQGw==
+Q60 | FOUND (word for word)
+
+PAGE 30: An analysis of Operation Sindoor, ground firepower and modern security doctrines, The Times of India, 2026
+PAGE 30 | LINK OK | An analysis of Operation Sindoor, ground firepower and modern security doctrines | The Times of India | September 19, 2026
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdp1sZbieyHkKwHoMViQU8G2FIDohboBBmKjeJq8vLiMeyOnIl1z2b0TvODK60dMSjaGXIJclEWFrsN1PjSzv_CSPO1oIvlpnWjKoXgeCUNe9NBg8Eo-17JkEtgljy6rvPwrZET-cVXS1JJDOQVeKWukVrMxVhLPODkCjPVsg_u-wZWMrMCHxFW-JVL8FL2PdZgNQTfzAw7ksePue2hD-4NEHGumb0kkthapfwOR_SQiXdVtmBOlQzphYbHDYRoL83IPGZuAHyGe-jYFjj7iC9
+Q61 | FOUND (word for word)
+Q65 | FOUND (word for word)
+Q74 | FOUND (word for word)
+
+PAGE 31: Pakistan DGMO Pleaded With India to Stop BrahMos Strikes on May 10, Former Indian DGMO Reveals, Indian Defence Research Wing (idrw.org), 2026
+PAGE 31 | LINK OK | Pakistan DGMO Pleaded With India to Stop BrahMos Strikes on May 10, Former Indian DGMO Reveals | Indian Defence Research Wing (idrw.org) | August 17, 2026
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRqGC3EmUkjFXvxboFXc2ftE0xRICfy8LPTIypGbIxtXd1OsiWRTodX9pz2ywSZbLKFoORGWX5phMFZVlx9uM9PhblpFDefUvBVOYdsnoPAdMa__TEJr25mRg2rwmw20OiNkqWL_dYbf3Z9tLWbibBcKcfpl16i206MQvGvub9lZqPuYZt1LucbeiIlqNsW3gTzyZUF3jezymOtYUB9KV_5eo6yw4=
+Q63 | FOUND (word for word)
+
+PAGE 32: Military Lessons from Operation Sindoor, Carnegie Endowment for International Peace, 2025
+PAGE 32 | LINK OK | Military Lessons from Operation Sindoor | Carnegie Endowment for International Peace | October 6, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlbgZtASBFlUdyQHh7QNnhjYmgj2Kzl5o8Op0hlTRG3X1aQV7MJIyjz5Y73y2e3zWomjWdrekaBuMqfGJLbxdPg0QPeAak1uJ5WofDiUnrVJFPwMNCS1H7hWdFcxKVDmX3Et4w0y_uvuK5R5oMExH1hptBso-fmN9o4Tsajyecy8LBTakslhzcNUd5qw==
+Q68 | FOUND (word for word)
+Q69 | FOUND (word for word)
+Q71 | NEAR (Operation Sindoor has drawn a clear differential at the conventional level between India and Pakistan, but, as Indian Army Chief General Upendra Dwivedi has noted, it would be unwise to assume it will put an end to cross border terrorism.)
+Q73 | FOUND (word for word)
+
+PAGE 33: Calibrated Force: Operation Sindoor and the Future of Indian Deterrence, RUSI, 2025
+PAGE 33 | LINK OK | Calibrated Force: Operation Sindoor and the Future of Indian Deterrence | Royal United Services Institute (RUSI) | May 21, 2025
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELqjQ7hZ78TyT1QtCBpIk7KdPZs7yyye6A2ceJYOWTAzwAit_Wvv5bsE-DzgqO3KR1u7axcgPMekMcykRtpovmPIw4yBKfctvzaTqC5U2Y_vxq1Us6Mz_mvTWMV5mZAavuxEIF8x4O0I16KVx2h6_PEXLeS7Ut2-0vph7y5YKU_PdthUUdnnR4j8HfTWegOZIzowpvXtU4ol81F1L8R--hXAyASDIuKUPfiKDyjMLOiLVCfrS1wI1TmvE1wIbB_OI=
+Q70 | FOUND (word for word)
+
+PAGE 34: UK Home Office country policy documentation (cited via gov.uk), UK Government (gov.uk), 2025/2026
+PAGE 34 | LINK OK | Country bulletin: security situation in Gaza, Palestine, June 2026 (accessible) | UK Home Office / UK Government (gov.uk) | 22 June 2026
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWKpBXBSaLdk9RLGM5ZpIoTQhcA3NlJ0nilRe2f_dll70TMFjsQGK9E9hndBKf2mdXzehY1_ogVYZL2SLmqtgIpxem3Sb0qhEZeMgcJ0UNuXrJDdKpvdzcJBwPFcGks-mcxk3AvPpthwEFbfjhOFPip1FOBlbR6XpYQBLe8X7uHZqTChAUHGj-AtXZjFibWqay37-PYI2JoL2kwFm_gtf7V_UknGFj5VhvuOLIndeVyVM5Z8nLav2hc0Pau_Xu4g0kjiD9rQHlhgT9Gxq_U4Xk4j2ZjmlnB7QaLhY=
+Q76 | NEAR (Despite mediated ceasefire efforts, hostilities continued until a new ceasefire agreement was announced in October 2025 as part of a broader plan to end the war and rebuild Gaza.)
+
+PAGE 35: Anadolu Agency Gaza war timeline (cited via aa.com.tr), Anadolu Agency, 2025/2026
+PAGE 35 | LINK OK | TIMELINE - 1000 days of Israel's genocide in Gaza | Anadolu Agency (aa.com.tr) | July 2, 2026
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtxLZfSXXd03Ja11guQmjBtXzhwzELlZrW07YJILU1vzIymtawm-kwM4uB5-0aTuKwASVZlH-PrUrK_cIGXK3DKYsyTOooom5FCLjsX5V7e3IFtQLfFa5xCTuPfa9pw2pksQqmxHAJtKDZrE052qV6-uDD_8CemL7dTVTz1khf0MSFB4fkI9oMV1zevzEDc6o=
+Q77 | NEAR (Oct. 7: Hamas launches a two-pronged attack involving the firing of about 5,000 rockets and the infiltration of fighters into Israeli settlements and military sites near Gaza in an operation it named “Al-Aqsa Flood.”)
+Q88 | NEAR (Oct. 7: Hamas launches a two-pronged attack involving the firing of about 5,000 rockets and the infiltration of fighters into Israeli settlements and military sites near Gaza in an operation it named “Al-Aqsa Flood.”)
+
+PAGE 36: Meet the IDF's Newly Operational “Iron Sting” GPS and Laser-Guided Mortar Munition, Israel Defense Forces (idf.il), 2023
+PAGE 36 | LINK OK | Meet the IDF's Newly Operational “Iron Sting” GPS and Laser-Guided Mortar Munition | Israel Defense Forces (idf.il) | November 16, 2023
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVfhc2qexQT0VhfUwVysYIIRb-pRFdOwo1WZ-cVScEunlfZk-4R0rqMvc-pFJcnfrRKbBL17b68tL5VlkXlfSFIcKiN77inbEZndbhFE0TS7jVdk-56hx8J0_SxysJ9coSKQdNbAHp33UkfpPueXqjOgGU8u7mu5WdR2bcoWqptkyvEcjZfXve0xPg09MRauiPQXoQTuF7YV0ys1-o6Xn4tSZshdFgoayNUTSNH996Pw5tAkjtFCcpKwdehTRW2t-6dX0=
+Q78 | FOUND (word for word)
+Q85 | FOUND (word for word)
+Q90 | FOUND (word for word)
+Q97 | FOUND (word for word)
+
+PAGE 37: 55 days of war: The Israel-Gaza conflict by the numbers, Breaking Defense, 2023
+PAGE 37 | LINK OK | 55 days of war: The Israel-Gaza conflict by the numbers | Breaking Defense | December 1, 2023
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB1XdFOFx_8ABrowka1dPJb7Qf8C0-hFwuQEOI3lwAxkf_5JRKFab0VS7csGJ-yT5rkZ-meSojd35oH-ROmgXB8kbMFtmc2fhK3LkjwBUeASQ7ewsVnVzFfOjqkJsP7vdbnTHwXQSgsaH5Yp73E_craEya-mv6Novu1Q-lbfN4ZqIR9oG_CSeVYCphUujlvbk=
+Q79 | FOUND (word for word)
+Q84 | FOUND (word for word)
+Q87 | FOUND (word for word)
+Q91 | FOUND (word for word)
+
+PAGE 38: UN report: Israeli use of heavy bombs in Gaza raises serious concerns under the laws of war, OHCHR, 2024
+PAGE 38 | LINK OK | UN report: Israeli use of heavy bombs in Gaza raises serious concerns under the laws of war | Office of the United Nations High Commissioner for Human Rights (OHCHR) | 19 June 2024
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCv4xwX2PV0SwUY7_Md1Z4MmaxxbytVissKysvrkYo54X-mGzG2wKTNhCi3xZVUrxkx3od1Q77bGsAQgOJUw0h5rOAqFebR6cd1Xjv95I9eCmyivY9fIevNb063GWzaKuBNY_Qvt0hbQ4v82kwQWLEi_3vFIDMWMsWNAwPCiK8wF9tSMis7T6W5yTkQP8d6Kh3E-7muOaEuHbVX9n9EEUHzOJJbu12GKmh8oxYIdg=
+Q80 | FOUND (word for word)
+Q98 | FOUND (word for word)
+
+PAGE 39: Gaza war ceasefire overview (cited via britannica.com), Encyclopaedia Britannica, 2025
+PAGE 39 | LINK OK | Israel-Hamas War | Encyclopaedia Britannica | December 1, 2026 (continuously updated)
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPM5Jsz1ShHcVG9M8M4VdyMjmm8kG7Q1sUbB71LafEXtLTTFtFmagb_FhCstYlRWateHrt9ix4IEIuk50uLSqHRqAd3H531dmRwzx_ahgGRaFie_9k0tCwnAqYyrvXpXdHAubLkKYiGyJCFogv8bg9IHff9fL0VD6Fr19UhUhyGE0NV1ghR4UQVRYJBn2-9O2X9hgII7881XQ=
+Q81 | FOUND (word for word)
+
+PAGE 40: Israeli-Palestinian Conflict tracker (cited via cfr.org), Council on Foreign Relations (CFR), 2025
+PAGE 40 | LINK OK | Israeli-Palestinian Conflict Timeline | CFR Education / Council on Foreign Relations (CFR) | July 2026 (updated timeline)
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETqiaskAs5l64qxZ0tdYxpOf5d3Ho7a880MdcogWh_XPYzGSBpsT1LJMHz3q7PBPXG5fRi0XpCsdbIgDKz4KXFwIDr47YM2VRPU8ELOu-HA3VOAcVkeldNmViJOCkvcSs-_Gwnc5bPbOV3MGfcD8yvT42gftpgGBF1zFkljpUwmSsd-itSZH-p
+Q82 | FOUND (word for word)
+
+PAGE 41: J Street ceasefire monitoring brief (cited via jstreet.org), J Street, 2026
+PAGE 41 | LINK OK | Nine Months In: Assessing the Status of the Gaza Ceasefire | J Street | July 20, 2026
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTayzeiNfNhqfcOzlWBZmB0JRH6-5WqXf9BMoV3LC0R2pnUN9nkMBeyhvMkQM6V9fHIdip7k6b18_64bQ8qablbRtszo1mlV9RD0Mlhab-AUjxf_8z_dADAPVOIOWFcnFLcPYKJoqWBYXviGbv357Vgitrw7kn61S1FjMN-tY=
+Q83 | FOUND (word for word)
+
+PAGE 42: יחידת רוכב שמיים (Unit 5353 Sky Rider profile), Israel Defense Forces (mitgaisim.idf.il), 2025
+PAGE 42 | LINK OK | רוכב שמיים. מחברים את השמיים לשדה הקרב: שיחה עם צוות מרוכב שמיים | Israel Defense Forces — Mitgaisim (mitgaisim.idf.il) | 25 September 2025 (25.09.2025)
+Source: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNwsVW0FViHCClcbqAT0Bh3l9xAc6-j_eJHCs8UdnS3nWSpf1LlBAck07BNpisxFshedWIQqgjbd3XW_xQg62ivEH0IfimzhneokxEVmiJCMzdPN3NrrJ3JfM7Pg9oyIHiiRjmlEOniNyp77Q6NGTUakuzG0WhvnPTD0TOeng_yAsWLsOF85b-sI8YdvEGsY-cfbUaEly6oAUIBKAtjPNZGwHyKHDqeiWnPCiA2Z6PxCAOZGehYWCYNMDGiwwjbzbz1lcxNeAuTE_1D7ijxx8RtusGeNXNIM6weGqlfjGWaHX3U83ZCvX-ZznkK8WwvqzfYCG9PPKihh46NL_fGAr75IgwcvRQck2rTn4Dyof-GEKLR0b3mGcMFsXQM4iqCxIU0hTkuEQF30WJsJeJ3JVhMudBrAXAkbEs
+Q86 | FOUND (word for word)
