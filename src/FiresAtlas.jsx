@@ -104,6 +104,8 @@ function TopicIcon({ topic, size, className }) {
 }
 const topicName = (key) => { const x = TOPICS.find((y) => y.key === key); return x ? (x.country ? x.country + ': ' + x.name : x.name) : key; };
 
+// The spelled-out form, only when it adds something (plain-word terms such as 'Kill chain' have none).
+const fullOf = (g) => (g.full && g.full.toLowerCase() !== String(g.term).toLowerCase() ? g.full : '');
 // Glossary lookup, including aliases (for example CFL and FSCL).
 const TERMS = Object.create(null);
 GLOSSARY.forEach((g) => {
@@ -355,7 +357,7 @@ function TermText({ text, query }) {
       {out}
       {g && (
         <span className={`block mt-2 mb-1 p-3 rounded-lg border text-sm ${t.info}`}>
-          <span className="font-bold">{g.term}</span> · {g.full}
+          <span className="font-bold">{g.term}</span>{fullOf(g) ? ' · ' + fullOf(g) : ''}
           <span className="block mt-1 opacity-90">{g.plain || 'Definition not yet added.'}</span>
           {g.context && <span className="block mt-1 text-xs opacity-75">{g.context}</span>}
         </span>
@@ -1308,7 +1310,7 @@ function GlossaryList() {
               <button type="button" onClick={toggle} aria-expanded={!!isOpen} className="w-full text-left p-3 sm:p-4 flex items-start gap-2">
                 <span className="min-w-0 flex-1">
                   <span className="block font-bold text-sm sm:text-base break-words">{g.term}</span>
-                  <span className={`block text-xs sm:text-sm ${t.muted}`}>{g.full}</span>
+                  {fullOf(g) && <span className={`block text-xs sm:text-sm ${t.muted}`}>{fullOf(g)}</span>}
                   <span className={`mt-1 flex flex-wrap gap-x-2 gap-y-0.5 text-xs font-medium ${t.muted}`}>
                     {armiesOf(g).length ? armiesOf(g).map((a) => (
                       <span key={a} className="inline-flex items-center gap-1"><span className="w-2 h-2 rounded-full shrink-0" style={{ background: countryColour(a) }} />{a}</span>

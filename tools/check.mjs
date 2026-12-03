@@ -145,6 +145,18 @@ for (const w of ['devastating', 'massive', 'incredibly', 'absolutely', 'game-cha
   }
 }
 
+// L36: a spelled-out form is a name, so every main word starts with a capital (Combined Arms Brigade, Precision-Guided
+// Munition). Small words (and, of, for, the) stay lower case; text in brackets explains rather than names and is left alone.
+{
+  const SMALL = new Set(['a', 'an', 'and', 'as', 'at', 'by', 'for', 'from', 'in', 'into', 'of', 'on', 'or', 'per', 'the', 'to', 'via', 'with', 'dan', 'di', 'ke', 'dari', 'untuk', 'für', 'die', 'der', 'und', 'von', 'de', 'da', 'do', 'la', 'le']);
+  for (const g of D.GLOSSARY) {
+    if (!g.full || g.full.toLowerCase() === String(g.term).toLowerCase()) continue;
+    const words = g.full.replace(/\([^)]*\)/g, ' ').split(/[\s/]+/).flatMap((w) => w.split('-')).map((w) => w.replace(/^[^\p{L}\d]+|[^\p{L}\d]+$/gu, '')).filter(Boolean);
+    const bad = words.filter((w, i) => /^\p{Ll}/u.test(w) && !(i > 0 && SMALL.has(w)));
+    if (bad.length) fail(`Glossary ${g.term}: spelled-out form "${g.full}" needs capitals on ${bad.join(', ')} (L36)`);
+  }
+}
+
 // Glossary terms name the armies that use them (empty list = a general term); country topics need a flag.
 {
   const armies = new Set((src.match(/const COUNTRY_COLOUR = \{([^}]*)\}/) || ['', ''])[1].match(/'[^']+'|[A-Z][a-z]+(?=:)/g).map((x) => x.replace(/'/g, '')));
