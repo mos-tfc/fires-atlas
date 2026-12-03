@@ -3,7 +3,7 @@ import {
   Search, BookOpen, GraduationCap, MessageSquare, Settings, ChevronRight, ChevronLeft, ChevronDown,
   Bookmark, FileText, X, Send, CheckCircle2, Info, Lightbulb, Lock, Sun, Moon, RotateCcw, Star,
   ArrowRight, ArrowUp, ArrowDown, Check, Play, Copy, Trash2,
-  Users, Crosshair, Rocket, Plane, Zap, Target, Calculator, Cpu, Shield, Truck, Flag, Share2
+  Users, Crosshair, Rocket, Plane, Zap, Target, Calculator, Cpu, Shield, Truck, Flag, Share2, Mic, MicOff
 } from 'lucide-react';
 
 // Data (content) now lives in src/content/, one file per data set; see src/content/index.js.
@@ -213,6 +213,45 @@ const theme = (dark) => (dark ? {
 
 const Ctx = createContext(null);
 const useApp = () => useContext(Ctx);
+
+// ---------- voice typing ----------
+// Speech-to-text through the browser (Chrome, Edge, Safari). The button is not shown where the browser cannot do it.
+const SpeechRec = () => { try { return window.SpeechRecognition || window.webkitSpeechRecognition || null; } catch (err) { return null; } };
+function VoiceButton({ onText, disabled, className }) {
+  const { t } = useApp();
+  const [on, setOn] = useState(false);
+  const [error, setError] = useState('');
+  const rec = useRef(null);
+  useEffect(() => () => { try { rec.current && rec.current.abort(); } catch (err) { /* already stopped */ } }, []);
+  const Rec = SpeechRec();
+  if (!Rec) return null;
+  const toggle = () => {
+    if (on) { try { rec.current && rec.current.stop(); } catch (err) { /* already stopped */ } return; }
+    setError('');
+    const r = new Rec();
+    r.lang = (navigator.language || 'en-GB');
+    r.interimResults = false;
+    r.continuous = false;
+    r.onresult = (e) => { const said = Array.from(e.results).map((x) => x[0].transcript).join(' ').trim(); if (said) onText(said); };
+    r.onerror = (e) => setError(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'The microphone is blocked. Allow it in your browser settings to use voice typing.' : e.error === 'no-speech' ? 'Nothing was heard. Tap the microphone and try again.' : 'Voice typing did not work this time. You can type instead.');
+    r.onend = () => setOn(false);
+    rec.current = r;
+    try { r.start(); setOn(true); } catch (err) { setOn(false); setError('Voice typing did not start. You can type instead.'); }
+  };
+  return (
+    <span className={`inline-flex flex-col items-start ${className || ''}`}>
+      <button type="button" onClick={toggle} disabled={disabled} aria-pressed={on} aria-label={on ? 'Stop voice typing' : 'Speak instead of typing'}
+        title={on ? 'Stop' : 'Speak instead of typing'}
+        className={`w-12 min-h-[48px] rounded-lg border flex items-center justify-center disabled:opacity-40 ${on ? t.warn : t.btn2}`}>
+        {on ? <MicOff size={18} /> : <Mic size={18} />}
+      </button>
+      {on && <span className={`mt-1 text-xs font-semibold ${t.muted}`} role="status">Listening…</span>}
+      {error && <span className={`mt-1 text-xs ${t.muted}`} role="status">{error}</span>}
+    </span>
+  );
+}
+const VOICE_NOTE = 'Voice typing uses your browser’s speech service; in Chrome the recording goes to Google. Say only what you would type.';
+const addSpoken = (prev, said) => (prev && !/\s$/.test(prev) ? prev + ' ' : prev || '') + said;
 
 // ---------- small building blocks ----------
 function Btn({ children, onClick, kind, disabled, className, title }) {
@@ -3009,9 +3048,13 @@ function FeedbackView({ where }) {
               {about !== 'general' && <button type="button" className={`text-sm font-semibold ${t.link}`} onClick={() => setAbout('general')}>Make it general</button>}
             </div>
           </div>
-          <textarea rows={4} value={text} onChange={(e) => setText(e.target.value)}
-            placeholder="What should change, and where did you see it? A source helps for corrections."
-            className={`w-full rounded-lg border p-3 text-base ${t.input}`} />
+          <div className="flex items-start gap-2">
+            <textarea rows={4} value={text} onChange={(e) => setText(e.target.value)}
+              placeholder="What should change, and where did you see it? A source helps for corrections."
+              className={`flex-1 min-w-0 rounded-lg border p-3 text-base ${t.input}`} />
+            <VoiceButton onText={(said) => setText((v) => addSpoken(v, said))} />
+          </div>
+          {SpeechRec() && <div className={`text-xs ${t.faint}`}>{VOICE_NOTE}</div>}
           <Btn disabled={text.trim().length < 3} onClick={submit}><Send size={18} /> Submit feedback</Btn>
         </div>
       </Card>
@@ -3628,9 +3671,11 @@ function AskView() {
           onFocus={(e) => { const el = e.target; setTimeout(() => el.scrollIntoView && el.scrollIntoView({ block: 'center', behavior: 'smooth' }), 350); }}
           placeholder="Ask about an organisation, a procedure or a lesson"
           className={`flex-1 min-h-[48px] max-h-40 resize-none rounded-lg border px-4 py-3 text-base leading-snug ${t.input}`} />
+        <VoiceButton disabled={busy} onText={(said) => setInput((v) => addSpoken(v, said))} />
         <button type="submit" aria-label="Send" disabled={busy || !input.trim()}
           className={`w-12 min-h-[48px] rounded-lg flex items-center justify-center disabled:opacity-40 ${t.btn}`}><Send size={18} /></button>
       </form>
+      {SpeechRec() && <div className={`-mt-1 text-xs ${t.faint}`}>{VOICE_NOTE}</div>}
     </div>
   );
 }
