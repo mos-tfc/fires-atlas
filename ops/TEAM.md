@@ -18,6 +18,7 @@ Owner (decides: clips, new armies, Key Insights, merges of new features, rules)
     ├── Instructor: lessons, exercises, glossary, Artillery in Context
     ├── Observer: the learner's view and learner feedback
     ├── Engineer: code, build, deploy, Worker, speed, accessibility
+    ├── Designer: one look across the app (UI_PATTERNS)
     └── Herald: front page, What's New, README
 ```
 
@@ -43,6 +44,7 @@ Owner (decides: clips, new armies, Key Insights, merges of new features, rules)
 | World map: globe, regions, army dots and names, Conflicts | `world.js`, `public/world-110m.json` | Cartographer | With each new army or conflict entry; monthly | check.mjs Globe/World failure; army not on the globe; names overlapping; conflict id missing |
 | Map and exercises | `exercises.js` | Liaison | Monthly | army with no exercise links; partial participant list |
 | Compare | `MAIN_ARMY`, `FORCE_ALIASES` in `FiresAtlas.jsx` | Engineer | With each new army | army missing from Compare |
+| Look and behaviour: one pattern per kind of thing (sources, related, folded sections, timelines) | `ops/UI_PATTERNS.md`, shared components in `FiresAtlas.jsx` | Designer (Commander ensures, P46) | Every learner-facing change; weekly | a screen that differs from UI_PATTERNS; stray code text on a screen |
 | Front page, What's New, README | `WelcomeView`, `changelog.js`, `README.md` | Herald (Commander tracks What's New, P44) | After any learner-facing change; dated What's New row with every live push | counts or features out of date; check.mjs What's New failure or warning (live day with no dated row) |
 | Research queue and Desk | `ops/RESEARCH_QUEUE.md`, `ops/research/DESK.json` | Signaller | Weekly | returned prompt still open; Desk out of date |
 | Learner feedback | KV `FEEDBACK` via `/admin/feedback` | Observer | Weekly | unread items |

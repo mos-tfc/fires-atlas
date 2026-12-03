@@ -566,14 +566,45 @@ function EntryCard({ entry, startOpen, query, onClose }) {
 
 // Related entries grouped by army, each group under its flag and name, so readers can tell which army a link is about.
 // The card's own army comes first; the rest follow the usual country order.
-function RelatedLinks({ ids, label, own }) {
+// The one way the app shows sources (P46): 'Sources (N) · as of …' folded, each title in italics with publisher and year.
+function SourcesFold({ sources, asOf, about }) {
+  const { t } = useApp();
+  const [open, setOpen] = useState(false);
+  const list = asList(sources);
+  if (!list.length) return null;
+  return (
+    <div>
+      <button type="button" aria-expanded={open} className="font-semibold inline-flex items-center gap-1" onClick={() => setOpen(!open)}>
+        Sources ({list.length}){asOf ? ' · as of ' + asOf : ''} <ChevronDown size={14} className={open ? 'rotate-180' : ''} />
+      </button>
+      {open && (
+        <ul className="mt-1.5 space-y-1">
+          {list.map((src, i) => {
+            const ab = about && about[src.publisher];
+            return (
+              <li key={i}>
+                {src.url ? <a href={src.url} target="_blank" rel="noreferrer" className={`italic underline ${t.link}`}>{src.title}</a> : <span className="italic">{src.title}</span>}
+                {' '}({[src.publisher, src.year && src.year !== 'undated' ? src.year : ''].filter(Boolean).join(', ')})
+                {ab && <span className="block text-xs">{ab.kind}. <a href={ab.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>About them</a></span>}
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+function RelatedLinks({ ids, label, own, general }) {
   const { t, go } = useApp();
   const [open, setOpen] = useState(false);
   const found = asList(ids).map((rid) => ENTRY_BY_ID[rid]).filter(Boolean);
   if (!found.length) return null;
   const groups = {};
-  found.forEach((e) => { (groups[e.country || 'Others'] = groups[e.country || 'Others'] || []).push(e); });
-  const order = Object.keys(groups).sort((a, b) => (b === own) - (a === own) || byCountry(a, b));
+  const GEN = 'General lessons';
+  const keyOf = (e) => (general && e.country === 'United States' && e.force === 'Multiple' ? GEN : e.country || 'Others');
+  found.forEach((e) => { (groups[keyOf(e)] = groups[keyOf(e)] || []).push(e); });
+  const order = Object.keys(groups).sort((a, b) => (a === GEN) - (b === GEN) || (b === own) - (a === own) || byCountry(a, b));
   return (
     <div>
       <button type="button" aria-expanded={open} className="font-semibold inline-flex items-center gap-1" onClick={() => setOpen(!open)}>
@@ -582,7 +613,7 @@ function RelatedLinks({ ids, label, own }) {
       {open && <div className="mt-1.5 space-y-2">
         {order.map((c) => (
           <div key={c}>
-            <div className={`flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest ${t.country}`}><CountryFlag country={c} size={11} />{c}</div>
+            <div className={`flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest ${t.country}`}>{c !== 'General lessons' && <CountryFlag country={c} size={11} />}{c}</div>
             <div className="mt-0.5 flex flex-col items-start gap-1">
               {groups[c].map((e) => (
                 <button key={e.id} type="button" className={`text-left underline underline-offset-2 ${t.link}`} onClick={() => go('entry', e.id)}>{e.title}</button>
@@ -2038,6 +2069,7 @@ const STUDY_PARTS = [['timeline', 'Timeline'], ['forces', 'Forces and Systems'],
 function CaseStudy({ cf }) {
   const { t } = useApp();
   const [open, setOpen] = useRemembered('conflict.open.' + cf.id, []);
+  const [srcOpen, setSrcOpen] = useState([]);
   const study = cf.study || {};
   const parts = STUDY_PARTS.filter(([k]) => asList(study[k]).length);
   if (!parts.length) return null;
@@ -2059,7 +2091,9 @@ function CaseStudy({ cf }) {
               // Number the sources once per part, in order of first use, and list them in full below the text.
               const list = []; const num = (src) => { let n = list.findIndex((x) => x.url === src.url); if (n < 0) { list.push(src); n = list.length - 1; } return n + 1; };
               const nums = rows.map((r) => asList(r.s).map(num));
-              const Marker = ({ n }) => <button type="button" aria-label={'Source ' + n} onClick={() => { const el = document.getElementById('src-' + cf.id + '-' + k + '-' + n); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }} className={`ml-1 text-xs font-bold ${t.link}`}>[{n}]</button>;
+              const showSrc = srcOpen.includes(k);
+              const jump = (n) => { if (!showSrc) setSrcOpen(srcOpen.concat(k)); setTimeout(() => { const el = document.getElementById('src-' + cf.id + '-' + k + '-' + n); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 30); };
+              const Marker = ({ n }) => <button type="button" aria-label={'Source ' + n} onClick={() => jump(n)} className={`ml-1 text-xs font-bold ${t.link}`}>[{n}]</button>;
               let lastGroup = null;
               const items = rows.map((r, i) => {
                 const head = r.g && r.g !== lastGroup ? r.g : null; lastGroup = r.g || lastGroup;
@@ -2074,16 +2108,25 @@ function CaseStudy({ cf }) {
               return (
                 <div className="px-4 pb-4">
                   {k === 'timeline' ? <TimelineBody cf={cf} rows={rows} nums={nums} Marker={Marker} /> : <ul className="space-y-2.5">{items}</ul>}
-                  <div className={`mt-4 pt-3 border-t ${t.card}`}>
-                    <div className="text-sm font-bold">Sources</div>
-                    <ol className="mt-2 space-y-2">
-                      {list.map((src, j) => (
-                        <li key={j} id={'src-' + cf.id + '-' + k + '-' + (j + 1)} className="text-sm leading-snug">
-                          <SourceLine src={src} n={j + 1} />
-                        </li>
-                      ))}
-                    </ol>
-                    <p className={`mt-3 text-xs ${t.faint}`}>Quotes checked word for word. A label means the source speaks for one side.</p>
+                  <div className={`mt-4 pt-3 border-t text-sm ${t.border} ${t.muted}`}>
+                    <button type="button" aria-expanded={showSrc} className="font-semibold inline-flex items-center gap-1" onClick={() => setSrcOpen(showSrc ? srcOpen.filter((x) => x !== k) : srcOpen.concat(k))}>
+                      Sources ({list.length}) <ChevronDown size={14} className={showSrc ? 'rotate-180' : ''} />
+                    </button>
+                    {showSrc && (
+                      <>
+                        <ol className="mt-1.5 space-y-1.5">
+                          {list.map((src, j) => (
+                            <li key={j} id={'src-' + cf.id + '-' + k + '-' + (j + 1)}>
+                              <span className="font-bold mr-1">[{j + 1}]</span>
+                              <a href={src.url} target="_blank" rel="noreferrer" className={`italic underline ${t.link}`}>{src.title}</a>
+                              {' '}({[src.publisher, src.year !== 'undated' ? src.year : ''].filter(Boolean).join(', ')})
+                              {src.k && <span className="ml-1.5 inline-block align-middle"><Tag tone={/^Official/.test(src.k) ? 'info' : 'warn'}>{src.k}</Tag></span>}
+                            </li>
+                          ))}
+                        </ol>
+                        <p className={`mt-2 text-xs ${t.faint}`}>Quotes checked word for word. A label means the source speaks for one side.</p>
+                      </>
+                    )}
                   </div>
                 </div>
               );
@@ -2108,10 +2151,11 @@ function ConflictView({ id }) {
         <p className={`mt-1 ${t.muted}`}>{cf.blurb}</p>
       </div>
       <CaseStudy cf={cf} />
-      {es.length > 0 && <h2 className="text-lg font-bold">Entries ({es.length})</h2>}
-      <div className="grid grid-cols-2 gap-2 sm:gap-3">
-        {es.map((e) => <EntryTile key={e.id} entry={e} />)}
-      </div>
+      {es.length > 0 && (
+        <div className={`pt-3 border-t text-sm ${t.border} ${t.muted}`}>
+          <RelatedLinks ids={es.map((e) => e.id)} label="Related" general />
+        </div>
+      )}
     </div>
   );
 }
@@ -3420,15 +3464,8 @@ function DevelopmentCard({ item, startOpen, onClose }) {
             </div>
           )}
           <div className={`pt-3 border-t text-sm space-y-2 ${t.border} ${t.muted}`}>
-            <ul className="space-y-1">
-              {asList(item.sources).map((src, i) => (
-                <li key={i}>
-                  {src.url ? <a href={src.url} target="_blank" rel="noreferrer" className={`italic underline ${t.link}`}>{src.title}</a> : <span className="italic">{src.title}</span>}
-                  {' '}({src.publisher}, {src.year})
-                </li>
-              ))}
-            </ul>
-            <RelatedLinks ids={item.relatedIds} label="Background in Explore" own={item.country} />
+            <SourcesFold sources={item.sources} />
+            <RelatedLinks ids={item.relatedIds} label="Related" own={item.country} />
           </div>
         </div>
       )}
@@ -3661,11 +3698,8 @@ function ContextView() {
             </div>
           ))}
           {asList(c.sources).length > 0 && (
-            <div className={`pt-2 border-t text-xs space-y-1 ${t.border} ${t.muted}`}>
-              <div className="font-bold uppercase tracking-widest">Sources</div>
-              {c.sources.map((s) => { const ab = (CONTEXT.aboutSources || {})[s.publisher]; return (
-                <div key={s.url}><a href={s.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>{s.title}</a> · {s.publisher}{s.year && s.year !== 'undated' ? ', ' + s.year : ''}
-                  {ab && <span className="block">{ab.kind}. <a href={ab.url} target="_blank" rel="noreferrer" className={`underline ${t.link}`}>About them</a></span>}</div>); })}
+            <div className={`pt-3 border-t text-sm ${t.border} ${t.muted}`}>
+              <SourcesFold sources={c.sources} about={CONTEXT.aboutSources} />
             </div>
           )}
         </ContextCard>

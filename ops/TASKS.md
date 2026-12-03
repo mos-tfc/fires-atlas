@@ -86,11 +86,15 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - 2026-11-21 · Malaysia: 25 new systems with specs and country data, 7 matched to existing cards (Malaysia added to their armies), 23 clips pending review; no clip for 11 systems · Waiting on owner (?review)
 - 2026-11-20 · Indonesia: specs, photos and country data for 24 systems; 36 YouTube clips (oEmbed-checked) added as pending; no clip yet for AV-UCF, Pindad Mo-3, Minibe, AXYS-ISR · Waiting on owner (review clips at ?review)
 ### Commander (owner backlog, 3 Dec 2026 — do when free, each as a preview first)
+- Look and behaviour (P46, owner order 3 Dec 2026): Designer reviews every learner-facing change before preview and the app weekly; Commander ensures · Open (standing)
 - What's New tracking (P44, owner order 3 Dec 2026): each sweep and before each release, confirm check.mjs shows no What's New failure or warning; if it does, task Herald and track to live · Open (standing)
 - More, theme: replace Dark Theme switch + "Follow My Device Setting" with one choice: Theme: Device · Light · Dark · Open
 - My Learning page: progress by part and topic, course % complete, questions due, recent lessons, World armies explored (top of Review or a card on Learn) · Open
 - Core course certificate: finishing Parts 1–4 shows a simple "Fires Atlas Core Course completed" page to screenshot · Open
 - Sync code instead of copy-paste for Move to Another Device (progress stored on the site's server under a short code, no names) · Waiting on owner (privacy OK needed before building)
+### Designer
+- 2026-12-03 · Created on the owner's order (P46). First pass: news cards and Artillery in Context cards moved to the Sources (N) fold; news 'Background in Explore' renamed Related; conflict pages use Sources (N) and Related (N) folds like entries · Done (on research-dec3)
+- Standing: review every learner-facing change against ops/UI_PATTERNS.md before preview · Open
 ### Cartographer
 - 2026-12-03 · CONFLICTS: added Israel–Hezbollah and Israel–Iran Missile Exchanges; every conflict carries a case study (`study`); conflict cards show flags only for armies with their own entries · Done (on research-dec3)
 - 2026-12-03 · Created on the owner's order to keep the World map current. Placed all 13 armies (regions, dots, name sides, outlines; Singapore dot only), 8 conflicts. Next: Finland (Europe) with its load · Open
