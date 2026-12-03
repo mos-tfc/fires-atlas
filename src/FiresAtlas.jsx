@@ -117,7 +117,7 @@ const previousVersion = () => {
 // ---------- storage ----------
 const STORE_KEY = 'fires_atlas_state_v1';
 const DEFAULT_STATE = {
-  dark: true, freeStudy: false, progress: {}, review: {}, bookmarks: [], notes: {},
+  dark: true, themeSet: false, freeStudy: false, progress: {}, review: {}, bookmarks: [], notes: {},
   seenVersion: null, feedback: [], last: null, welcomed: false, track: null
 };
 
@@ -154,27 +154,38 @@ const feedbackStore = {
   list: (state) => state.feedback || []
 };
 
-// ---------- theme: classes are chosen in code so the toggle never depends on the device setting ----------
+// ---------- theme: follows the device (light or dark) until the reader chooses with the switch (state.themeSet) ----------
+const systemDark = () => { try { return window.matchMedia('(prefers-color-scheme: dark)').matches; } catch (err) { return false; } };
+function useSystemDark() {
+  const [dark, setDark] = useState(systemDark);
+  useEffect(() => {
+    let mq; try { mq = window.matchMedia('(prefers-color-scheme: dark)'); } catch (err) { return undefined; }
+    const on = (e) => setDark(e.matches);
+    if (mq.addEventListener) mq.addEventListener('change', on); else if (mq.addListener) mq.addListener(on);
+    return () => { if (mq.removeEventListener) mq.removeEventListener('change', on); else if (mq.removeListener) mq.removeListener(on); };
+  }, []);
+  return dark;
+}
 const theme = (dark) => (dark ? {
   dark: true,
-  page: 'bg-slate-950 text-slate-100', card: 'bg-slate-900 border-slate-800', soft: 'bg-slate-800/60',
-  border: 'border-slate-800', muted: 'text-slate-400', faint: 'text-slate-500',
-  input: 'bg-slate-900 border-slate-700 text-slate-100 placeholder-slate-500',
-  chip: 'bg-slate-900 text-slate-300 border-slate-700', chipOn: 'bg-teal-500 text-slate-950 border-teal-500',
-  btn: 'bg-teal-500 hover:bg-teal-400 text-slate-950', btn2: 'bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700',
-  nav: 'bg-slate-950 border-slate-800', navOn: 'text-teal-400', link: 'text-teal-400',
-  what: 'border-sky-500', whatT: 'text-sky-400', how: 'border-violet-500', howT: 'text-violet-400',
-  why: 'border-amber-500', whyT: 'text-amber-400',
-  good: 'bg-emerald-900/40 text-emerald-300 border-emerald-700', warn: 'bg-amber-900/30 text-amber-300 border-amber-700',
-  bad: 'bg-rose-900/30 text-rose-300 border-rose-700', info: 'bg-sky-900/30 text-sky-300 border-sky-800',
-  term: 'text-teal-300 decoration-teal-500', mark: 'bg-amber-500/30 text-inherit', country: 'text-orange-400'
+  page: 'bg-slate-900 text-slate-200', card: 'bg-slate-800 border-slate-700', soft: 'bg-slate-700/50',
+  border: 'border-slate-700', muted: 'text-slate-300', faint: 'text-slate-400',
+  input: 'bg-slate-800 border-slate-600 text-slate-100 placeholder-slate-400',
+  chip: 'bg-slate-800 text-slate-200 border-slate-600', chipOn: 'bg-teal-400 text-slate-900 border-teal-400',
+  btn: 'bg-teal-400 hover:bg-teal-300 text-slate-900', btn2: 'bg-slate-700 hover:bg-slate-600 text-slate-100 border border-slate-600',
+  nav: 'bg-slate-900 border-slate-700', navOn: 'text-teal-300', link: 'text-teal-300',
+  what: 'border-sky-400', whatT: 'text-sky-300', how: 'border-violet-400', howT: 'text-violet-300',
+  why: 'border-amber-400', whyT: 'text-amber-300',
+  good: 'bg-emerald-900/40 text-emerald-200 border-emerald-700', warn: 'bg-amber-900/30 text-amber-200 border-amber-700',
+  bad: 'bg-rose-900/30 text-rose-200 border-rose-700', info: 'bg-sky-900/30 text-sky-200 border-sky-700',
+  term: 'text-teal-200 decoration-teal-400', mark: 'bg-amber-500/30 text-inherit', country: 'text-orange-300'
 } : {
   dark: false,
   page: 'bg-slate-50 text-slate-900', card: 'bg-white border-slate-200', soft: 'bg-slate-100',
-  border: 'border-slate-200', muted: 'text-slate-600', faint: 'text-slate-400',
-  input: 'bg-white border-slate-300 text-slate-900 placeholder-slate-400',
-  chip: 'bg-white text-slate-700 border-slate-300', chipOn: 'bg-teal-600 text-white border-teal-600',
-  btn: 'bg-teal-600 hover:bg-teal-700 text-white', btn2: 'bg-white hover:bg-slate-100 text-slate-800 border border-slate-300',
+  border: 'border-slate-200', muted: 'text-slate-700', faint: 'text-slate-600',
+  input: 'bg-white border-slate-300 text-slate-900 placeholder-slate-500',
+  chip: 'bg-white text-slate-700 border-slate-300', chipOn: 'bg-teal-700 text-white border-teal-700',
+  btn: 'bg-teal-700 hover:bg-teal-800 text-white', btn2: 'bg-white hover:bg-slate-100 text-slate-800 border border-slate-300',
   nav: 'bg-white border-slate-200', navOn: 'text-teal-700', link: 'text-teal-700',
   what: 'border-sky-600', whatT: 'text-sky-700', how: 'border-violet-600', howT: 'text-violet-700',
   why: 'border-amber-500', whyT: 'text-amber-700',
@@ -745,7 +756,9 @@ function SideHead({ country, sub }) {
   );
 }
 // One colour per country, used in both views (readable on light and dark backgrounds).
-const COUNTRY_COLOUR = { 'United States': '#3b82f6', Russia: '#ef4444', 'South Korea': '#14b8a6', Ukraine: '#eab308', China: '#ec4899', Japan: '#8b5cf6', Australia: '#f97316', 'North Korea': '#84cc16', Indonesia: '#f43f5e', Malaysia: '#0ea5e9', Singapore: '#b45309', India: '#15803d', Thailand: '#6366f1' };
+const COUNTRY_COLOUR = { 'United States': '#3b82f6', Russia: '#ef4444', 'South Korea': '#0d9488', Ukraine: '#059669', China: '#e11d48', Japan: '#d946ef', Australia: '#ea580c', 'North Korea': '#65a30d', Indonesia: '#ec4899', Malaysia: '#0284c7', Singapore: '#78716c', India: '#16a34a', Thailand: '#0891b2' };
+// Army colours: each passes 3:1 against white and against the dark cards; Japan and Thailand no longer share a hue.
+// Thirteen colours cannot all be told apart by colour-blind readers, so an army's name is always shown with its colour.
 const countryColour = (c) => COUNTRY_COLOUR[c] || '#94a3b8';
 const DASHES = ['', '7 5', '2 4', '10 4 2 4'];
 const RANGE_KINDS = ['Guns', 'Mortars', 'Rockets and Missiles'];
@@ -3227,7 +3240,7 @@ function Switch({ label, hint, on, onChange }) {
         <span className="block font-semibold">{label}</span>
         {hint && <span className={`block text-sm ${t.muted}`}>{hint}</span>}
       </span>
-      <span className={`shrink-0 w-12 h-7 rounded-full p-1 transition-colors ${on ? 'bg-teal-500' : t.dark ? 'bg-slate-700' : 'bg-slate-300'}`}>
+      <span className={`shrink-0 w-12 h-7 rounded-full p-1 transition-colors ${on ? (t.dark ? 'bg-teal-400' : 'bg-teal-700') : t.dark ? 'bg-slate-600' : 'bg-slate-300'}`}>
         <span className={`block w-5 h-5 rounded-full bg-white transition-transform ${on ? 'translate-x-5' : ''}`} />
       </span>
     </button>
@@ -3298,7 +3311,7 @@ function MoreView() {
       {!storageOk && <div className={`p-3 rounded-lg border text-sm ${t.bad}`}>Progress cannot be saved in this browser. Copy your progress below before you close the page.</div>}
 
       <Card>
-        <div className={`divide-y ${t.dark ? 'divide-slate-800' : 'divide-slate-200'}`}>
+        <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
           <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<BookOpen size={20} />} label="Coverage" hint="How many entries each army has in each topic" onClick={() => go('coverage')} />
@@ -3310,8 +3323,9 @@ function MoreView() {
       </Card>
 
       <Card>
-        <div className={`divide-y ${t.dark ? 'divide-slate-800' : 'divide-slate-200'}`}>
-          <Switch label="Dark theme" on={state.dark} onChange={(v) => update({ dark: v })} />
+        <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
+          <Switch label="Dark theme" hint={state.themeSet ? 'Set by you' : 'Following your device setting'} on={t.dark} onChange={(v) => update({ dark: v, themeSet: true })} />
+          {state.themeSet && <div className="py-2"><button type="button" onClick={() => update({ themeSet: false })} className={`text-sm font-semibold ${t.link}`}>Follow my device setting</button></div>}
           <Switch label="Free study" hint="Open every lesson without passing the one before it" on={state.freeStudy} onChange={(v) => update({ freeStudy: v })} />
           <div className="py-3">
             <div className="font-semibold">Your starting point</div>
@@ -3338,7 +3352,7 @@ function MoreView() {
             : <Btn kind="ghost" onClick={() => setMoving(true)}><Copy size={16} /> Move to another device</Btn>}
           {confirmReset ? (
             <>
-              <Btn onClick={() => { update({ ...DEFAULT_STATE, dark: state.dark, seenVersion: CONTENT.version }); setConfirmReset(false); setMessage('Progress cleared.'); }}>Confirm: clear everything</Btn>
+              <Btn onClick={() => { update({ ...DEFAULT_STATE, dark: state.dark, themeSet: state.themeSet, seenVersion: CONTENT.version }); setConfirmReset(false); setMessage('Progress cleared.'); }}>Confirm: clear everything</Btn>
               <Btn kind="ghost" onClick={() => setConfirmReset(false)}>Cancel</Btn>
             </>
           ) : <Btn kind="ghost" onClick={() => setConfirmReset(true)}><Trash2 size={16} /> Clear progress</Btn>}
@@ -3595,7 +3609,8 @@ export default function App() {
     document.addEventListener('focusout', off);
     return () => { document.removeEventListener('focusin', on); document.removeEventListener('focusout', off); };
   }, []);
-  const t = theme(state.dark);
+  const sysDark = useSystemDark();
+  const t = theme(state.themeSet ? state.dark : sysDark);
   const cur = stack[stack.length - 1];
 
   // A browser that does not know the learner starts one release back, so the latest changes show until marked as read.
@@ -3657,8 +3672,8 @@ export default function App() {
             </nav>
             <div className="flex items-center gap-1 ml-auto sm:ml-2">
               <button type="button" onClick={() => go('ask')} className={`min-h-[40px] px-3 rounded-lg inline-flex items-center gap-1.5 text-sm font-semibold ${t.btn2}`}><MessageSquare size={16} /> Ask</button>
-              <button type="button" aria-label={state.dark ? 'Switch to light theme' : 'Switch to dark theme'} onClick={() => update({ dark: !state.dark })}
-                className={`w-11 h-11 rounded-lg flex items-center justify-center ${t.muted}`}>{state.dark ? <Sun size={20} /> : <Moon size={20} />}</button>
+              <button type="button" aria-label={t.dark ? 'Switch to light theme' : 'Switch to dark theme'} onClick={() => update({ dark: !t.dark, themeSet: true })}
+                className={`w-11 h-11 rounded-lg flex items-center justify-center ${t.muted}`}>{t.dark ? <Sun size={20} /> : <Moon size={20} />}</button>
             </div>
           </div>
         </header>
