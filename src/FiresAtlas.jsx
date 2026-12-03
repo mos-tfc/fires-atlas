@@ -3760,8 +3760,9 @@ function SampleEntry() {
   );
 }
 
-function WelcomeView({ first }) {
-  const { t, update, back, go } = useApp();
+// Show support (owner, 3 Dec 2026): lives in More, in "Help Fires Atlas" beside Feedback. One tap, counted once per browser.
+function ShowSupportRow() {
+  const { t } = useApp();
   const [supporters, setSupporters] = useState(null);
   const [supported, setSupported] = useState(!!remember.get('fires_atlas_supported_' + COUNTER_ID));
   const [supportError, setSupportError] = useState(false);
@@ -3781,6 +3782,21 @@ function WelcomeView({ first }) {
       .catch(() => setSupportError(true))
       .finally(() => setBusy(false));
   };
+  if (!counterBase()) return null;
+  return (
+    <button type="button" onClick={support} disabled={supported || busy} className="w-full flex items-center gap-3 text-left min-h-[48px]">
+      <span className={supported ? t.link : t.muted}><Star size={20} fill={supported ? 'currentColor' : 'none'} /></span>
+      <span className="flex-1">
+        <span className="block font-semibold">{supported ? 'Supported. Thank you.' : busy ? 'Sending…' : 'Show support'}</span>
+        <span className={`block text-sm ${t.muted}`}>{supportError ? 'Not recorded. Check your connection and press again.'
+          : supporters !== null ? supporters.toLocaleString('en-GB') + (supporters === 1 ? ' supporter' : ' supporters') + (supported ? ', including you' : '. One tap says this helped you.') : 'One tap says this helped you.'}</span>
+      </span>
+    </button>
+  );
+}
+
+function WelcomeView({ first }) {
+  const { t, update, back, go } = useApp();
   const start = (track) => { update({ welcomed: true, track: track || null }); if (track === 'new') go('context'); else if (!first) back(); };
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
@@ -3881,19 +3897,9 @@ function WelcomeView({ first }) {
 
       <section className="space-y-3">
         <H>Your Progress</H>
-        <p className="text-base leading-relaxed max-w-[70ch]">Progress is kept in this browser on this device. To move it to another device or browser, go to More, press “Copy my progress”, then paste it into “Restore” on the other one.</p>
+        <p className="text-base leading-relaxed max-w-[70ch]">Progress is kept in this browser on this device. To move it to another device or browser, go to More, then Your progress, and press “Move to another device”.</p>
       </section>
 
-      {counterBase() && (
-        <section className="space-y-3">
-          <H>Show Support</H>
-          <div className="flex flex-wrap items-center gap-4">
-            <Btn kind={supported ? 'ghost' : undefined} disabled={supported || busy} onClick={support}><Star size={18} fill={supported ? 'currentColor' : 'none'} /> {supported ? 'Supported. Thank you.' : busy ? 'Sending…' : 'Show support'}</Btn>
-            {supporters !== null && <span className="text-2xl font-bold">{supporters.toLocaleString('en-GB')} <span className={`text-base font-normal ${t.muted}`}>{supporters === 1 ? 'supporter' : 'supporters'}</span></span>}
-          </div>
-          {supportError && <p className={`text-sm ${t.muted}`}>Not recorded. Check your connection and press again.</p>}
-        </section>
-      )}
 
       {first && <div className="flex flex-wrap gap-2"><Btn onClick={start}><Play size={18} /> Start learning</Btn></div>}
       <p className={`text-sm ${t.faint}`}>Content is drawn from open sources only. Videos play from YouTube; their content is the uploader’s.</p>
@@ -3994,7 +4000,14 @@ function MoreView() {
           <NavRow icon={<Star size={20} />} label="What's new" hint={'Content version ' + CONTENT.version + ', released ' + CONTENT.released} onClick={() => go('news')} />
           <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
+        </div>
+      </Card>
+
+      <Card>
+        <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Help Fires Atlas</div>
+        <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
           <NavRow icon={<MessageSquare size={20} />} label="Feedback" hint="Report an error or suggest an improvement" onClick={() => go('feedback')} />
+          <ShowSupportRow />
         </div>
       </Card>
 
