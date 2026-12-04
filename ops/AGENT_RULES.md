@@ -47,3 +47,9 @@ title (title case), what [], how [], why [], sources [{title, publisher, year, u
 - Sources added, and how each was verified
 - Checks: output of `node tools/check.mjs` (last line) and link or video check if run
 - Questions for the owner
+
+## Regression gates (owner, 4 Dec 2026, P51)
+Before any preview and any push to live, run both and include their last lines in your report:
+1. `node tools/check.mjs` (content, rules, bundle up to date)
+2. `npm --prefix tools/regress test` (every main screen rendered; no stray code; no console errors; patterns work)
+A new screen or pattern adds its check to `tools/regress/run.mjs` in the same change.

@@ -57,3 +57,11 @@ Claude Code subagents live in `.claude/agents/`. They are available in any Claud
 
 Checks: `node tools/check.mjs` (content, links between entries, equipment, videos, style) and
 `python3 tools/check_links.py --videos --sources` (live clips and source pages). Agents open pull requests; the owner merges.
+
+## Checks before every preview and push (P51)
+
+```
+node tools/check.mjs                 # content and rules
+npm --prefix tools/regress ci        # once per machine
+npm --prefix tools/regress test      # renders every main screen and checks it
+```

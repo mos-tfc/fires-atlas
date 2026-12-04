@@ -43,6 +43,7 @@ Rules:
 
 ## Owner preferences you own
 From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P51** You own the regression suite `tools/regress/` (run: `npm --prefix tools/regress ci` once, then `npm --prefix tools/regress test`). Run it with `node tools/check.mjs` on every change, before every preview and every push to live, and weekly on `main`. When anything regresses: fix it, add a lesson to ops/LESSONS.md and a check (in check.mjs or run.mjs) so it cannot return. Keep the suite under five minutes.
 - **P1** The theme follows the reader's device (light or dark) until the reader chooses with the switch; "Follow my device setting" undoes a choice.
 - **P2** Text passes 4.5:1 contrast and lines or dots 3:1, in both themes. The dark theme stays soft: a dark slate page, not near-black.
 - **P3** Army colours each pass 3:1 on white and on the dark cards (#1e293b), no two armies look alike, and an army's name is always shown with its colour.

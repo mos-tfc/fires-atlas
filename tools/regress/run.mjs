@@ -1,0 +1,112 @@
+// Fires Atlas regression suite (owner, 4 Dec 2026; owned by Engineer, Commander ensures).
+// Renders the built public/app.js in jsdom, walks every main screen and fails on: a console error, stray code text
+// ({ } or )} printed on screen, the L44 bug), a screen that does not render, or a broken interactive pattern
+// (conflict tabs, Play the Flow, timelines, Sources and Related folds, What's New, Videos by army).
+// Run after check.mjs on every change, before a preview and before a push to live.
+import fs from 'node:fs';
+import path from 'node:path';
+import { JSDOM } from 'jsdom';
+
+const here = path.dirname(new URL(import.meta.url).pathname);
+const bundle = path.join(here, '.app.mjs');
+fs.copyFileSync(path.join(here, '../../public/app.js'), bundle); // bare imports (react, lucide-react) resolve from this folder
+
+const dom = new JSDOM('<!doctype html><div id="root"></div>', { url: 'https://fires-atlas.test/?review', pretendToBeVisual: true });
+const w = dom.window;
+for (const k of ['window', 'document', 'navigator', 'localStorage', 'HTMLElement', 'Node', 'Element', 'getComputedStyle', 'requestAnimationFrame', 'cancelAnimationFrame', 'MutationObserver', 'Event', 'MouseEvent', 'SVGElement']) { try { globalThis[k] = w[k]; } catch (e) { /* read-only */ } }
+w.scrollTo = () => {}; w.HTMLElement.prototype.scrollIntoView = function () {};
+w.matchMedia = globalThis.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
+globalThis.fetch = async () => ({ ok: false, json: async () => ({}) });
+const errors = []; console.error = (...a) => errors.push(a.join(' ').slice(0, 300));
+
+const fails = []; const passes = [];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const $ = (s) => [...document.querySelectorAll(s)];
+const main = () => document.querySelector('main');
+const text = () => (main() ? main().textContent : '');
+const btn = (t) => $('button').find((b) => b.textContent.trim().startsWith(t));
+const click = async (t, ms = 120) => { const b = typeof t === 'string' ? btn(t) : t; if (!b) return false; b.dispatchEvent(new w.MouseEvent('click', { bubbles: true })); await sleep(ms); return true; };
+const check = (name, ok, detail = '') => (ok ? passes : fails).push(name + (ok || !detail ? '' : ' - ' + detail));
+const stray = (where) => { const m = text().match(/.{0,25}(\)\}|[{}]).{0,15}/); check('no stray code on ' + where, !m, m && m[0]); };
+
+await import(bundle); await sleep(300);
+check('app renders', !!main(), 'no <main>');
+await click('Gunner');
+
+// 1. Every tab
+for (const tab of ['Learn', 'World', 'Explore', 'Review', 'More']) { check(`tab ${tab} opens`, await click(tab), 'button missing'); stray(tab); }
+
+// 2. Conflicts: every part opens; tabs when two sides; Play the Flow advances; takeaways; Sources fold; Related fold
+await click('World'); await click('Conflicts');
+const conflicts = $('main button').filter((b) => b.className.includes('rounded-xl')).map((b) => b.querySelector('div') && b.querySelector('div').textContent).filter(Boolean);
+check('conflicts listed', conflicts.length >= 8, conflicts.length + ' found');
+for (const name of conflicts) {
+  await click('World'); await click('Conflicts'); await click(name);
+  for (const b of $('main button[aria-expanded="true"]')) await click(b, 20); // start closed
+  const parts = $('main button[aria-expanded]').map((b) => b.textContent.replace(/\d+$/, '').trim());
+  check(`${name}: Timeline part`, parts.includes('Timeline'), parts.join(', '));
+  check(`${name}: Key Takeaways part`, parts.some((p) => p.startsWith('Key Takeaways')), parts.join(', '));
+  if (parts.includes('Forces and Systems')) {
+    await click('Forces and Systems');
+    const tabs = $('main [role="tablist"] button').length;
+    check(`${name}: side tabs`, tabs >= 2, tabs + ' tabs');
+    await click('Forces and Systems');
+  }
+  if (parts.includes('How Fires Were Used')) {
+    await click('How Fires Were Used');
+    const steps = $('main ol button[aria-current]').length;
+    check(`${name}: flow steps`, steps >= 1, 'no steps');
+    await click('How Fires Were Used');
+  }
+  await click('Timeline');
+  const dates = $('main ol > li > div > button[aria-expanded]');
+  check(`${name}: timeline dates`, dates.length >= 1, 'no dates');
+  if (dates[0]) { await click(dates[0]); check(`${name}: timeline date opens with sources`, /\[\d+\]/.test(text()), 'no [n] markers'); }
+  const src = btn('Sources ('); if (src) { await click(src); check(`${name}: Sources fold lists sources`, $('main li[id^="src-"]').length > 0, 'empty'); }
+  for (const b of $('main button[aria-expanded="false"]')) await click(b, 20); // open everything
+  stray('conflict ' + name);
+  check(`${name}: Related fold`, !!btn('Related ('), 'missing');
+}
+// Play the Flow advances on its own
+await click('World'); await click('Conflicts'); await click(conflicts[0]);
+for (const b of $('main button[aria-expanded="true"]')) await click(b, 20);
+if (await click('How Fires Were Used')) {
+  const cur = () => ($('main button[aria-current="true"]')[0] || {}).textContent;
+  const before = cur(); await click('Play the Flow'); await sleep(3800);
+  check('Play the Flow advances', cur() && cur() !== before, before + ' -> ' + cur()); await click('Stop');
+}
+
+// 3. What's New: month chips, dates only, newest open with lines, entries by topic
+await click('More'); await click("What's New");
+check("What's New month chips", $('main [role=group] button').length >= 2, 'no chips');
+const news = $('main ol > li');
+check("What's New timeline dates", news.length >= 1, 'no dates');
+check("What's New newest open with lines", news[0] && news[0].querySelectorAll('ul.list-disc > li').length >= 1, 'no lines');
+stray("What's New");
+
+// 4. Entries: open several, Sources and Related folds work
+await click('Explore'); await click('All Entries');
+const inp = $('main input')[0]; const setVal = Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, 'value').set;
+for (const q of ['Paladin', 'Smerch', 'TPQ-53', 'Huntsman', 'Fuji']) {
+  await click('Explore'); await click('All Entries');
+  const box = $('main input')[0]; if (!box) break; setVal.call(box, q); box.dispatchEvent(new w.Event('input', { bubbles: true })); await sleep(150);
+  const tile = $('main button').filter((b) => b.className.includes('rounded-xl') && b.textContent.length > 40)[0];
+  if (!tile) { check(`entry search "${q}"`, false, 'no result'); continue; }
+  await click(tile, 150);
+  const s = btn('Sources ('); check(`entry "${q}": Sources fold`, !!s, 'missing'); if (s) { await click(s); }
+  stray('entry ' + q);
+}
+
+// 5. Glossary, Artillery in Context, Videos by army
+await click('Explore'); await click('Glossary'); stray('Glossary');
+await click('More'); if (await click('Artillery in Context')) { const h = $('main button').find((b) => /A Short History/.test(b.textContent)); if (h && !/Tap an era/.test(text())) await click(h, 150); stray('Artillery in Context'); check('Artillery in Context timeline', /Tap an era/.test(text()), 'no timeline'); }
+await click('Explore'); await click('Videos');
+const sel = $('main select')[0];
+if (sel) for (const o of [...sel.options].filter((o) => o.value)) { sel.value = o.value; sel.dispatchEvent(new w.Event('change', { bubbles: true })); await sleep(60); }
+stray('Videos');
+
+check('no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
+fs.rmSync(bundle, { force: true });
+console.log(`Regression: ${passes.length} passed, ${fails.length} failed`);
+fails.forEach((f) => console.log('FAIL ' + f));
+process.exit(fails.length ? 1 : 0);

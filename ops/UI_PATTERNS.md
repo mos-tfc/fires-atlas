@@ -17,7 +17,7 @@ One way to show each kind of thing, everywhere in the app (owner, 3 Dec 2026, P4
 | Steps in order (how fires were used) | Numbered step buttons, current one amber with its text open; 'Play the Flow' steps through every 3.5 s; tap any step | `FiresFlow` (like Artillery in Context's Play the Flow) |
 | Labels and buttons | Title case (P42); chips wrap, no sideways scroll | `Chip`, `Btn` |
 
-## Checks before any learner-facing change goes to preview
+## Checks before any learner-facing change goes to preview (both gates: tools/check.mjs and tools/regress, P51)
 1. Every screen touched uses the patterns above (search the diff for hand-built source lists, `Sources` headings, open-by-default lists).
 2. Render it (jsdom test) and scan the page text for stray code: `{`, `}`, `)}` (L44).
 3. Same wording for the same thing: "Sources", "Related", "Tap a date…".
