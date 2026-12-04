@@ -40,6 +40,19 @@ for (const tab of ['Learn', 'World', 'Explore', 'Review', 'More']) { check(`tab 
 await click('World'); await click('Conflicts');
 const conflicts = $('main button').filter((b) => b.className.includes('rounded-xl')).map((b) => b.querySelector('div') && b.querySelector('div').textContent).filter(Boolean);
 check('conflicts listed', conflicts.length >= 8, conflicts.length + ' found');
+// Newest first (ongoing on top) and the Army filter narrows the list (owner, 4 Dec 2026)
+{
+  const { CONFLICTS } = await import('../../src/content/world.js');
+  const end = (c) => c.to || '9999-12';
+  const expected = CONFLICTS.slice().sort((a, b) => end(b).localeCompare(end(a)) || String(b.from).localeCompare(String(a.from))).map((c) => c.name).filter((n) => conflicts.includes(n));
+  check('conflicts newest first', JSON.stringify(conflicts) === JSON.stringify(expected), conflicts.slice(0, 3).join(', '));
+  const sel = $('main select')[0]; const opt = sel && [...sel.options].find((o) => o.textContent === 'Pakistan');
+  if (opt) { sel.value = opt.value; sel.dispatchEvent(new w.Event('change', { bubbles: true })); await sleep(120);
+    const shown = $('main button').filter((b) => b.className.includes('rounded-xl')).map((b) => b.querySelector('div') && b.querySelector('div').textContent).filter(Boolean);
+    check('conflict Army filter', shown.length >= 1 && shown.length < conflicts.length, shown.join(', '));
+    sel.value = ''; sel.dispatchEvent(new w.Event('change', { bubbles: true })); await sleep(120); }
+  else check('conflict Army filter', false, 'no Army picker');
+}
 for (const name of conflicts) {
   await click('World'); await click('Conflicts'); await click(name);
   for (const b of $('main button[aria-expanded="true"]')) await click(b, 20); // start closed

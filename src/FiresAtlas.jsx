@@ -1699,7 +1699,11 @@ function HomeView() {
 // ---------- World: other armies by region, and recent conflicts (owner, 3 Dec 2026) ----------
 const ARMY_TOPIC = (c) => TOPICS.find((x) => x.country === c);
 const conflictEntries = (cf) => uniq(asList(cf.entries)).map((id) => ENTRY_BY_ID[id]).filter(Boolean);
-const LIVE_CONFLICTS = CONFLICTS.filter((cf) => conflictEntries(cf).length > 0);
+// Newest first (owner, 4 Dec 2026): ongoing on top, then by the month the fighting ended, then by when it began.
+const conflictEnd = (cf) => cf.to || '9999-12';
+const LIVE_CONFLICTS = CONFLICTS.filter((cf) => conflictEntries(cf).length > 0)
+  .sort((a, b) => conflictEnd(b).localeCompare(conflictEnd(a)) || String(b.from).localeCompare(String(a.from)));
+const CONFLICT_PARTIES = uniq(LIVE_CONFLICTS.flatMap((cf) => asList(cf.parties))).sort((a, b) => a.localeCompare(b));
 const WORLD_ARMIES = REGIONS.flatMap((r) => r.armies).filter((c) => ALL_COUNTRIES.includes(c));
 
 // On Learn, below the course: where the depth is. New learners are pointed there after Part 1.
@@ -2000,19 +2004,7 @@ function WorldView() {
       {sec === 'Conflicts' && (
         <div className="space-y-3">
           <p className={`text-sm ${t.muted}`}>What recent fighting has taught about fires, drawn from entries across the armies in this app.</p>
-          {LIVE_CONFLICTS.map((cf) => {
-            const es = conflictEntries(cf);
-            // General lessons (US-filed, force Multiple) are not a US army's own: no flag for them.
-            const armies = uniq(es.filter((e) => !(e.country === 'United States' && e.force === 'Multiple')).map((e) => e.country)).sort(byCountry);
-            return (
-              <button key={cf.id} type="button" onClick={() => go('conflict', cf.id)} className={`w-full text-left rounded-xl border p-3 sm:p-4 ${t.card}`}>
-                <div className="font-bold text-base sm:text-lg leading-snug">{cf.name}</div>
-                <div className={`mt-0.5 text-xs ${t.muted}`}>{cf.when} · {es.length} {es.length === 1 ? 'entry' : 'entries'}</div>
-                <div className={`mt-1 text-sm ${t.muted}`}>{cf.blurb}</div>
-                <div className="mt-2 flex flex-wrap items-center gap-1.5">{armies.map((a) => <CountryFlag key={a} country={a} size={12} />)}</div>
-              </button>
-            );
-          })}
+          <ConflictFilter />
         </div>
       )}
     </div>
@@ -2264,6 +2256,34 @@ function TrainsWith({ country }) {
         <button type="button" className={`ml-2 font-semibold ${t.muted}`} onClick={() => setAll(!all)}>{all ? 'Show fewer' : '+ ' + (list.length - 3) + ' more'}</button>
       )}
     </div>
+  );
+}
+
+// World > Conflicts list: an Army filter (who fought), newest first.
+function ConflictFilter() {
+  const { t, go } = useApp();
+  const [party, setParty] = useRemembered('conflicts.party', null);
+  const list = LIVE_CONFLICTS.filter((cf) => !party || asList(cf.parties).includes(party));
+  return (
+    <>
+      <div className="flex flex-wrap items-center gap-2">
+        <Pick label="Army" value={party} onChange={setParty} options={CONFLICT_PARTIES} />
+        <span className={`text-sm ${t.muted}`}>{list.length} {list.length === 1 ? 'conflict' : 'conflicts'} · newest first</span>
+      </div>
+      {list.map((cf) => {
+            const es = conflictEntries(cf);
+            // General lessons (US-filed, force Multiple) are not a US army's own: no flag for them.
+            const armies = uniq(es.filter((e) => !(e.country === 'United States' && e.force === 'Multiple')).map((e) => e.country)).sort(byCountry);
+            return (
+              <button key={cf.id} type="button" onClick={() => go('conflict', cf.id)} className={`w-full text-left rounded-xl border p-3 sm:p-4 ${t.card}`}>
+                <div className="font-bold text-base sm:text-lg leading-snug">{cf.name}</div>
+                <div className={`mt-0.5 text-xs ${t.muted}`}>{cf.when} · {es.length} {es.length === 1 ? 'entry' : 'entries'}</div>
+                <div className={`mt-1 text-sm ${t.muted}`}>{cf.blurb}</div>
+                <div className="mt-2 flex flex-wrap items-center gap-1.5">{armies.map((a) => <CountryFlag key={a} country={a} size={12} />)}</div>
+              </button>
+            );
+          })}
+    </>
   );
 }
 
