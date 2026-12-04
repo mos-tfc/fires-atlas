@@ -2875,12 +2875,12 @@ const datedUpdates = () => {
   CHANGELOG.forEach((r) => {
     const changes = asList(r.changes);
     const ups = asList(r.updates);
-    if (!ups.length) { out.push({ version: r.version, date: r.date, note: r.summary, changes }); return; }
+    if (!ups.length) { out.push({ version: r.version, date: r.date, items: r.summary ? [r.summary] : [], changes }); return; }
     const dates = new Set(ups.map((u) => u.date));
-    ups.forEach((u) => out.push({ version: r.version, date: u.date, note: u.note, changes: changes.filter((c) => (c.date || r.date) === u.date) }));
+    ups.forEach((u) => out.push({ version: r.version, date: u.date, items: asList(u.items).length ? u.items : (u.note ? [u.note] : []), changes: changes.filter((c) => (c.date || r.date) === u.date) }));
     const loose = {};
     changes.filter((c) => !dates.has(c.date || r.date)).forEach((c) => { const d = c.date || r.date; (loose[d] = loose[d] || []).push(c); });
-    Object.keys(loose).forEach((d) => out.push({ version: r.version, date: d, note: '', changes: loose[d] }));
+    Object.keys(loose).forEach((d) => out.push({ version: r.version, date: d, items: [], changes: loose[d] }));
   });
   return out.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (a.version < b.version ? 1 : -1)));
 };
@@ -2922,7 +2922,7 @@ function NewsView() {
     <div className="space-y-4">
       <div>
         <h1 className="text-2xl font-bold">What's New</h1>
-        <p className={`mt-1 ${t.muted}`}>Content version {CONTENT.version}, released {CONTENT.released}. Content is reviewed against open sources. Tap a date or a topic to open it.</p>
+        <p className={`mt-1 ${t.muted}`}>Content version {CONTENT.version}, released {CONTENT.released}. Content is reviewed against open sources.</p>
       </div>
       <UpdateDue />
       {months.length > 1 && (
@@ -2938,64 +2938,70 @@ function NewsView() {
           <div className="font-bold">New and Updated labels are showing in Explore</div>
           <p className={`mt-1 text-sm ${t.muted}`}>They stay until you mark this release as read.</p>
           <div className="flex flex-wrap gap-2 mt-3">
-            <Btn onClick={() => update({ seenVersion: CONTENT.version })}><Check size={18} /> Mark as read</Btn>
+            <Btn onClick={() => update({ seenVersion: CONTENT.version })}><Check size={18} /> Mark as Read</Btn>
           </div>
         </Card>
       )}
-      {records.map((r) => {
-        const rk = keyOf(r);
-        const isOpen = openVer.includes(rk);
-        const changes = r.changes;
-        const groups = groupChanges(changes);
-        return (
-          <div key={rk} className={`rounded-xl border ${t.card}`}>
-            <button type="button" onClick={() => flip(openVer, setOpenVer, rk)} aria-expanded={isOpen}
-              className="w-full text-left p-4 flex items-start gap-2">
-              <span className="min-w-0 flex-1">
-                <span className="flex flex-wrap items-center gap-2">
-                  <span className="text-lg font-bold">{newsDate(r.date)}</span>
-                  <Tag>Version {r.version}</Tag>
-                  {isNewer(r.version, state.seenVersion) && <Tag tone="info"><Star size={12} /> New for you</Tag>}
-                </span>
-                <span className={`block mt-0.5 text-sm ${t.muted}`}>
-                  {changes.length ? changes.length + (changes.length === 1 ? ' entry change' : ' entry changes') + ' across ' + groups.length + (groups.length === 1 ? ' topic' : ' topics') : 'No new or changed entries on this date'}
-                </span>
-              </span>
-              <ChevronDown size={20} aria-hidden="true" className={`shrink-0 mt-1 transition-transform ${t.muted} ${isOpen ? 'rotate-180' : ''}`} />
-            </button>
-            {isOpen && (
-              <div className="px-4 pb-4 -mt-1 space-y-3">
-                {r.note && <p className="text-base leading-relaxed max-w-[70ch]">{r.note}</p>}
-                {groups.length > 0 && (
-                  <div className="space-y-2">
-                    {groups.map((g) => {
-                      const gk = rk + '|' + g.key;
-                      const gOpen = openGroup.includes(gk);
-                      return (
-                        <div key={g.key} className={`rounded-lg border ${t.card}`}>
-                          <button type="button" onClick={() => flip(openGroup, setOpenGroup, gk)} aria-expanded={gOpen}
-                            className="w-full text-left px-3 py-2.5 flex items-center gap-2">
-                            <span className="min-w-0 flex-1 font-semibold">{g.name}</span>
-                            <span className="flex flex-wrap justify-end gap-1">
-                              {kindCounts(g.items).map((x) => <Tag key={x.k} tone={CHANGE_KINDS[x.k].tone}>{x.n} {CHANGE_KINDS[x.k].label}</Tag>)}
-                            </span>
-                            <ChevronDown size={18} aria-hidden="true" className={`shrink-0 transition-transform ${t.faint} ${gOpen ? 'rotate-180' : ''}`} />
-                          </button>
-                          {gOpen && (
-                            <ul className="px-3 pb-3 space-y-2.5">
-                              {g.items.map((c, i) => <ChangeItem key={i} c={c} />)}
-                            </ul>
-                          )}
+      {/* A timeline like the conflicts' (owner, 4 Dec 2026): dates only; tap one for its changes, one line each. */}
+      <div className={`rounded-xl border p-4 ${t.card}`}>
+        <div className={`text-xs mb-3 ${t.muted}`}>Tap a date to see what changed.</div>
+        <ol className={`border-l-2 pl-4 space-y-1 ${t.border}`}>
+          {records.map((r) => {
+            const rk = keyOf(r);
+            const on = openVer.includes(rk);
+            const groups = groupChanges(r.changes);
+            return (
+              <li key={rk} className="relative">
+                <span className={`absolute -left-[23px] top-3 w-3 h-3 rounded-full ${on ? 'bg-amber-500 ring-4 ring-amber-500/30' : 'bg-teal-500'}`} />
+                <div className={`rounded-lg ${on ? t.info : ''}`}>
+                  <button type="button" onClick={() => flip(openVer, setOpenVer, rk)} aria-expanded={on} className="w-full text-left px-2 py-1.5">
+                    <span className="flex flex-wrap items-center gap-1.5">
+                      <span className="text-sm font-bold">{newsDate(r.date)}</span>
+                      <ChevronDown size={14} className={`shrink-0 transition-transform ${on ? 'rotate-180' : ''} ${t.muted}`} />
+                      <Tag>Version {r.version}</Tag>
+                    </span>
+                  </button>
+                  {on && (
+                    <div className="px-2 pb-3 space-y-3">
+                      {asList(r.items).length > 0 && (
+                        <ul className="space-y-1.5 list-disc pl-5 marker:text-teal-500">
+                          {r.items.map((line, i) => <li key={i} className="text-sm sm:text-base leading-relaxed max-w-[70ch]"><TermText text={line} /></li>)}
+                        </ul>
+                      )}
+                      {groups.length > 0 && (
+                        <div className="space-y-2">
+                          <div className={`text-xs font-bold uppercase tracking-wide ${t.muted}`}>{r.changes.length} {r.changes.length === 1 ? 'Entry' : 'Entries'} by Topic</div>
+                          {groups.map((g) => {
+                            const gk = rk + '|' + g.key;
+                            const gOpen = openGroup.includes(gk);
+                            return (
+                              <div key={g.key} className={`rounded-lg border ${t.card}`}>
+                                <button type="button" onClick={() => flip(openGroup, setOpenGroup, gk)} aria-expanded={gOpen}
+                                  className="w-full text-left px-3 py-2.5 flex items-center gap-2">
+                                  <span className="min-w-0 flex-1 font-semibold text-sm">{g.name}</span>
+                                  <span className="flex flex-wrap justify-end gap-1">
+                                    {kindCounts(g.items).map((x) => <Tag key={x.k} tone={CHANGE_KINDS[x.k].tone}>{x.n} {CHANGE_KINDS[x.k].label}</Tag>)}
+                                  </span>
+                                  <ChevronDown size={18} aria-hidden="true" className={`shrink-0 transition-transform ${t.faint} ${gOpen ? 'rotate-180' : ''}`} />
+                                </button>
+                                {gOpen && (
+                                  <ul className="px-3 pb-3 space-y-2.5">
+                                    {g.items.map((c, i) => <ChangeItem key={i} c={c} />)}
+                                  </ul>
+                                )}
+                              </div>
+                            );
+                          })}
                         </div>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
-            )}
-          </div>
-        );
-      })}
+                      )}
+                    </div>
+                  )}
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      </div>
     </div>
   );
 }

@@ -392,7 +392,8 @@ for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) for (const army of Obje
     const days = new Set(r.updates.map((u) => u.date));
     for (const u of r.updates) {
       if (!/^\d{4}-\d{2}-\d{2}$/.test(u.date || '')) fail(`What's New ${r.version}: update date '${u.date}' is not YYYY-MM-DD (P44)`);
-      if (!u.note) fail(`What's New ${r.version} ${u.date}: update has no note (P44) - Herald`);
+      if (!asList(u.items).length) fail(`What's New ${r.version} ${u.date}: update has no items (P44) - Herald`);
+      for (const it of asList(u.items)) if (String(it).length > 200) warn(`What's New ${u.date}: item over 200 characters, split it into lines (P44): ${String(it).slice(0, 60)}…`);
     }
     const sorted = r.updates.map((u) => u.date).join() === r.updates.map((u) => u.date).sort().reverse().join();
     if (!sorted) fail(`What's New ${r.version}: updates must be newest first (P44)`);
