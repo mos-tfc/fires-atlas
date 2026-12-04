@@ -4075,6 +4075,9 @@ function PrivacyView() {
       <S h="Services We Use">
         <p>The site and feedback are hosted by Cloudflare, whose servers may be outside Singapore. Questions typed into Ask are sent to Google's Gemini service to write the answer. Videos play from YouTube and equipment photos load from Wikipedia when you open them; those services have their own privacy terms.</p>
       </S>
+      <S h="How Long We Keep It">
+        <p>Kind words are kept for as long as we show them. Other feedback, with any name and email, is deleted after two years. You can ask us to delete yours sooner.</p>
+      </S>
       <S h="Your Requests">
         <p>To see, correct or delete your details, or to stop update emails, send Feedback and choose Privacy Request. Give the name or email you used so we can find it.</p>
         <div className="pt-1"><Btn onClick={() => go('feedback')}>Send a Privacy Request</Btn></div>

@@ -118,7 +118,7 @@ check('Purpose line shows with Kind Words', /We use your name only to credit kin
 check('Feedback offers Privacy Request', await click('Privacy Request'), 'no chip');
 check('Purpose line hidden for other kinds', !/We use your name only to credit kind words/.test(text()), 'still shown');
 await click('More'); check('More has Privacy', await click('Privacy'), 'no link');
-check('Privacy page explains requests', /Privacy Request/.test(text()) && !/two years/.test(text()) && !/count visits/.test(text()), 'missing or old sections');
+check('Privacy page explains keeping and requests', /Privacy Request/.test(text()) && /Kind words are kept for as long as we show them/.test(text()) && !/count visits/.test(text()), 'missing or old sections');
 stray('Privacy');
 stray('Feedback');
 await click('More'); await click('About Fires Atlas');
