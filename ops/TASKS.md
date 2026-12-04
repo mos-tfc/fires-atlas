@@ -110,6 +110,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - Core course certificate: finishing Parts 1–4 shows a simple "Fires Atlas Core Course completed" page to screenshot · Open
 - Sync code instead of copy-paste for Move to Another Device (progress stored on the site's server under a short code, no names) · Waiting on owner (privacy OK needed before building)
 ### Designer
+- 2026-12-04 · Conflicts newest first (from/to) with Army filter; equipment lists A to Z by shown name (Videos per country, Ranges); front page 10 cards incl. Review; regress checks added (127) · Done (live 4 Dec)
 - 2026-12-04 · Title case sweep (owner: "align all"): glossary terms and full forms, takeaways, Key Insights heads, course parts, headings and labels in the app code; check.mjs now fails on sentence-case titles, terms and headings (P9) · Done (on research-dec3)
 - 2026-12-03 · Created on the owner's order (P46). First pass: news cards and Artillery in Context cards moved to the Sources (N) fold; news 'Background in Explore' renamed Related; conflict pages use Sources (N) and Related (N) folds like entries · Done (on research-dec3)
 - Standing: review every learner-facing change against ops/UI_PATTERNS.md before preview · Open
