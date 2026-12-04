@@ -65,7 +65,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 |---|---|---|---|---|
 | P9 / P16 | Title case for every title, heading, label, glossary term and spelled-out form (owner reminder 4 Dec: "Self Propelled Artillery", "Sensor-to-Shooter" were missed) | Designer, Instructor (glossary), Sentry | Green (live 4 Dec): 16 glossary terms, 30 takeaways, 5 insights, 5 course parts, 1 headline, 1 entry title, 32 app headings and labels fixed; check.mjs now fails on any miss | Keep check.mjs clean; Designer reviews new headings |
 | P44 | What's New dated, month chips, dropdowns per date then topic | Herald | Green (live) | Dated row with every live push |
-| P45 | Conflict case studies: timeline as dropdown with dates only, numbered sources, labels, Key Takeaways | Sentry, Cartographer | Green (live 4 Dec) | Next: side tabs and Play the Flow (preview) |
+| P45 | Conflict case studies: timeline as dropdown with dates only, numbered sources, labels, Key Takeaways | Sentry, Cartographer | Green (live 4 Dec, incl. side tabs and Play the Flow) | Research to fill Forces and Systems for Nagorno-Karabakh, Iraq/Afghanistan, Yeonpyeong and the second side of Kargil and Israel–Iran (offered to owner) |
 | P46 | One pattern per kind of thing app-wide (Sources (N), Related (N), folded sections) | Designer | Green (live 4 Dec) | Designer sweep of every screen each week |
 | P47 | Every acronym tappable; new content brings its glossary terms | Instructor, Designer | Amber: 240 older acronyms in ops/ACRONYM_BACKLOG.json | Instructor defines 10+ a week |
 | P48 | Equipment type in brackets, title case, at first mention | Armourer, Designer | Green (live 4 Dec) | Keep `s` on every new system |
