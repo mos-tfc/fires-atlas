@@ -3139,7 +3139,7 @@ const videosFor = (n, army) => {
 const armyName = (n, army) => { const sp = EQUIPMENT_SPECS[n]; return (army && sp && sp.names && sp.names[army]) || n; };
 
 // One clip: a still image until tapped, so nothing loads from YouTube (data, cookies) unless the learner asks.
-function VideoClip({ c }) {
+function VideoClip({ c, army }) {
   const { t } = useApp();
   const [play, setPlay] = useState(false);
   const watchUrl = 'https://www.youtube.com/watch?v=' + c.v + (c.s ? '&t=' + c.s + 's' : '');
@@ -3167,8 +3167,9 @@ function VideoClip({ c }) {
         )}
       </div>
       <div className="p-3 text-sm space-y-1">
-        {(!c.ok || c.warn || c.army) && <div className="flex flex-wrap gap-1.5">
-          {c.army && <Tag>{c.army}’s Own Video</Tag>}
+        {(!c.ok || c.warn || c.army || army) && <div className="flex flex-wrap gap-1.5">
+          {army && !c.army && <Tag>General Video</Tag>}
+          {c.army && <Tag tone={army && c.army === army ? 'good' : undefined}>{army && c.army === army ? c.army + '’s Own Video' : c.army + '’s Video'}</Tag>}
           {!c.ok && <Tag tone="info">Pending Review</Tag>}
           {c.warn && <Tag tone="bad">Combat footage</Tag>}
         </div>}
@@ -3308,7 +3309,11 @@ function VideoLibrary() {
               </div>
               <div className="p-2.5 sm:p-3">
                 <div className="font-bold text-sm sm:text-base leading-snug break-words">{armyName(n, country)}</div>
-                {c.army && <div className={`text-xs font-semibold mt-0.5 ${t.country}`}>{c.army}’s Own Video</div>}
+                {country && country !== 'Others' ? (
+                  <div className={`text-xs font-semibold mt-0.5 ${c.army === country ? t.country : t.muted}`}>
+                    {c.army === country ? country + '’s Own Video' : 'No ' + country + ' Video Yet · Showing ' + (c.army ? c.army + '’s' : 'General')}
+                  </div>
+                ) : c.army && <div className={`text-xs font-semibold mt-0.5 ${t.muted}`}>{c.army}’s Video</div>}
                 <div className="text-xs sm:text-sm leading-snug line-clamp-2 mt-0.5">{c.en || c.t}</div>
                 {c.lang && <div className={`text-xs mt-0.5 font-semibold ${t.muted}`}>In {c.lang}</div>}
                 <div className={`text-xs mt-1 ${t.muted} truncate`}>{c.ch}</div>
@@ -3323,14 +3328,15 @@ function VideoLibrary() {
   );
 }
 
-function KitVideos({ clips }) {
+function KitVideos({ clips, army }) {
   const { t } = useApp();
   if (!clips.length) return null;
   return (
     <div>
       <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Watch</div>
       <div className="grid grid-cols-1 gap-3">
-        {clips.map((c) => <VideoClip key={c.v} c={c} />)}
+        {army && !clips.some((c) => c.army === army) && <div className={`text-sm ${t.muted}`}>No {army} video yet; the ones below show {uniq(clips.map((c) => c.army || 'general footage')).join(', ')}.</div>}
+        {clips.map((c) => <VideoClip key={c.v} c={c} army={army} />)}
       </div>
       {clips.some((c) => c.lang) && <div className={`mt-1 text-xs ${t.muted}`}>Not in English? Captions start in English where YouTube has them. Otherwise tap CC, then Settings › Subtitles › Auto-translate › English.</div>}
       <div className={`mt-1 text-xs ${t.faint}`}>Videos play from YouTube. Their content and any claims in them are the uploader’s, not this app’s.</div>
@@ -3490,7 +3496,7 @@ function KitCard({ k, onClose }) {
           <span className={t.faint}> (opens outside the app, not checked)</span>
         </div>
       </div>}
-      {showWatch && <div ref={watchRef} className={`min-w-0 scroll-mt-20 ${split ? 'sticky top-20' : ''}`}><KitVideos clips={clips} /></div>}
+      {showWatch && <div ref={watchRef} className={`min-w-0 scroll-mt-20 ${split ? 'sticky top-20' : ''}`}><KitVideos clips={clips} army={k.army} /></div>}
       </div>
       <CardCloseFoot onClose={onClose} />
     </Card>
