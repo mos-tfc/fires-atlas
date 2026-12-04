@@ -4167,15 +4167,16 @@ function WelcomeView({ first }) {
   const start = (track) => { update({ welcomed: true, track: track || null }); if (track === 'new') go('context'); else if (!first) back(); };
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
-    ['Learn', 'The core course: short lessons on the principles, what, how and why. Questions test ideas, not names, with a hint and a second try.'],
-    ['World', 'A globe you can spin: tap a region or an army. Each army has its own lessons; plus ten recent conflicts as case studies (timeline, how fires were used, lessons published), Developments and Key Insights.'],
-    ['Explore', 'The visual tools (Videos, Ranges, Kill Chain, Compare, Military Map, Glossary, Coverage) and every entry, searchable by word, topic, army, force and echelon.'],
-    ['Equipment Cards', 'Tap any underlined weapon or sensor for its photo, the figures each army publishes for it, the armies that use it and where it was designed.'],
-    ['Videos', 'Short clips of the equipment in action, filtered by country and weapon type, and in each equipment card.'],
-    ['Ranges and Military Map', 'Weapon ranges as rings, and how the armies link and compare.'],
-    ['Kill Chain', 'Watch armies go from finding a target to striking it, step by step, with sourced timings.'],
-    ['Developments and Key Insights', 'In World: recent artillery news (what happened, what it means, what to watch next) and each month\'s Key Insights.'],
-    ['Ask', 'A question in plain words, answered from the entries with links to them.']
+    ['Learn', 'The core course in short lessons. Questions test ideas, not names, with a hint and a second try.'],
+    ['World', 'A globe of the armies, each with its own lessons, plus ten recent conflicts as case studies.'],
+    ['Explore', 'Every entry, searchable by army, topic and force, and the visual tools: Videos, Ranges, Kill Chain and more.'],
+    ['Review', 'Questions you missed come back until they stick, with your saved entries and notes kept together.'],
+    ['Equipment Cards', 'Tap an underlined weapon or sensor for its photo, each army’s published figures and who uses it.'],
+    ['Videos', 'Short clips of the equipment in action, with each army’s own footage first where it exists.'],
+    ['Ranges and Military Map', 'Weapon ranges drawn as rings, and how the armies train together and compare.'],
+    ['Kill Chain', 'Follow each army from finding a target to striking it, step by step, with sourced timings.'],
+    ['Developments and Key Insights', 'Recent artillery news, what it means and what to watch, with a monthly round-up of takeaways.'],
+    ['Ask', 'Ask a question in plain words; the answer comes from the entries, with links to them.']
   ];
   return (
     <div className="space-y-8">
