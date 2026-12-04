@@ -1,0 +1,186 @@
+N0: 防衛装備庁公示第９６号, Acquisition, Technology & Logistics Agency (ATLA), Ministry of Defense Japan (mod.go.jp), 2026
+N0 | LINK OK | FOUND (word for word)
+Page title: 防衛装備庁が行う随意契約への新規参入の申し込みについて（防衛装備庁公示第９６号／対象契約一覧表）
+Publisher: Acquisition, Technology & Logistics Agency (ATLA), Ministry of Defense Japan (mod.go.jp)
+Year: 2026 (令和8年11月18日一部改正)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBMaYhVucQy4Qj1qzcwd-pBiEOsijC4jVwha8wfYGsn83QDrKPFKtGHbadnktXY7o-agM9vf_erCNaQHlNd5_UJ2M4Z5V6O4YdFPm3h5hToVidWZiHsD_a3zWatkJYI3lrjPuPGBZL8i9ZRR39ARaCycnTXbScUXgcHzY=
+
+N1: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms, Ministry of Defence Singapore (mindef.gov.sg), 2021
+N1 | LINK OK | FOUND (word for word)
+Page title: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms
+Publisher: Ministry of Defence Singapore (mindef.gov.sg)
+Year: 2021 (30 June 2021)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8O32LHT57eAV-dI5Fz7sDrXos3yQNf3M-LzhfPchYCrNku2Eq-b9kclAi6TLvbHdb-XEkyYZ3wp78HUrETsekRjaBZViD5sx2CdRxrMrhdxevb--6xK3zSu0og9Dn3WZ29NwmeyqhcW8IHS698ua2Mj-J3i9VktiiJrjk
+
+N2: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms, Ministry of Defence Singapore (mindef.gov.sg), 2021
+N2 | LINK OK | FOUND (word for word)
+Page title: Fact Sheet: Latest Suite of Headquarters Sense and Strike Platforms
+Publisher: Ministry of Defence Singapore (mindef.gov.sg)
+Year: 2021 (30 June 2021)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8O32LHT57eAV-dI5Fz7sDrXos3yQNf3M-LzhfPchYCrNku2Eq-b9kclAi6TLvbHdb-XEkyYZ3wp78HUrETsekRjaBZViD5sx2CdRxrMrhdxevb--6xK3zSu0og9Dn3WZ29NwmeyqhcW8IHS698ua2Mj-J3i9VktiiJrjk
+
+N3: ８１ｍｍ迫撃砲Ｌ１６用装填訓練装置の製造に係る契約, Acquisition, Technology & Logistics Agency (ATLA), Ministry of Defense Japan (mod.go.jp), 2025
+N3 | LINK OK | FOUND (word for word)
+Note: The PDF at 08-kouji-96.pdf is 防衛装備庁公示第９６号 (2026 / 令和8年), whose attached contract list contains the item "８１ｍｍ迫撃砲Ｌ１６用装填訓練装置の製造に係る契約" and the quoted requirement word for word.
+Page title: 防衛装備庁公示第９６号（対象契約一覧表：８１ｍｍ迫撃砲Ｌ１６用装填訓練装置の製造に係る契約）
+Publisher: Acquisition, Technology & Logistics Agency (ATLA), Ministry of Defense Japan (mod.go.jp)
+Year: 2026 (令和8年)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzYne-ZE1qYHGOwokjk7oI6pI1gEiwFV_FKpGVlYb5PnA7NZMQOvniDh5W0piQPMMkeFsvJFJM9GZjDeNOnVcMDEltvkTFTth7rsvEe-FFCZizCtldAaTOqeD3ZrDCpzBytyhNTkEG4PDS_nUOxv5KQw7232PONQdfDWu8
+
+N4: Rajya Sabha Question No. 551 ("INDUCTION OF ARTILLERY GUN SYSTEMS"), Parliament of India (sansad.in), 2018
+N4 | DIFFERENT PAGE | NEAR ((a) & (b): The Indian Army has recently inducted two gun systems. (i)155mm/39 Calibre M777 A2 Ultra Light Howitzer and (ii)155mm/52 Calibre Tracked Self propelled (K-9 Vajra-T).)
+Note: The URL points to Lok Sabha Unstarred Question No. 551 ("INDUCTION OF ARTILLERY GUN SYSTEMS"), answered on 6th February 2019 (16th Lok Sabha, Session 17), not Rajya Sabha Question No. 551 (2018). The sentence also contains punctuation after "two gun systems" omitted in the prompt quote.
+Page title: LOK SABHA UNSTARRED QUESTION NO. 551 - INDUCTION OF ARTILLERY GUN SYSTEMS
+Publisher: Parliament of India / Ministry of Defence (sansad.in)
+Year: 2019 (6 February 2019)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7E4tZtklfCTeVcDBzvinyRXadi0ZfUd8RgaCjiq-oPU-suJA75VnZp0nDyCOvBjNYkDfr1_EERja2LObhgfiiO_XwlGMRyL8F2YKkdcZyHQqJLb1kpyi0bkLaa2LgQygr08vZQwOc5m0qmRTMOrZ3pee7y-8TQ_KgwPRI4dhFhj0=
+
+N5: Poseidon's Fury: Naval Gunfire Support in Small Wars and its Continued Relevance in the ADF, The Cove, Australian Army (army.gov.au), 2023
+N5 | LINK OK | FOUND (word for word)
+Page title: Poseidon's Fury: Naval Gunfire Support in Small Wars and its Continued Relevance in the ADF
+Publisher: The Cove, Australian Army (army.gov.au)
+Year: 2023 (25 September 2023)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG07oZwKIPicw9zFQ6UuCTuRRpDJwunLvvlpme74Ut_siY5CwA7Eb0nP0ngjFY49hv5Wys-57R4AcyK6Mf7pwvPegRWb6kDA5Pw6ml6K_eKguEnlFRg8SgEawNw5vCME7Sd2p0KNKmhReIe0kwrGC_u0FJdw4ZThhYiFQY=
+
+N6: Poseidon's Fury: Naval Gunfire Support in Small Wars and its Continued Relevance in the ADF, The Cove, Australian Army (army.gov.au), 2023
+N6 | LINK OK | FOUND (word for word)
+Page title: Poseidon's Fury: Naval Gunfire Support in Small Wars and its Continued Relevance in the ADF
+Publisher: The Cove, Australian Army (army.gov.au)
+Year: 2023 (25 September 2023)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG07oZwKIPicw9zFQ6UuCTuRRpDJwunLvvlpme74Ut_siY5CwA7Eb0nP0ngjFY49hv5Wys-57R4AcyK6Mf7pwvPegRWb6kDA5Pw6ml6K_eKguEnlFRg8SgEawNw5vCME7Sd2p0KNKmhReIe0kwrGC_u0FJdw4ZThhYiFQY=
+
+N7: 公告 第1203号 令和7年5月23日, Ministry of Defense Japan (mod.go.jp), 2025
+N7 | LINK OK | FOUND (word for word)
+Page title: 公告 第1203号（令和7年5月23日公布）英国射場借り上げ及び射撃試験に係る準備役務
+Publisher: 陸上自衛隊中央会計隊, Ministry of Defense Japan (mod.go.jp)
+Year: 2025 (令和7年5月23日)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYGYAlqEqQ9b7FKIqr1c8NAd6vYGh62tSE3adS0eTV46ulPypLNd1g7-lG8OUNRR8XxwCiuyLn4irLXpK4YOg6JUANlwHjVJt_HVLgwtGUKamU6T-O0CdhVCCCeaNFdUjsEGAq30j0IbJQ4I5xMoATsUo=
+
+N8: Field Training Teams Accelerate the Mobile Tactical Cannon Program, U.S. Army (army.mil), 2026
+N8 | LINK OK | FOUND (word for word)
+Page title: Field Training Teams Accelerate the Mobile Tactical Cannon Program
+Publisher: U.S. Army / U.S. Army Acquisition Support Center (army.mil)
+Year: 2026 (28 October 2026)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLtc9xfWqjL11jQ3m96e05uaRxAblTmJLiC73Je2IMhqRzrvLERhRv3vqDQSlA8RF4HHId8ommjq_87cFg2mClkA_D69-43vW_A3qnCRiyj4gokk3WD1lhIvywTLIpaF74CUF8t_PdratiNGJF2ga5Y7BRKZR2Sn-yyvxHPL3lh3llFpyr4CJYjV2vm483YhL1yVAB6lihCIJp-l2a0Ai6
+
+N9: Direktorat Jenderal Potensi Pertahanan Kemhan RI (13th Indonesia–Turkey Defence Industry Cooperation Meeting), Kementerian Pertahanan RI (kemhan.go.id), 2026
+N9 | LINK OK | FOUND (word for word)
+Page title: DITJEN POTHAN KEMHAN PERKUAT KEMITRAAN STRATEGIS INDONESIA–TÜRKIYE MELALUI DICM KE-13
+Publisher: Direktorat Jenderal Potensi Pertahanan, Kementerian Pertahanan RI (kemhan.go.id)
+Year: 2026 (26 November 2026)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHnbWmnkn63-wvl-HW0Zin4NB5LfXuKUhCijQhpKfX36SjTY_fZjs8hq9ODr_v0FMtZbJXgb9QHzf3qQhLIOgXRFwY_nbAM9rQoKIwgW-BnJ92ds2n27TXRVeyhLsqDiumTVe0qo_eLoXfTMQuyZ0yU9q8GcLOGuBwGp6tPkzwIplve0Itu79vQM0OrDM5BrQecL7QKzeMfjoQoZ-8_XBxYe_pbpC_rrAQR76p5y_PXOZ3KcyDXXISjuXO
+
+N10: Laporan Tahunan Kementerian Pertahanan 2022, Kementerian Pertahanan Malaysia (mod.gov.my), 2022
+N10 | DIFFERENT PAGE | FOUND (word for word)
+Note: The URL points to Buletin PATRIOT Siri 3/2022 (September - Disember), a different MINDEF 2022 publication from the named "Laporan Tahunan Kementerian Pertahanan 2022". Within Buletin Patriot Siri 3 2022.pdf, the quoted excerpt appears word for word up to the ellipsis (full sentence: "Antara aset-aset yang dipamerkan terdiri daripada PT91M Pendekar, AV8 Gempita, AV4 Lipan Bara, ACV. 300 Adnan, Malaysian Infantry Fighting Vehicle (MIFV), Unit Lancar Berganda (ULB) Astros II, Meriam 155. MM GK MK III, Meriam 105 MM PH L5 dan pelbagai set persenjataan serta alat komunikasi terkini.").
+Page title: Buletin PATRIOT Siri 3/2022 (September - Disember)
+Publisher: Kementerian Pertahanan Malaysia (mod.gov.my)
+Year: 2022
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT8zwvzXAT3zK4SpKk2Eu40Fa914P86KC21FxEnplfes5p61ds4wohVeCIhmS-ykTK_rnZOcuI2KrxquVuMrwirCtkcdesIc-tCIndpJH0ch_HfRWEbpAYYgktv7fwvME4BjOWa5oUNhH9fxGyyjvgs0Sy7Zr81G-L86UqHNSUQk2qjLWBpFWQr_xNw7XDtGIA
+
+N11: KENDARAAN TEMPUR BATALYON ROKET 1 MARINIR SIAP GETARKAN MONAS DALAM HUT TNI KE 80 TAHUN 2025, TNI Angkatan Laut (tnial.mil.id), 2025
+N11 | LINK OK | FOUND (word for word)
+Page title: KENDARAAN TEMPUR BATALYON ROKET 1 MARINIR SIAP GETARKAN MONAS DALAM HUT TNI KE 80 TAHUN 2025
+Publisher: Pasmar 1, Korps Marinir, TNI Angkatan Laut (tnial.mil.id)
+Year: 2025
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIg38TlfaAurjL9oAE26L911f-Gs7jhLLY3d-FeAEK9qNk2Z0ION1D5PUA_jzJcEH2qJxLAdSv5aWGJwbzlSljrSuwqe6qJYEIMHgEsICV7s7MdHXONrcJ0B2N9NP_3SWIwj3zAPmLR_KvVx7IT7F4Dv6yrVs7o25cBviS7e793pRnL04VEcd4rl4M2dBPqkGU5qh57hjPtK9LdQcxyWetr3zKjqrhPxGmXedP4ONjDX9GdQ==
+
+N12: HUT ke-80 TNI Dipusatkan di Monas, Atraksi Menarik dan Panggung Rakyat Siap Hibur Masyarakat, TNI Angkatan Darat (tniad.mil.id), 2025
+N12 | LINK OK | FOUND (word for word)
+Page title: HUT ke-80 TNI Dipusatkan di Monas, Atraksi Menarik dan Panggung Rakyat Siap Hibur Masyarakat
+Publisher: PPID TNI Angkatan Darat (tniad.mil.id)
+Year: 2025 (October 2025)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfT2xaMjF_NZ5QxxYfPy4JEDO5P4TNRkaiMqig9HpddESt7Xf9m8PT7_i1En0n8m6ma4CHjLzcwasdbT8DVA0-ZH772DGGkkRMOuqcccRLe5FgCYRuFL8HzweAt33Cw9dTGv1uSus6tgYgn5qY-ypL4yO4iCGd9_dS74_HXDgv66SiIacSgB--aJ0jSsjaeR1j9kHFlxvPLa_rhcskuWbJRfDeHDOa_Y5hScoWLCEy9clNTg==
+
+N13: Eksesais Panah Jaguh Siri 2/2024 Berjaya Pamerkan Kesiagaan Grup Artileri Pertahanan Udara, Tentera Darat Malaysia, Kementerian Pertahanan Malaysia (mod.gov.my)
+N13 | LINK OK | NEAR (b. Misil Starstreak Rapid Ranger - Mempunyai kelajuan 3700km sejam diintergrasikan dengan Radar CM200 yang boleh mengawasi dalam lingkungan jarak 250km. Starstreak adalah sistem peluru berpandu Very Short Range Air Defence System (VSHORAD) terpantas setakat ini, dengan kemampuan mencecah kelajuan sehingga Mach 3.)
+Note: The prompt quote inserts an extra period in "Very Short. Range", whereas the PDF reads "Very Short Range" without a period.
+Page title: Eksesais Panah Jaguh Siri 2/2024 Berjaya Pamerkan Kesiagaan Grup Artileri Pertahanan Udara
+Publisher: Kementerian Pertahanan Malaysia (mod.gov.my)
+Year: 2024 (24 Oktober 2024)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUIirqMdXZwGaMHm8Yp485lmdGDqLqtlFyZE69q4qFrqPsHX9H6m4mtH8DKLskrDsNYOCZatQChxv8qtRQimWYwUAHA_dAf-sOgAe10ExvC_swnIMTPxGT9UM5GF7UEEiGbQ3Vt-wEvY9TuDOyXiMB1FG8pDBL0xa5Ikxhxff1TYRmvsqpgF7nKzSyU0PwInncR-WMX8peX16VoA4EYzMoFoXI
+
+N14: Disaksikan Menhan Prabowo di Indo Defence 2022, RI dan Turki Teken Sejumlah Kontrak Kerja Sama, Kementerian Pertahanan RI (kemhan.go.id), 2022
+N14 | LINK OK | FOUND (word for word)
+Page title: Disaksikan Menhan Prabowo di Indo Defence 2022, RI dan Turki Teken Sejumlah Kontrak Kerja Sama
+Publisher: Kementerian Pertahanan RI (kemhan.go.id)
+Year: 2022 (7 November 2022)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERDG45ua2RUR9NZBEt4zVgfWA0omhHj8X6wgHTOvtZCMRlAqaqY6FWL6aZNHvpmbiZ3VPZEALvqqxr2kuz7VXvL7aHmqfwFS4-5_c7SgtzDAMq59OEb8Bph9fA79mHX9sVfIJI_tonzq5CZ1sIHbNaSwsfpbFwcwhtgQ1L9fmU8zf2w_ISNvrRkU5DLMr0HRDHjzpO838iTVvdQhMwdtsDJfZyS6bRAfiWkAaH4OrGX86O3uLeTbti8ITnOw==
+
+N15: Perluas Wawasan Kebaharian, Koarmada I Terima Kunjungan Siswa Sekolah Dasar, Tentara Nasional Indonesia (tni.mil.id), 2026
+N15 | DIFFERENT PAGE | NOT FOUND
+Note: The given URL points to an unrelated 2024 article ("Babinsa Ketanggungan Berikan Wasbang Di SMK Telekomunikasi Harapan Kita Bulakelor", 20 Oktober 2024) where the quote does not appear. Searching by title finds the actual named article ("Perluas Wawasan Kebahariawan Koarmada I Terima Kunjungan Siswa Sekolah Dasar", 20 Oktober 2026, TNI / TNI AL), where the quoted sentence appears word for word.
+Page title (at given URL): Babinsa Ketanggungan Berikan Wasbang Di SMK Telekomunikasi Harapan Kita Bulakelor
+Publisher: Tentara Nasional Indonesia (tni.mil.id)
+Year: 2024 (20 Oktober 2024)
+Source link (given URL): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC_F0Sitws32jyIA9v1TiaX4Ekvq5cvW1IsLFb5H8KiJKDnrJKr-B2nclRl6TdHmpXFkJWH0zMCO3I2121rnngWckLAK5j022q9RC_5tS7r5ckkJ1og8VL6_zI4KajBcUplGmUBpW9H0viJ0McYQUVAKY1Ljm43r3nSunb-phwaQ4PcEcxyDQ_qByidT_8xioRifGWkdqieI7FmvH4ijKeSDx1BQlj6u8cqwQ=
+Page title (actual named article found by title): Perluas Wawasan Kebahariawan Koarmada I Terima Kunjungan Siswa Sekolah Dasar
+Publisher: Tentara Nasional Indonesia / TNI Angkatan Laut (tni.mil.id / tnial.mil.id)
+Year: 2026 (20 Oktober 2026)
+Source link (actual named article on tni.mil.id): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8BlzTj5JOyw2YwGeviD7OIn-FByu45TiAagu_lC1bS-jqb_TxYAvZy0528dnG38szzzlYiiTmzhtxCWsLhprOYR2irurViRbmRNGLJ7vWkQrHxBOcm4qrumw1zxmpeV-ZC3gAtBtRMz1RUEW7w2vzB5lRUQ0zhsnJ6X1YUSiRvgiFJy4m4Xcjw1A1KkmZVw3xjqa36dwmg4JIUWP6DH2htDdKjzapqR3Bmv8=
+Source link (exact quote on tnial.mil.id): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw9X23Hxz4yshQFwzngcpCRZUtWm-V53SdcOjutJxuIhXp9DkIB32ohjQ5I2_Re15LLBUSDAUhWEmKqdRsk_jvJemmoDHGcr6A2GztAR4IFDYHEC3Kcq6LDVmRkE2s_xp7XKUd50K9eccmdTBOoKL38hxe06FRZiztXKvDyXhOul5g_4omJhGKKag7zESYVO-RdWSiYZj4VFrUDZAm4xQkFoOSeOoj6rcj
+
+N16: Sambutan Hari Angkatan Tentera Malaysia (ATM) Ke-91, Tentera Darat Malaysia (army.mil.my), 2024
+N16 | LINK OK | FOUND (word for word)
+Page title: SAMBUTAN HARI ANGKATAN TENTERA MALAYSIA KE-91: ANGKATAN MASA HADAPAN, BENTENG PERTAHANAN NEGARA
+Publisher: Tentera Darat Malaysia (army.mil.my)
+Year: 2024 (6 Oktober 2024)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ83-MUTG7U2RjSC5_wzDa0eFOktDjxWgfOSZTdqCrwa4IPCIqaivFUH0HDYsM0EKp8ViDFcQbJy-gGSrYkek4fDJDmACTGdE35n-oMN2TSdrVdCWW2zhKvwiLyJFuPF2Ailvg1YirDWAjjYnPmigDt0JUsQBRNP48xr0o8SY-DVLlEjKBIS5lmMNk_B7dBQzmdU-ywzSBNKtSmXfkeOcH7vmqXxrfsc10VdSjJISm7wGOE2z-kpaucFXHPkuusKsW6fmzPN2kHgPjVYQY6eAvMVcgTx1WO1ZAGcRvDj92lSps0sNHhlXTM2GN5akBKkUOVK9GDw==
+
+N17: Eksesais Panah Jaguh Siri 2/2024 Berjaya Pamerkan Kesiagaan Grup Artileri Pertahanan Udara, Tentera Darat Malaysia, Kementerian Pertahanan Malaysia (mod.gov.my)
+N17 | LINK OK | FOUND (word for word)
+Note: Matches word for word up to the ellipsis (full sentence continues: ", GK MK 1 Gatling Gun 7.62 MM, General Purpose Machine Gun (GPMG) 7.62 MM serta Sniper Barret 12.7 MM, KD Perkasa, Fast Combat Boat (FCB) 1101 dan Sukhoi SU-30MKM.").
+Page title: Eksesais Panah Jaguh Siri 2/2024 Berjaya Pamerkan Kesiagaan Grup Artileri Pertahanan Udara
+Publisher: Kementerian Pertahanan Malaysia (mod.gov.my)
+Year: 2024 (24 Oktober 2024)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFyAQIeQNMUKNTN_aqQ9ay-vCJkoUzE8z_JmL2Yo1OBYtC6l6Rmc3ZbSq2aQFigVtTfikalxC8lYp9alRo1KY1kz5f9-ohF7y5so-l9xNv_5vO0gGLuptauUM6eMeF3sVmDzx_PEYatTXEGVxYm3ZU8nvns3gk8fmHbi246Uf7FYNI5aJR
+
+N18: Taklimat dan Lawatan Tapak Pembaikan Tempatan Bagi 3 Buah Sistem Identification Friend or Foe (IFF) Sistem Anza (No. Daftar: 01007, 01010 dan 01011) di 42 Woksy
+N18 | LINK OK | FOUND (word for word)
+Page title: Taklimat dan Lawatan Tapak Pembaikan Tempatan Bagi 3 Buah Sistem Identification Friend or Foe (IFF) Sistem Anza (No. Daftar: 01007, 01010 dan 01011) di 42 Woksyop Artileri
+Publisher: MyProcurement, Perbendaharaan Malaysia / Ministry of Finance Malaysia (treasury.gov.my)
+Year: 2026 (21 September 2026)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQn0aHDf_OQjo9z48XXKZ-92FWu0gTG46JP-8agqnopGra8O9cEbd6sqFlKAimDDOGCUHl7gbjVRljCSpGWxIrQHQsvdcC_-VcTR4N1oOzeQ-Jbdzf18zJsj3a51ForvK7YXWNrDMLqDLW_KU6SK4JnC4MEx1y8tWhZ-mJrDj4UQvJk0KGEaguCz4ct504lT1dxGgItg==
+
+N19: Eksesais Panah Jaguh Siri 2/2024 Berjaya Pamerkan Kesiagaan Grup Artileri Pertahanan Udara, Tentera Darat Malaysia, Kementerian Pertahanan Malaysia (mod.gov.my)
+N19 | LINK OK | FOUND (word for word)
+Page title: Eksesais Panah Jaguh Siri 2/2024 Berjaya Pamerkan Kesiagaan Grup Artileri Pertahanan Udara
+Publisher: Kementerian Pertahanan Malaysia (mod.gov.my)
+Year: 2024 (24 Oktober 2024)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdwShBAUC-E_F8sVw7xX-xdV8W5JFnG_x1876uaMZFTlX2QaoBRXwcUuGZCDSqjhVzKn0sYqDiQoMmgvLhXf5haUNnVrpv-6UZq3kSEGHVp1mdnLDBgBtUcPgYzz1eUHJT0kKN9tHd07ksu-yfsxEooXXFyfiCf4PyzMRBDivpw45QeQBum5ATbILHgxv-5RMacwEMTILDFAh2ieC03iVFDWU-zA==
+
+N20: Rangkuman Berita Sepanjang Tahun 2022, Kementerian Pertahanan Malaysia (mod.gov.my), 2022
+N20 | LINK OK | FOUND (word for word)
+Page title: Rangkuman Berita Sepanjang Tahun 2022
+Publisher: Kementerian Pertahanan Malaysia (mod.gov.my)
+Year: 2022
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTfeaYbpmzk8Vb6fllPj-BB_bDNcgkUvqyxVnINevu8Nkb8j4m0i7DG24ym0MQgh01E4qSIRFvfMobFQymBuLXPHlbZZDLcoxoONqPyfuiDzGpc4qrpgmX98RR7TqZdLPS7zV9VMMoEbeTb7TJGiXo3i2seP4EarAES2GNRB6LDaCIeQq6FeD4mQbUbd72h3PY
+
+N21: Eksesais Panah Jaguh Siri 2/2024 Berjaya Pamerkan Kesiagaan Grup Artileri Pertahanan Udara, Tentera Darat Malaysia, Kementerian Pertahanan Malaysia (mod.gov.my)
+N21 | LINK OK | FOUND (word for word)
+Page title: Eksesais Panah Jaguh Siri 2/2024 Berjaya Pamerkan Kesiagaan Grup Artileri Pertahanan Udara
+Publisher: Kementerian Pertahanan Malaysia (mod.gov.my)
+Year: 2024 (24 Oktober 2024)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzpgHG4Pe2VqTaOCgASuY7khfzztVTJl4XU6BLqr-69NdHmbJsO_tOjH978Pnh-ffyDWnAB7NdMa2ryDgdxs681nJtaZzk9iNvOOK9kGJjS-vF-WcV8B9HCc6MdGKHmhnsaLWkTNP3fXlY7_AtFt4ffyxWwaChiOnsMnSDiIK_-SCkdqQxe7knEIFdmoXC7r9xejHth9BEQZBWf6dG6vTdYPI=
+
+N22: Rangkuman Berita Sepanjang Tahun 2022, Kementerian Pertahanan Malaysia (mod.gov.my), 2022
+N22 | LINK OK | FOUND (word for word)
+Page title: Rangkuman Berita Sepanjang Tahun 2022
+Publisher: Kementerian Pertahanan Malaysia (mod.gov.my)
+Year: 2022
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTfeaYbpmzk8Vb6fllPj-BB_bDNcgkUvqyxVnINevu8Nkb8j4m0i7DG24ym0MQgh01E4qSIRFvfMobFQymBuLXPHlbZZDLcoxoONqPyfuiDzGpc4qrpgmX98RR7TqZdLPS7zV9VMMoEbeTb7TJGiXo3i2seP4EarAES2GNRB6LDaCIeQq6FeD4mQbUbd72h3PY
+
+N23: Rangkuman Berita Sepanjang Tahun 2022, Kementerian Pertahanan Malaysia (mod.gov.my), 2022
+N23 | LINK OK | FOUND (word for word)
+Note: Matches word for word up to the ellipsis (full sentence continues: "Meriam 105 MM PH L5, Meriam 155 MM G5, IGLA, JERNAS, PENDEKAR serta pelbagai aset lain.").
+Page title: Rangkuman Berita Sepanjang Tahun 2022
+Publisher: Kementerian Pertahanan Malaysia (mod.gov.my)
+Year: 2022
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTfeaYbpmzk8Vb6fllPj-BB_bDNcgkUvqyxVnINevu8Nkb8j4m0i7DG24ym0MQgh01E4qSIRFvfMobFQymBuLXPHlbZZDLcoxoONqPyfuiDzGpc4qrpgmX98RR7TqZdLPS7zV9VMMoEbeTb7TJGiXo3i2seP4EarAES2GNRB6LDaCIeQq6FeD4mQbUbd72h3PY
+
+N24: English Releases (Republic Day Parade 2012 Highlights), Press Information Bureau, Government of India (pib.gov.in), 2012
+N24 | LINK OK | FOUND (word for word)
+Page title: Republic Day Parade 2012 – A Curtain Raiser (also indexed as Preview of the Republic Day Parade 2012 / Republic Day Parade 2012)
+Publisher: Press Information Bureau, Government of India (pib.gov.in)
+Year: 2012 (25 January 2012)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA-2zoKxhl2CV2oF81fmXut0VYrDLU1wlznXpmhQXtSsW0VZMVfyfpNE0L7sEItK56pDz8QK9EaLse0-elZcKzz3qtZNRDIZ4z7rfi-31pW1dKLbHjX1TSuCae6TtnDW9tmvIPCvwHB698k6jH-saXIg==

@@ -1,0 +1,26 @@
+system	army	name	applied	local	antigravity	url
+120mm RT	Japan	120mm Mortar RT	yes	MATCH	LINK OK FOUND	https://www.mod.go.jp/atla/souhon/supply/kouji/jouzoku/08-kouji-96.pdf
+AN/TPQ-36	Singapore	TPQ-36	yes	MATCH	LINK OK FOUND	https://www.mindef.gov.sg/news-and-events/latest-releases/30jun21_fs2/
+AN/TPQ-37	Singapore	TPQ-37	yes	MATCH	LINK OK FOUND	https://www.mindef.gov.sg/news-and-events/latest-releases/30jun21_fs2/
+L16 81mm	Japan	81mm Mortar L16	yes	MATCH	LINK OK FOUND	https://www.mod.go.jp/atla/souhon/supply/kouji/jouzoku/08-kouji-96.pdf
+M777A2	India	M777 Ultra Light Howitzer	yes	MATCH	DIFFERENT PAGE NEAR	https://sansad.in/getFile/loksabhaquestions/annex/17/AU551.pdf?source=pqals
+M982 Excalibur	Australia	M982A1 Excalibur	yes	BLOCKED	LINK OK FOUND	https://cove.army.gov.au/article/poseidons-fury-naval-gunfire-support
+SMArt 155	Australia	DM702A1 SMArt 155	yes	BLOCKED	LINK OK FOUND	https://cove.army.gov.au/article/poseidons-fury-naval-gunfire-support
+Vulcano	Japan	Vulcano 155mm GLR	yes	BLOCKED	LINK OK FOUND	https://www.mod.go.jp/gsdf/dc/cfin/html/img/i203-R1.5.23.pdf
+XM1776 (K9)	United States	XM1776 Mobile Tactical Cannon	yes	BLOCKED	LINK OK FOUND	https://www.army.mil/article/296997/field_training_teams_accelerate_the_mobile_tactical_cannon_program
+ANKA-S	Indonesia	ANKA	yes	MATCH	LINK OK FOUND	https://www.kemhan.go.id/pothan/2026/11/26/ditjen-pothan-kemhan-perkuat-kemitraan-strategis-indonesia-turkiye-melalui-dicm-ke-13.html
+ASTROS II Mk6	Malaysia	ASTROS II	yes	MATCH	DIFFERENT PAGE FOUND	https://www.mod.gov.my/images/mindef/upload/patriot/Buletin%20Patriot%20Siri%203%202022.pdf
+Aligator Master	Indonesia	Aligator	yes	MATCH	LINK OK FOUND	https://pasmar1.tnial.mil.id/post/kendaraan-tempur-batalyon-roket-1-marinir-siap-getarkan-monas-dalam-hut-tni-ke-80-tahun-2025
+ForceSHIELD / Starstreak	Indonesia	Starstreak	yes	MATCH	LINK OK FOUND	https://ppid.tniad.mil.id/i/28513/hut-ke-80-tni-dipusatkan-di-monas-atraksi-menarik-dan-panggung-rakyat-siap-hibur-masyarakat
+ForceSHIELD / Starstreak	Malaysia	Starstreak Rapid Ranger	yes	MATCH	LINK OK NEAR	https://www.mod.gov.my/images/mindef/upload/akhbar_2024/24%20Oktober%202024%20-%20EKSESAIS%20PANAH%20JAGUH.pdf
+ITBM-600 / KHAN	Indonesia	KHAN	yes	MATCH	LINK OK FOUND	https://www.kemhan.go.id/2022/11/07/disaksikan-menhan-prabowo-di-indo-defence-2022-ri-dan-turki-teken-sejumlah-kontrak-kerja-sama.html
+LG1 105mm	Indonesia	LG1 Mk II	no	NO-MATCH	DIFFERENT PAGE NOT FOUND	https://tni.mil.id/view-247667-babinsa-ketanggungan-berikan-wasbang-di-smk-telekomunikasi-harapan-kita-bulakelor.html
+LG1 105mm	Malaysia	LG1 Mk III	yes	MATCH	LINK OK FOUND	https://army.mil.my/index.php/maklumat/video/nota-ringkas-asas-tajwid?view=article&id=98:sambutan-hari-angkatan-tentera-malaysia-ke-91-angkatan-masa-hadapan-benteng-pertahanan-negara&catid=2
+ACV-300 Adnan	Malaysia	Adnan	yes	MATCH	LINK OK FOUND	https://www.mod.gov.my/index.php/media2/berita/eksesais-panah-jaguh-siri-2-2024
+Anza Mk II	Malaysia	Anza	yes	BLOCKED	LINK OK FOUND	https://myprocurement.treasury.gov.my/advertisements/quotation/013af21d04182e579757e481b935797e
+Ground Master 200	Malaysia	CM200 Radar	no	MATCH	LINK OK FOUND	https://www.mod.gov.my/images/mindef/upload/akhbar_2024/24%20Oktober%202024%20-%20EKSESAIS%20PANAH%20JAGUH.pdf
+OTO Melara Mod 56	Malaysia	105mm L5 Pack Howitzer	yes	NO-MATCH	LINK OK FOUND	https://www.mod.gov.my/images/mindef/upload/arkib_berita/BERITA%20PORTAL%20TAHUN%202022.pdf
+Oerlikon GDF 35mm	Malaysia	35mm Oerlikon Gun	yes	MATCH	LINK OK FOUND	https://www.mod.gov.my/images/mindef/upload/akhbar_2024/24%20Oktober%202024%20-%20EKSESAIS%20PANAH%20JAGUH.pdf
+Rapier Jernas	Malaysia	Jernas	yes	NO-MATCH	LINK OK FOUND	https://www.mod.gov.my/images/mindef/upload/arkib_berita/BERITA%20PORTAL%20TAHUN%202022.pdf
+URO VAMTAC	Malaysia	VAMTAC	yes	NO-MATCH	LINK OK FOUND	https://www.mod.gov.my/images/mindef/upload/arkib_berita/BERITA%20PORTAL%20TAHUN%202022.pdf
+BM-30 Smerch	India	Smerch	yes	MATCH	LINK OK FOUND	https://www.pib.gov.in/newsite/erelcontent.aspx?relid=79885
