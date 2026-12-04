@@ -107,9 +107,13 @@ stray('Coming Next');
 // Feedback with Kind Words (owner, 4 Dec 2026): the consent box appears; front page shows approved words
 await click('More'); await click('Feedback');
 check('Feedback offers Kind Words', await click('Kind Words'), 'no chip');
-check('Kind Words asks permission to show', $('main input[type="checkbox"]').length === 1, 'no consent box');
-const half = $('main button[aria-label="3.5 stars"]')[0]; if (half) await click(half);
+const slider = $('main input[type="range"]')[0];
+check('Kind Words rating slider', !!slider, 'no slider');
+if (slider) { const set = Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, 'value').set; set.call(slider, '3.5'); slider.dispatchEvent(new w.Event('input', { bubbles: true })); slider.dispatchEvent(new w.Event('change', { bubbles: true })); await sleep(80); }
 check('Kind Words half-star rating', /3\.5 \/ 5/.test(text()), 'rating not set');
+const em = $('main input[type="email"]')[0]; check('Feedback asks for name and email', !!em && !!$('main input[placeholder^="Your name"]')[0], 'missing');
+if (em) { const set = Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, 'value').set; set.call(em, 'a@b.co'); em.dispatchEvent(new w.Event('input', { bubbles: true })); await sleep(80); }
+check('Updates tick box after an email', $('main input[type="checkbox"]').length === 1, 'no tick box');
 stray('Feedback');
 await click('More'); await click('About Fires Atlas');
 check('What Learners Say on the front page', /What Learners Say/.test(text()) && /Regression sample quote/.test(text()) && /4\.6/.test(text()) && /from 12 learners/.test(text()), 'not shown');

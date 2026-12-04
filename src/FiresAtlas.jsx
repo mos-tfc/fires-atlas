@@ -4059,9 +4059,10 @@ function FeedbackView({ where }) {
   const [about, setAbout] = useState(where || 'general');
   const [kind, setKind] = useState(where ? 'Correction' : 'Suggestion');
   const [text, setText] = useState('');
-  const [share, setShare] = useState(false);
   const [rating, setRating] = useState(0);
-  const [credit, setCredit] = useState('');
+  const [name, setName] = useState(state.fbName || '');
+  const [email, setEmail] = useState(state.fbEmail || '');
+  const [updates, setUpdates] = useState(false);
   const [sent, setSent] = useState(null);
   const [delivery, setDelivery] = useState(null); // 'sending' | 'delivered' | 'failed'
   const inbox = feedbackStore.list(state);
@@ -4074,12 +4075,13 @@ function FeedbackView({ where }) {
       text: text.trim(), version: CONTENT.version
     };
     feedbackStore.add(update, record);
+    if (name.trim() || email.trim()) update({ fbName: name.trim(), fbEmail: email.trim() });
     setSent(record);
     setText('');
     if (route) {
       setDelivery('sending');
       fetch(route, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ kind: record.kind, where: record.where, about: whereLabel(record.where), text: record.text, version: record.version, ...(record.kind === 'Kind Words' ? { share, credit: credit.trim(), ...(rating ? { rating } : {}) } : {}) }) })
+        body: JSON.stringify({ kind: record.kind, where: record.where, about: whereLabel(record.where), text: record.text, version: record.version, name: name.trim(), email: email.trim(), updates: updates && /@/.test(email), ...(record.kind === 'Kind Words' && rating ? { rating } : {}) }) })
         .then((r) => setDelivery(r.ok ? 'delivered' : 'failed'))
         .catch(() => setDelivery('failed'));
     }
@@ -4116,22 +4118,24 @@ function FeedbackView({ where }) {
           {kind === 'Kind Words' && (
             <div>
               <div className={`text-xs font-bold uppercase tracking-widest mb-1.5 ${t.muted}`}>Your Rating (Optional)</div>
-              <div className="flex items-center gap-3"><Stars value={rating} onPick={(v) => setRating(rating === v ? 0 : v)} />{rating ? <span className="font-semibold">{rating} / 5</span> : <span className={`text-sm ${t.muted}`}>Tap a star; the left half gives a half star</span>}</div>
+              <div className="flex items-center gap-3"><Stars value={rating} /><span className={rating ? 'font-semibold' : `text-sm ${t.muted}`}>{rating ? rating + ' / 5' : 'Drag to rate'}</span></div>
+              <input type="range" min="0" max="5" step="0.5" value={rating} onChange={(e) => setRating(Number(e.target.value))} aria-label="Rating out of 5"
+                className="mt-2 w-full max-w-xs accent-amber-500" />
             </div>
           )}
-          {kind === 'Kind Words' && (
-            <div className="space-y-2">
-              <label className="flex items-start gap-2 text-sm">
-                <input type="checkbox" checked={share} onChange={(e) => setShare(e.target.checked)} className="mt-1" />
-                <span>You may show this in the app (under What Learners Say). The author approves each one first.</span>
-              </label>
-              {share && (
-                <input type="text" value={credit} maxLength={60} onChange={(e) => setCredit(e.target.value)} placeholder="How should we credit you? Optional, e.g. Gunner, Singapore"
-                  className={`w-full min-h-[44px] rounded-lg border px-3 text-base ${t.input}`} />
-              )}
-              {share && <div className={`text-xs ${t.faint}`}>No name needed: without a credit it shows as “A learner”.</div>}
-            </div>
+          <div className="grid gap-2 sm:grid-cols-2">
+            <input type="text" value={name} maxLength={60} onChange={(e) => setName(e.target.value)} placeholder="Your name (optional)" autoComplete="name"
+              className={`w-full min-h-[44px] rounded-lg border px-3 text-base ${t.input}`} />
+            <input type="email" value={email} maxLength={120} onChange={(e) => setEmail(e.target.value)} placeholder="Email (optional)" autoComplete="email"
+              className={`w-full min-h-[44px] rounded-lg border px-3 text-base ${t.input}`} />
+          </div>
+          {/@/.test(email) && (
+            <label className="flex items-start gap-2 text-sm">
+              <input type="checkbox" checked={updates} onChange={(e) => setUpdates(e.target.checked)} className="mt-1" />
+              <span>Send me an email when Fires Atlas has new updates</span>
+            </label>
           )}
+          {kind === 'Kind Words' && <div className={`text-xs ${t.faint}`}>Kind words may appear in the app with your name. Your email is never shown.</div>}
           {SpeechRec() && <div className={`text-xs ${t.faint}`}>{VOICE_NOTE}</div>}
           <Btn disabled={text.trim().length < 3} onClick={submit}><Send size={18} /> {kind === 'Kind Words' ? 'Send Kind Words' : 'Submit Feedback'}</Btn>
         </div>
