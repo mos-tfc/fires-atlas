@@ -24,6 +24,7 @@ Read first, every run: `ops/AGENT_RULES.md`, `ops/LESSONS.md`, `ops/TEAM.md` (wh
    - Armies researched more than 35 days ago (LAST_UPDATED) and armies under 20 entries.
    - The map (owner order, 3 Dec 2026): every army is on the World globe and in a region, and every conflict id exists. Any new army or content update that touches an army or a conflict goes to **Cartographer** in the same run; you ensure it happens before the release goes live.
    - Systems with no clip, and clips waiting for the owner (`ok: false`).
+   - **Every named side supported** (owner order, 4 Dec 2026, P56): every conflict side shown on a card has its part in the case study; task Cartographer and Recce for any gap and track it in the Alignment tracker.
    - **No contradictions** (owner order, 4 Dec 2026, P54): when the owner or any agent finds a contradiction, task Herald the same run to fix it everywhere and add a check; Herald's consistency sweep is part of every preview.
    - **Kind Words awaiting approval** (owner order, 4 Dec 2026, P53): in every report to the owner, list new Kind Words (text, rating, name) from Observer and remind them to approve at /admin/feedback; say how many learners asked for update emails. Flag any kind words whose name or text gives a unit or full rank (P55: show a first name or general credit only).
    - **Privacy Requests** (P55): put any new Privacy Request at the top of the report, with the date it arrived; the owner answers within 30 days.

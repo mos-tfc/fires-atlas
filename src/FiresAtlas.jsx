@@ -2169,7 +2169,7 @@ function CaseStudy({ cf }) {
             {isOpen && (() => {
               // Number the sources once per part, in order of first use, and list them in full below the text.
               const list = []; const num = (src) => { let n = list.findIndex((x) => x.url === src.url); if (n < 0) { list.push(src); n = list.length - 1; } return n + 1; };
-              const nums = rows.map((r) => asList(r.s).map(num));
+              const nums = rows.map((r) => uniq(asList(r.s).map(num))); // one marker per source, even when a line quotes one page twice
               const showSrc = srcOpen.includes(k);
               const jump = (n) => { if (!showSrc) setSrcOpen(srcOpen.concat(k)); setTimeout(() => { const el = document.getElementById('src-' + cf.id + '-' + k + '-' + n); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 30); };
               const Marker = ({ n }) => <button type="button" aria-label={'Source ' + n} onClick={() => jump(n)} className={`ml-1 text-xs font-bold ${t.link}`}>[{n}]</button>;

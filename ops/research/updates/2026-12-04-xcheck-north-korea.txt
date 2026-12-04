@@ -1,0 +1,89 @@
+K0: Joint Statement on DPRK-Russia Ballistic Missile Transfers, U.S. Department of State (usembassy.gov), 2024
+K0 | LINK OK | FOUND (word for word)
+Page title: Joint Statement on DPRK-Russia Ballistic Missile Transfers
+Publisher: U.S. Embassy & Consulates in Russia / U.S. Department of State (usembassy.gov)
+Year: 2024 (published January 10, 2024; statement issued January 9, 2024)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf34YxbnhNOTEzIBvB6apLe3W56a9BlDg6WexmEv9-lOFYo_LhoKNS4Ssnk-lP9VsFcj2mJG3FQc7LjGg6gq-L-7AN9ETI8RjCKV1eIoHzgDedsSMUGn5jihhIGMVwcoLto6xFLjW5xr-w-yBpFtt0VU99k4UYH5y0FqBsgPbY1Y9E67Nu4cYQeQ==
+Notes: The quoted sentence matches the opening sentence of the joint statement on the named page word for word (only straight vs. curly apostrophes differ).
+
+K1: North Korean Soldiers Likely to Enter Russian War on Ukraine, U.S. Department of Defense (defense.gov), 2024
+K1 | LINK OK | NEAR ("We now assess that North Korea has sent around 10,000 of its soldiers to train in eastern Russia," Austin said. "Our most recent information indicates that about 8,000 of those [North Korean] soldiers are now in the Kursk Oblast. Now, we've not yet seen these soldiers deploy into combat against Ukraine's forces, but we expect that these North Korean soldiers will join the fight against Ukraine in the coming days.")
+Page title: North Korean Soldiers Likely to Enter Russian War on Ukraine
+Publisher: U.S. Department of Defense / DOD News (defense.gov; redirects to war.gov since December 2025)
+Year: 2024 (October 31, 2024)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcowPZAhQyVXwdbN_oetUomqLBmsH5gAli4xovuuL8XLSd4TxtK8IbXqOoVE5Bit0AOR9EbTk4Ox07NZu2w91eKysCFpLVaN91PEW9R7zC-7YBQxA-723jGq9NKvC2QtYUcOnkBmrEH70f2RQNGCzj8SNoTKTkRcalX_IFNQuIdj-fpO602Vfc-FfakAWUAuT07HU2dlLX0gS5aqViZ0Sy_tXErz5gHRe1kp-v54LlcSuESwA5
+Alternate redirected source link (war.gov): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERLLnXwOQf1nQ-YrezgE8bShUbmU-I4maV3S_8LYOe0Y8kP3jlggsm7BdAfqn_0J6pB3f3OSYPHKTwpSOW4aRW-4vfLJAGjMNVeQDQMDGOAFTviJ4xlqU8rgd8DUe1waNl5Z0bjGNQra6O_exg9LXXQshmNyevqU8xn6-aLwu4HjnpkGUvxtET2iNoWU1OlrxBR6OxAzvK-jKqKcUVdIp9hxkJCIPNUnPt7zjOT-5q2PI=
+Notes: The defense.gov URL redirects to the same article on war.gov. The submitted quote omits the intervening attribution '," Austin said. "' between the first and second sentences (replacing the comma after "eastern Russia" with a period); all other words, including "[North Korean]", match the article text.
+
+K2: Department Press Briefing – November 12, 2024, U.S. Department of State (state.gov), 2024
+K2 | LINK OK | FOUND (word for word)
+Page title: Department Press Briefing – November 12, 2024
+Publisher: U.S. Department of State (2021–2025 Archive, state.gov)
+Year: 2024 (November 12, 2024)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuXmPxzAxSAr_KuR8pmZ7jgtKtp-QX-ltqlN1W1F4QPi5--Foug13OpUdZQVTtIITHtl1wUoWwFgiPR9I8uxvoQHGbemrvY4mZvYAKpdvl1PxgwIdwFHGmEL0Rjq3Lj3AjszBkWajjEz70wMD4dexjyiKEXAYxjYD0K5TzxkzAz6l8xDGXvjM=
+Notes: Both consecutive sentences appear word for word in Principal Deputy Spokesperson Vedant Patel's remarks on the archived transcript page.
+
+K3: Unlawful Military Cooperation including Arms Transfers between North Korea and Russia (MSMT/2025/1), Multilateral Sanctions Monitoring Team (msmt.info), 2025
+K3 | LINK OK | FOUND (word for word)
+Page title: Unlawful Military Cooperation including Arms Transfers between North Korea and Russia (MSMT/2025/1)
+Publisher: Multilateral Sanctions Monitoring Team (msmt.info)
+Year: 2025 (May 29, 2025)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn14J7ld5dpiVHtM3D5s0TSIXeJiSiukJXqnGbMEc7-y_wPJyzWilZbTeCrMj5TUD-LcrACibgwzwcdc_lyMwPJxkWTUaqxGXTUU8jxQrwMJBW8T51Fs0G3Ulgsune7ZK-aFCsjDtJsEJQcYKmXUv87952UGJz9wJzS3euoQOx7CJP1uRu9GDHMSR0JrpeRpktVVrMzxMVF-4mNZ_hFcrBj16uncQNTSV2U9-HcQw8kWxhQTFN_waVRcteyD1CyVJXomPVbQBZhHr_PgXlMdM2e9PdQk_-7mwFS2UZtwPDn5DnY6z2iwHX5g==
+Notes: The quoted sentence appears word for word in Paragraph 11 of MSMT/2025/1.
+
+K4: More North Korean Artillery Troops Heading To Russia: Ukraine Intel Chief, The War Zone (twz.com), 2025
+K4 | LINK OK | FOUND (word for word)
+Page title: More North Korean Artillery Troops Heading To Russia: Ukraine Intel Chief
+Publisher: The War Zone (twz.com)
+Year: 2025 (January 22, 2025)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF71LQE2e17Ss9_YAl0VNI_4SfBwxoGsetMC5unny8GMkT1e5IgPGOs3Sj6J5ba9MXCIU-cY8cTdx8kP0Nkibo0wrrpWSGlfolVNzALwa9fvzbUS6i-6uzKy5uY8GrJxmGumNQcj0QmHxRV3WQ4z2Lu16u1W9E-UZkNIYm9kexbNmaW4tSxmy0MbmKtea2dEolF_4s66m6FG59SOvsSYieq
+Notes: The quoted sentence appears word for word on the named article page.
+
+K5: On the Bridge: Russian Military Logistics and DPRK Munitions Transfers, Open Source Centre (opensourcecentre.org), 2026
+K5 | LINK OK | FOUND (word for word)
+Page title: On the Bridge: Russian Military Logistics and DPRK Munitions Transfers
+Publisher: Open Source Centre (opensourcecentre.org)
+Year: 2026 (March 16, 2026)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWeCxsEt8OJ5N6WRil_FtMpK1udmDqnWnS6TO6U5XHCqxPtW0ZgDhZbax7bHQxStcMY7vziH0F9OV488fHtp3q3NnhdSV-dshu1knBEqRCvFsPGGO_p1_dmwis7-UmWs6v2o6b23jHuOolOMOt
+Notes: Both consecutive sentences appear word for word in the executive summary on the named page.
+
+K6: Unlawful Military Cooperation including Arms Transfers between North Korea and Russia (MSMT/2025/1), Multilateral Sanctions Monitoring Team (msmt.info), 2025
+K6 | LINK OK | FOUND (word for word)
+Page title: Unlawful Military Cooperation including Arms Transfers between North Korea and Russia (MSMT/2025/1)
+Publisher: Multilateral Sanctions Monitoring Team (msmt.info)
+Year: 2025 (May 29, 2025)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWM7vagF8vSPgofbYfFUYUIErWa7Ag7HbCdThOSxWMmMrxtY5FR8VlWWwMv-IzPgZAPhHCo5MH3kZNgevJ1ZuxhQ68YqqIVHCghGf8euJs7w66_rEfp_mbg68i14ifXRvJPV1Jnoa2QWy-qa-mH04LZln0xgBb0nUVAVt3XvpsnH38BPna1ohPsnzhyb45xBf3bngmuYnOoop3LhbZxI3c11_mZro0cvropNV_3oAH6W-LRa0WeEQ4xwWeKf8XR9Aamuf4R8y-YJSpb_ckLQv5wki-6L_e6QKpyzOd8PpxXtxXphdbtpqR1A==
+Notes: The quoted sentence appears word for word in Paragraph 13 of MSMT/2025/1 (including "170mm long range" unhyphenated and "240mm long-range" hyphenated).
+
+K7: Unlawful Military Cooperation including Arms Transfers between North Korea and Russia (MSMT/2025/1), Multilateral Sanctions Monitoring Team (msmt.info), 2025
+K7 | LINK OK | FOUND (word for word)
+Page title: Unlawful Military Cooperation including Arms Transfers between North Korea and Russia (MSMT/2025/1)
+Publisher: Multilateral Sanctions Monitoring Team (msmt.info)
+Year: 2025 (May 29, 2025)
+Source link (Paragraph 13): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKCe2vdy-eKYFMtzZzQY_LQ-l6GpyPTg9bXtXpO2KCp8z98rW5euCCI0t8A6MjtJABOCkS0KHolziLTo18gjzHlVgGlZ1EXDcFtJ8Npu1dwF5Ny7L9C2oouSc5PaMjWkOATgGd58fqhsToVCMAtkUzP3249fQLAqJZkyy2r-hPw5eGXl3HzWmv5KNNzPQLe6cEBE8VS3iCmQGdgn2UXAeprlE_aYycewpwMNJIMqj3jAyr1OBwX3Mt-gkkfB22BvT1Teg6DHmRpeLUTvYDrj1fUvfWCyLjyCE7d2CyrEAbppvb6_Ic4CshEw==
+Source link (Footnote 12): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQHkveE5ILMPOYzQhV_JzN8vnJADcAx4TUHjcP_Pl0l-8R0s0KKkt95FpA7p4eNatqaHj0Op9E7VakN3l8YMFHWnLN8CD9KiLpFPU-cwSvQfvTtq1CuqxxPb5eXg2iIOujxlEkWPoAqWA8hwwFn8rmnTxKf1QWBqJ06n-gxI3faE4_Pql_Nez-3uAOEdEtHHV-M8n0OpVmI3OR37NttXmbSoAVLTcoxMFu84ZZAESFPzDugPHQtnlDK_Nve5iG33XWPbi7aDha_yegR0u8sZ44zyMOUu6budcpTTa74kTqk4ezOCGL_pxpMXs=
+Notes: The entry pairs two separate excerpts from MSMT/2025/1 separated by `" / "`. Both excerpts appear word for word in the PDF: the first in Paragraph 13 and the second (including "See paras. 17-19.") in Footnote 12.
+
+K8: Brothers in Arms: Assessing North Korea's Contribution to Russia's War in Ukraine, Royal United Services Institute (rusi.org), 2025
+K8 | LINK OK | FOUND (word for word)
+Page title: Brothers in Arms: Assessing North Korea's Contribution to Russia's War in Ukraine
+Publisher: Royal United Services Institute (rusi.org)
+Year: 2025 (May 6, 2025)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_pMUWbEMD-s4F-14Zi0pL46VoNxaOilss151riHo4taSTY9Agbx4HrR9N2IxOGUWsYgQnjX9B1bu0Y4742EIwbjgbzehXNFOoGmE96_osyNwK0vpA94BXVel5MXxXdKsBmZAJ4e2Q1X6oj_Z0fX_lPguP3DQuiJp0mwkteQZrTh-VXZawKrJ-tP-AWyns_jjU9801C0_zyvmQawlRC6r5rVUUiHhUWfM7ZrhWLUxIrrfaMbT-XTtYWS39WW_1
+Notes: The quoted sentence appears word for word on the named commentary page.
+
+K9: How North Korea is Modernising its Defence, Royal United Services Institute (rusi.org), 2026
+K9 | LINK OK | FOUND (word for word)
+Page title: How North Korea is Modernising its Defence
+Publisher: Royal United Services Institute (rusi.org)
+Year: 2026 (April 9, 2026)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnDF1Sbgibt3jx9gkLydgQ2OMuz2AaMnYqxKi2YoduhaTcG9ly-EpYwVUIRJYi9RhHhrL_dDCe4ezYjx4Tb87kD6XmpUkL09VWvbn-ZbOIYtivPlOBhjVD_4HRDSqC4lREhhj1TOkeHOnmfUOENNqML3DlhrE6PC1lC92NGY_F-dGjKBtdZX1SqoJfykCbBt96mlFeDlBiwUb-wVMpPF0=
+Notes: The quoted sentence appears word for word on the named commentary page.
+
+K10: Unlawful Military Cooperation including Arms Transfers between North Korea and Russia (MSMT/2025/1), Multilateral Sanctions Monitoring Team (msmt.info), 2025
+K10 | LINK OK | FOUND (word for word)
+Page title: Unlawful Military Cooperation including Arms Transfers between North Korea and Russia (MSMT/2025/1)
+Publisher: Multilateral Sanctions Monitoring Team (msmt.info)
+Year: 2025 (May 29, 2025)
+Source link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6qUJwv_VuGYdKtBFoiDNhZrneEK7yWgHc_nRzGYUiGbB8sS8dP-8FUg3uIeXBg76V-fkRLOASywEYvCoKTLiVC16SmpF1xHVnKPbIES96jHIHJvrphUMZ_l-aZFJD1J2kaYH1VI7AB8EPgJwxOGoq4a3__-Pitf5AqlP-yjzJdgBHzL1Jz6-wrgnAt8YullATjPUrVTjxvEcGkvqGKvsvSg42FZFq1s0JIiFqtmSVS60jMgNP8Ynu3F-nPuJ1CnYnIw7SGqxnheEORWuYMPFGKPdZHzJBqDdUZQeOfF9K-bMn2onuumzxdIM=
+Notes: The quoted sentence appears word for word in MSMT/2025/1 (Paragraph 22/23).

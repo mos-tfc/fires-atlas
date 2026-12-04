@@ -414,6 +414,23 @@ for (const cf of D.CONFLICTS) for (const id of asList(cf.entries)) {
     fail(`Conflict ${cf.id}: entry ${id} is ${e.country}'s, but ${e.country} is neither in parties nor observers (P54) - Cartographer`);
 }
 
+// Case-study lines cite each page once.
+for (const cf of D.CONFLICTS) for (const [k, rows] of Object.entries(cf.study || {})) asList(rows).forEach((r, i) => { const u = asList(r.s).map((s) => s.url); if (new Set(u).size !== u.length) fail(`Conflict ${cf.id} ${k} line ${i + 1}: the same source is cited twice`); });
+
+// P56 (owner, 4 Dec 2026): every side named on a conflict card is supported in its case study:
+// it appears in Forces and Systems, and in the Timeline or How Fires Were Used.
+{
+  const ALIAS = { 'United States': /United States|\bUS\b|U\.S\.|American/i, 'Insurgent Groups': /insurgent|Taliban/i, 'North Korea': /North Korea|KPA|DPRK/i, 'Hamas': /Hamas|Palestinian armed/i, 'Israel': /Israel|IDF/i };
+  for (const cf of D.CONFLICTS) {
+    const part = (k) => asList((cf.study || {})[k]).map((r) => (r.g || '') + ' ' + (r.h || '') + ' ' + r.t).join(' ');
+    for (const p of asList(cf.parties)) {
+      const re = ALIAS[p] || new RegExp(p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+      if (!re.test(part('forces'))) fail(`Conflict ${cf.id}: ${p} is named on the card but missing from Forces and Systems (P56) - Cartographer`);
+      if (!re.test(part('timeline')) && !re.test(part('how'))) fail(`Conflict ${cf.id}: ${p} is named on the card but missing from the Timeline and How Fires Were Used (P56) - Cartographer`);
+    }
+  }
+}
+
 // P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,
 // and the newest commit on the branch should not be later than the newest dated update (Herald adds it; Commander tracks).
 {
