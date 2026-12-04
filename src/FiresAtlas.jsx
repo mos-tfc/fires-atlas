@@ -504,7 +504,7 @@ function EntryCard({ entry, startOpen, query, onClose }) {
           {!onClose && <ChevronDown size={20} className={`shrink-0 mt-1 transition-transform ${open ? 'rotate-180' : ''} ${t.muted}`} />}
         </div>
         {!open && <p className={`mt-1.5 text-base leading-relaxed max-w-[70ch] line-clamp-2 sm:line-clamp-none ${t.muted}`}>{asList(entry.what)[0]}</p>}
-        {!open && note && <p className={`mt-2 p-2 rounded-lg text-sm ${t.soft}`}><span className="font-bold">Your note: </span>{note}</p>}
+        {!open && note && <p className={`mt-2 p-2 rounded-lg text-sm ${t.soft}`}><span className="font-bold">Your Note: </span>{note}</p>}
       </button>
 
       {open && (
@@ -521,7 +521,7 @@ function EntryCard({ entry, startOpen, query, onClose }) {
 
           {note && !editing && (
             <div className={`p-3 rounded-lg text-sm ${t.soft}`}>
-              <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Your note</div>
+              <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Your Note</div>
               {note}
             </div>
           )}
@@ -724,11 +724,11 @@ function EntryTopicGroups() {
   return (
     <div className="space-y-4">
       <div>
-        <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>By topic</div>
+        <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>By Topic</div>
         <div className="grid sm:grid-cols-2 gap-2">{topics.map(([tp, n]) => row(tp.key, tp.name, <TopicIcon topic={tp} size={16} />, n, { topic: tp.key }))}</div>
       </div>
       <div>
-        <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>By army</div>
+        <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>By Army</div>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">{armies.map(([c, n]) => row(c, c, <CountryFlag country={c} size={14} />, n, { country: c }))}</div>
       </div>
     </div>
@@ -1309,7 +1309,7 @@ function MilitaryMap() {
       <div className="lg:grid lg:grid-cols-2 lg:gap-6">
       <div className="lg:sticky lg:top-20 self-start">
       <Card className="!p-2 sm:!p-4">
-        <svg viewBox="0 0 400 400" className="w-full mx-auto block" style={{ maxWidth: diagMax(300, 40) }} role="img" aria-label="Links between armies">
+        <svg viewBox="0 0 400 400" className="w-full mx-auto block" style={{ maxWidth: diagMax(300, 40) }} role="img" aria-label="Links Between Armies">
           {shown.map((e) => {
             const [x1, y1] = pos[e.c1], [x2, y2] = pos[e.c2];
             const w = 1.5 + Math.min(8, Math.sqrt(e.n) * 1.6);
@@ -1477,7 +1477,7 @@ function GlossaryList() {
         <Pick label="Used by" value={army} options={armyOptions} onChange={setArmy} />
         {army && <button type="button" onClick={() => setArmy(null)} className={`text-sm font-semibold ${t.link}`}>Clear</button>}
       </div>
-      {!army && <div className="flex flex-wrap gap-1" role="group" aria-label="First letter">
+      {!army && <div className="flex flex-wrap gap-1" role="group" aria-label="First Letter">
         {['All'].concat(GLOSSARY_LETTERS).map((L) => {
           const on = !needle && letter === L;
           const off = L !== 'All' && !has.has(L);
@@ -1621,7 +1621,7 @@ function HomeView() {
 
       {state.track !== 'expert' && (
         <button type="button" onClick={() => go('context')} className={`w-full text-left p-4 rounded-xl border ${state.track === 'new' || !state.track ? t.info : t.card}`}>
-          <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Start here</div>
+          <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Start Here</div>
           <div className="mt-0.5 flex items-center gap-2 font-bold text-lg"><BookOpen size={18} /> {CONTEXT.title}</div>
           <div className="mt-1 text-sm">New to artillery? Seven short plain-English reads, with videos, before the lessons.</div>
         </button>
@@ -1639,7 +1639,7 @@ function HomeView() {
           <div className={t.muted}>No lessons have been added yet.</div>
         ) : (
           <>
-            <div className="text-xl font-bold">Core course complete</div>
+            <div className="text-xl font-bold">Core Course Complete</div>
             <div className={`mt-1 ${t.muted}`}>Go deeper with other armies and recent conflicts in World, keep it fresh in Review, or browse Explore.</div>
           </>
         )}
@@ -1716,7 +1716,7 @@ function WorldPointer() {
   ];
   return (
     <div>
-      <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>Go deeper</div>
+      <div className={`text-xs font-bold uppercase tracking-widest mb-2 ${t.muted}`}>Go Deeper</div>
       <div className="grid grid-cols-2 gap-2 sm:gap-3">
         {cards.map((c) => (
           <button key={c.name} type="button" onClick={c.open} className={`flex flex-col text-left rounded-xl border p-3 sm:p-4 min-w-0 ${t.card}`}>
@@ -2507,7 +2507,7 @@ function EntryStep({ entry, onNext }) {
       {stage >= 1 && <Block kind="how" lines={entry.how} />}
       {stage === 1 && (
         <div className={`p-3 rounded-lg border text-base ${t.warn}`}>
-          <span className="font-bold">Before you go on:</span> why do you think it is done this way? Settle on an answer, then reveal.
+          <span className="font-bold">Before You Go on:</span> why do you think it is done this way? Settle on an answer, then reveal.
         </div>
       )}
       {stage >= 2 && <Block kind="why" lines={entry.why} />}
@@ -2606,7 +2606,7 @@ function LessonView({ lessonId }) {
         </div>
         {outcome && missed.length > 0 && (
           <Card>
-            <div className="font-bold mb-2">To revisit</div>
+            <div className="font-bold mb-2">To Revisit</div>
             <ul className="space-y-3">
               {missed.map((m) => (
                 <li key={m.i} className="text-base leading-snug">
@@ -2637,7 +2637,7 @@ function LessonView({ lessonId }) {
         <div className={`p-3 rounded-lg border text-base ${t.info}`}><span className="font-bold">Objective: </span>{lesson.objective}</div>
         {lesson.intro && <p className="text-base leading-relaxed max-w-[70ch]">{lesson.intro}</p>}
         <Card>
-          <div className="font-bold mb-2">In this lesson</div>
+          <div className="font-bold mb-2">In This Lesson</div>
           <ul className="space-y-1.5">
             {entries.map((e) => <li key={e.id} className="text-base leading-snug">{e.title}</li>)}
           </ul>
@@ -2669,7 +2669,7 @@ function LessonView({ lessonId }) {
       <div className="flex items-center gap-3">
         <div className="flex-1"><ProgressBar value={at / total} /></div>
         <span className={`text-sm tabular-nums ${t.muted}`}>{Math.min(at + 1, total)} / {total}</span>
-        <button type="button" aria-label="Leave the lesson" onClick={() => go('topic', lesson.topic)}
+        <button type="button" aria-label="Leave the Lesson" onClick={() => go('topic', lesson.topic)}
           className={`w-11 h-11 rounded-lg flex items-center justify-center ${t.btn2}`}><X size={18} /></button>
       </div>
       {body}
@@ -3065,7 +3065,7 @@ function VideoClip({ c }) {
           c.warn ? (
             <button type="button" onClick={() => setPlay(true)} className="absolute inset-0 w-full h-full flex flex-col items-center justify-center gap-2 bg-slate-900 text-white px-4 text-center" aria-label={'Combat footage. Play: ' + c.t}>
               <span className="rounded-full bg-red-700 p-3"><Play size={22} /></span>
-              <span className="text-sm font-semibold">Combat footage: tap to play</span>
+              <span className="text-sm font-semibold">Combat Footage: Tap to Play</span>
             </button>
           ) : (
           <button type="button" onClick={() => setPlay(true)} className="absolute inset-0 w-full h-full group" aria-label={'Play: ' + c.t}>
@@ -3191,7 +3191,7 @@ function VideoLibrary() {
         className={`w-full min-h-[44px] rounded-lg border px-3 text-base ${t.input}`} />
       <div className="flex flex-wrap gap-2">
         <Pick label="Country" value={country} onChange={setCountry} options={countries} />
-        <Pick label="Weapon type" value={kind} onChange={setKind} options={VIDEO_TYPES.filter((k) => all.some((x) => x.m.k === k))} />
+        <Pick label="Weapon Type" value={kind} onChange={setKind} options={VIDEO_TYPES.filter((k) => all.some((x) => x.m.k === k))} />
       </div>
       <div className={`text-xs ${t.faint}`}>Country shows what that army uses (in service, ordered or on trial) and what that country designed. “Others · Germany” marks an army outside the eight in this app.</div>
       <div className={`flex items-center justify-between text-sm ${t.muted}`}>
@@ -3460,13 +3460,13 @@ function DevelopmentCard({ item, startOpen, onClose }) {
       {open && (
         <div className="mt-4 space-y-4">
           <div className={`pl-4 border-l-4 ${t.what}`}>
-            <div className={`text-xs font-bold uppercase tracking-widest mb-1.5 ${t.whatT}`}>What happened</div>
+            <div className={`text-xs font-bold uppercase tracking-widest mb-1.5 ${t.whatT}`}>What Happened</div>
             <ul className="space-y-2">
               {asList(item.what).map((line, i) => <li key={i} className="text-base leading-relaxed max-w-[70ch]"><TermText text={line} /></li>)}
             </ul>
           </div>
           <div className={`pl-4 border-l-4 ${t.why}`}>
-            <div className={`text-xs font-bold uppercase tracking-widest mb-1.5 ${t.whyT}`}>So what (analysis)</div>
+            <div className={`text-xs font-bold uppercase tracking-widest mb-1.5 ${t.whyT}`}>So What (Analysis)</div>
             <ul className="space-y-2">
               {asList(item.soWhat).map((line, i) => <li key={i} className="text-base leading-relaxed max-w-[70ch]"><TermText text={line} /></li>)}
             </ul>
@@ -3561,7 +3561,7 @@ function InsightsPanel() {
       </div>
       {asList(card.questions).length > 0 && (
         <div className={`p-3 rounded-xl border ${t.info}`}>
-          <div className="font-bold">Think about it</div>
+          <div className="font-bold">Think About It</div>
           <ul className="mt-1 list-disc pl-5 space-y-1">{card.questions.map((q, i) => <li key={i}>{q}</li>)}</ul>
         </div>
       )}
@@ -3688,7 +3688,7 @@ function ContextView() {
   return (
     <div className="space-y-4">
       <div>
-        <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Start here</div>
+        <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Start Here</div>
         <h1 className="text-2xl font-bold">{CONTEXT.title}</h1>
         <p className={`mt-1 ${t.muted}`}>{CONTEXT.intro}</p>
       </div>
@@ -3734,7 +3734,7 @@ function ContextView() {
         <p className={`text-xs ${t.muted}`}>Videos come from the Imperial War Museums (UK), the public broadcaster DW (Germany), The Wall Street Journal, The Economist and the ICRC.</p>
       </ContextCard>
       <div className={`p-4 rounded-xl border ${t.info}`}>
-        <div className="font-bold">Where next?</div>
+        <div className="font-bold">Where Next?</div>
         <div className="mt-1 text-sm">The Learn page has lessons on how real armies organise and use their artillery. Equipment names, Ranges and the Kill Chain view are in Explore.</div>
         <div className="mt-2 flex flex-wrap gap-2"><Btn onClick={() => go('home')}>Go to Learn</Btn></div>
       </div>
@@ -3903,14 +3903,14 @@ function FeedbackView({ where }) {
           ) : (
             <div className="mt-1 text-sm">It is kept in the inbox below, on this device. To pass it on, copy it and send it to the person who shared this app with you.</div>
           )}
-          <div className="mt-3"><CopyBox text={feedbackText(sent)} label="Copy this feedback" /></div>
+          <div className="mt-3"><CopyBox text={feedbackText(sent)} label="Copy This Feedback" /></div>
         </div>
       )}
 
       <div className="space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-lg font-bold">Your feedback on this device ({inbox.length})</h2>
-          {inbox.length > 0 && <CopyBox text={() => inbox.map(feedbackText).join('\n\n')} label="Copy all" />}
+          {inbox.length > 0 && <CopyBox text={() => inbox.map(feedbackText).join('\n\n')} label="Copy All" />}
         </div>
         {inbox.length === 0 ? <Empty>No feedback recorded on this device.</Empty> : inbox.map((f) => (
           <Card key={f.id}>
@@ -3974,14 +3974,14 @@ function SampleEntry() {
   const restart = () => { setStage(0); setPick(null); };
   return (
     <Card>
-      <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Sample Entry · try it</div>
+      <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>Sample Entry · Try It</div>
       <h3 className="text-xl font-bold mt-1 mb-3">Weapon-Locating Radar</h3>
       <div className="space-y-4">
         <Block kind="what" lines={SAMPLE.what} />
         {stage >= 1 && <Block kind="how" lines={SAMPLE.how} />}
         {stage === 1 && (
           <div className={`p-3 rounded-lg border text-base ${t.warn}`}>
-            <span className="font-bold">Before you go on:</span> why do you think it is done this way? Settle on an answer, then reveal.
+            <span className="font-bold">Before You Go on:</span> why do you think it is done this way? Settle on an answer, then reveal.
           </div>
         )}
         {stage >= 2 && <Block kind="why" lines={SAMPLE.why} />}
@@ -4010,7 +4010,7 @@ function SampleEntry() {
         ) : pick !== null && (
           <div className="flex flex-wrap items-center gap-3">
             <span className={`text-sm italic ${t.muted}`}>Every lesson in the app works this way.</span>
-            <button type="button" onClick={restart} className={`text-sm font-semibold ${t.link}`}>Try again</button>
+            <button type="button" onClick={restart} className={`text-sm font-semibold ${t.link}`}>Try Again</button>
           </div>
         )}
       </div>
@@ -4075,7 +4075,7 @@ function WelcomeView({ first }) {
         <p className={`text-lg ${t.muted}`}>A learning reference on artillery and fire support worldwide, built from open sources.</p>
         {first && (
           <div className="pt-1 space-y-2">
-            <div className="font-semibold">How much do you know about artillery?</div>
+            <div className="font-semibold">How Much Do You Know About Artillery?</div>
             <div className="flex flex-wrap gap-2">
               <Btn onClick={() => start('new')}><Play size={18} /> New to Artillery</Btn>
               <Btn kind="ghost" onClick={() => start('some')}>Some Background</Btn>
@@ -4092,9 +4092,9 @@ function WelcomeView({ first }) {
         <p className="text-base">After working through Fires Atlas, you should be able to:</p>
         <ol className="list-decimal pl-5 space-y-1.5 text-base leading-relaxed">
           <li><span className="font-semibold">Explain how fire support works end to end:</span> how fires are linked to manoeuvre, delivered, directed, protected and sustained, and why each part is done the way it is.</li>
-          <li><span className="font-semibold">Compare your understanding with other militaries:</span> see how different armies organise, equip and employ their artillery for the same tasks.</li>
-          <li><span className="font-semibold">Apply lessons from recent conflicts:</span> recognise what has changed in finding targets, striking them and surviving the reply, and what that means for planning and protecting fires.</li>
-          <li><span className="font-semibold">Think critically about your own practice:</span> question your assumptions with a wider view of the options other armies have chosen.</li>
+          <li><span className="font-semibold">Compare Your Understanding with Other Militaries:</span> see how different armies organise, equip and employ their artillery for the same tasks.</li>
+          <li><span className="font-semibold">Apply Lessons from Recent Conflicts:</span> recognise what has changed in finding targets, striking them and surviving the reply, and what that means for planning and protecting fires.</li>
+          <li><span className="font-semibold">Think Critically About Your Own Practice:</span> question your assumptions with a wider view of the options other armies have chosen.</li>
         </ol>
       </section>
 
@@ -4300,7 +4300,7 @@ function MoreView() {
           {confirmReset ? (
             // A second confirmation, spelling out what goes (owner, 3 Dec 2026). Cancel is the first button.
             <div role="alertdialog" aria-label="Clear your progress?" className={`w-full p-3 rounded-lg border space-y-2 ${t.bad}`}>
-              <div className="font-bold">Clear your progress?</div>
+              <div className="font-bold">Clear Your Progress?</div>
               <p className="text-sm">This deletes, on this device: {passed} passed {passed === 1 ? 'lesson' : 'lessons'}, {Object.keys(state.review).length} review {Object.keys(state.review).length === 1 ? 'question' : 'questions'}, {state.bookmarks.length} saved {state.bookmarks.length === 1 ? 'entry' : 'entries'} and {Object.values(state.notes).filter(Boolean).length} {Object.values(state.notes).filter(Boolean).length === 1 ? 'note' : 'notes'}. It cannot be undone. To keep a copy, press Cancel, then Move to Another Device.</p>
               <div className="flex flex-wrap gap-2">
                 <Btn kind="ghost" onClick={() => setConfirmReset(false)}>Cancel</Btn>

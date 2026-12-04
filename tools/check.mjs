@@ -346,6 +346,43 @@ for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) for (const army of Obje
   if (!users.includes(army)) fail(`Specs ${n}: names.${army} given, but ${army} is not listed as a user in VIDEO_META (P49) - Armourer`);
 }
 
+// P9 / P16 (owner, 4 Dec 2026: "align all"): every title, heading, label and glossary term in title case.
+// Short joining words stay lower case unless first or after a colon. Units (mm, km) and designations (sUAS, M-code) are exempt.
+{
+  const SMALL = new Set(['and', 'or', 'of', 'for', 'on', 'with', 'to', 'a', 'an', 'the', 'in', 'at', 'by', 'per', 'via', 'from', 'into', 'vs', 'as', 'than', 'but', 'over', 'under', 'after', 'inside']);
+  const EXEMPT = new Set(['sUAS', 'M-code']);
+  const badWord = (s) => {
+    const words = String(s).replace(/\([^)]*\)/g, ' ').split(/\s+/).filter(Boolean);
+    for (let i = 0; i < words.length; i++) {
+      const afterColon = i > 0 && /[:—]$/.test(words[i - 1]);
+      const parts = words[i].replace(/^[“"‘(]+|[”"’),.;:?!]+$/g, '').split('-');
+      for (let j = 0; j < parts.length; j++) {
+        const p = parts[j];
+        if (!/^[a-z]/.test(p) || /^(mm|km|kg|nm|m|x|s)$/.test(p) || /^[a-z]+[A-Z]/.test(p)) continue;
+        if ((i > 0 || j > 0) && !afterColon && SMALL.has(p)) continue;
+        return p;
+      }
+    }
+    return null;
+  };
+  const need = (what, s) => { if (!s || /[฀-๿぀-鿿가-힯Ѐ-ӿ]/.test(s) || EXEMPT.has(s)) return; const w = badWord(s); if (w) fail(`Title case (P9): ${what} "${s}" - "${w}"`); };
+  D.GLOSSARY.forEach((g) => { need('glossary term', g.term); if (!/[äöüàéèçñ]|Pendidikan|Doktrin/.test(g.full || '')) need('glossary full form', g.full); });
+  D.APP_DATA.forEach((e) => need('entry title ' + e.id, e.title));
+  D.LESSONS.forEach((l) => need('lesson title ' + l.id, l.title));
+  D.TOPICS.forEach((t) => need('topic', t.name));
+  (D.PARTS || []).forEach((p) => need('course part', p.title || p.name));
+  D.CONFLICTS.forEach((c) => { need('conflict', c.name); asList((c.study || {}).takeaways).forEach((x) => need('takeaway', x.h)); });
+  D.DEVELOPMENTS.items.forEach((d) => need('news headline ' + d.id, d.headline));
+  asList(D.DEVELOPMENTS.insights).forEach((i) => asList(i.points).forEach((p) => need('insight', p.head)));
+  asList((D.CONTEXT || {}).cards).forEach((c) => need('context card', c.title));
+  // Headings written in the app code (h1-h3 and bold labels): fail on sentence case.
+  for (const m of src.matchAll(/<h[1-3][^>]*>([A-Z][^<{]{2,60})<\/h[1-3]>|className=\{?[`'"][^`'"]*font-(?:bold|semibold)[^`'"]*[`'"]\}?>([A-Z][a-z][^<{]{2,50})</g)) {
+    const txt = (m[1] || m[2]).trim();
+    if (/[.!]$/.test(txt) || txt.split(' ').length > 7) continue; // sentences, not headings
+    need('app heading', txt.replace(/[:?]\s*$/, ''));
+  }
+}
+
 // P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,
 // and the newest commit on the branch should not be later than the newest dated update (Herald adds it; Commander tracks).
 {

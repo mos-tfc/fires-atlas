@@ -63,6 +63,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 ### Commander — Alignment tracker (owner order, 3 Dec 2026; update every run)
 | Rule | What the owner wants | Owner agent | Status | Next step |
 |---|---|---|---|---|
+| P9 / P16 | Title case for every title, heading, label, glossary term and spelled-out form (owner reminder 4 Dec: "Self Propelled Artillery", "Sensor-to-Shooter" were missed) | Designer, Instructor (glossary), Sentry | Green on branch research-dec3: 16 glossary terms, 30 takeaways, 5 insights, 5 course parts, 1 headline, 1 entry title, 32 app headings and labels fixed; check.mjs now fails on any miss | Keep check.mjs clean; Designer reviews new headings |
 | P44 | What's New dated, month chips, dropdowns per date then topic | Herald | Green (live) | Dated row with every live push |
 | P45 | Conflict case studies: timeline as dropdown with dates only, numbered sources, labels, Key Takeaways | Sentry, Cartographer | Amber (preview, branch research-dec3) | Owner "push to live" |
 | P46 | One pattern per kind of thing app-wide (Sources (N), Related (N), folded sections) | Designer | Amber (preview) | Designer sweep of every screen against ops/UI_PATTERNS.md |
@@ -105,6 +106,7 @@ Team structure, owners and the coverage map: `ops/TEAM.md`.
 - Core course certificate: finishing Parts 1–4 shows a simple "Fires Atlas Core Course completed" page to screenshot · Open
 - Sync code instead of copy-paste for Move to Another Device (progress stored on the site's server under a short code, no names) · Waiting on owner (privacy OK needed before building)
 ### Designer
+- 2026-12-04 · Title case sweep (owner: "align all"): glossary terms and full forms, takeaways, Key Insights heads, course parts, headings and labels in the app code; check.mjs now fails on sentence-case titles, terms and headings (P9) · Done (on research-dec3)
 - 2026-12-03 · Created on the owner's order (P46). First pass: news cards and Artillery in Context cards moved to the Sources (N) fold; news 'Background in Explore' renamed Related; conflict pages use Sources (N) and Related (N) folds like entries · Done (on research-dec3)
 - Standing: review every learner-facing change against ops/UI_PATTERNS.md before preview · Open
 - 2026-12-03 · Acronyms in conflict case studies, timelines, takeaways and blurbs now tappable like entries and Artillery in Context; 31 glossary terms added (UAV, UAS, ATGM, SAM, JDAM, GLSDB, THAAD, SM-3, LoC, DGMO, IDF, IRGC, ISPR, PIB, KCNA, DPRK, BEL, OHCHR, ICRC, UNAMA, RUSI, CSIS, ISW, INSS, IISS, FPRI, JINSA, RSIS, RAND, GAO, MP-IDSA) · Done (on research-dec3)

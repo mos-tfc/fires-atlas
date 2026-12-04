@@ -24,6 +24,7 @@ Read first, every run: `ops/AGENT_RULES.md`, `ops/LESSONS.md`, `ops/TEAM.md` (wh
    - Armies researched more than 35 days ago (LAST_UPDATED) and armies under 20 entries.
    - The map (owner order, 3 Dec 2026): every army is on the World globe and in a region, and every conflict id exists. Any new army or content update that touches an army or a conflict goes to **Cartographer** in the same run; you ensure it happens before the release goes live.
    - Systems with no clip, and clips waiting for the owner (`ok: false`).
+   - **Every owner rule has a check** (L45): when the owner gives or repeats a rule, add the check.mjs line or the named reviewer in the same run, and run the check across the whole app, not only the new content.
    - **Alignment tracker** (owner order, 3 Dec 2026): read the 'Alignment tracker' table at the top of your section in `ops/TASKS.md` every run; update each row's status and next step, and task the owning agent for anything not Green. It covers P44–P49 and any new alignment the owner asks for.
    - Acronyms (owner order, 3 Dec 2026, P47): `node tools/check.mjs` shows no acronym failure on any branch going to preview or live, and ops/ACRONYM_BACKLOG.json is shrinking week by week (Instructor). Task Instructor and Designer when it is not.
    - Look and behaviour (owner order, 3 Dec 2026, P46): every learner-facing change goes through **Designer** before the preview reaches the owner; each sweep, Designer checks the app against `ops/UI_PATTERNS.md`. You ensure it happens and log it.

@@ -10275,7 +10275,7 @@ export const APP_DATA = [
     force: "Armed Forces of Ukraine",
     echelon: ["Brigade", "Corps", "Theatre"],
     type: "Force Structure",
-    title: "From Brigades to an 18-corps Army",
+    title: "From Brigades to an 18-Corps Army",
     what: ["Before 2022 Ukraine fought with self-contained brigades placed under temporary operational-tactical (OTUV) and operational-strategic (OSUV) groupings, within four Operational Commands.", "From 2024, accelerating in 2025, it reorganised into 18 corps, closer to NATO structures."],
     how: ["A corps has five to seven brigades, 60,000 to 80,000 troops.", "Ground Forces 13 corps; Air Assault Forces 2; National Guard 2 (1st Azov, 2nd Khartia); Marines 1 (30th Marine Corps).", "Ukraine skipped divisions because it lacked trained staff to build corps, division and brigade headquarters at once."],
     why: ["A brigade is consumed by the close fight. Someone above it must synchronise fires, logistics, routes and protection over days."],
