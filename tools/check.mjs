@@ -371,7 +371,8 @@ for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) for (const army of Obje
   D.LESSONS.forEach((l) => need('lesson title ' + l.id, l.title));
   D.TOPICS.forEach((t) => need('topic', t.name));
   (D.PARTS || []).forEach((p) => need('course part', p.title || p.name));
-  D.CONFLICTS.forEach((c) => { need('conflict', c.name); asList((c.study || {}).takeaways).forEach((x) => need('takeaway', x.h)); });
+  D.CONFLICTS.forEach((c) => { need('conflict', c.name); asList((c.study || {}).takeaways).forEach((x) => need('takeaway', x.h));
+    ['forces', 'how'].forEach((k) => asList((c.study || {})[k]).forEach((r) => { const m = /^([^:]{3,110}):\s/.exec(r.t); if (m) need(c.id + ' ' + k + ' heading', m[1]); })); });
   D.DEVELOPMENTS.items.forEach((d) => need('news headline ' + d.id, d.headline));
   asList(D.DEVELOPMENTS.insights).forEach((i) => asList(i.points).forEach((p) => need('insight', p.head)));
   asList((D.CONTEXT || {}).cards).forEach((c) => need('context card', c.title));

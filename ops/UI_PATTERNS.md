@@ -13,6 +13,8 @@ One way to show each kind of thing, everywhere in the app (owner, 3 Dec 2026, P4
 | What / How / Why blocks | Coloured left rule and label; How and Why fold to "N points · tap to read" | `Block` |
 | Acronyms and terms in any learner text | Dotted underline; tap opens the definition under the line; first mention per card or part only; equipment names open the equipment card. Any new text block uses it; a missing acronym goes into the glossary | `TermText` inside `TermScope` |
 | Equipment names in text | First mention: name links to the card, then a muted short type in brackets, e.g. M109A7 (155mm Self-Propelled Howitzer); not in titles; skipped when the text already says it | `TermText` + `EQUIPMENT_SPECS[n].s` |
+| Sides of a conflict | Chips, one per side, wrapping; one side or none = plain list with the side named | `ForcesTabs` |
+| Steps in order (how fires were used) | Numbered step buttons, current one amber with its text open; 'Play the Flow' steps through every 3.5 s; tap any step | `FiresFlow` (like Artillery in Context's Play the Flow) |
 | Labels and buttons | Title case (P42); chips wrap, no sideways scroll | `Chip`, `Btn` |
 
 ## Checks before any learner-facing change goes to preview

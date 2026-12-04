@@ -2072,6 +2072,78 @@ function TimelineBody({ cf, rows, nums, Marker }) {
   );
 }
 
+// Forces and Systems as side tabs: one tap per side (owner, 4 Dec 2026). One side or none: a plain list.
+function ForcesTabs({ cf, rows, nums, Marker }) {
+  const { t } = useApp();
+  const sides = uniq(rows.map((r) => r.g).filter(Boolean));
+  const [side, setSide] = useRemembered('conflict.side.' + cf.id, sides[0] || null);
+  const cur = sides.includes(side) ? side : sides[0];
+  const shown = sides.length > 1 ? rows.map((r, i) => [r, i]).filter(([r]) => r.g === cur) : rows.map((r, i) => [r, i]);
+  return (
+    <>
+      {sides.length > 1 && (
+        <div className="flex flex-wrap gap-2 mb-3" role="tablist" aria-label="Sides">
+          {sides.map((sd) => <Chip key={sd} on={sd === cur} onClick={() => setSide(sd)}>{sd}</Chip>)}
+        </div>
+      )}
+      <ul className="space-y-2.5">
+        {shown.map(([r, i]) => {
+          const m = /^([^:]{3,110}):\s+([\s\S]*)$/.exec(r.t);
+          return (
+            <li key={i} className="text-sm sm:text-base leading-relaxed max-w-[70ch]">
+              {sides.length <= 1 && r.g && <div className={`text-xs font-bold uppercase tracking-widest ${t.muted}`}>{r.g}</div>}
+              {m ? <><div className="font-semibold">{m[1]}</div><TermText text={m[2]} /></> : <TermText text={r.t} />}
+              {nums[i].map((n) => <Marker key={n} n={n} />)}
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  );
+}
+
+// How Fires Were Used as a flow, like Artillery in Context: tap a step, or play them one after another.
+function FiresFlow({ cf, rows, nums, Marker }) {
+  const { t } = useApp();
+  const [sel, setSel] = useRemembered('conflict.flow.' + cf.id, 0);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    if (!playing) return undefined;
+    let i = 0; setSel(0);
+    const id = setInterval(() => { i += 1; if (i >= rows.length) { clearInterval(id); setPlaying(false); } else setSel(i); }, 3500);
+    return () => clearInterval(id);
+  }, [playing]);
+  const steps = rows.map((r) => { const m = /^([^:]{3,110}):\s+([\s\S]*)$/.exec(r.t); return m ? { head: m[1], body: m[2] } : { head: r.t.split(/[.;]/)[0], body: r.t }; });
+  const cur = Math.min(sel || 0, rows.length - 1);
+  return (
+    <>
+      <div className={`text-xs mb-3 ${t.muted}`}>Tap a step, or play them in order.</div>
+      <ol className="space-y-1.5">
+        {steps.map((st, i) => (
+          <li key={i}>
+            <button type="button" onClick={() => { setPlaying(false); setSel(i); }} aria-current={i === cur}
+              className={`w-full text-left rounded-lg border px-3 py-2 flex items-center gap-2 transition-colors ${i === cur ? 'border-amber-500 ' + t.info : t.card}`}>
+              <span className={`shrink-0 w-6 h-6 rounded-full text-xs font-bold flex items-center justify-center ${i === cur ? 'bg-amber-500 text-white' : 'bg-teal-600 text-white'}`}>{i + 1}</span>
+              <span className="text-sm font-semibold leading-snug">{st.head}</span>
+            </button>
+            {i === cur && (
+              <p className="mt-1.5 mb-1 px-3 text-sm sm:text-base leading-relaxed max-w-[70ch]">
+                <TermText text={st.body} />
+                {nums[i].map((n) => <Marker key={n} n={n} />)}
+              </p>
+            )}
+          </li>
+        ))}
+      </ol>
+      {rows.length > 1 && (
+        <div className="mt-3 flex gap-2">
+          <Btn onClick={() => setPlaying(!playing)}>{playing ? <><X size={16} /> Stop</> : <><Play size={16} /> Play the Flow</>}</Btn>
+        </div>
+      )}
+    </>
+  );
+}
+
 // A conflict's case study: one dropdown per part, every line with numbered source links.
 const conflictKits = (cf) => { const seen = new Set(); return asList(cf.entries).flatMap((id) => asList(EQUIPMENT_LINKS[id])).filter((k) => !seen.has(k.n) && seen.add(k.n)); };
 const STUDY_PARTS = [['timeline', 'Timeline'], ['forces', 'Forces and Systems'], ['how', 'How Fires Were Used'], ['lessons', 'Lessons Published'], ['harm', 'Civilian Harm and the Law of Armed Conflict'], ['takeaways', 'Key Takeaways (Analysis)']];
@@ -2119,7 +2191,10 @@ function CaseStudy({ cf }) {
               return (
                 <TermScope kit={kits}><div className="px-4 pb-4">
                   {k === 'takeaways' && <p className={`mb-3 text-sm ${t.muted}`}>Our reading of this case study for learners, drawn only from the parts above. Lessons Published shows what the armies and research institutes concluded themselves.</p>}
-                  {k === 'timeline' ? <TimelineBody cf={cf} rows={rows} nums={nums} Marker={Marker} /> : <ul className={k === 'takeaways' ? 'space-y-3' : 'space-y-2.5'}>{items}</ul>}
+                  {k === 'timeline' ? <TimelineBody cf={cf} rows={rows} nums={nums} Marker={Marker} />
+                    : k === 'forces' ? <ForcesTabs cf={cf} rows={rows} nums={nums} Marker={Marker} />
+                    : k === 'how' ? <FiresFlow cf={cf} rows={rows} nums={nums} Marker={Marker} />
+                    : <ul className={k === 'takeaways' ? 'space-y-3' : 'space-y-2.5'}>{items}</ul>}
                   <div className={`mt-4 pt-3 border-t text-sm ${t.border} ${t.muted}`}>
                     <button type="button" aria-expanded={showSrc} className="font-semibold inline-flex items-center gap-1" onClick={() => setSrcOpen(showSrc ? srcOpen.filter((x) => x !== k) : srcOpen.concat(k))}>
                       Sources ({list.length}) <ChevronDown size={14} className={showSrc ? 'rotate-180' : ''} />
