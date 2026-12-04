@@ -423,6 +423,14 @@ for (const cf of D.CONFLICTS) for (const [k, rows] of Object.entries(cf.study ||
   for (const cf of D.CONFLICTS) for (const p of asList(cf.parties)) if (!FLAG_SVG[p] && !asList(cf.nonState).includes(p)) fail(`Conflict ${cf.id}: ${p} has no flag in src/content/flags.js and is not listed as nonState - Cartographer`);
 }
 
+// Related conflicts point both ways, to conflicts that exist, each with a sourced sentence (owner, 4 Dec 2026).
+for (const cf of D.CONFLICTS) for (const r of asList(cf.related)) {
+  const other = D.CONFLICTS.find((c) => c.id === r.id);
+  if (!other) fail(`Conflict ${cf.id}: related conflict ${r.id} does not exist`);
+  else if (!asList(other.related).some((x) => x.id === cf.id)) fail(`Conflict ${cf.id}: related to ${r.id}, but ${r.id} does not link back`);
+  if (!r.t || !asList(r.s).length) fail(`Conflict ${cf.id}: related link to ${r.id} needs a sentence and a source`);
+}
+
 // P56 (owner, 4 Dec 2026): every side named on a conflict card is supported in its case study:
 // it appears in Forces and Systems, and in the Timeline or How Fires Were Used.
 {

@@ -1,0 +1,131 @@
+HOW THREE CONFLICTS CONNECT
+
+1. Gaza and Israel–Hezbollah
+
+On 8 October 2023, the day after Hamas's 7 October attack on Israel, Hezbollah fired rockets and artillery shells at Israeli positions in the Shebaa Farms area, acting in solidarity with the Palestinian resistance (Reported (claimed by Hezbollah)).
+
+Sources and key quotes:
+
+Title: Middle East crisis: UN engages parties as Security Council meets
+Publisher: United Nations (UN News)
+Year: 2023 (8 October 2023)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHduecH0P2cve6WggfcV0lFRFE_exIOXGXGlDzlEUgiJiHzmY8cKZieDLFws4yKJXwC4-vj2CWZto4S_tZ86xmbI8-vBwSiUB4csuHBo4Q3dvHwqOElQrLEjhcSO932ab1lYw==
+Key quote: “We are in contact with authorities on both sides of the Blue Line, at all levels, to contain the situation and avoid a more serious escalation,” UNIFIL said in a statement.
+
+Title: Israel-Hezbollah conflict 2023/24: UK and international response
+Publisher: House of Commons Library, UK Parliament
+Year: 2024 (12 December 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOTAEuiN6l1Y3J0Cqy07JcHK017UJ5r39GfnKOJugE-w5CVMO1L7otAQgNgXso5wztMOWDe5amZLAkhIhfdv5JCHLuKd5vZI1Gj3oV0YEjzMq2Y921YhlnaXmeBo3B4i6N0y_v5PpibdmPVfH7gjavzQlOy5uDiw==
+Key quote: From 8 October 2023, Hezbollah, a non-state group based in Lebanon that the UK has proscribed as a terrorist organisation, launched missile attacks against Israel in support of Hamas in Gaza.
+
+Title: Lina Khatib: War Spreads to Lebanon
+Publisher: Center for Strategic and International Studies (CSIS)
+Year: 2024 (15 October 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb_RuE-PbXkqIR9dUEFSIjwgzeKlGotVQouo2xVcJVpt5FPkM4eBOSFpF1W5fxxg7qV8UT266-AGHH63n8ERtNvbhrv7LQUN_qD92q0s9CPIl3tFUvwnHQZZaOZftm1X8FL3rxY1BftoG69daQC3LVXC9Q
+Key quote: Hezbollah started launching rockets on Israel on October 8, 2023.
+
+Title: Hezbollah bombards Israeli positions in disputed area along border with Syria's Golan Heights
+Publisher: Associated Press (AP News)
+Year: 2023 (8 October 2023)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzsUFX_HqpVN8IrZXiWXnBM3QDDe5FeyDIUUh-O4IqQy4kvQ9B_gih-66yz-SV5TkzE9M-aBtkHNKz7fs0BVCmqPv4o4vckRmprZ62LmGDxEffBRFQxy-gg8G2SB9du16y5xClHmhnt8B6Wu0DpRcCwuJXfJyXcM2s7Hl1ab6iRnEVufF52AlbKd19-JiI5ls_Ecxt-sLtREJBwoa1K6sf
+Key quote: Hezbollah said in a statement that the attack using “large numbers of rockets and shells” was in solidarity with the “Palestinian resistance.”
+
+
+2. Israel–Hezbollah and Israel–Iran
+
+Iran provides Hezbollah with training, weapons and funding, and on 1 October 2024, following Israeli strikes in Lebanon that killed Hezbollah leader Hassan Nasrallah and an Islamic Revolutionary Guard Corps commander, Iran fired between 180 and 200 missiles at Israel in retaliation for those killings and the killing of Hamas's political leader (Reported (claimed by Iran)).
+
+Sources and key quotes:
+
+Title: SG/SM/22400 — Avoid 'All Out War' in Lebanon, Stop 'Tit-for-Tat Violence' Engulfing Middle East, Secretary-General Tells Security Council
+Publisher: United Nations
+Year: 2024 (2 October 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnYyly_RxpkKKyoWcgsxnFnKBVvTJHDiitDop5sDkifwSBwVomZQwI4m3oP7J3B5HDkfGk3Ya9BGh7Fue1jHI-JwrCGYtT7S8vK57Ouq8t92I09phZklt9qHbFgoQzXctHAiQIZYXIiYbOypWYrqdSlI61WQSPeVnRFO7HfQ==
+Key quote: Israel refused that proposal and stepped up its strikes, including bombing the Hizbullah headquarters where its leader was killed.
+Key quote: I reiterate our strong condemnation of Tuesday's massive missile attack by Iran on Israel.
+
+Title: Israel-Iran October 2024
+Publisher: House of Commons Library, UK Parliament
+Year: 2024 (5 November 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELHgBUD8ILdQWzywqL2kZhs48aAaH3YmDC31ZdV_KFYVqMGPp0tql5FeV5OiUDvtry8QA_fxV1cVmbEz7nOxVUlckgiKXeNdi1YC9Pool6mGLtnD5EvfMUoQiMh8aBUkIBnLHjw-GMfMSQDGjv9KgLk34fp3Q6XQ==
+Key quote: On 1 October 2024, Iran launched between 180 and 200 missiles against Israel in what it said was retaliation for the killing of the Hamas political leader, the leader of Hezbollah, and a commander of the Islamic Revolutionary Guard Corps (IRGC).
+
+Title: Israel-Hezbollah conflict 2023/24: UK and international response
+Publisher: House of Commons Library, UK Parliament
+Year: 2024 (12 December 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPk9Cv_7cg2ov6NeVEVIdKUXrDwFOMouz_OK7XHUwswLL42A6ehFkaV80sQAEhtlJse_hK8mT18-VTqepCd20t6lUA8lzceM-Z_v6vL3GbaFFtFf1YTi8rPWFvewu9NNtayw9kr94XnsKSjWZ8fr3zhoEiRsrBtVg=
+Key quote: Iran has long backed, financed and armed a range of proscribed terrorist and armed groups in the Middle East to exert pressure on Israel and the US, and the politics of neighbouring states.
+
+Title: What Is Hezbollah?
+Publisher: Council on Foreign Relations (CFR)
+Year: 2026 (17 April 2026)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8LX_DH6SrNvZmpQYrKXj6hBqhVSJwNrUh2BTH5VXUksRQcbUq4HorVcZUDXLI7I5GC4R0nZXLCjQmkOdF8csOYeDX1SbYFcFYrSsb41FLAejafUrOkV5OlUjerVS7L0ZAyy9cFFY=
+Key quote: Iran provides most of Hezbollah's training, weapons, and funding, sending the group hundreds of millions of dollars each year, according to the State Department.
+
+Title: Escalating to War between Israel, Hezbollah, and Iran
+Publisher: Center for Strategic and International Studies (CSIS)
+Year: 2024 (4 October 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkJQKJf6Idbiu5M1r4rjoGu0QCjv4QldjYHqupneVNAonMSgGVAA6Nw0HdhdybufBFmPKtjrpdxFzxODoGC1ZQ3w0rBtj9g6a9ScujC1yeHStuuicLYhd3ImfGAXWGf4zcOe5BzHiDbkPz3QB5ck4Mlx_7dHTSJezWWaGJbn1Twy_MmBk=
+Key quote: And Iran has become directly involved in the conflict by firing ballistic missiles at Israel.
+
+Title: After pressing an Israel-Hezbollah cease-fire, the Biden administration shifts its message
+Publisher: Associated Press (AP News)
+Year: 2024 (1 October 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhtMktXOMaLVhcY-BFTeu3or-ZfeWOCsmRevLOb6rdLBYaPcRzlDnwRc46QORgBaYuyitn8UEQHzQxoe2oxA5eXSkihmWd0RAWuoVhpO8CNCw1w3MWUx0bqXC7v3Fx4T8ArIV6vG93RPRdH80XWKyMYX8baaOZz8vCxw77EZUZPJYOgtDRZCwwlgsx0QqyEF5vqjSFt6W3b4si3w==
+Key quote: Just a week after calling urgently for an immediate cease-fire between Israel and Hezbollah to avoid the possibility of all-out war in the Middle East, the administration has shifted its message as Israel presses ahead with ground incursions in Lebanon following a massive airstrike Friday in Beirut that killed Hezbollah leader Hassan Nasrallah and Iranian Revolutionary Guard Gen. Abbas Nilforushan.
+
+
+3. Gaza and Israel–Iran
+
+After Hamas's 7 October 2023 attack on Israel, Iran-supported groups carried out regional attacks against Israel, and on 13 April 2024 Iran launched more than 330 drones and missiles at Israel in retaliation for a 1 April 2024 strike on its consulate in Damascus that Iran attributed to Israel, which Israel neither confirmed nor denied (Reported (claimed by Iran)).
+
+Sources and key quotes:
+
+Title: SG/SM/22181 — Secretary-General Condemns Attack on Diplomatic Premises of Iran in Damascus
+Publisher: United Nations
+Year: 2024 (2 April 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt1ZyvrQolxESswKt_8ojdgarLI8txhC4i1vXezBvehTnkMX0grZ1vPTGSwtHUVAXopcwOVHVhWa7HZ8bZrzkJJiZstB6mlOtunGtaeLtCQQLOx_EQcLOchcNW
+Key quote: The Secretary-General condemns the attack on 1 April on Iranian diplomatic premises in Damascus.
+
+Title: Guterres condemns Iran's attack on Israel, calls for immediate end to hostilities
+Publisher: United Nations (UN News)
+Year: 2024 (13 April 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTMGlTSGXQpz3a691svNYDyOH5sBRa67BZftkGSp5LBoYBSG53mM4K5tTp7izdk5aJoCq62DoqENsr7toBaQYkSQIf0SX6P5Iz5ogGTkrryiJZeN4JBrFTEQQFpjiRvsXEew==
+Key quote: I urge all parties to exercise maximum restraint to avoid any action that could lead to major military confrontations on multiple fronts in the Middle East
+
+Title: Israel and Iran must de-escalate conflict to protect human rights, warn UN experts
+Publisher: Office of the United Nations High Commissioner for Human Rights (OHCHR)
+Year: 2024 (16 April 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0n6WAxx6BHVk2eyElbgQ8U36DYxF-wRLSn4_RnmBJnpSSM8u7BrxVKciH1LcBxMf1DczNOKSlklAuiohpSEk4Cn5zwSfce4qpAkkOrgXhNmCtEGmKeAOoVgHZq2b2U8Uk8ua28Qrfnw71rMTosj0aU8pB9FYiNst1ASMXQZ66VFwmhySGFdqD5SJzBnoatldPXj72ZG4cv9UnCuVe9O_PcIycvfwjFo6PX1Pc
+Key quote: The experts said Israel does not appear to have been exercising self-defence on 1 April because it presented no evidence that Iran was directly committing an “armed attack” on Israel or sending non-state armed groups to attack it.
+
+Title: Israel-Iran April 2024: UK and international response
+Publisher: House of Commons Library, UK Parliament
+Year: 2024 (25 July 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtQ0P33Csvezzpmwaw7hhBwiocipjIvYmVfTVNclCsynzQpcgr_a3Li7g41Xnaw9eNCfzOYufWlXTXyKhtZ8OzQ17UUiTvwrprreBOzIA3ZFsonuSJ55hWMdClyalgSR1QW6CgHIKiDRPgUfDQfK4rJbqKlZyZ56w=
+Key quote: Since the 7 October 2023 assault on Israel by Hamas (officially designated a terrorist organisation by the United States and the UK), Iran-supported armed and terrorist groups have carried out attacks against Israel and US bases in the Middle East.
+
+Title: Israel-Iran April 2024: UK and international response
+Publisher: House of Commons Library, UK Parliament
+Year: 2024 (25 July 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcwBDm1U67YIwWZkOrhOqdaIcPhaMakCi0iWXd8HsZKyfj1uM6CuYJODTzF26tDCrZmCSTPu04ChM1KGmWpcHficEyfFVJjOAlQlZy08twnzLwJ0PDLal5VgzTw8F5OvgcElfNcDhK1Zc6fj488p5BnHDSVfbKwug=
+Key quote: On 1 April 2024, Iran's consulate in Damascus was attacked. Iran accused Israel of conducting the strike, which Israel has neither confirmed nor denied.
+
+Title: Assessing Israel's Strike on Iran
+Publisher: Center for Strategic and International Studies (CSIS)
+Year: 2024 (3 May 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8eHmJ3J5mawMK6aR2uAuRwjSaNGyQhbSQ4MOEMAscY9ZcOltemAndjQ8HJo7_nH9pk-pKB62ucTI50mv5UaegoOBwbOwc0OfVWg3NtZpBUUkZuxQgWSi7rEv50us5WXIdBGAWKo_jZhtqlArn7YGQNA==
+Key quote: An Israeli attack on a diplomatic facility in Damascus that killed seven Islamic Revolutionary Guard Corps (IRGC) officers on April 1 triggered the crisis.
+Key quote: Iran responded with a barrage of more than 300 missiles and drones on April 13, the first direct attack ever launched against Israel from Iranian soil.
+
+Title: Iran–Israel confrontation heads down perilous path
+Publisher: International Institute for Strategic Studies (IISS)
+Year: 2024 (18 April 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-oWdLFAEgvZhTkvWArbzecBcgDHh_-UEpYe4q3rvx8HOC52NDgnjSZXLu652hj1z1QDvsk0qJ7WtIknE2P_78hw2U5Nciwxd5r8EgJbnEHTwBf3oKQbMr2IOuzmpORV9zrH1HVzXcisql1eC_71503p6CDSKonyQ8e0xYLN6ZWdw7kqeXjKaonXRoBcAhu8xoM8Jwl-WIwLnSozdyfF1MftYOFMN1
+Key quote: Israel’s targeting of the Iranian consulate in Damascus on 1 April has been widely regarded as a step up in its openness to hit at Iran directly.
+
+Title: The Israeli-Iranian Shadow War Is Over
+Publisher: Carnegie Endowment for International Peace
+Year: 2024 (15 April 2024)
+URL: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTbypYSptBbWY8MyEuHTppWYLIxxExmBRz77GNdNNdhZ29xsuVnx1A29cUJcm9CJDw6FDhf8SKQphcJV8qUN0LawCv9YWL8ltNVeLI7VKJiTcWB_vRPpT_SoNDpXvvZ5H0JZNYGu31ZbrLry1dvxxMJrdS7-PAmbu65C8lbom08SzUHHQ_OqDjEYp2bc7X6qYVu5dm
+Key quote: The Iranian operation brought the decades-long shadow war between the two countries out into the open.

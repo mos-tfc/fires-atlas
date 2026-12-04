@@ -1,0 +1,156 @@
+R0: Middle East crisis: UN engages parties as Security Council meets (United Nations (UN News), 2023)
+R0 | LINK OK | FOUND (word for word)
+Page title: Middle East crisis: UN engages parties as Security Council meets
+Publisher: UN News (United Nations)
+Year: 2023 (October 8, 2023)
+Source link: https://news.un.org/en/story/2023/10/1142037
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAlhFLs0YyTrCUVD4UYK_EUEzkb66aAO1kRhLYbE6klZHYZLDy1dl1AMKCkzETKJmg13xLIQ0a2pJT1N7Op_vMDSaKHSKx5W8db4LG4bhLf3PeoqcIs3a4LkisIp5ky1d-gg==
+Note: The quote matches word for word; the page includes an opening quotation mark at the start: “We are in contact with authorities on both sides of the Blue Line, at all levels, to contain the situation and avoid a more serious escalation,” UNIFIL said in a statement.
+
+R1: Israel-Hezbollah conflict 2023/24: UK and international response (House of Commons Library, UK Parliament, 2024)
+R1 | LINK OK | FOUND (word for word)
+Page title: Israel-Hezbollah conflict 2023/24: UK and international response
+Publisher: House of Commons Library (UK Parliament)
+Year: 2024 (12 December 2024)
+Source link: https://commonslibrary.parliament.uk/research-briefings/cbp-10108/
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3v8aCicdlQo1tPtILUEe8ptdFT-Tue3Md_FCLAflTeLzDerIrr99H3cWPcgAdgkOabt3UtU4W5BThS9Pp-LmlcaQCR7M8MJimgnAwG4LZCeovFASTDPptFdxz_uCrSxuIhev3SN2vVHtb7hJI6B_OFmDvwy-lcuw=
+
+R2: Lina Khatib: War Spreads to Lebanon (Center for Strategic and International Studies (CSIS), 2024)
+R2 | LINK OK | FOUND (word for word)
+Page title: Lina Khatib: War Spreads to Lebanon
+Publisher: Center for Strategic and International Studies (CSIS)
+Year: 2024 (October 15, 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt-YuUvxcJnUHe0QiQaZKEvPr3VC3ukHKeegU6gNuKNxaqgQkP48wWQdm-nPojzwW10aJWsRNtZvrIpHsq0Co18I1Za9ePJXKv5rBI_SQuuSqWTMl7tVZvONZ9uoMjTv-l_hpiC9sCbDWuuiIoHJcuX61P
+
+R3: Hezbollah bombards Israeli positions in disputed area along border with Syria's Golan Heights (Associated Press (AP News), 2023)
+R3 | LINK OK | FOUND (word for word)
+Page title: Hezbollah bombards Israeli positions in disputed area along border with Syria's Golan Heights
+Publisher: AP News (Associated Press)
+Year: 2023 (October 8, 2023)
+Source link: https://apnews.com/article/lebanon-israel-chebaa-farms-gaza-rocket-attack-cd7b26f890bf4cae32491721506ec0a1
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJLP2k8I-Taz29K5EoPVdsrJsqoQieuihSbzGYayqUlM4w2sxnXNEdCHQ7stRTYNKG5aze4DT16s1jq2G4xxv_iDudV54aY-XD4tQ2AKRckJpIcxr8bZoEvWBNbn4IgiiadWGa_18PbU0qcTZ7nsojAuJuMugdgokA7yn14uKfTlKs_WHN9y2vhXT4agGFkG1av_xy0Bt11dLfyif_hQDg
+Note: The quote matches word for word; the page includes a closing quotation mark after the period: Hezbollah said in a statement that the attack using “large numbers of rockets and shells” was in solidarity with the “Palestinian resistance.”
+
+R4: SG/SM/22400 — Avoid 'All Out War' in Lebanon, Stop 'Tit-for-Tat Violence' Engulfing Middle East, Secretary-General Tells Security Council (United Nations, 2024)
+R4 | LINK OK | FOUND (word for word)
+Page title: Secretary-General’s remarks to the Security Council - on the situation in the Middle East/Lebanon [as delivered] - Question of Palestine - the United Nations (UNISPAL posting of the 2 October 2024 remarks also published as UN Press Release SG/SM/22400: Avoid 'All Out War' in Lebanon, Stop 'Tit-for-Tat Violence' Engulfing Middle East, Secretary-General Tells Security Council)
+Publisher: United Nations
+Year: 2024 (October 2, 2024)
+Source link: https://www.un.org/unispal/document/secretary-generals-remarks-02oct24/
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGObsnO1tw5Ernx1THkDAaBM_C5_XiNqWEe4mBSo90l1pmM3m_muQbvl8TzEdKNWY36czpy269HnmBdPNqEeBCCaRnVTiOm2ISgQYm8JcN7wGvmjgJI_s2QdM89nZ6yo73r4aNCZ42dCXYng6BvYlfg75-IS-y6gj4P5C5E
+Note: The linked UNISPAL URL hosts the exact same October 2, 2024 speech text under the UNISPAL title above, while the named UN press release headline (SG/SM/22400) is hosted at https://press.un.org/en/2024/sgsm22400.doc.htm. The quoted sentence appears word for word in both.
+
+R5: SG/SM/22400 — Avoid 'All Out War' in Lebanon, Stop 'Tit-for-Tat Violence' Engulfing Middle East, Secretary-General Tells Security Council (United Nations, 2024)
+R5 | LINK OK | NEAR (As I did in relation to the Iranian attack in April — and as should have been obvious yesterday in the context of the condemnation I expressed — I again strongly condemn yesterday's massive missile attack by Iran on Israel.)
+Page title: Secretary-General’s remarks to the Security Council - on the situation in the Middle East/Lebanon [as delivered] - Question of Palestine - the United Nations (UNISPAL posting of the 2 October 2024 remarks also published as UN Press Release SG/SM/22400: Avoid 'All Out War' in Lebanon, Stop 'Tit-for-Tat Violence' Engulfing Middle East, Secretary-General Tells Security Council)
+Publisher: United Nations
+Year: 2024 (October 2, 2024)
+Source link: https://www.un.org/unispal/document/secretary-generals-remarks-02oct24/
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB9WJ4mn0JMWg5fBQlmeAiU0VPlIPVDtJ4yKxW56XgU9QdDdgshiYi8I0f2Rx9Y1cQkuD5PhQQz3FuSoZBJWJr885ZYpz3iVOrvps-e71fyBhQzP2cmXruayEIB37uIS9_EccnbP3iYcR-q96WkSPz1lAasaKxq3ogjjG2-Q==
+Note: The quoted phrasing ("I reiterate our strong condemnation of Tuesday's massive missile attack by Iran on Israel.") does not appear verbatim on the UNISPAL page or in SG/SM/22400 (https://press.un.org/en/2024/sgsm22400.doc.htm); the actual sentence says "I again strongly condemn yesterday's massive missile attack by Iran on Israel." Also note the UNISPAL vs press.un.org title difference noted in R4.
+
+R6: Israel-Iran October 2024 (House of Commons Library, UK Parliament, 2024)
+R6 | LINK OK | FOUND (word for word)
+Page title: Israel-Iran October 2024
+Publisher: House of Commons Library (UK Parliament)
+Year: 2024 (5 November 2024)
+Source link: https://commonslibrary.parliament.uk/research-briefings/cbp-10113/
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd6fga_vvgxV0D4H8FlQnFuTjDPvOeV3IqLEnVtABFdFWmMtBjmzwfa2Tuc7e017PhTOkbMfMqOutDViVi0fs3l8kVoXMztyB9AYJgdwh6INdFJRtsSdiLJkx9YF_ww0OtPJKGc4vOJLbzTfNcW0YpimjKlGIHcVg=
+
+R7: Israel-Hezbollah conflict 2023/24: UK and international response (House of Commons Library, UK Parliament, 2024)
+R7 | DIFFERENT PAGE | FOUND (word for word)
+Page title: Iran: What challenges face the country in 2026?
+Publisher: House of Commons Library (UK Parliament)
+Year: 2026 (9 January 2026)
+Source link: https://commonslibrary.parliament.uk/research-briefings/cbp-10456/
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsS0lq7qyj8_cxWmnwWT_7j0aokPDeD2oHJSVl1unObnnmcqYwJIZ4dha8a_5N-x00BbSt9ihPENuBehBbFwpXVmJtPeaT4vdGN9gHROWiw0sbUu7c_MdoYB_HDK46KioGuMAr5EU8Jjg6nWLHDxX92srDJmjnZb4=
+Note: The linked URL (cbp-10456) is a different briefing ("Iran: What challenges face the country in 2026?", January 2026), not the named 2024 briefing ("Israel-Hezbollah conflict 2023/24: UK and international response", which is cbp-10108). The quoted sentence appears word for word on the linked page cbp-10456.
+
+R8: What Is Hezbollah? (Council on Foreign Relations (CFR), 2026)
+R8 | LINK OK | FOUND (word for word)
+Page title: What Is Hezbollah?
+Publisher: Council on Foreign Relations (CFR)
+Year: 2026 (Updated April 17, 2026)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsaEd5hNpPA8AT9QibTUn1CgwKDdaRvvdWfErncs0MfdchRCjSCW3zjR6YTp-V4cBBwt6OoloRIiXG8a_ujzjmLkt_g3in3vzf24dtKxDFijJaRzPw8B579T1l-YVqtKMPUITeRZY=
+
+R9: Escalating to War between Israel, Hezbollah, and Iran (Center for Strategic and International Studies (CSIS), 2024)
+R9 | LINK OK | FOUND (word for word)
+Page title: Escalating to War between Israel, Hezbollah, and Iran
+Publisher: Center for Strategic and International Studies (CSIS)
+Year: 2024 (October 4, 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm-Pe8WwLQadjU7DgM6wv0-Y-Eib8coOKrddErnK6WjgFNJ4CbbplIyAp7-dUDq8Sza0tkVanSqvA6YBfypTMJZSyTWT5_eawLvNaiuh6clX4Apes5RPTjej0S0AkNhhgUVK1SBNzqYE53rlgNPUV9VhJolUxX8Mj09As58DEkukIg8is=
+
+R10: After pressing an Israel-Hezbollah cease-fire, the Biden administration shifts its message (Associated Press (AP News), 2024)
+R10 | LINK OK | FOUND (word for word)
+Page title: After pressing an Israel-Hezbollah cease-fire, the Biden administration shifts its message
+Publisher: Associated Press (AP News)
+Year: 2024 (October 1, 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPOEhRQf35FAY_D454Kott2FQ-OS6Ih-hFjxaJO61MW4fVK9sojuxdS7bXQqaNabKK_e0rHRq3u94MC3sPQ5kDDuYlDjHWGR_-7lYqaOXVPG-x-_ELxJJNSmt3qkf-TLrg-ZTgkvK9pkMAuQFKOnUwq6VK4okx_VD172D0VyfOJrfFrjFkhc1Mpiwkvr6847pQ2Q064mJLam-q0Lw=
+
+R11: SG/SM/22181 — Secretary-General Condemns Attack on Diplomatic Premises of Iran in Damascus (United Nations, 2024)
+R11 | DIFFERENT PAGE | NOT FOUND
+Page title: UN Press and Meetings Coverage archive for Syria (paginated list, page 26); actual named press release is SG/SM/22181, "Secretary-General Condemns Attack on Diplomatic Premises of Iran in Damascus"
+Publisher: United Nations
+Year: 2024 (2 April 2024 for SG/SM/22181)
+Source link (actual press release page): https://press.un.org/en/2024/sgsm22181.doc.htm
+Search tool redirect link (paginated list): https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmmsQFOwBF-cgBJbf_hNaJKAJE1dNnqW7uEBT83N1K9CC_D1K92Jg_Rw9vro5s5aNv1EYoulThoropzWI_W-G7QnNJUuuoBvbR1jeWTT_9YxMeks8muDZC4oT5
+Note: The given URL (https://press.un.org/en/syria?page=26) is a paginated listing of Syria-related press releases showing only titles/short descriptions, not the full text of SG/SM/22181. The quoted sentence ("The Secretary-General condemns the attack on 1 April on Iranian diplomatic premises in Damascus.") appears word for word on the dedicated press release page at https://press.un.org/en/2024/sgsm22181.doc.htm.
+
+R12: Guterres condemns Iran's attack on Israel, calls for immediate end to hostilities (United Nations (UN News), 2024)
+R12 | LINK OK | FOUND (word for word)
+Page title: Guterres condemns Iran's attack on Israel, calls for immediate end to hostilities | UN News
+Publisher: UN News (United Nations)
+Year: 2024 (April 13, 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHNU-OgVX1z6yaGQTHSv3Ok27JcjayoaSbU6_xd4jG8wl7ZYd2csp92S-dzz8t5ZspDF-bPTNuIF0ya1Tw5js0hNwqo6LfLYrVdWjlwkMNLN4lFetFLKEQULBsbUlZR6aG
+Note: The quoted clause appears word for word inside the full sentence on the page: “I urge all parties to exercise maximum restraint to avoid any action that could lead to major military confrontations on multiple fronts in the Middle East,” said the Secretary-General, and added: “I have repeatedly stressed that neither the region nor the world can afford another war.”
+
+R13: Israel and Iran must de-escalate conflict to protect human rights, warn UN experts (Office of the United Nations High Commissioner for Human Rights (OHCHR), 2024)
+R13 | LINK OK | FOUND (word for word)
+Page title: Israel and Iran must de-escalate conflict to protect human rights, warn UN experts
+Publisher: OHCHR (Office of the United Nations High Commissioner for Human Rights)
+Year: 2024 (16 April 2024)
+Source link: https://www.ohchr.org/en/press-releases/2024/04/israel-and-iran-must-de-escalate-conflict-protect-human-rights-warn-un
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmPivg5rtM58Swr_H5HrII0v6EV-1lY6Qn2z6Ntj9Jtz0V84ePyrkh2vMacDyEdmLBbFrK4PpflELz_a7i4G9flMPq47hdzvcg0XxwgCSZB9XlOoI55MKjyyDt0-r20KggKafxzLjxfDdA-BDHWaB-rR7R0JE17wgNyWL09fkIVF9RUUj-txHYRPNza--tY9WimvZFXZicjuWNHGNboMO3_xpB_CZNsbeo3jor
+
+R14: Israel-Iran April 2024: UK and international response (House of Commons Library, UK Parliament, 2024)
+R14 | LINK OK | FOUND (word for word)
+Page title: Israel-Iran April 2024: UK and international response
+Publisher: House of Commons Library (UK Parliament)
+Year: 2024 (23 April 2024; updated 25 July 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqgoXafeJd0eS8dMb-ZKNpyrEKisUUZ2z139I5j8yWWebn1b6cCGcaYU_nfliKdaPf-E7E0wi8yAbJ2b-uECOEfSG9YatT2h0RwoYeskQ8tlzGlBwKAwjjl1ku7gntxSZKbLSTr6ojibS-QQdfm_0dhDaZEXT6tJAtDw8-zQh7pM9yQb3x
+
+R15: Israel-Iran April 2024: UK and international response (House of Commons Library, UK Parliament, 2024)
+R15 | LINK OK | FOUND (word for word)
+Page title: Israel-Iran April 2024: UK and international response
+Publisher: House of Commons Library (UK Parliament)
+Year: 2024 (23 April 2024; updated 25 July 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWsZjPtni4iWnSW5qxmhKa8LButXJd5QZ5rEHWKUX-Ex3XAVTFQehF2VkVBZ-BaQLwb2IeICVLK2YMWY1wJtkCfcLS02NpIWQxlHe0NDRBJtnMl5Z7_mh4-eCy88hXWTRvZygcuZu-kBtfxqd1h7e7LYdyRdQoJqE=
+
+R16: Assessing Israel's Strike on Iran (Center for Strategic and International Studies (CSIS), 2024)
+R16 | LINK OK | FOUND (word for word)
+Page title: Assessing Israel's Strike on Iran
+Publisher: Center for Strategic and International Studies (CSIS)
+Year: 2024 (May 3, 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAvB-dxUTm3fcRZcTL0K2lZ00Mjbd4cncA77HMOv3e725Vzd4nK_KxAxdiDTTWLKrc6LaE3Aj6oRVG56XaM7BAV8_2ZU9U3SqKjOsc70OzG10xwDy-zSy5QaxVj2MmsfRquhpPf_-A_OGLox5K4dVe
+
+R17: Assessing Israel's Strike on Iran (Center for Strategic and International Studies (CSIS), 2024)
+R17 | LINK OK | FOUND (word for word)
+Page title: Assessing Israel's Strike on Iran
+Publisher: Center for Strategic and International Studies (CSIS)
+Year: 2024 (May 3, 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi0aoHjATNDsYg6c8iIn8joxIwsASrg5sKLS91nX0vaVceJDDwgsK7b2LeJgyYbf6le6XDt7FQU0Z6RtuYtime6AI-wNrBkoAkWGc2KIzCV-BMKL0OUw9qpnzz2389Cn4SypARxESZlcuJp_u5MvxHzQ==
+
+R18: Iran–Israel confrontation heads down perilous path (International Institute for Strategic Studies (IISS), 2024)
+R18 | LINK OK | NEAR (Israel's targeting of the Iranian consulate in Damascus on 1 April has been widely regarded as a step up in its openness to hit at Iran directly, though Tehran is accused of targeting an Israeli embassy in the past.)
+Page title: Iran–Israel confrontation heads down perilous path
+Publisher: The International Institute for Strategic Studies (IISS)
+Year: 2024 (April 18, 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZdHW2dsxaYoVGGR5o1tSXiqFGtM4foToRb_caYmyLKv0ABK35QmaqbRZA5FI8LjVHpfoH0V-g3N30a4LVsNYzNAkPF6rYg7ntaJcK0eU-FSMUjjNMucR2K1-tLyXQOX__-FFEaa4OxeZ9BZS4-vDWLgJ_dxBrieKmQy7BvxFEMPsvabHnIs2tynza7i30qKNUz1froOCtmnRUDqnVXl1DqpEUF_-j
+Note: The submitted quote truncates the sentence after "hit at Iran directly" and replaces the comma with a period, omitting the final clause (", though Tehran is accused of targeting an Israeli embassy in the past.").
+
+R19: The Israeli-Iranian Shadow War Is Over (Carnegie Endowment for International Peace, 2024)
+R19 | LINK OK | FOUND (word for word)
+Page title: The Israeli-Iranian Shadow War Is Over
+Publisher: Carnegie Endowment for International Peace (Diwan)
+Year: 2024 (April 15, 2024)
+Search tool redirect link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIHafGZ1E5CXedvGwpuxjnj96qKeSPftZiGwPK83M4YsnMevwKCqbWzhqG9HIa2jRCRqvRuv5si0irTFG5zNzoMVihxJT9FuRQ3WKsrheNab4XEqeDbgcbmxG6k2N7m4TvhhkHfS5afUmvbtJ9Piryu2hdZNtjb0mWVRJMcpx6RFJJHeoxk0QSNFeNqnuFFXSqti8=

@@ -89,6 +89,10 @@ for (const name of conflicts) {
   stray('conflict ' + name);
   check(`${name}: Related fold`, !!btn('Related ('), 'missing');
 }
+// Related Conflicts (owner, 4 Dec 2026): Gaza links to Israel–Hezbollah and opens it
+await click('World'); await click('Conflicts'); await click('Gaza');
+check('Gaza has Related Conflicts', await click('Related Conflicts ('), 'no fold');
+const hz = $('main button').find((b) => b.textContent === 'Israel–Hezbollah'); check('Related Conflicts links work', !!hz && (await click(hz)) && /Israel–Hezbollah/.test(($('main h1')[0] || {}).textContent || ''), 'link missing or broken');
 // Play the Flow advances on its own
 await click('World'); await click('Conflicts'); await click(conflicts[0]);
 for (const b of $('main button[aria-expanded="true"]')) await click(b, 20);

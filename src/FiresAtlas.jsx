@@ -2222,6 +2222,37 @@ function CaseStudy({ cf }) {
   );
 }
 
+// Related Conflicts (owner, 4 Dec 2026): conflicts kept separate but connected (Gaza, Israel–Hezbollah, Israel–Iran),
+// each link with one sourced sentence on how they connect. Same fold style as Related and Sources (P46).
+function RelatedConflicts({ cf }) {
+  const { t, go } = useApp();
+  const [open, setOpen] = useState(false);
+  const list = asList(cf.related).filter((r) => CONFLICTS.some((c) => c.id === r.id));
+  if (!list.length) return null;
+  return (
+    <div>
+      <button type="button" aria-expanded={open} className="font-semibold inline-flex items-center gap-1" onClick={() => setOpen(!open)}>
+        Related Conflicts ({list.length}) <ChevronDown size={14} className={open ? 'rotate-180' : ''} />
+      </button>
+      {open && (
+        <ul className="mt-1.5 space-y-2">
+          {list.map((r) => {
+            const other = CONFLICTS.find((c) => c.id === r.id);
+            return (
+              <li key={r.id}>
+                <button type="button" className={`font-semibold underline underline-offset-2 ${t.link}`} onClick={() => go('conflict', r.id)}>{other.name}</button>
+                <span className="block"><TermText text={r.t} />{asList(r.s).map((src, j) => (
+                  <span key={j}>{' '}(<a href={src.url} target="_blank" rel="noreferrer" className={`italic underline ${t.link}`}>{src.title}</a>{src.publisher ? ', ' + src.publisher : ''}{src.year && src.year !== 'undated' ? ', ' + src.year : ''})</span>
+                ))}</span>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
+  );
+}
+
 function ConflictView({ id }) {
   const { t } = useApp();
   const cf = CONFLICTS.find((x) => x.id === id);
@@ -2235,9 +2266,10 @@ function ConflictView({ id }) {
         <p className={`mt-1 ${t.muted}`}><TermScope kit={conflictKits(cf)}><TermText text={cf.blurb} /></TermScope></p>
       </div>
       <CaseStudy cf={cf} />
-      {es.length > 0 && (
-        <div className={`pt-3 border-t text-sm ${t.border} ${t.muted}`}>
-          <RelatedLinks ids={es.map((e) => e.id)} label="Related" general />
+      {(es.length > 0 || asList(cf.related).length > 0) && (
+        <div className={`pt-3 border-t text-sm space-y-2 ${t.border} ${t.muted}`}>
+          <RelatedConflicts cf={cf} />
+          {es.length > 0 && <RelatedLinks ids={es.map((e) => e.id)} label="Related" general />}
         </div>
       )}
     </div>
