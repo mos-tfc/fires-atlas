@@ -4588,10 +4588,11 @@ function MoreView() {
 
       <Card>
         <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
+          {/* More order (owner, 4 Dec 2026): What's New, About, Artillery in Context, Coming Next, Privacy */}
           <NavRow icon={<Star size={20} />} label="What's New" hint={'Content version ' + CONTENT.version + ', released ' + CONTENT.released} onClick={() => go('news')} />
-          {asList(ROADMAP).length > 0 && <NavRow icon={<Calendar size={20} />} label="Coming Next" hint={'Planned: ' + asList(ROADMAP).filter((m) => m.items.some((x) => x.kind === 'army')).flatMap((m) => m.items.filter((x) => x.kind === 'army').map((x) => x.title)).slice(0, 3).join(', ') + ' and more'} onClick={() => go('coming')} />}
-          <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
+          <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
+          {asList(ROADMAP).length > 0 && <NavRow icon={<Calendar size={20} />} label="Coming Next" hint={'Planned: ' + asList(ROADMAP).filter((m) => m.items.some((x) => x.kind === 'army')).flatMap((m) => m.items.filter((x) => x.kind === 'army').map((x) => x.title)).slice(0, 3).join(', ') + ' and more'} onClick={() => go('coming')} />}
           <NavRow icon={<Lock size={20} />} label="Privacy" hint="What we collect, why, and how to ask" onClick={() => go('privacy')} />
         </div>
       </Card>

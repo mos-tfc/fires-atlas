@@ -39,6 +39,12 @@ await click('Gunner');
 // 1. Every tab
 for (const tab of ['Learn', 'World', 'Explore', 'Review', 'More']) { check(`tab ${tab} opens`, await click(tab), 'button missing'); stray(tab); }
 
+// More order (owner, 4 Dec 2026)
+await click('More');
+{ const want = ["What's New", 'About Fires Atlas', 'Artillery in Context', 'Coming Next', 'Privacy'];
+  const got = $('main button').map((b) => (b.querySelector('.font-semibold, .font-bold') || {}).textContent).filter((x) => want.includes(x));
+  check('More order', JSON.stringify(got.slice(0, 5)) === JSON.stringify(want), got.join(', ')); }
+
 // 2. Conflicts: every part opens; tabs when two sides; Play the Flow advances; takeaways; Sources fold; Related fold
 await click('World'); await click('Conflicts');
 const conflicts = $('main button').filter((b) => b.className.includes('rounded-xl')).map((b) => b.querySelector('div') && b.querySelector('div').textContent).filter(Boolean);
