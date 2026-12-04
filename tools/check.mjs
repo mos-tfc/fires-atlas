@@ -417,6 +417,12 @@ for (const cf of D.CONFLICTS) for (const id of asList(cf.entries)) {
 // Case-study lines cite each page once.
 for (const cf of D.CONFLICTS) for (const [k, rows] of Object.entries(cf.study || {})) asList(rows).forEach((r, i) => { const u = asList(r.s).map((s) => s.url); if (new Set(u).size !== u.length) fail(`Conflict ${cf.id} ${k} line ${i + 1}: the same source is cited twice`); });
 
+// Every side on a conflict card shows a flag or, for a non-state armed group, the neutral icon (owner, 4 Dec 2026).
+{
+  const { FLAG_SVG } = await import('../src/content/flags.js');
+  for (const cf of D.CONFLICTS) for (const p of asList(cf.parties)) if (!FLAG_SVG[p] && !asList(cf.nonState).includes(p)) fail(`Conflict ${cf.id}: ${p} has no flag in src/content/flags.js and is not listed as nonState - Cartographer`);
+}
+
 // P56 (owner, 4 Dec 2026): every side named on a conflict card is supported in its case study:
 // it appears in Forces and Systems, and in the Timeline or How Fires Were Used.
 {

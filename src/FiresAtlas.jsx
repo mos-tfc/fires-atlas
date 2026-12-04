@@ -2286,7 +2286,11 @@ function ConflictFilter() {
                 <div className={`mt-0.5 text-xs ${t.muted}`}>{cf.when} · {es.length} {es.length === 1 ? 'entry' : 'entries'}</div>
                 <div className={`mt-1 text-sm ${t.muted}`}>{cf.blurb}</div>
                 <div className={`mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold ${t.muted}`}>
-                  {sides.map((a) => <span key={a} className="inline-flex items-center gap-1"><CountryFlag country={a} size={11} />{a}</span>)}
+                  {sides.map((a) => (
+                    <span key={a} className="inline-flex items-center gap-1" title={asList(cf.nonState).includes(a) ? 'Non-state armed group' : a}>
+                      {asList(cf.nonState).includes(a) ? <Users size={12} aria-label="Non-state armed group" /> : <CountryFlag country={a} size={11} />}{a}
+                    </span>
+                  ))}
                 </div>
               </button>
             );
