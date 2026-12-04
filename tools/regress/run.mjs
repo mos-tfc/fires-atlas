@@ -117,6 +117,16 @@ await click('Explore'); await click('Videos');
 const sel = $('main select')[0];
 if (sel) for (const o of [...sel.options].filter((o) => o.value)) { sel.value = o.value; sel.dispatchEvent(new w.Event('change', { bubbles: true })); await sleep(60); }
 stray('Videos');
+// Equipment in alphabetical order by the name shown, per country (owner, 4 Dec 2026)
+if (sel) {
+  const pickC = async (name) => { const o = [...sel.options].find((x) => x.textContent === name); if (o) { sel.value = o.value; sel.dispatchEvent(new w.Event('change', { bubbles: true })); await sleep(80); } return !!o; };
+  for (const c of ['Singapore', 'Ukraine', 'United States']) {
+    if (!(await pickC(c))) continue;
+    const names = $('main .grid > button .font-bold').map((b) => b.textContent);
+    const sorted = names.slice().sort((a, b) => a.localeCompare(b, 'en', { numeric: true, sensitivity: 'base' }));
+    check(`Videos A to Z under ${c}`, JSON.stringify(names) === JSON.stringify(sorted), names.slice(0, 4).join(', '));
+  }
+}
 
 check('no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
 fs.rmSync(bundle, { force: true });

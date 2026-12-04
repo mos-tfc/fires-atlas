@@ -975,6 +975,8 @@ const niceMax = (v) => {
   const m = [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find((x) => x * p >= v);
   return m * p;
 };
+// Equipment lists sort by the name the reader sees, numbers in natural order (2S1 before 2S19) (owner, 4 Dec 2026).
+const byKitName = (a, b) => String(a).localeCompare(String(b), 'en', { numeric: true, sensitivity: 'base' });
 const fmtKm = (km) => (km < 10 ? String(km).replace(/\.0$/, '') : Math.round(km).toLocaleString('en-GB'));
 
 function RangeRings() {
@@ -987,9 +989,12 @@ function RangeRings() {
   const avail = countriesOf(kind);
   const left = avail.includes(L) ? L : avail[0];
   const right = avail.includes(Rt) && Rt !== left ? Rt : avail.find((c) => c !== left) || null;
-  const colL = RANGE_DATA.filter((x) => x.k === kind && x.c === left);
-  const colR = right ? RANGE_DATA.filter((x) => x.k === kind && x.c === right) : [];
-  const ticked = sel || [colL[0], colR[0]].filter(Boolean).map((x) => x.n);
+  // Data order puts each army's main weapon first: it starts ticked. The lists themselves are alphabetical.
+  const rawL = RANGE_DATA.filter((x) => x.k === kind && x.c === left);
+  const rawR = right ? RANGE_DATA.filter((x) => x.k === kind && x.c === right) : [];
+  const colL = rawL.slice().sort((a, b) => byKitName(a.n, b.n));
+  const colR = rawR.slice().sort((a, b) => byKitName(a.n, b.n));
+  const ticked = sel || [rawL[0], rawR[0]].filter(Boolean).map((x) => x.n);
   const shown = colL.concat(colR).filter((x) => ticked.includes(x.n));
   const toggle = (n) => setSel(ticked.includes(n) ? ticked.filter((x) => x !== n) : ticked.concat([n]));
   const maxKm = niceMax(Math.max(1, ...shown.flatMap((x) => x.a.map((a) => a.km))));
@@ -3292,7 +3297,8 @@ function VideoLibrary() {
   const countries = main.filter((c) => all.some((x) => x.m.c.includes(c) || originsOf(x.m.o).includes(c))).sort(byCountry).concat(['Others']);
   const inCountry = (x) => country === 'Others' ? x.m.c.some((c) => !main.includes(c)) : (x.m.c.includes(country) || originsOf(x.m.o).includes(country));
   const list = all.filter((x) => (!country || inCountry(x)) && (!kind || x.m.k === kind) &&
-    (!needle || (x.n + ' ' + x.c.t + ' ' + x.c.ch).toLowerCase().includes(needle)));
+    (!needle || (x.n + ' ' + armyName(x.n, country) + ' ' + x.c.t + ' ' + x.c.ch).toLowerCase().includes(needle)))
+    .sort((a, b) => byKitName(armyName(a.n, country), armyName(b.n, country)));
   const systems = new Set(list.map((x) => x.n)).size;
   return (
     <div className="space-y-3">

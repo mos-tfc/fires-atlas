@@ -15,6 +15,7 @@ One way to show each kind of thing, everywhere in the app (owner, 3 Dec 2026, P4
 | Equipment names in text | First mention: name links to the card, then a muted short type in brackets, e.g. M109A7 (155mm Self-Propelled Howitzer); not in titles; skipped when the text already says it | `TermText` + `EQUIPMENT_SPECS[n].s` |
 | Sides of a conflict | Chips, one per side, wrapping; one side or none = plain list with the side named | `ForcesTabs` |
 | Steps in order (how fires were used) | Numbered step buttons, current one amber with its text open; 'Play the Flow' steps through every 3.5 s; tap any step | `FiresFlow` (like Artillery in Context's Play the Flow) |
+| Lists of equipment | Alphabetical by the name the reader sees (the army's own name under that army), numbers in natural order; Ranges keeps the main weapon ticked first | `byKitName` |
 | Labels and buttons | Title case (P42); chips wrap, no sideways scroll | `Chip`, `Btn` |
 
 ## Checks before any learner-facing change goes to preview (both gates: tools/check.mjs and tools/regress, P51)
