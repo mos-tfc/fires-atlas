@@ -3307,7 +3307,7 @@ const kitQuery = (n) => {
   for (const it of DEVELOPMENTS.items) { const k = asList(it.equipment).find((x) => x.n === n); if (k) return k.q; }
   return n;
 };
-// Country pills for a system: the armies it serves with (coloured dot for the eight armies in this app,
+// Country pills for a system: the armies it serves with (coloured dot for the armies in this app,
 // "Others · Germany" for any other army) and, when different, the country that designed it.
 const MAIN_ARMIES = () => Object.keys(COUNTRY_COLOUR);
 // "Israel (reported)" counts under Israel; "Not disclosed" / "Not stated" counts under none and shows no pill.
@@ -3321,7 +3321,7 @@ function CountryPills({ n, kind }) {
   return (
     <div className="flex flex-wrap gap-1">
       {m.c.map((cty) => (
-        <span key={cty} className={pill} title={main.includes(cty) ? 'Army: ' + cty : 'Army outside the eight in this app: ' + cty}>
+        <span key={cty} className={pill} title={main.includes(cty) ? 'Army: ' + cty : 'Army not yet in this app: ' + cty}>
           <span className="w-2 h-2 rounded-full shrink-0" style={{ background: COUNTRY_COLOUR[cty] || '#94a3b8' }} />
           {main.includes(cty) ? cty : 'Others · ' + cty}
         </span>
@@ -3364,7 +3364,7 @@ function VideoLibrary() {
         <Pick label="Country" value={country} onChange={setCountry} options={countries} />
         <Pick label="Weapon Type" value={kind} onChange={setKind} options={VIDEO_TYPES.filter((k) => all.some((x) => x.m.k === k))} />
       </div>
-      <div className={`text-xs ${t.faint}`}>Country shows what that army uses (in service, ordered or on trial) and what that country designed. “Others · Germany” marks an army outside the eight in this app.</div>
+      <div className={`text-xs ${t.faint}`}>Country shows what that army uses (in service, ordered or on trial) and what that country designed. “Others · Germany” marks an army not yet in this app.</div>
       <div className={`flex items-center justify-between text-sm ${t.muted}`}>
         <span>{list.length} systems · {list.reduce((a, x) => a + x.count, 0)} videos</span>
         {(country || kind || needle) && <button type="button" className={`font-semibold ${t.link}`} onClick={() => { setCountry(null); setKind(null); setQ(''); }}>Clear filters</button>}
@@ -4091,7 +4091,7 @@ function FeedbackView({ where }) {
     <div className="space-y-5">
       <div>
         <h1 className="text-2xl font-bold">Feedback</h1>
-        <p className={`mt-1 ${t.muted}`}>Tell us what helped, report an error, suggest an improvement or ask for a topic. Do not include classified, restricted or personal information.</p>
+        <p className={`mt-1 ${t.muted}`}>Tell us what helped, report an error, suggest an improvement or ask for a topic. Do not include classified or restricted information. Your name and email are optional.</p>
       </div>
 
       <Card>
@@ -4313,7 +4313,7 @@ function WelcomeView({ first }) {
   const H = ({ children }) => <h2 className={`text-xl font-bold ${t.link}`}>{children}</h2>;
   const parts = [
     ['Learn', 'The core course in short lessons. Questions test ideas, not names, with a hint and a second try.'],
-    ['World', 'A globe of the armies, each with its own lessons, plus ten recent conflicts as case studies.'],
+    ['World', 'A globe of the armies, each with its own lessons, plus ' + LIVE_CONFLICTS.length + ' recent conflicts as case studies.'],
     ['Explore', 'Every entry, searchable by army, topic and force, and the visual tools: Videos, Ranges, Kill Chain and more.'],
     ['Review', 'Questions you missed come back until they stick, with your saved entries and notes kept together.'],
     ['Equipment Cards', 'Tap an underlined weapon or sensor for its photo, each army’s published figures and who uses it.'],

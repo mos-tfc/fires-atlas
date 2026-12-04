@@ -394,6 +394,18 @@ for (const [n, list] of Object.entries(D.VIDEO_LINKS)) for (const c of asList(li
   if (!users.includes(c.army)) fail(`Video ${c.v} for ${n}: army "${c.army}" is not a listed user (P50) - Armourer`);
 }
 
+// P54 (owner, 4 Dec 2026): no contradictions in the app. Guards for the kinds found so far:
+// 1. No fixed army count in app text (it goes stale as armies are added; use the live count or 'in this app').
+// 2. A page that asks for name or email must not also tell people not to include personal information.
+{
+  const words = ['five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen'];
+  const textOnly = src.replace(/^\s*\/\/.*$/gm, '');
+  for (const m of textOnly.matchAll(new RegExp('\\b(' + words.join('|') + ')\\s+(recent\\s+)?(armies|countries|conflicts)\\b|the (' + words.join('|') + ') in this app', 'gi')))
+    fail(`Contradiction risk (P54): fixed count "${m[0]}" in app text; it goes stale as armies are added - Herald`);
+  const fb = src.slice(src.indexOf('function FeedbackView'), src.indexOf('function FeedbackView') + 9000);
+  if (/placeholder="(Your name|Email)/.test(fb) && /personal information/i.test(fb)) fail('Contradiction (P54): Feedback asks for name or email but tells people not to include personal information - Herald');
+}
+
 // P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,
 // and the newest commit on the branch should not be later than the newest dated update (Herald adds it; Commander tracks).
 {

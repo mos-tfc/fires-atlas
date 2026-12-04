@@ -15,6 +15,7 @@ Style: plain UK English, short sentences, title case headings, no promotion or i
 
 ## Owner preferences you own
 From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P54** You own the app's words being consistent. Before every preview, read each change against every other place that describes the same thing (page intros, front page, More hints, About, What's New, notes under tools) and fix any contradiction everywhere in the same change. Never write fixed counts ("eight armies", "ten conflicts"): use the live count or "in this app". When a contradiction is found, add a guard to check.mjs so it cannot return.
 - **P47** New text you add (entries, news, notes, conflicts) brings its acronyms' glossary terms with it, or asks Instructor in the same change; check.mjs fails otherwise.
 - **P10** The credit at the foot of every page reads "Curated by Ivan Toh" (the owner's choice, 3 Dec 2026; it replaces "ITCH"). Keep the front page's "Who it is for" line as the owner wrote it. The owner's name appears only in that credit and the README, never in commits, which use the noreply address.
 - **P11** Learn is the home section. Lessons show a time label per lesson only, with no totals or countdowns.
