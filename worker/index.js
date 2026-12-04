@@ -36,7 +36,9 @@ async function ask(request, env) {
 // POST /api/feedback stores one learner message in the KV namespace bound as FEEDBACK.
 // GET /admin/feedback lists them for the author, behind a password (secret FEEDBACK_PASSWORD; any user name).
 // Nothing identifying is stored: no IP address, no browser details.
-const FEEDBACK_KINDS = ['Correction', 'Suggestion', 'Content request', 'App problem'];
+// Title-case kinds (4 Dec 2026); the older spellings are still accepted from cached pages.
+const FEEDBACK_KINDS = ['Kind Words', 'Suggestion', 'Correction', 'Content Request', 'App Problem'];
+const OLD_KINDS = { 'Content request': 'Content Request', 'App problem': 'App Problem' };
 const clip = (v, n) => String(v == null ? '' : v).slice(0, n);
 
 async function feedback(request, env) {
@@ -53,9 +55,16 @@ async function feedback(request, env) {
   const at = new Date().toISOString();
   const record = {
     at, text,
-    kind: FEEDBACK_KINDS.includes(d.kind) ? d.kind : 'Other',
+    kind: FEEDBACK_KINDS.includes(d.kind) ? d.kind : OLD_KINDS[d.kind] || 'Other',
     where: clip(d.where, 80), about: clip(d.about, 200), version: clip(d.version, 20)
   };
+  // Kind words (owner, 4 Dec 2026): the learner may allow us to show them, with an optional credit. Shown only after the author approves.
+  if (record.kind === 'Kind Words') {
+    record.share = d.share === true; record.credit = clip(d.credit, 60).trim(); record.shown = false;
+    // Optional rating, 0.5 to 5 in half stars (owner, 4 Dec 2026).
+    const r = Math.round(Number(d.rating) * 2) / 2;
+    if (r >= 0.5 && r <= 5) record.rating = r;
+  }
   // Newest first when listed: keys sort by (far future - now).
   const key = 'fb:' + String(9e15 - Date.now()).padStart(16, '0') + ':' + Math.random().toString(36).slice(2, 8);
   await env.FEEDBACK.put(key, JSON.stringify(record));
@@ -86,6 +95,12 @@ async function adminFeedback(request, env) {
   }
   if (!env.FEEDBACK) return new Response('Feedback storage is not set up yet.', { status: 503 });
   const url = new URL(request.url);
+  if (request.method === 'POST' && (url.searchParams.get('show') || url.searchParams.get('hide'))) {
+    const k = url.searchParams.get('show') || url.searchParams.get('hide');
+    const v = k.startsWith('fb:') ? await env.FEEDBACK.get(k, 'json') : null;
+    if (v && v.kind === 'Kind Words' && v.share) { v.shown = !!url.searchParams.get('show'); await env.FEEDBACK.put(k, JSON.stringify(v)); }
+    return Response.redirect(url.origin + '/admin/feedback', 303);
+  }
   if (request.method === 'POST' && url.searchParams.get('delete')) {
     const k = url.searchParams.get('delete');
     if (k.startsWith('fb:')) await env.FEEDBACK.delete(k);
@@ -102,17 +117,33 @@ async function adminFeedback(request, env) {
   }
   const list = items.map((f) => `<article><div class="meta"><b>${esc(f.kind)}</b> · ${esc(f.at.slice(0, 16).replace('T', ' '))} UTC · content ${esc(f.version)}</div>
 <div class="about">${esc(f.about || f.where)}</div><p>${esc(f.text)}</p>
-<form method="post" action="/admin/feedback?delete=${encodeURIComponent(f.key)}" onsubmit="return confirm('Delete this message?')"><button>Delete</button></form></article>`).join('\n');
+${f.kind === 'Kind Words' ? `<div class="meta">${f.rating ? '★ ' + f.rating + ' / 5 · ' : ''}${f.share ? 'May be shown' + (f.credit ? ', credited as “' + esc(f.credit) + '”' : ', as “A learner”') + (f.shown ? ' · <b>showing in the app</b>' : '') : 'Private: not to be shown'}</div>` : ''}
+<div class="row">${f.kind === 'Kind Words' && f.share ? `<form method="post" action="/admin/feedback?${f.shown ? 'hide' : 'show'}=${encodeURIComponent(f.key)}"><button>${f.shown ? 'Stop Showing' : 'Approve to Show'}</button></form>` : ''}
+<form method="post" action="/admin/feedback?delete=${encodeURIComponent(f.key)}" onsubmit="return confirm('Delete this message?')"><button>Delete</button></form></div></article>`).join('\n');
   const html = `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Fires Atlas feedback</title><style>
 body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:0 auto;padding:1.5rem 16px;background:#f8fafc;color:#0f172a}
 @media (prefers-color-scheme:dark){body{background:#0f172a;color:#e2e8f0}article{background:#1e293b!important;border-color:#334155!important}}
 article{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px;margin:10px 0}
 .meta{font-size:13px;opacity:.75}.about{font-size:13px;opacity:.75;margin-top:2px}p{white-space:pre-wrap;margin:.5rem 0}
-button{font:inherit;font-size:13px;padding:4px 10px;border-radius:6px;border:1px solid #94a3b8;background:transparent;color:inherit;cursor:pointer}
+form{display:inline-block;margin-right:6px}.row{margin-top:6px}button{font:inherit;font-size:13px;padding:4px 10px;border-radius:6px;border:1px solid #94a3b8;background:transparent;color:inherit;cursor:pointer}
 </style></head><body><h1>Fires Atlas feedback</h1><p>${items.length} message${items.length === 1 ? '' : 's'}${listed.list_complete ? '' : ' (newest 200 shown)'} · <a href="/admin/feedback?format=json">download as JSON</a></p>
 ${list || '<p>No feedback yet.</p>'}</body></html>`;
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
+}
+
+// ---------- kind words ----------
+// GET /api/kind-words: the kind words the author has approved, newest first (text, credit, month). Nothing else leaves KV.
+async function kindWords(request, env) {
+  if (!env.FEEDBACK) return new Response('[]', { headers: { 'Content-Type': 'application/json' } });
+  const listed = await env.FEEDBACK.list({ prefix: 'fb:', limit: 500 });
+  const rows = await Promise.all(listed.keys.map((k) => env.FEEDBACK.get(k.name, 'json')));
+  const out = rows.filter((v) => v && v.kind === 'Kind Words' && v.share && v.shown)
+    .slice(0, 20).map((v) => ({ text: v.text, credit: v.credit || 'A learner', month: String(v.at).slice(0, 7), ...(v.rating ? { rating: v.rating } : {}) }));
+  // Average of every rating given (anonymous numbers); shown in the app only from 10 ratings up.
+  const ratings = rows.filter((v) => v && typeof v.rating === 'number').map((v) => v.rating);
+  const rating = ratings.length >= 10 ? { average: Math.round((ratings.reduce((a, b) => a + b, 0) / ratings.length) * 10) / 10, count: ratings.length } : { count: ratings.length };
+  return new Response(JSON.stringify({ words: out, rating }), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300' } });
 }
 
 // ---------- shared totals ----------
@@ -196,6 +227,7 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === '/api/ask') return ask(request, env);
     if (url.pathname === '/api/feedback') return feedback(request, env);
+    if (url.pathname === '/api/kind-words') return kindWords(request, env);
     if (url.pathname.startsWith('/api/count/')) return count(request, env, url.pathname.slice('/api/count/'.length));
     if (url.pathname === '/admin/feedback') return adminFeedback(request, env);
     if (url.pathname === '/admin/stats') return adminStats(request, env);

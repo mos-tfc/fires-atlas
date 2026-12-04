@@ -3991,7 +3991,64 @@ function SavedView() {
 }
 
 // ---------- feedback ----------
-const FEEDBACK_KINDS = ['Correction', 'Suggestion', 'Content request', 'App problem'];
+const FEEDBACK_KINDS = ['Kind Words', 'Suggestion', 'Correction', 'Content Request', 'App Problem'];
+
+// What Learners Say (owner, 4 Dec 2026): kind words learners allowed us to show, after the author approved them (/admin/feedback).
+// Only on the website (the route exists); nothing shows until something is approved.
+let KIND_WORDS_CACHE = null;
+function useKindWords() {
+  const [list, setList] = useState(KIND_WORDS_CACHE || []);
+  useEffect(() => {
+    if (KIND_WORDS_CACHE || typeof window === 'undefined' || !window.FIRES_ATLAS_FEEDBACK) return;
+    fetch('/api/kind-words').then((r) => (r.ok ? r.json() : {})).then((j) => {
+      KIND_WORDS_CACHE = Array.isArray(j) ? { words: j, rating: {} } : { words: asList(j && j.words), rating: (j && j.rating) || {} };
+      setList(KIND_WORDS_CACHE);
+    }).catch(() => {});
+  }, []);
+  return list && list.words ? list : { words: [], rating: {} };
+}
+// Stars, in halves. Read-only shows a value; with onPick, tapping the left half of a star gives a half (owner, 4 Dec 2026).
+function Stars({ value = 0, onPick, size = 26 }) {
+  const { t } = useApp();
+  return (
+    <span className="inline-flex items-center gap-0.5" role={onPick ? 'radiogroup' : 'img'} aria-label={(value || 0) + ' out of 5 stars'}>
+      {[1, 2, 3, 4, 5].map((i) => {
+        const fill = value >= i ? 1 : value >= i - 0.5 ? 0.5 : 0;
+        return (
+          <span key={i} className="relative inline-block" style={{ width: size, height: size }}>
+            <Star size={size} className={t.faint} />
+            <span className="absolute inset-0 overflow-hidden" style={{ width: fill * 100 + '%' }}><Star size={size} className="text-amber-500 fill-amber-500" /></span>
+            {onPick && <>
+              <button type="button" aria-label={(i - 0.5) + ' stars'} onClick={() => onPick(i - 0.5)} className="absolute inset-y-0 left-0 w-1/2" />
+              <button type="button" aria-label={i + (i === 1 ? ' star' : ' stars')} onClick={() => onPick(i)} className="absolute inset-y-0 right-0 w-1/2" />
+            </>}
+          </span>
+        );
+      })}
+    </span>
+  );
+}
+function KindWords({ max = 3 }) {
+  const { t } = useApp();
+  const { words: list, rating } = useKindWords();
+  const avg = rating && rating.average;
+  if (!list.length && !avg) return null;
+  return (
+    <section className="space-y-3">
+      <h2 className={`text-xl font-bold ${t.link}`}>What Learners Say</h2>
+      {avg ? <div className="flex flex-wrap items-center gap-2"><Stars value={avg} size={20} /><span className="font-semibold">{avg.toFixed(1)}</span><span className={`text-sm ${t.muted}`}>from {rating.count} learners</span></div> : null}
+      <div className="grid gap-2 sm:grid-cols-2">
+        {list.slice(0, max).map((k, i) => (
+          <figure key={i} className={`p-3 rounded-lg border ${t.card}`}>
+            {k.rating ? <div className="mb-1"><Stars value={k.rating} size={14} /></div> : null}
+            <blockquote className="text-sm sm:text-base leading-relaxed">“{k.text}”</blockquote>
+            <figcaption className={`mt-1.5 text-xs font-semibold ${t.muted}`}>— {k.credit}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+  );
+}
 const whereLabel = (where) => (ENTRY_BY_ID[where] ? ENTRY_BY_ID[where].title + ' (' + where + ')'
   : LESSON_BY_ID[where] ? 'Lesson: ' + LESSON_BY_ID[where].title : 'General');
 const formLink = (f) => FEEDBACK_FORM_URL.replace('{text}', encodeURIComponent(feedbackText(f)));
@@ -4002,6 +4059,9 @@ function FeedbackView({ where }) {
   const [about, setAbout] = useState(where || 'general');
   const [kind, setKind] = useState(where ? 'Correction' : 'Suggestion');
   const [text, setText] = useState('');
+  const [share, setShare] = useState(false);
+  const [rating, setRating] = useState(0);
+  const [credit, setCredit] = useState('');
   const [sent, setSent] = useState(null);
   const [delivery, setDelivery] = useState(null); // 'sending' | 'delivered' | 'failed'
   const inbox = feedbackStore.list(state);
@@ -4019,7 +4079,7 @@ function FeedbackView({ where }) {
     if (route) {
       setDelivery('sending');
       fetch(route, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ kind: record.kind, where: record.where, about: whereLabel(record.where), text: record.text, version: record.version }) })
+        body: JSON.stringify({ kind: record.kind, where: record.where, about: whereLabel(record.where), text: record.text, version: record.version, ...(record.kind === 'Kind Words' ? { share, credit: credit.trim(), ...(rating ? { rating } : {}) } : {}) }) })
         .then((r) => setDelivery(r.ok ? 'delivered' : 'failed'))
         .catch(() => setDelivery('failed'));
     }
@@ -4029,7 +4089,7 @@ function FeedbackView({ where }) {
     <div className="space-y-5">
       <div>
         <h1 className="text-2xl font-bold">Feedback</h1>
-        <p className={`mt-1 ${t.muted}`}>Report an error, suggest an improvement or ask for a topic. Do not include classified, restricted or personal information.</p>
+        <p className={`mt-1 ${t.muted}`}>Tell us what helped, report an error, suggest an improvement or ask for a topic. Do not include classified, restricted or personal information.</p>
       </div>
 
       <Card>
@@ -4049,12 +4109,31 @@ function FeedbackView({ where }) {
           </div>
           <div className="flex items-start gap-2">
             <textarea rows={4} value={text} onChange={(e) => setText(e.target.value)}
-              placeholder="What should change, and where did you see it? A source helps for corrections."
+              placeholder={kind === 'Kind Words' ? 'What helped you most? A lesson, a tool, a moment it clicked.' : 'What should change, and where did you see it? A source helps for corrections.'}
               className={`flex-1 min-w-0 rounded-lg border p-3 text-base ${t.input}`} />
             <VoiceButton onText={(said) => setText((v) => addSpoken(v, said))} />
           </div>
+          {kind === 'Kind Words' && (
+            <div>
+              <div className={`text-xs font-bold uppercase tracking-widest mb-1.5 ${t.muted}`}>Your Rating (Optional)</div>
+              <div className="flex items-center gap-3"><Stars value={rating} onPick={(v) => setRating(rating === v ? 0 : v)} />{rating ? <span className="font-semibold">{rating} / 5</span> : <span className={`text-sm ${t.muted}`}>Tap a star; the left half gives a half star</span>}</div>
+            </div>
+          )}
+          {kind === 'Kind Words' && (
+            <div className="space-y-2">
+              <label className="flex items-start gap-2 text-sm">
+                <input type="checkbox" checked={share} onChange={(e) => setShare(e.target.checked)} className="mt-1" />
+                <span>You may show this in the app (under What Learners Say). The author approves each one first.</span>
+              </label>
+              {share && (
+                <input type="text" value={credit} maxLength={60} onChange={(e) => setCredit(e.target.value)} placeholder="How should we credit you? Optional, e.g. Gunner, Singapore"
+                  className={`w-full min-h-[44px] rounded-lg border px-3 text-base ${t.input}`} />
+              )}
+              {share && <div className={`text-xs ${t.faint}`}>No name needed: without a credit it shows as “A learner”.</div>}
+            </div>
+          )}
           {SpeechRec() && <div className={`text-xs ${t.faint}`}>{VOICE_NOTE}</div>}
-          <Btn disabled={text.trim().length < 3} onClick={submit}><Send size={18} /> Submit feedback</Btn>
+          <Btn disabled={text.trim().length < 3} onClick={submit}><Send size={18} /> {kind === 'Kind Words' ? 'Send Kind Words' : 'Submit Feedback'}</Btn>
         </div>
       </Card>
 
@@ -4313,6 +4392,8 @@ function WelcomeView({ first }) {
         </div>
       </section>
 
+      <KindWords max={4} />
+
       <section className="space-y-3">
         <H>Questions to Carry with You</H>
         <p className="text-base leading-relaxed max-w-[70ch]">The core lessons teach principles, using the United States as the worked example because its doctrine is openly published and explains its reasons. The country modules then show how each army does it. As you read, set both against what you know of your own force.</p>
@@ -4437,7 +4518,7 @@ function MoreView() {
       <Card>
         <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Help Fires Atlas</div>
         <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
-          <NavRow icon={<MessageSquare size={20} />} label="Feedback" hint="Report an error or suggest an improvement" onClick={() => go('feedback')} />
+          <NavRow icon={<MessageSquare size={20} />} label="Feedback" hint="Kind words, a correction or an idea" onClick={() => go('feedback')} />
           <ShowSupportRow />
         </div>
       </Card>

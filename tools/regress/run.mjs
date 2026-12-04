@@ -16,7 +16,10 @@ const w = dom.window;
 for (const k of ['window', 'document', 'navigator', 'localStorage', 'HTMLElement', 'Node', 'Element', 'getComputedStyle', 'requestAnimationFrame', 'cancelAnimationFrame', 'MutationObserver', 'Event', 'MouseEvent', 'SVGElement']) { try { globalThis[k] = w[k]; } catch (e) { /* read-only */ } }
 w.scrollTo = () => {}; w.HTMLElement.prototype.scrollIntoView = function () {};
 w.matchMedia = globalThis.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
-globalThis.fetch = async () => ({ ok: false, json: async () => ({}) });
+// Network: only /api/kind-words answers (one approved quote), so What Learners Say can be checked; everything else fails quietly.
+globalThis.fetch = async (u) => (String(u).includes('/api/kind-words')
+  ? { ok: true, json: async () => ({ words: [{ text: 'Regression sample quote.', credit: 'A learner', month: '2026-12', rating: 4.5 }], rating: { average: 4.6, count: 12 } }) }
+  : { ok: false, json: async () => ({}) });
 const errors = []; console.error = (...a) => errors.push(a.join(' ').slice(0, 300));
 
 const fails = []; const passes = [];
@@ -101,6 +104,15 @@ await click('More'); check('More has Coming Next', await click('Coming Next'), '
 check('Coming Next months', $('main ol > li').length >= 1, 'no months');
 check('Coming Next items open', $('main ol > li ul > li').length >= 1, 'first month closed or empty');
 stray('Coming Next');
+// Feedback with Kind Words (owner, 4 Dec 2026): the consent box appears; front page shows approved words
+await click('More'); await click('Feedback');
+check('Feedback offers Kind Words', await click('Kind Words'), 'no chip');
+check('Kind Words asks permission to show', $('main input[type="checkbox"]').length === 1, 'no consent box');
+const half = $('main button[aria-label="3.5 stars"]')[0]; if (half) await click(half);
+check('Kind Words half-star rating', /3\.5 \/ 5/.test(text()), 'rating not set');
+stray('Feedback');
+await click('More'); await click('About Fires Atlas');
+check('What Learners Say on the front page', /What Learners Say/.test(text()) && /Regression sample quote/.test(text()) && /4\.6/.test(text()) && /from 12 learners/.test(text()), 'not shown');
 
 // 4. Entries: open several, Sources and Related folds work
 await click('Explore'); await click('All Entries');
