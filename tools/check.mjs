@@ -384,6 +384,12 @@ for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) for (const army of Obje
   }
 }
 
+// P50: a clip tagged with an army shows that army's own version, so the army must use the system.
+for (const [n, list] of Object.entries(D.VIDEO_LINKS)) for (const c of asList(list)) if (c.army) {
+  const users = asList((D.VIDEO_META[n] || {}).c);
+  if (!users.includes(c.army)) fail(`Video ${c.v} for ${n}: army "${c.army}" is not a listed user (P50) - Armourer`);
+}
+
 // P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,
 // and the newest commit on the branch should not be later than the newest dated update (Herald adds it; Commander tracks).
 {
