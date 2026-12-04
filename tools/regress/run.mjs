@@ -96,6 +96,11 @@ const news = $('main ol > li');
 check("What's New timeline dates", news.length >= 1, 'no dates');
 check("What's New newest open with lines", news[0] && news[0].querySelectorAll('ul.list-disc > li').length >= 1, 'no lines');
 stray("What's New");
+// Coming Next (owner, 4 Dec 2026): reachable from More and from What's New; months as a timeline; items listed
+await click('More'); check('More has Coming Next', await click('Coming Next'), 'no link');
+check('Coming Next months', $('main ol > li').length >= 1, 'no months');
+check('Coming Next items open', $('main ol > li ul > li').length >= 1, 'first month closed or empty');
+stray('Coming Next');
 
 // 4. Entries: open several, Sources and Related folds work
 await click('Explore'); await click('All Entries');

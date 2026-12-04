@@ -1,7 +1,8 @@
-# Research Schedule (owner order, 4 Dec 2026; Commander follows up)
+# Research Schedule (owner order, 4 Dec 2026; Commander runs it by itself)
 
 All research runs on the **Antigravity CLI** in the main session (P29): `/workspace/.tools/agy-research.sh <prompt> <report>` (absolute paths).
-Commander opens this file at the start of every run, starts what is due, and marks each line Done / Moved in the log at the bottom.
+**Self-running** (owner, 4 Dec 2026): Commander runs this schedule on its own every Monday (started by `/workspace/.tools/fires-atlas-commander.sh` from the VPS cron) and whenever a session is open. It asks the owner nothing until the work has passed both gates; then it reports what is ready to approve (branch, preview, what to look at) in `ops/inbox/commander-<date>.md`. It never pushes to `main`: the owner says "push to live". Only items marked **Yes, a decision** go to the owner earlier, in the same report.
+Commander marks each line Done / Moved in the log at the bottom and keeps **Coming Next** (`src/content/roadmap.js`) in step with this plan.
 Nothing reaches the owner unless both gates are green (P51).
 
 ## The standard procedure (every research job)
@@ -27,7 +28,7 @@ Nothing reaches the owner unless both gates are green (P51).
 | **Yearly** (Dec) | Full link check of every source; re-verify clips (oEmbed) | Archivist, Armourer | |
 
 ## New armies (owner, 4 Dec 2026: "slowly improve", now that the World globe shows the gaps)
-One new army a month. The owner may reorder or swap any line; Commander asks for a yes on each one before research starts.
+One new army a month, run by Commander without asking first; the owner approves the finished package at preview, and may reorder or swap any line at any time.
 
 **Each new army is a full package** (median of the current armies): about 25–28 entries, 5 lessons (~30 questions), 10–15 glossary terms, 3–5 range sets, a Kill Chain, 5–7 news items, 12–15 equipment cards with short types (P48) and the army's own names (P49), videos (official channels first, P50), 3–5 exercises, and its place on the globe (Cartographer: region, dot, name side, outline).
 **Month plan:** week 1 prompt (`node tools/new_country_prompt.mjs "<Army>"`) and Antigravity run; week 2 two-way quote check and load; week 3 Cartographer, Armourer, Liaison, Instructor, Herald, gates, preview; week 4 live on the owner's word. Add the army to `ops/research/LAST_UPDATED.json` and its region group so the monthly updates include it.
@@ -58,7 +59,7 @@ Same standard for every army: official sources first in its own language, one si
 | **21 Dec** | Gap fill: **Indonesia** (27); settle Malaysia CM200 name | Recce, Armourer | Preview |
 | **28 Dec** | **December regional updates** (4 regions) + **December Key Insights** + **ongoing conflicts refresh** (Russia–Ukraine, Israel–Hezbollah) + takeaways revised | Recce, Cartographer, Commander | Preview |
 | **4 Jan 2027** | Quarterly level-up check; yearly link and clip check | Recce, Archivist, Armourer | Preview |
-| 4 Jan 2027 | **New army: Poland** — prompt and Antigravity run (after the owner confirms the order) | Recce, Cartographer | **Yes, confirm the order** |
+| 4 Jan 2027 | **New army: Poland** — prompt and Antigravity run | Recce, Cartographer | Preview |
 | **11 Jan 2027** | Ask the owner: **Loitering Munitions lessons** approach (deferred 3 Dec; do not retry the stopped content as it was) and next new army or conflict | Commander | **Yes, a decision** |
 | **25 Jan 2027** | January regional updates + Key Insights + ongoing conflicts refresh; Poland preview | Recce, Cartographer | Preview |
 | **1 Feb 2027** | New army: **Pakistan** | Recce, Cartographer | Preview |
@@ -66,5 +67,6 @@ Same standard for every army: official sources first in its own language, one si
 | **14 Feb 2027** | Remind the owner the GitHub push token expires about 21 Feb 2027 | Commander | **Yes** |
 
 ## Log (Commander: one line per item, newest first)
+- 2026-12-04 · Self-running: Commander runs the schedule weekly and only asks for approval at preview (owner); Coming Next page planned · Done
 - 2026-12-04 · New Armies track added (one a month; Finland, then Poland, Pakistan, Israel…), owner may reorder · Done
 - 2026-12-04 · Schedule written on the owner's order · Done

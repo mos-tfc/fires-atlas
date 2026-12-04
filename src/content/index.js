@@ -4,6 +4,7 @@ export { CONTENT } from './content.js';
 export { FEEDBACK_FORM_URL } from './feedback_form_url.js';
 export { APP_LINK } from './app_link.js';
 export { CHANGELOG } from './changelog.js';
+export { ROADMAP } from './roadmap.js';
 export { PARTS } from './parts.js';
 export { TOPICS } from './topics.js';
 export { DEVELOPMENTS } from './developments.js';

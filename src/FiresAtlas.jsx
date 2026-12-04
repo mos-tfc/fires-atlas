@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo, useRef, createContext, useContext } from 'react';
 import {
-  Search, BookOpen, GraduationCap, MessageSquare, Settings, ChevronRight, ChevronLeft, ChevronDown,
+  Search, Calendar, BookOpen, GraduationCap, MessageSquare, Settings, ChevronRight, ChevronLeft, ChevronDown,
   Bookmark, FileText, X, Send, CheckCircle2, Info, Lightbulb, Lock, Sun, Moon, RotateCcw, Star,
   ArrowRight, ArrowUp, ArrowDown, Check, Play, Copy, Trash2, Compass, SlidersHorizontal, Film, BookA, Columns2,
   Users, Crosshair, Rocket, Plane, Zap, Target, Calculator, Cpu, Shield, Truck, Flag, Share2, Mic, MicOff, Globe
@@ -8,7 +8,7 @@ import {
 
 // Data (content) now lives in src/content/, one file per data set; see src/content/index.js.
 import {
-  CONTENT, FEEDBACK_FORM_URL, APP_LINK, CHANGELOG, PARTS,
+  CONTENT, FEEDBACK_FORM_URL, APP_LINK, CHANGELOG, ROADMAP, PARTS,
   TOPICS, DEVELOPMENTS, EQUIPMENT_LINKS, EQUIPMENT_SPECS, VIDEO_LINKS,
   VIDEO_META, RANGE_DATA, EXERCISES, KILL_CHAINS, APP_DATA,
   GLOSSARY, LEVELS, LESSONS, CONTEXT, REGIONS, CONFLICTS, ARMY_POINTS, OUTLINE_NAMES, LABEL_SIDES
@@ -3002,8 +3002,63 @@ function ChangeItem({ c }) {
   );
 }
 
+// Coming Next (owner, 4 Dec 2026): planned updates, month by month, like What's New but ahead. Plans, not promises.
+const COMING_KIND = { army: { label: 'New Army', tone: 'good' }, conflict: { label: 'Conflicts', tone: 'warn' }, update: { label: 'Update', tone: 'info' }, feature: { label: 'Feature', tone: 'info' } };
+function ComingView() {
+  const { t, go } = useApp();
+  const FULL = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const name = (m) => FULL[+m.slice(5, 7) - 1] + ' ' + m.slice(0, 4);
+  const months = asList(ROADMAP).slice().sort((a, b) => a.month.localeCompare(b.month));
+  const [open, setOpen] = useRemembered('coming.open', months[0] ? months[0].month : null);
+  return (
+    <div className="space-y-4">
+      <div>
+        <h1 className="text-2xl font-bold">Coming Next</h1>
+        <p className={`mt-1 ${t.muted}`}>What we are working on, month by month. Plans may change; each item moves to What's New the day it goes live.</p>
+      </div>
+      <div className={`rounded-xl border p-4 ${t.card}`}>
+        <div className={`text-xs mb-3 ${t.muted}`}>Tap a month to see what is planned.</div>
+        <ol className={`border-l-2 pl-4 space-y-1 ${t.border}`}>
+          {months.map((m) => {
+            const on = open === m.month;
+            const armies = m.items.filter((x) => x.kind === 'army').map((x) => x.title);
+            return (
+              <li key={m.month} className="relative">
+                <span className={`absolute -left-[23px] top-3 w-3 h-3 rounded-full ${on ? 'bg-amber-500 ring-4 ring-amber-500/30' : 'bg-teal-500'}`} />
+                <div className={`rounded-lg ${on ? t.info : ''}`}>
+                  <button type="button" onClick={() => setOpen(on ? null : m.month)} aria-expanded={on} className="w-full text-left px-2 py-1.5">
+                    <span className="flex flex-wrap items-center gap-1.5">
+                      <span className="text-sm font-bold">{name(m.month)}</span>
+                      <ChevronDown size={14} className={`shrink-0 transition-transform ${on ? 'rotate-180' : ''} ${t.muted}`} />
+                      {armies.map((a) => <Tag key={a} tone="good">New Army: {a}</Tag>)}
+                    </span>
+                  </button>
+                  {on && (
+                    <ul className="px-2 pb-3 space-y-2.5">
+                      {m.items.map((x, i) => {
+                        const k = COMING_KIND[x.kind] || COMING_KIND.update;
+                        return (
+                          <li key={i} className="flex gap-2.5">
+                            <span className="shrink-0 pt-0.5"><Tag tone={k.tone}>{k.label}</Tag></span>
+                            <span className="min-w-0 text-sm sm:text-base leading-snug"><span className="font-semibold block">{x.title}</span><TermText text={x.text} /></span>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  )}
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+      <div className="flex flex-wrap gap-2"><Btn onClick={() => go('news')}><Star size={16} /> What's New</Btn><Btn onClick={() => go('feedback')}>Suggest an Army or Topic</Btn></div>
+    </div>
+  );
+}
+
 function NewsView() {
-  const { t, state, update } = useApp();
+  const { t, state, update, go } = useApp();
   const unread = isNewer(CONTENT.version, state.seenVersion);
   const all = datedUpdates();
   // Month chips, newest first; the newest month is shown first. 'All' lists every date.
@@ -3023,6 +3078,7 @@ function NewsView() {
       <div>
         <h1 className="text-2xl font-bold">What's New</h1>
         <p className={`mt-1 ${t.muted}`}>Content version {CONTENT.version}, released {CONTENT.released}. Content is reviewed against open sources.</p>
+        {asList(ROADMAP).length > 0 && <button type="button" onClick={() => go('coming')} className={`mt-1 text-sm font-semibold ${t.link}`}>See What Is Coming Next</button>}
       </div>
       <UpdateDue />
       {months.length > 1 && (
@@ -4372,6 +4428,7 @@ function MoreView() {
       <Card>
         <div className={`divide-y ${t.dark ? 'divide-slate-700' : 'divide-slate-200'}`}>
           <NavRow icon={<Star size={20} />} label="What's New" hint={'Content version ' + CONTENT.version + ', released ' + CONTENT.released} onClick={() => go('news')} />
+          {asList(ROADMAP).length > 0 && <NavRow icon={<Calendar size={20} />} label="Coming Next" hint={'Planned: ' + asList(ROADMAP).filter((m) => m.items.some((x) => x.kind === 'army')).flatMap((m) => m.items.filter((x) => x.kind === 'army').map((x) => x.title)).slice(0, 3).join(', ') + ' and more'} onClick={() => go('coming')} />}
           <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
         </div>
@@ -4667,7 +4724,7 @@ const TABS = [
   { view: 'more', label: 'More', Icon: Settings }
 ];
 // The tab that stays lit while a deeper page is open.
-const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'review', more: 'more', world: 'world', conflict: 'world', news: 'more', developments: 'world', dev: 'world', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'library' };
+const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'review', more: 'more', world: 'world', conflict: 'world', news: 'more', coming: 'more', developments: 'world', dev: 'world', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'library' };
 
 // Counts the visit once per page load, whichever page the reader lands on (not only the welcome page):
 // unique visitors once per browser, ever; visits once per browser per day (Singapore date).
@@ -4730,6 +4787,7 @@ export default function App() {
   else if (cur.view === 'world') page = <WorldView />;
   else if (cur.view === 'conflict') page = <ConflictView key={paramKey} id={cur.param} />;
   else if (cur.view === 'news') page = <NewsView />;
+  else if (cur.view === 'coming') page = <ComingView />;
   else if (cur.view === 'developments') page = <DevelopmentsView />;
   else if (cur.view === 'context') page = <ContextView />;
   else if (cur.view === 'videoreview') page = <VideoReview />;
