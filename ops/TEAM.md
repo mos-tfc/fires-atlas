@@ -76,3 +76,5 @@ Owner (decides: clips, new armies, Key Insights, merges of new features, rules)
    - Cartographer: the army on the World globe (region, dot, name side, outline) and any conflict entries (`src/content/world.js`).
 5. Sentry checks the whole change, then Herald updates the front page and What's New.
 6. Commander adds a `recce-<country>` researcher by copying an existing one and changing its scope, sources and search language.
+
+Research cadence and dated plan: `ops/RESEARCH_SCHEDULE.md` (Commander follows it every run).
