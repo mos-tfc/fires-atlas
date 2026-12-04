@@ -37,8 +37,9 @@ async function ask(request, env) {
 // GET /admin/feedback lists them for the author, behind a password (secret FEEDBACK_PASSWORD; any user name).
 // Nothing identifying is stored: no IP address, no browser details.
 // Title-case kinds (4 Dec 2026); the older spellings are still accepted from cached pages.
-const FEEDBACK_KINDS = ['Kind Words', 'Suggestion', 'Correction', 'Content Request', 'App Problem'];
+const FEEDBACK_KINDS = ['Kind Words', 'Suggestion', 'Correction', 'Content Request', 'App Problem', 'Privacy Request'];
 const OLD_KINDS = { 'Content request': 'Content Request', 'App problem': 'App Problem' };
+const KEEP_SECONDS = 2 * 365 * 24 * 3600; // feedback retention: two years (P55)
 const clip = (v, n) => String(v == null ? '' : v).slice(0, n);
 
 async function feedback(request, env) {
@@ -70,7 +71,9 @@ async function feedback(request, env) {
   }
   // Newest first when listed: keys sort by (far future - now).
   const key = 'fb:' + String(9e15 - Date.now()).padStart(16, '0') + ':' + Math.random().toString(36).slice(2, 8);
-  await env.FEEDBACK.put(key, JSON.stringify(record));
+  // Kept for two years, then deleted automatically (owner, 4 Dec 2026, P55); the author can delete sooner.
+  record.expires = Math.floor(Date.now() / 1000) + KEEP_SECONDS;
+  await env.FEEDBACK.put(key, JSON.stringify(record), { expiration: record.expires });
   return new Response(JSON.stringify({ ok: true }), { status: 201, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
 }
 
@@ -101,7 +104,7 @@ async function adminFeedback(request, env) {
   if (request.method === 'POST' && (url.searchParams.get('show') || url.searchParams.get('hide'))) {
     const k = url.searchParams.get('show') || url.searchParams.get('hide');
     const v = k.startsWith('fb:') ? await env.FEEDBACK.get(k, 'json') : null;
-    if (v && v.kind === 'Kind Words') { v.shown = !!url.searchParams.get('show'); await env.FEEDBACK.put(k, JSON.stringify(v)); }
+    if (v && v.kind === 'Kind Words') { v.shown = !!url.searchParams.get('show'); await env.FEEDBACK.put(k, JSON.stringify(v), v.expires ? { expiration: v.expires } : {}); }
     return Response.redirect(url.origin + '/admin/feedback', 303);
   }
   if (request.method === 'POST' && url.searchParams.get('delete')) {
@@ -124,7 +127,7 @@ async function adminFeedback(request, env) {
   if (url.searchParams.get('format') === 'json') {
     return new Response(JSON.stringify(items, null, 2), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
   }
-  const list = items.map((f) => `<article><div class="meta"><b>${esc(f.kind)}</b> · ${esc(f.at.slice(0, 16).replace('T', ' '))} UTC · content ${esc(f.version)}</div>
+  const list = items.map((f) => `<article><div class="meta"><b${f.kind === 'Privacy Request' ? ' style="color:#b91c1c"' : ''}>${esc(f.kind)}</b> · ${esc(f.at.slice(0, 16).replace('T', ' '))} UTC · content ${esc(f.version)}</div>
 <div class="about">${esc(f.about || f.where)}</div><p>${esc(f.text)}</p>
 <div class="meta">${f.rating ? '★ ' + f.rating + ' / 5 · ' : ''}${f.name ? 'From ' + esc(f.name) : 'No name'}${f.email ? ' · ' + esc(f.email) + (f.updates ? ' · <b>wants updates</b>' : '') : ''}${f.kind === 'Kind Words' && f.shown ? ' · <b>showing in the app</b>' : ''}</div>
 <div class="row">${f.kind === 'Kind Words' ? `<form method="post" action="/admin/feedback?${f.shown ? 'hide' : 'show'}=${encodeURIComponent(f.key)}"><button>${f.shown ? 'Stop Showing' : 'Approve to Show'}</button></form>` : ''}

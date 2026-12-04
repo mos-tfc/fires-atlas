@@ -441,7 +441,8 @@ for (const [n, list] of Object.entries(D.VIDEO_LINKS)) for (const c of asList(li
   const tmp = path.join(os.tmpdir(), `fa-app-check-${process.pid}.js`);
   const r = spawnSync('bun', ['build', 'src/main.jsx', '--production', '--external', 'react', '--external', 'react-dom',
     '--external', 'lucide-react', '--outfile', tmp], { cwd: root, env: { ...process.env, NODE_ENV: 'production' }, encoding: 'utf8' });
-  if (r.error || r.status !== 0) warn('Could not rebuild to check public/app.js (bun missing or build failed): run ./build.sh before publishing');
+  if (r.error) warn('Could not rebuild to check public/app.js (bun missing): run ./build.sh before publishing');
+  else if (r.status !== 0) fail('The app does not build (L49): ' + String(r.stderr || r.stdout).split('\n').filter((l) => /error/i.test(l)).slice(0, 2).join(' | '));
   else {
     const fresh = fs.readFileSync(tmp), committed = fs.readFileSync(path.join(root, 'public/app.js'));
     if (!fresh.equals(committed)) fail('public/app.js is out of date with src/: run ./build.sh and commit public/app.js (L33)');

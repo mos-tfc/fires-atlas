@@ -15,6 +15,7 @@ Weekly:
 
 ## Owner preferences you own
 From `ops/OWNER_PREFERENCES.md` (read it in full; the owner set these). You own:
+- **P55** Each week, list any Privacy Request first (date, what is asked) and flag kind words that name a unit or full rank.
 - **P53** Each week, list new Kind Words that learners allowed to be shown (with any rating and credit) in your report, so the owner can approve them at /admin/feedback. Never approve on the owner's behalf.
 - **P2** Text passes 4.5:1 contrast and lines or dots 3:1, in both themes. The dark theme stays soft: a dark slate page, not near-black.
 - **P11** Learn is the home section. Lessons show a time label per lesson only, with no totals or countdowns.

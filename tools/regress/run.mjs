@@ -114,6 +114,11 @@ check('Kind Words half-star rating', /3\.5 \/ 5/.test(text()), 'rating not set')
 const em = $('main input[type="email"]')[0]; check('Feedback asks for name and email', !!em && !!$('main input[placeholder^="Your name"]')[0], 'missing');
 if (em) { const set = Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, 'value').set; set.call(em, 'a@b.co'); em.dispatchEvent(new w.Event('input', { bubbles: true })); await sleep(80); }
 check('Updates tick box after an email', $('main input[type="checkbox"]').length === 1, 'no tick box');
+check('Feedback says what name and email are for', /We use your name only to credit kind words/.test(text()), 'no purpose line');
+check('Feedback offers Privacy Request', await click('Privacy Request'), 'no chip');
+await click('More'); check('More has Privacy', await click('Privacy'), 'no link');
+check('Privacy page explains retention and requests', /deleted automatically after two years/.test(text()) && /Privacy Request/.test(text()), 'missing');
+stray('Privacy');
 stray('Feedback');
 await click('More'); await click('About Fires Atlas');
 check('What Learners Say on the front page', /What Learners Say/.test(text()) && /Regression sample quote/.test(text()) && /4\.6/.test(text()) && /from 12 learners/.test(text()), 'not shown');

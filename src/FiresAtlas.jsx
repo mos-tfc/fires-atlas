@@ -3991,7 +3991,7 @@ function SavedView() {
 }
 
 // ---------- feedback ----------
-const FEEDBACK_KINDS = ['Kind Words', 'Suggestion', 'Correction', 'Content Request', 'App Problem'];
+const FEEDBACK_KINDS = ['Kind Words', 'Suggestion', 'Correction', 'Content Request', 'App Problem', 'Privacy Request'];
 
 // What Learners Say (owner, 4 Dec 2026): kind words learners allowed us to show, after the author approved them (/admin/feedback).
 // Only on the website (the route exists); nothing shows until something is approved.
@@ -4054,8 +4054,44 @@ const whereLabel = (where) => (ENTRY_BY_ID[where] ? ENTRY_BY_ID[where].title + '
 const formLink = (f) => FEEDBACK_FORM_URL.replace('{text}', encodeURIComponent(feedbackText(f)));
 const feedbackText = (f) => '[' + String(f.at).slice(0, 10) + '] ' + f.kind + ' | ' + whereLabel(f.where) + ' | content ' + f.version + '\n' + f.text;
 
+// Privacy (owner, 4 Dec 2026, P55): what Fires Atlas collects, why, where it is kept, for how long, and how to ask.
+// Keep in step with the Worker (worker/index.js) and the Feedback form; Herald owns the wording (P54).
+function PrivacyView() {
+  const { t, go } = useApp();
+  const S = ({ h, children }) => <section className="space-y-1.5"><h2 className="text-lg font-bold">{h}</h2><div className="text-base leading-relaxed max-w-[70ch] space-y-1.5">{children}</div></section>;
+  return (
+    <div className="space-y-5">
+      <div>
+        <h1 className="text-2xl font-bold">Privacy</h1>
+        <p className={`mt-1 ${t.muted}`}>Fires Atlas collects as little as it can. This page says what, why, where it is kept and how to ask about it.</p>
+      </div>
+      <S h="On Your Device Only">
+        <p>Your progress, saved entries, notes and settings stay in this browser. They are not sent to us. Clear Progress in More deletes them.</p>
+      </S>
+      <S h="Feedback You Send">
+        <p>Your message, and only if you give them, your name, your email and a rating. We use your name only to credit kind words we show in the app, and your email only to reply or, if you tick the box, to send updates. Your email is never shown. We do not keep your IP address or browser details.</p>
+        <p>Every update email has a way to stop them.</p>
+      </S>
+      <S h="Visits">
+        <p>We count visits as totals only: each browser once a day. A mark in your browser stops double counting; nothing that identifies you is sent.</p>
+      </S>
+      <S h="Services We Use">
+        <p>The site and feedback are hosted by Cloudflare, whose servers may be outside Singapore. Questions typed into Ask are sent to Google's Gemini service to write the answer. Videos play from YouTube and equipment photos load from Wikipedia when you open them; those services have their own privacy terms.</p>
+      </S>
+      <S h="How Long We Keep It">
+        <p>Feedback, with any name and email, is deleted automatically after two years, and sooner if you ask.</p>
+      </S>
+      <S h="Your Requests">
+        <p>To see, correct or delete your details, or to stop update emails, send Feedback and choose Privacy Request. Give the name or email you used so we can find it.</p>
+        <div className="pt-1"><Btn onClick={() => go('feedback')}>Send a Privacy Request</Btn></div>
+      </S>
+      <p className={`text-xs ${t.faint}`}>Last updated 4 December 2026.</p>
+    </div>
+  );
+}
+
 function FeedbackView({ where }) {
-  const { t, state, update } = useApp();
+  const { t, state, update, go } = useApp();
   const [about, setAbout] = useState(where || 'general');
   const [kind, setKind] = useState(where ? 'Correction' : 'Suggestion');
   const [text, setText] = useState('');
@@ -4111,7 +4147,7 @@ function FeedbackView({ where }) {
           </div>
           <div className="flex items-start gap-2">
             <textarea rows={4} value={text} onChange={(e) => setText(e.target.value)}
-              placeholder={kind === 'Kind Words' ? 'What helped you most? A lesson, a tool, a moment it clicked.' : 'What should change, and where did you see it? A source helps for corrections.'}
+              placeholder={kind === 'Kind Words' ? 'What helped you most? A lesson, a tool, a moment it clicked.' : kind === 'Privacy Request' ? 'What would you like: to see, correct or delete your details, or to stop update emails? Give the name or email you used.' : 'What should change, and where did you see it? A source helps for corrections.'}
               className={`flex-1 min-w-0 rounded-lg border p-3 text-base ${t.input}`} />
             <VoiceButton onText={(said) => setText((v) => addSpoken(v, said))} />
           </div>
@@ -4135,7 +4171,9 @@ function FeedbackView({ where }) {
               <span>Send me an email when Fires Atlas has new updates</span>
             </label>
           )}
-          {kind === 'Kind Words' && <div className={`text-xs ${t.faint}`}>Kind words may appear in the app with your name. Your email is never shown.</div>}
+          <div className={`text-xs ${t.faint}`}>
+            {kind === 'Kind Words' ? 'Kind words may appear in the app with your name. ' : ''}We use your name only to credit kind words we show, and your email only to reply or, if you tick the box, to send updates (each with a way to stop them). Your email is never shown. To see, correct or delete your details, choose Privacy Request. <button type="button" className={`underline ${t.link}`} onClick={() => go('privacy')}>Privacy</button>
+          </div>
           {SpeechRec() && <div className={`text-xs ${t.faint}`}>{VOICE_NOTE}</div>}
           <Btn disabled={text.trim().length < 3} onClick={submit}><Send size={18} /> {kind === 'Kind Words' ? 'Send Kind Words' : 'Submit Feedback'}</Btn>
         </div>
@@ -4516,6 +4554,7 @@ function MoreView() {
           {asList(ROADMAP).length > 0 && <NavRow icon={<Calendar size={20} />} label="Coming Next" hint={'Planned: ' + asList(ROADMAP).filter((m) => m.items.some((x) => x.kind === 'army')).flatMap((m) => m.items.filter((x) => x.kind === 'army').map((x) => x.title)).slice(0, 3).join(', ') + ' and more'} onClick={() => go('coming')} />}
           <NavRow icon={<BookOpen size={20} />} label={CONTEXT.title} hint="A plain-English introduction for newcomers, with videos" onClick={() => go('context')} />
           <NavRow icon={<Info size={20} />} label="About Fires Atlas" hint="What it is, who it is for, and questions to carry with you" onClick={() => go('welcome')} />
+          <NavRow icon={<Lock size={20} />} label="Privacy" hint="What we collect, why, and how to ask" onClick={() => go('privacy')} />
         </div>
       </Card>
 
@@ -4809,7 +4848,7 @@ const TABS = [
   { view: 'more', label: 'More', Icon: Settings }
 ];
 // The tab that stays lit while a deeper page is open.
-const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'review', more: 'more', world: 'world', conflict: 'world', news: 'more', coming: 'more', developments: 'world', dev: 'world', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'library' };
+const TAB_OF = { home: 'home', topic: 'home', lesson: 'home', library: 'library', entry: 'library', review: 'review', saved: 'review', more: 'more', world: 'world', conflict: 'world', news: 'more', coming: 'more', privacy: 'more', developments: 'world', dev: 'world', context: 'home', kit: 'library', feedback: 'more', ask: 'more', welcome: 'more', coverage: 'library' };
 
 // Counts the visit once per page load, whichever page the reader lands on (not only the welcome page):
 // unique visitors once per browser, ever; visits once per browser per day (Singapore date).
@@ -4873,6 +4912,7 @@ export default function App() {
   else if (cur.view === 'conflict') page = <ConflictView key={paramKey} id={cur.param} />;
   else if (cur.view === 'news') page = <NewsView />;
   else if (cur.view === 'coming') page = <ComingView />;
+  else if (cur.view === 'privacy') page = <PrivacyView />;
   else if (cur.view === 'developments') page = <DevelopmentsView />;
   else if (cur.view === 'context') page = <ContextView />;
   else if (cur.view === 'videoreview') page = <VideoReview />;
