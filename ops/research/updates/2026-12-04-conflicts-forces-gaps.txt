@@ -1,0 +1,138 @@
+FORCES AND SYSTEMS
+
+1. Nagorno-Karabakh, 27 September to 10 November 2020
+
+Azerbaijan
+
+- Tube and Rocket Artillery: Azerbaijan fielded BM-30 Smerch, Turkish TRG-300 (range up to 120 km) and Belarusian Polonez (range up to 200 km) multiple-launch rocket systems, with BM-30 Smerch serving as its main rocket system. Not found in open sources: verified combat employment totals by calibre for Azerbaijani towed and self-propelled tube artillery during the 2020 war.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfbqs6YNV5wH27RTRLK00LXUaYtVOZ8XsDD_cSOeguN97WTHNu9cFucXL84qp9rhXp4WdtrkkownuzUavzdq8jKaZlgFNTPIVhCjb9cKQVxrQzL7jSFIDaWTTmgcILgl-VzmTyGCLWjp4Fv3BlTNl624haE9C1zB3GK9SIYjCah94pPajWf0b0NtFP0ML8ZML74HkNw0GpPENa
+  Key quote: "The Turkish TRG-300 and Belarusian Polonez MLRS systems stand out with their ability to range targets up to 120 and 200 km away, respectively. As with Armenia, however, the BM-30 Smerch appeared to be Azerbaijan's rocket of choice."
+
+- Missiles: Azerbaijan fired the Israeli-made LORA ballistic missile against a bridge linking Armenia to Nagorno-Karabakh to interdict Armenian reinforcements and supplies. Post-strike imagery indicated that the strike did not incapacitate the bridge.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-5u2ay0CoUeuYv4mWM32Io7jqN0FpdNVhFpz6d1NKPMzucQ4SVapAswhy88Ch8VEUhnrhx-8y7xkNZpNh6H8Uu2zPaQUXNEf5weSy_WjVfficmZyx8WkD_8tTv2cGnvoebThFgbn4E9lOF9dhsTWpplu0B4J92p6ifWB6ojgD9gtXswFXqw5-GWReoFs6udjcZBotd3RkSnY=
+  Key quote: "Baku specifically used the LORA to strike a bridge connecting Armenia to Nagorno-Karabakh in an attempt to cut off Armenian reinforcements and supplies. According to imagery after the strike, the attack failed to incapacitate the bridge, suggesting limits even to the most precise ballistic missiles."
+
+- Drones and Loitering Munitions: Reported (claimed by Azerbaijan): Azerbaijan used Israeli Harop loitering munitions to destroy Armenian weapons depots and disable S-300 surface-to-air missile systems, alongside Turkish Bayraktar TB-2 armed drones.
+  Source: İkinci Qarabağ müharibəsinin hərbi aspektləri, Azərbaycan Respublikası Müdafiə Nazirliyi (mod.gov.az), 2022, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8JKssKzhTrZnEzXmTW5E5zgX7dKAi8idW-oD3Ru6AhYjb6_VV-sx1FJHYAD-ey9k7pPv2QgKhj1btEITRrWkKGgLtZydqEf41mVB3fd-v6Ec9Kfih_BnzEDY=
+  Key quote: "Düşmənə məxsus silah anbarlarının məhv edilməsi baxımından kamikadze dronu - "Harop" bu PUA-ların ən öncüllərindəndir. Xüsusən də, S-300 raket sistemlərinin sıradan çıxarılmasında bu dronlar uğurla istifadə olunmuşdu."
+
+- Target Acquisition and Counter-Battery Radars: Azerbaijan used Bayraktar TB2 and reconnaissance drones to pass live intelligence, surveillance and reconnaissance feeds that directed unguided artillery and multiple-launch rocket systems onto targets. Not found in open sources: specific Azerbaijani counter-battery radar types employed in the 2020 conflict.
+  Source: The Democratisation of Precision Strike in the Nagorno-Karabakh Conflict, Royal United Services Institute (RUSI), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZv2hQBjaoAU6KMmIY2yMIzWSyDsRGDO_XTR1NUIAGxqONdX09vqV88EsT5LjXRsCzTM_QO6OKtvgaa3Js9gL4j3TFL6tEcBkcNYhV4w3GzAAus-CHkZdVDw2c-D6345h8D5de5840mL6MLuy7wIhddZkp3b0dI1qNRregAYAcbW5LV6IM0nnE_eTzphPYtRrLiiyYM_J2BoZ3x8AHUkNMUKwGaLNvtnWX2FbUkELCJkA0
+  Key quote: "They have also provided intelligence, surveillance and reconnaissance feeds enabling the accurate employment of artillery and multiple launch rocket systems that lack guidance, turning cheap conventional capabilities into deadly long-range fires systems."
+
+Armenia (with the Nagorno-Karabakh Defence Army)
+
+- Tube and Rocket Artillery: Armenian forces fielded mainly Russian rocket artillery, including the BM-30 Smerch, alongside the Chinese WM-80 multiple-launch rocket system. Not found in open sources: 2020 operational bulletins on mil.am and confirmed combat counts by calibre for Armenian tube artillery, drones and counter-battery radars.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_aqyDdfbxT54dN7Yv6LxNxKdLGgGB4H5D1Om-8XFd0rrzz-eun3au3pRjgh7Mrvz7VAKpxisK6bQHvbFQtq5wD6TkuLntiMo8vujuMS8l5DMQyh7moRPD8Um-N2UqeTnrZB15TZvw6Vvc9i6TTQfzvtVrjUWKL3USOGUmdSvIqo8jpGaE8fH4ByiVMj_m9MtfbsP6apDMu5I=
+  Key quote: "Armenia's rocket artillery is also mostly Russian, apart from its Chinese WM-80 multiple-launch rocket system (MLRS)."
+
+- Missiles: Armenia held Soviet-era Tochka and Scud ballistic missiles inherited after the Soviet collapse, together with Russian Iskander ballistic missiles purchased in 2016, which formed part of the ballistic missile inventory used in the war.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9L_ehuFlIpUGU2l_agAY12yyNgWnrTuokcJ9cauHlwxD13GnxAP3ORjT9u9vr9kbKhp_7K4fr9FyZLGu3ifdLmk1nt_4sn6YeHmzKqIN0Jz3RCKNJy5QXzu4v6CHp3fJt8BER0uEr_Hrk78Ip_dzC-D5E1CZ8pFTpoCSPSaFigKQnr56d5KGXWkCOSCVbaEnrWa1r_vpVfU5e
+  Key quote: "Armenia inherited its Tochka and Scud missiles from the Soviet Union following its collapse and purchased Iskander missiles from Russia in 2016."
+
+- Air Defence: Armenia's ground-based air defence consisted mainly of legacy Soviet systems—2K11 Krug, 9K33 Osa, 2K12 Kub and 9K35 Strela-10—alongside S-300 batteries that were struck early by loitering munitions; Buk and Tor-M2KM units arrived late in limited numbers, leaving Armenian ground forces and artillery exposed to drone-directed fires.
+  Source: The Air and Missile War in Nagorno-Karabakh: Lessons for the Future of Strike and Defense, Center for Strategic and International Studies (CSIS), 2020, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg2XNcZxZz9st3juwm2JlSaqISKo4G95We9RRTUL4v-mSHQ5qtcKYunBV0MFZkw5xYymR-Nz-0b-lEE9_4n6S-w3rjUGdlf3_w6t_8dRh5lFrcpG-NrlHnagh-h2ZJgZ5MyhL9UdmYVAOQ3grENig1Ib8m2BRhZrJbaTtLfTwJn6o0ATvRpdSBsqyZgb1pJi8kxhYnL3xeIkuo
+  Key quote: "The bulk of Armenia's air defenses consisted of obsolete Soviet-era systems, like the 2K11 Krug, 9K33 Osa, 2K12 Kub, and 9K35 Strela-10."
+
+
+2. Iraq and Afghanistan, 2001–2021, artillery and fire support only
+
+US and coalition forces
+
+- Tube Artillery: US forces fielded the 155 mm M777A2 lightweight towed howitzer and the GPS-guided 155 mm Excalibur artillery round, which entered combat in Iraq in 2007 and was first test-fired in Afghanistan in March 2008.
+  Source: Picatinny's Excalibur round debuts in Afghanistan, United States Army (army.mil), 2008, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEctfQ7XiC-FnsjAXRYkP9YVmClVXETbP9yZ4VewtIgbwJkbhP_Fe3RPKAz-MisF6ueSIuZZnAF5HpgZ5Nksc49th883tSOL857xPtzzjRfIP0TxGlim3FNH09Xu_Nyfh0mk7gwFRxX9ADW6zX20cl6djJo5J0h5cnRbfQNZdU9KyhMx6s8Mvpo
+  Key quote: "For the first time in Afghanistan, U.S. Soldiers test-fired a 155 mm global-positioning-system-guided Excalibur artillery round fired from an M777A2 lightweight howitzer."
+
+- Rocket Artillery: US Army, US Marine Corps and UK forces fired Guided Multiple Launch Rocket System (GMLRS) rockets in Iraq and Afghanistan against improvised explosive device workshops and insurgent positions, reaching 1,569 rockets fired by 2010.
+  Source: Army Receives 10,000th GMLRS, United States Army (army.mil), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXxq_ZbOTlQN95SYPoN1wq4EeNt1NLRTEh00Cs9KlidpruWGVZbdp__8mZ8GASriJghnLY1h0wXluUKJ6E7AbnM4_rAux7yYzPCpZD6U6KksZgKzRRZ57fHNYYzp0eJy49ajYeew20eDKgjW90Dnh4h7KI
+  Key quote: "To date, 1,569 GMLRS rockets have been fired in Iraq and Afghanistan by U.S. Army, Marine Corps and U.K. forces, many of them destroying high-value enemy targets such as IED-making facilities and enemy locations."
+
+- Target Acquisition and Counter-Battery Radars: US forces operated Firefinder counter-battery radars and Lightweight Counter Mortar Radars (LCMR) in Iraq and Afghanistan, sustained by forward depot repair teams in both theatres.
+  Source: Tobyhanna strong on radar support, United States Army (army.mil), 2011, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXPv9NVhzYqmSB6Fk09X2Gn-wEfLClgBYk8LdSzYGfO8teCYDSqCKhhisb23nk4UBFqfggiyTttupoTIrm0JeXK1P4gOtl6K12UrtgeU8wfDNn8SOPbCRJdimdQJXZ-aJhK3oaZclNYATuUyGiX-EzvdTNPXwCcrLqgg==
+  Key quote: "Salamido said the depot's reach is global, operating a number of Forward Repair Activities throughout the world, including Iraq and Afghanistan, supporting counter battery radars such as Firefinder and Lightweight Counter Mortar Radar."
+
+- Air Defence: Joint US teams operated the Counter-Rocket, Artillery and Mortar (C-RAM) system at bases in Iraq and Afghanistan, using adapted air-defence radars to track incoming indirect fire and warn base personnel.
+  Source: Base defense a joint effort, United States Army (army.mil), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJlx5F2Kv8Au3kty503vaHGYF8dNTz-FzhPqXOEn4RRGLl5cHfrUHhjWwniq7-nC4pFZ-HANzX6y1QnwK-K67O3Wai_N-hWaNUqy5pf63O_Vr-lvmMFeH0wCMq8WGzfAFN33BgM252pqhQGyxwmn0FwZxl
+  Key quote: "The C-RAM represents the efforts of two separate teams from different services working together to bolster defenses on bases in Iraq and Afghanistan. Soldiers in air defense, accustomed to tracking aircraft with sophisticated radar, redesigned their equipment. Now the radars track incoming fire, warning Soldiers of the danger before it draws close enough to do harm."
+
+Insurgent groups (rocket and mortar teams, improvised launchers)
+
+- Tube and Rocket Artillery: Iraqi insurgents and Taliban fighters carried out frequent small-scale standoff attacks with mortars and rockets against coalition airfields and bases, causing limited aircraft damage and failing to halt air operations.
+  Source: Air Base Attacks and Defensive Counters: Historical Lessons and Future Challenges, RAND Corporation, 2014, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLHwGclkRaqmXX8bt-1kIaT7FWNllPBNb7ZlgrMLD2-a6aZHHPNeoIS8DT2wVvb-fGTIWo0Ex4C6Z06r3zmYXZOJ9px9ZZ5Tpcogo3QecQ46qZAmKj5BWAGq8059MejaSeKxnKf6zqalHpCnthfna_gvJsVMAEMUgDykMx-yY0mmOaT-xmSHDS6zYi
+  Key quote: "Iraqi insurgent and Taliban mortar and rocket attacks on air bases, although quite common, did minimal damage to aircraft and failed to disrupt air operations"
+
+- Mortar and Rocket Munitions: Reported (claimed by US and ISAF forces): Insurgent weapons caches recovered in Afghanistan included Chinese 107 mm rockets, Russian 122 mm rockets, and Russian and Chinese 82 mm mortars.
+  Source: Officials investigate Afghanistan shooting incident, United States Army (army.mil), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYGf4NJgkoGUcOAqwwdL_crmQo7t8dulfUKAIzwjiDNzKjJSf_U0UBZ20cYVtZF0-zYX8yLwMlN0LlKcoD5-BsIgUn3JJQL0gCcNfo4ij-F3Xfa9ChADuv6NQfU0Ov2Ch3ZSUHh6_24S_6MG6kRLmF-TECkP4DXAwN1yhbNb4ItU6jo737c8uCu4xpAw==
+  Key quote: "In Farah province's Qal ah-ye Kah district, an ISAF patrol found two 107 mm Chinese rockets, three Pakistani anti-tank mines, an Italian mine, four 65 mm anti-tank rockets, two 85 mm Bulgarian rockets, 46 Chinese mortar fuses, seven 82 mm Russian mortars, an 82 mm Chinese mortar, four 89 mm U.S. rockets, three 75 mm rockets and a 122 mm Russian rocket."
+
+- Improvised Launchers: Reported (claimed by US Forces Iraq): Armed groups in Iraq fired Improvised Rocket-Assisted Mortars (IRAMs) in volleys, pairing a 240 mm rocket motor with an enlarged improvised explosive warhead. Not found in open sources: counter-battery radars or air-defence systems bearing on indirect fires operated by insurgent rocket and mortar teams.
+  Source: Extremists use Iranian weapons, Iraq command spokesman says, United States Army (army.mil), 2011, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGmeAA9Hfc12QoQaK-zs_DOV1-UcZVN3ZtmpaFAs8ZXcWB9AyS2kCJRXxPi289dWEpd3nPq_WvZ6R_wts8GipBCfn3D3LGgEjiV9rHFsZ07omCvFg6Ufuz8OnW9uql-cHSJi3yqWEt_WHFe4T7tWzHFpBlwfLl5ixtxoHS11YVzXF6IuM0qgbMy7AP859WSlbBhk4=
+  Key quote: "One piece was an IRAM, which is short for improvised rocket-assisted mortar. The extremists took the rocket motor off a 240 mm rocket and attached a much larger warhead. They generally are shot in volleys, the general said."
+
+
+3. Yeonpyeong shelling, 23 November 2010
+
+South Korea (ROK Marine Corps Yeonpyeong unit)
+
+- Tube Artillery: Reported (claimed by Republic of Korea government): The ROK Marine Corps Yeonpyeong unit conducted counter-battery fire with K-9 self-propelled howitzers, firing 80 rounds in two salvos (50 in the first and 30 in the second) until North Korean firing ceased. Not found in open sources: South Korean rocket artillery, missiles or drones employed by the Yeonpyeong unit during the 23 November 2010 exchange.
+  Source: Q&A로 본 북 연평도 포격도발, 대한민국 정책브리핑 (korea.kr), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJinEpaoHJ2a9l7uzD0AnU5E_dy9QGGjr9KekGEDvDgBnD-TM_-s__E-vmfrpwZU-8sbHUCOuEgcrHw8eyQvkdUwg-5zOJzTYHz-vY5HEs4lsVwFGBLvQjBBM_S8xG_EkpHlGKWKNrCBBl5AXQMLZLJ75iRnC3ebeeUQ==
+  Key quote: "따라서 더 강력한 K-9 자주포로 80발을 사격했고, 북한군이 사격을 중지하자 우리 측의 대응사격 목적이 달성된 것으로 판단하고 사격을 중단한 것이다."
+
+- Target Acquisition and Counter-Battery Radars: Reported (claimed by Republic of Korea government): The Yeonpyeong unit operated a counter-battery radar that South Korean authorities stated was functioning normally during the North Korean attack, rejecting press reports of electronic-warfare disruption. Not found in open official mnd.go.kr or korea.kr pages for the 2010 engagement: official confirmation of the specific radar model designation deployed on Yeonpyeong Island on 23 November 2010.
+  Source: Q&A로 본 북 연평도 포격도발, 대한민국 정책브리핑 (korea.kr), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ9JQgyPE8dVtZw-AVl8R6gRQk3yfqFkWOMvjZ94HNyRQfN4qLqAXwCVUoXuHi2ee6XZeOa5oeL7HDM3NX4Uu4R3pGckc5hgmNF9m4ka0T0SthpGwOKDAenKb4681jGsfKeTkbtXlGWuuf1KRxGL9bpbc=
+  Key quote: "북한군의 도발 당시 연평부대 대포병레이더는 정상 작동 중이었다."
+
+North Korea (Korean People's Army coastal artillery)
+
+- Tube Artillery: Reported (claimed by Republic of Korea government): From coastal artillery positions at Kaemori and Mu Island, North Korean forces fired approximately 170 rounds at Yeonpyeong Island military positions and civilian areas using 76.2 mm flat-trajectory guns, 122 mm large-calibre artillery and 130 mm large-calibre guns.
+  Source: 북한의 연평도 포격 도발과 남북 관계, 대한민국 정책브리핑 (korea.kr), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh-iyWoo-hsFFUMyU5O5QxttwvA3OfJCxudWcZ06o1Fox63XGREBTxIxLO3-hcBp0HpLXAQRZINoh6yCaAAeeIV5kvPEbDmjDG9rYpNm46uWDJNWZBc2d1K3dev3ejh0DJyxuRc7rHVCtqix-1aNl3cCU=
+  Key quote: "북한은 지난 2010년 11월 23일 오후 2시 34분경 북한측 지역인 개머리 및 무도에 위치한 해안포 기지로부터 76.2mm 평사포, 122mm 대구경 포, 130mm 대구경 포 등 해안포과 곡사포를 동원해 우리 주민들이 살고 있는 인천시 옹진군 연평도의 군부대 및 인근 민가를 향해 170여 발을 무차별적으로 포격하였다."
+
+- Rocket Artillery: Reported (claimed by Republic of Korea Joint Chiefs of Staff): South Korea's Joint Chiefs of Staff assessed that North Korean fire included multiple-launch rocket artillery (initially reported as 120 mm MRLs) alongside coastal artillery, with about 90 rounds falling into the sea and 80 impacting on Yeonpyeong Island. Not found in open sources: official North Korean order-of-battle statements, or evidence of North Korean counter-battery radars, drones or missiles used in this exchange.
+  Source: 우리 군 연평도 '13분 대응' 자세히 살펴보니, 대한민국 정책브리핑 (korea.kr), 2010, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQBWLfMf13Nw9G4G1ellLdj0vr0fNi-KVNTUGYnnSK48BXemm7h4kA0Jja6SyogoKmAqdHDPZy1X1ry6H6QSxzutWYbWReXWgH3AankBYSmvKVoqK4CHrxy13m6EctTtBWuPdzdcPoJ6bxPOKq_oDoV64=
+  Key quote: "군은 적의 포 사격은 120mm 방사포와 일부 해안포가 포함된 것으로 파악되고 있으며, 그 중 대략 90발 정도는 해상에 떨어지고 나머지 80발 정도가 연평도 내륙에 떨어진 것으로 평가하고 있다."
+
+
+4. Kargil, May to July 1999
+
+Pakistan (Northern Light Infantry and Pakistan Army artillery)
+
+- Tube Artillery: Pakistani forces moved disassembled 105 mm field guns into firing positions blasted into high-altitude ridge tops to direct indirect fire onto India's Highway 1A. Not found in open sources: official Pakistani artillery order of battle, tube counts by calibre, rocket artillery or missile deployments on ispr.gov.pk.
+  Source: Mountain and Cold Weather Warfighting: Critical Capability for the 21st Century, School of Advanced Military Studies / Defense Technical Information Center (DTIC), 2008, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUHKBcEJUZsP0gUmGrV4TncXkyllUGRKh2BXypAcvj123RdOGKUWGgAogcQ6WGeuFr_LzAX07pBCumK-58r9ZjPlHxHun4RpTAStWT18Us2TxNIP_SusgoP93o525xsX55aY7A
+  Key quote: "The Pakistanis also managed to bring a number of disassembled 105 mm field guns to firing positions blasted into the ridge tops."
+
+- Target Acquisition and Counter-Battery Radars: Reported: Pakistan fielded US-supplied AN/TPQ-36 Firefinder weapon-locating radars acquired in the early 1980s, giving Pakistani artillery a counter-battery locating capability during the 1999 Kargil exchanges while Indian forces lacked modern weapon-locating radars.
+  Source: India acquires 12 contracted WLRs, Hindustan Times, 2007, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0IjiIqpmRhiENfF91wePnt4irKhv9rF6YhruhcqhuLTtycrC_3OHZM3mcj7X-gEVkt7J9HygnrgKR51vv01iKg0PVAqPfXtms0RGpVw4CE6qIB-2rdxN7tfOFu7cVM1wBzyth5AnN9rB2x29CU5AcjircQc0aFTRf84Y0a6yqsjAo3IiQRAKDqLFywjZ0qqBxcrYj4UmkLFto5RiRAg==
+  Key quote: "Pakistan then also had the advantage of WLRs, although of an earlier version -- AN-TPQ/36, which it had acquired in the early 1980s virtually for free in military doles from the US."
+
+- Air Defence: Pakistani forces in the Kargil heights used shoulder-fired Stinger infrared-homing surface-to-air missiles, which acquired Indian jet engine heat signatures in the cold high-altitude air and constrained Indian close air support and aerial fire observation.
+  Source: Air Power and National Security, Manohar Parrikar Institute for Defence Studies and Analyses (MP-IDSA), 2012, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpSXK0D4bl806mg-JzqxBGzD_ytNGAzjoJ21THka9_BS3AGFQ4xVn8x62b0AfS5HI70KfqzC1oGv_ibDoYwibGnQmRYvkA5YytrYyQ16WUNS9wsE99v7aRPoHWAD7yWmNu8AEk2jNDeiXmlfCzvk77qCNFdMNcmFLwoknyJ5C3Bfx2
+  Key quote: "During the 1999 Kargil War, for example, the shoulder-fired Stinger missile used by the Pakistani forces proved lethal as its heat-seeking warhead could more easily home onto the heat of a jet engine in the very cold ambient atmosphere."
+
+
+5. Israel–Iran missile exchanges, April 2024, October 2024 and June 2025
+
+Israel and supporting US forces
+
+- Strike Aircraft and Drones: In Operation Days of Repentance on 26 October 2024, Israel conducted three strike waves reported as involving around 100 aircraft, including F-15 and F-16 fighters and drones (with speculation regarding F-35I participation), striking Russian-supplied Iranian S-300 air-defence systems and radars. In Operation Rising Lion in June 2025, Reported (claimed by Israel Defense Forces): Israeli Air Force aircraft struck Iranian surface-to-surface missile depots, missile launchers, missile production facilities and air-defence systems.
+  Source: Operation Days of Repentance: The Impact of Israel's Strikes on Iran, Royal United Services Institute (RUSI), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOZwGLVla6VEs95nMOukvkbqlMeMRFSRy3Pm95ClGvtsrgC8V2HTwYLMfvqs1flGrJrkGjdy7O29XyTlv4geXIRWAqxAKZe33AiJLJ6arYUhUwwx7a9Vc6QcPPcT929ok_XbRJXValDm6bfgXrYHgGXWL2pZdpTxUcwLlw5QOABDjk-_PFs2_fpcgUl9M1In3tbavW0Bo7BWZW
+  Key quote: "The Israelis have briefed that there were three waves of strikes, apparently involving around 100 aircraft, including drones, all of which returned home safely. Footage being shown on Israeli television shows a mixture of F-15 and F-16 aircraft preparing to launch, though there is speculation that Israeli F-35I were also involved."
+
+- Counter-Launcher Air Operations (June 2025): Reported (claimed by Israel Defense Forces): During Operation Rising Lion (מבצע עם כלביא) in June 2025, Israeli Air Force strikes targeted Iranian surface-to-surface missile stockpiles, missile launchers, production capabilities and air-defence systems. Not found in official idf.il open sources: exact munition model designations used against Iranian launchers in June 2025.
+  Source: סיכומי מבצע עם כלביא, אתר צה"ל (idf.il), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz-EiP54F4hUmQnnJwJgVXa-ea-vTGBPotdr5r_PuHCq5SLGzMJjIWEUm2EPvlZxblZmUKY1KQiAxWDmdkJ6B-RikCcUWSIkVKHpYzUFy9Q38lTY7S7zikZcpHQ7dxL2aqSSrkto3A3gtE5AQJHLGY9oFhlTqNXlbSCGuSrBmeck5hrLsQfy_1rLkpoRJrB6lSFGeg44blmD_Sn1DSQZRGiih_ckCg5TWnppuK_lgOL3-rAjrvftGsaSvDG6VIfrW5VifAjZoYpAJBzqONJeBfdlRJceQ1G6bGnN5D2LTtnS62KwOpe9HvcNvBye3EUpkKY5DalRcaxFTPHru2oZhqI9f91SMn9jSyJtJjsrhMUPePSAinieUYWhqMmBwD2eNV9AFaW2zLkG33R8qjzmSjsmDSP3dqbD0RETIub_d9MZPaTte--A3kj1GqjiIQMNRzim708fia_GGvaKPaeeN5r8qFPOih3Wnpla_nVGT6E5mrOWzQyjnl9JTX_7J1nx0PBoVU3ocHjCKkF7jO6mj29-s4S9-15B7Y7wrJwf0CJQOMhIsDARGc0VF4YHlm63VRClU=
+  Key quote: "חיל האוויר יצא להתקפה נגד מצבורי טילי קרקע-קרקע, משגרי טילים, יכולות ייצור וכן מערכות שנועדו לפגוע בכלי הטיס שלנו."
+
+- Missiles (Stand-Off Air-Launched): Reported: In Israel's April 2024 retaliatory strike in Iran's Isfahan region, debris recovered in Iraq indicated that Israeli aircraft operating outside Iranian airspace may have fired a Blue Sparrow or similar long-range air-launched ballistic missile against the radar of an Iranian S-300 air-defence system near Natanz.
+  Source: Israel Made Missiles To Simulate Iran's Arsenal, Then Fired Them At Tehran, Forbes, 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPMWC8Y5npIsCGDk7SSJMcngN8ixlzcU92110R78U2tPohNq7rpLqM5Jjstqp_FEGXFQ_De21S3ksSbaTqUXTRVnidbugrG-1y4X1-2zn3hf3wodVj5--b8oBYzbxn_i4tv8GpZCOMc6oELN5_ymhNK5aWrQ56ICCMhsMPOX0A1tIOjCKW-fKYpJkEuh-QfGxog4npGLtigRhNY_1XaeNjfSsnwK4kVXFZ8HH3AaVvbrU=
+  Key quote: "Debris uncovered in neighboring Iraq indicates that Israel may have used a Blue Sparrow, or a similar missile, to target the radar of one of Iran's Russian-built S-300 air defense missile systems based near the Natanz enrichment facility. With an estimated 1,250-mile range, Israeli aircraft likely launched the missile while remaining outside Iranian airspace."
+
+- Air Defence (Interceptors): Israel's layered missile defence comprised Iron Dome (short-range rockets and missiles up to 120 km), David's Sling (cruise missiles and medium-range missiles up to 250–300 km), Arrow 2 (endo-atmospheric ballistic missiles up to 1,500 km), Arrow 3 (exo-atmospheric ballistic missiles up to 3,000 km) and a US Army THAAD battery deployed in Israel after the October 2024 attack (intercepting short- and medium-range ballistic missiles at altitudes up to 150 km). Supporting US Navy Arleigh Burke-class destroyers also engaged Iranian salvos: USS Arleigh Burke and USS Carney supported CENTCOM forces in destroying more than 80 one-way attack UAVs and at least six ballistic missiles in April 2024, while USS Cole and USS Bulkeley fired a dozen SM-3 interceptors against Iranian ballistic missiles on 1 October 2024.
+  Source: The Israel–Iran War: Air Defense Performance, Institute for National Security Studies (INSS), 2025, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqdRnJCBbSzbedaqDprcD2CeQZmuURi0R5FuP6KptL3YoMsohVQcOC81eHfupTG2RvIRq1KwzCa67z1S817g_Q_HqjHUI0gxcv-RvzSkh8iFcTtSp4NemdEhrIRlw6ZnqOc_ZTOe1o27rxsEiCtThyp2lKeunXAfjaCJKPzhvTJBkPdbp1cNQ=
+  Key quote: "Israel's air defense umbrella includes: Iron Dome, which intercepts short-range rockets and missiles (up to 120 km) by detonating a warhead near the target. David's Sling, which intercepts cruise missiles and medium-range rockets and missiles (250–300 km) through direct hits. Arrow 2, which intercepts long-range ballistic missiles (1,500 km) within the atmosphere. Arrow 3, a two-stage interceptor with a maneuverable kill vehicle using vector propulsion, which intercepts long-range ballistic missiles (up to 3,000 km) outside the atmosphere via direct impact. THAAD (Terminal High Altitude Area Defense), deployed in Israel, intercepts short- and medium-range ballistic missiles at altitudes of up to 150 km."
+  Additional supporting US naval sources:
+  Source: Israel, U.S., Partners Neutralize Iranian Airborne Attacks, U.S. Department of Defense (defense.gov), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8VrpUKH1WPaspImhAJS81Y53yhF8Uhh_RgvlJW8YvPs9v2QN7ms6RnS-pZkMUqTb--0knxLFo-3rIVsnTZT0DNDDZqkBk0-rUMkwXA8P7qzwwDbzkDWxRwWwvWxk91JSosafKa_XNS5AWOuSKkmjN25X-yvZeFeycvHTwawfgCn1B1SW0qJnbuSzTaCRG93cWpyN_pUOn7wkBZlIyei4lT_-AIp9GM3rodre48DM=
+  Key quote: "U.S. Central Command forces, supported by the U.S. Navy destroyers USS Arleigh Burke and USS Carney, destroyed more than 80 one-way attack UAVs and at least six of the ballistic missiles, said Pentagon Press Secretary Air Force Maj. Gen. Pat Ryder during a briefing yesterday."
+  Source: U.S. Assets in Mediterranean Again Helped Defend Israel Against Iranian Missiles, U.S. Department of Defense (defense.gov), 2024, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9rJ3uP73YQH9ZE-VOWeHrW49ntPfcX9v9g8gT2BqtTUnSKjLw3jMLQb2hGQCzlM7HWVd6KmRYUczyz1BVIjFMup01uhywZr-C4hC6R2eqMscIosfvL0YfIRvJ4LsE9-mu2Ha3spqCd-IGTndLEcTxIVKSmpvVMKpzp834rC6RamOtbxgNJJCtoZ57wHuGZhRS-Pv09oc3Dwb6SczK013sCjuYO9f-eiGNgQOIg026avdbFxcaRrBTtPvKojTdcJrU02A-roBfWA==
+  Key quote: "Two Arleigh Burke-class destroyers, the USS Cole and USS Bulkeley, both deployed in the Eastern Mediterranean, fired a dozen interceptors at incoming Iranian ballistic missiles as part of defending Israel."
+  Source: $3.7 Billion: Estimated Cost of Epic Fury's First 100 Hours, Center for Strategic and International Studies (CSIS), 2026, https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH39cZRmSQezftTH9nKfrxT50VTfRCtZ7uQ_KcUYznQa2RU9G8N_WPd_Lw5WcuUZ2qozzW7KMz-AW0eEgTTyG3t95Wjex3Od-1pjK24DI98hJQDCB_uAnQjxuEwwEUC22rKqdw1HwWFddCMAr8y8h7Wq8WNlP10_sDiz-5I81FrrTghYI_2psW8
+  Key quote: "In October 2024, a dozen SM-3 missiles were used to shoot down Iranian missiles."

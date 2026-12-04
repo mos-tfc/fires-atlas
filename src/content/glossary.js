@@ -507,5 +507,9 @@ export const GLOSSARY = [
   {"term":"RSIS","armies":["Singapore"],"full":"S. Rajaratnam School of International Studies","plain":"A research school at Nanyang Technological University, Singapore.","context":"Research institute."},
   {"term":"RAND","armies":[],"full":"RAND Corporation","plain":"A US research organisation; much of its defence work is paid for by the US armed forces.","context":"Research institute."},
   {"term":"GAO","armies":["United States"],"full":"Government Accountability Office","plain":"The US Congress's audit and investigation office.","context":"United States."},
-  {"term":"MP-IDSA","armies":["India"],"aliases":["IDSA"],"full":"Manohar Parrikar Institute for Defence Studies and Analyses","plain":"An Indian defence research institute funded by the Ministry of Defence.","context":"India."}
+  {"term":"MP-IDSA","armies":["India"],"aliases":["IDSA"],"full":"Manohar Parrikar Institute for Defence Studies and Analyses","plain":"An Indian defence research institute funded by the Ministry of Defence.","context":"India."},
+  {"term":"USS","armies":["United States"],"full":"United States Ship","plain":"The prefix for a commissioned US Navy ship.","context":"United States."},
+  {"term":"CENTCOM","armies":["United States"],"full":"United States Central Command","plain":"The US joint command for the Middle East, Central Asia and parts of South Asia.","context":"United States."},
+  {"term":"ISAF","armies":[],"full":"International Security Assistance Force","plain":"The NATO-led coalition force in Afghanistan from 2001 to 2014.","context":"General."},
+  {"term":"IRAM","armies":[],"aliases":["IRAMs"],"full":"Improvised Rocket-Assisted Munition","plain":"A home-made weapon: a large charge pushed by rocket motors, fired at short range from a launcher on a truck.","context":"General; used by armed groups in Iraq."}
 ];
