@@ -26,6 +26,28 @@ Nothing reaches the owner unless both gates are green (P51).
 | **Twice a year** (Jun, Dec) | Closed conflicts: check for new official lessons or inquiries; one new conflict proposed to the owner | Cartographer | New conflict only after owner approval of name and blurb |
 | **Yearly** (Dec) | Full link check of every source; re-verify clips (oEmbed) | Archivist, Armourer | |
 
+## New armies (owner, 4 Dec 2026: "slowly improve", now that the World globe shows the gaps)
+One new army a month. The owner may reorder or swap any line; Commander asks for a yes on each one before research starts.
+
+**Each new army is a full package** (median of the current armies): about 25–28 entries, 5 lessons (~30 questions), 10–15 glossary terms, 3–5 range sets, a Kill Chain, 5–7 news items, 12–15 equipment cards with short types (P48) and the army's own names (P49), videos (official channels first, P50), 3–5 exercises, and its place on the globe (Cartographer: region, dot, name side, outline).
+**Month plan:** week 1 prompt (`node tools/new_country_prompt.mjs "<Army>"`) and Antigravity run; week 2 two-way quote check and load; week 3 Cartographer, Armourer, Liaison, Instructor, Herald, gates, preview; week 4 live on the owner's word. Add the army to `ops/research/LAST_UPDATED.json` and its region group so the monthly updates include it.
+
+**Suggested order** (armies the app already links to through conflicts, shared equipment or exercises come first):
+| Month | Army | Region on the globe | Why now |
+|---|---|---|---|
+| Dec 2026 | **Finland** | Europe | Research done and checked (70/73 quotes); K9 and M270 user; large reserve artillery |
+| Jan 2027 | **Poland** | Europe | Krab (used by Ukraine), K9PL and Chunmoo (links to South Korea), HIMARS; Europe's largest artillery build-up |
+| Feb 2027 | **Pakistan** | South Asia | Side in Sindoor and Kargil; balances India on the globe |
+| Mar 2027 | **Israel** | Middle East (new region) | Side in three conflicts; maker of systems used by Thailand, Singapore and India (PULS, ATMOS, Harop) |
+| Apr 2027 | **Germany** | Europe | Seven systems in the app are German or German-used (Boxer RCH 155, Skyranger, PzH 2000) |
+| May 2027 | **United Kingdom** | Europe | ARTHUR and Archer users; Five Power Defence links to Malaysia, Singapore and Australia |
+| Jun 2027 | **Taiwan** | Northeast Asia | HIMARS and coastal fires; China link |
+| Jul 2027 | **Philippines** | Southeast Asia | ATMOS, BrahMos; exercises with the US, Japan and Australia |
+| Aug 2027 | **Turkey** | Europe / Middle East | Maker of rockets used by Indonesia and Azerbaijan (TRG series, KHAN) |
+| Sep 2027 | **France** | Europe | CAESAR maker; used by Ukraine, Indonesia and Thailand |
+Later candidates for the owner: Iran, Azerbaijan and Armenia (sides in conflicts already in the app), Brazil (ASTROS, used by Malaysia and Indonesia), South Africa (G5, used by Malaysia), Vietnam.
+Same standard for every army: official sources first in its own language, one side's claims marked, P36 for its lessons.
+
 ## Dated plan
 | Week of | Research to start | Owner | Waits on owner? |
 |---|---|---|---|
@@ -36,9 +58,13 @@ Nothing reaches the owner unless both gates are green (P51).
 | **21 Dec** | Gap fill: **Indonesia** (27); settle Malaysia CM200 name | Recce, Armourer | Preview |
 | **28 Dec** | **December regional updates** (4 regions) + **December Key Insights** + **ongoing conflicts refresh** (Russia–Ukraine, Israel–Hezbollah) + takeaways revised | Recce, Cartographer, Commander | Preview |
 | **4 Jan 2027** | Quarterly level-up check; yearly link and clip check | Recce, Archivist, Armourer | Preview |
+| 4 Jan 2027 | **New army: Poland** — prompt and Antigravity run (after the owner confirms the order) | Recce, Cartographer | **Yes, confirm the order** |
 | **11 Jan 2027** | Ask the owner: **Loitering Munitions lessons** approach (deferred 3 Dec; do not retry the stopped content as it was) and next new army or conflict | Commander | **Yes, a decision** |
-| **25 Jan 2027** | January regional updates + Key Insights + ongoing conflicts refresh | Recce, Cartographer | Preview |
+| **25 Jan 2027** | January regional updates + Key Insights + ongoing conflicts refresh; Poland preview | Recce, Cartographer | Preview |
+| **1 Feb 2027** | New army: **Pakistan** | Recce, Cartographer | Preview |
+| **1 Mar 2027** | New army: **Israel** (new Middle East region on the globe) | Recce, Cartographer | Preview |
 | **14 Feb 2027** | Remind the owner the GitHub push token expires about 21 Feb 2027 | Commander | **Yes** |
 
 ## Log (Commander: one line per item, newest first)
+- 2026-12-04 · New Armies track added (one a month; Finland, then Poland, Pakistan, Israel…), owner may reorder · Done
 - 2026-12-04 · Schedule written on the owner's order · Done
