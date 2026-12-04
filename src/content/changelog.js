@@ -431,7 +431,7 @@ export const CHANGELOG = [
       { kind: 'new', date: '2026-11-19', entryId: 'usa-trn-ta-critiques', topic: 'target-acquisition', summary: 'New entry: Three critiques of training and talent management.' },
       { kind: 'new', date: '2026-11-19', entryId: 'les-ta-ukraine', topic: 'target-acquisition', summary: 'New entry: Ukraine (2022–2026): the gun has gone before the counterfire lands.' },
       { kind: 'new', date: '2026-11-19', entryId: 'les-ta-nk-2020', topic: 'target-acquisition', summary: 'New entry: Nagorno-Karabakh (2020): drones strip concealment from dug-in artillery.' },
-      { kind: 'new', date: '2026-11-19', entryId: 'les-ta-iraq-afghanistan', topic: 'target-acquisition', summary: 'New entry: Iraq and Afghanistan (2003–2021): radars for static base defence.' },
+      { kind: 'new', date: '2026-11-19', entryId: 'les-ta-iraq-afghanistan', topic: 'target-acquisition', summary: 'New entry: Iraq and Afghanistan (2001–2021): radars for static base defence.' },
       { kind: 'new', date: '2026-11-19', entryId: 'les-ta-adaptations', topic: 'target-acquisition', summary: 'New entry: How the US adapted, 2020–2026.' },
       { kind: 'new', date: '2026-11-19', entryId: 'les-ta-debates', topic: 'target-acquisition', summary: 'New entry: Four open debates, 2025–2026.' },
       { kind: 'new', date: '2026-11-19', entryId: 'les-ta-ctc-weak', topic: 'target-acquisition', summary: 'New entry: Recurring weaknesses at Warfighter Exercises and Combat Training Centers.' },

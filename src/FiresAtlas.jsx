@@ -2277,14 +2277,17 @@ function ConflictFilter() {
       </div>
       {list.map((cf) => {
             const es = conflictEntries(cf);
-            // General lessons (US-filed, force Multiple) are not a US army's own: no flag for them.
-            const armies = uniq(es.filter((e) => !(e.country === 'United States' && e.force === 'Multiple')).map((e) => e.country)).sort(byCountry);
+            // The sides that fought (parties), named, with a flag where the app has one (owner, 4 Dec 2026): flags no longer
+            // come from whose entries mention the conflict, which made lesson-drawing armies look like participants.
+            const sides = asList(cf.parties);
             return (
               <button key={cf.id} type="button" onClick={() => go('conflict', cf.id)} className={`w-full text-left rounded-xl border p-3 sm:p-4 ${t.card}`}>
                 <div className="font-bold text-base sm:text-lg leading-snug">{cf.name}</div>
                 <div className={`mt-0.5 text-xs ${t.muted}`}>{cf.when} · {es.length} {es.length === 1 ? 'entry' : 'entries'}</div>
                 <div className={`mt-1 text-sm ${t.muted}`}>{cf.blurb}</div>
-                <div className="mt-2 flex flex-wrap items-center gap-1.5">{armies.map((a) => <CountryFlag key={a} country={a} size={12} />)}</div>
+                <div className={`mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold ${t.muted}`}>
+                  {sides.map((a) => <span key={a} className="inline-flex items-center gap-1"><CountryFlag country={a} size={11} />{a}</span>)}
+                </div>
               </button>
             );
           })}

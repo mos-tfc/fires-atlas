@@ -406,6 +406,14 @@ for (const [n, list] of Object.entries(D.VIDEO_LINKS)) for (const c of asList(li
   if (/placeholder="(Your name|Email)/.test(fb) && /personal information/i.test(fb)) fail('Contradiction (P54): Feedback asks for name or email but tells people not to include personal information - Herald');
 }
 
+// P54: every app army with its own entry on a conflict is either a side that fought (parties) or a named observer
+// that drew published lessons (observers), so the card, the Army filter and the entries agree (owner, 4 Dec 2026).
+for (const cf of D.CONFLICTS) for (const id of asList(cf.entries)) {
+  const e = D.APP_DATA.find((x) => x.id === id); if (!e || (e.country === 'United States' && e.force === 'Multiple')) continue;
+  if (!asList(cf.parties).includes(e.country) && !asList(cf.observers).includes(e.country))
+    fail(`Conflict ${cf.id}: entry ${id} is ${e.country}'s, but ${e.country} is neither in parties nor observers (P54) - Cartographer`);
+}
+
 // P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,
 // and the newest commit on the branch should not be later than the newest dated update (Herald adds it; Commander tracks).
 {

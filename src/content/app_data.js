@@ -2426,7 +2426,7 @@ export const APP_DATA = [
     force: 'Multiple',
     echelon: ['All'],
     type: 'Lesson',
-    title: 'Iraq and Afghanistan (2003–2021): Radars for Static Base Defence',
+    title: 'Iraq and Afghanistan (2001–2021): Radars for Static Base Defence',
     what: [
       'The stabilisation campaigns drove rapid materiel innovation against static indirect fire and sniper ambushes.',
       'The EQ-36 (later AN/TPQ-53) was urgently fielded to Iraq and Afghanistan in October 2010.',
