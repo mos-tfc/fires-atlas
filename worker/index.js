@@ -72,8 +72,9 @@ async function feedback(request, env) {
   // Newest first when listed: keys sort by (far future - now).
   const key = 'fb:' + String(9e15 - Date.now()).padStart(16, '0') + ':' + Math.random().toString(36).slice(2, 8);
   // Kept for two years, then deleted automatically (owner, 4 Dec 2026, P55); the author can delete sooner.
-  record.expires = Math.floor(Date.now() / 1000) + KEEP_SECONDS;
-  await env.FEEDBACK.put(key, JSON.stringify(record), { expiration: record.expires });
+  // Kind words stay until the author deletes them (owner, 4 Dec 2026).
+  if (record.kind !== 'Kind Words') record.expires = Math.floor(Date.now() / 1000) + KEEP_SECONDS;
+  await env.FEEDBACK.put(key, JSON.stringify(record), record.expires ? { expiration: record.expires } : {});
   return new Response(JSON.stringify({ ok: true }), { status: 201, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
 }
 
@@ -104,7 +105,7 @@ async function adminFeedback(request, env) {
   if (request.method === 'POST' && (url.searchParams.get('show') || url.searchParams.get('hide'))) {
     const k = url.searchParams.get('show') || url.searchParams.get('hide');
     const v = k.startsWith('fb:') ? await env.FEEDBACK.get(k, 'json') : null;
-    if (v && v.kind === 'Kind Words') { v.shown = !!url.searchParams.get('show'); await env.FEEDBACK.put(k, JSON.stringify(v), v.expires ? { expiration: v.expires } : {}); }
+    if (v && v.kind === 'Kind Words') { v.shown = !!url.searchParams.get('show'); delete v.expires; await env.FEEDBACK.put(k, JSON.stringify(v)); } // kind words keep no expiry
     return Response.redirect(url.origin + '/admin/feedback', 303);
   }
   if (request.method === 'POST' && url.searchParams.get('delete')) {

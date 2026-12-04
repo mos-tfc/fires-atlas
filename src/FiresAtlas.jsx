@@ -4072,14 +4072,8 @@ function PrivacyView() {
         <p>Your message, and only if you give them, your name, your email and a rating. We use your name only to credit kind words we show in the app, and your email only to reply or, if you tick the box, to send updates. Your email is never shown. We do not keep your IP address or browser details.</p>
         <p>Every update email has a way to stop them.</p>
       </S>
-      <S h="Visits">
-        <p>We count visits as totals only: each browser once a day. A mark in your browser stops double counting; nothing that identifies you is sent.</p>
-      </S>
       <S h="Services We Use">
         <p>The site and feedback are hosted by Cloudflare, whose servers may be outside Singapore. Questions typed into Ask are sent to Google's Gemini service to write the answer. Videos play from YouTube and equipment photos load from Wikipedia when you open them; those services have their own privacy terms.</p>
-      </S>
-      <S h="How Long We Keep It">
-        <p>Feedback, with any name and email, is deleted automatically after two years, and sooner if you ask.</p>
       </S>
       <S h="Your Requests">
         <p>To see, correct or delete your details, or to stop update emails, send Feedback and choose Privacy Request. Give the name or email you used so we can find it.</p>
@@ -4171,9 +4165,11 @@ function FeedbackView({ where }) {
               <span>Send me an email when Fires Atlas has new updates</span>
             </label>
           )}
-          <div className={`text-xs ${t.faint}`}>
-            {kind === 'Kind Words' ? 'Kind words may appear in the app with your name. ' : ''}We use your name only to credit kind words we show, and your email only to reply or, if you tick the box, to send updates (each with a way to stop them). Your email is never shown. To see, correct or delete your details, choose Privacy Request. <button type="button" className={`underline ${t.link}`} onClick={() => go('privacy')}>Privacy</button>
-          </div>
+          {kind === 'Kind Words' && (
+            <div className={`text-xs ${t.faint}`}>
+              Kind words may appear in the app with your name. We use your name only to credit kind words we show, and your email only to reply or, if you tick the box, to send updates (each with a way to stop them). Your email is never shown. To see, correct or delete your details, choose Privacy Request. <button type="button" className={`underline ${t.link}`} onClick={() => go('privacy')}>Privacy</button>
+            </div>
+          )}
           {SpeechRec() && <div className={`text-xs ${t.faint}`}>{VOICE_NOTE}</div>}
           <Btn disabled={text.trim().length < 3} onClick={submit}><Send size={18} /> {kind === 'Kind Words' ? 'Send Kind Words' : 'Submit Feedback'}</Btn>
         </div>
