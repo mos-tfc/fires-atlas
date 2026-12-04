@@ -3128,10 +3128,18 @@ function wikiLookup(title) {
 // Systems that share another system's clips (same equipment under another name), so no equipment shows more than two.
 const VIDEO_SAME = { 'M777': 'M777A2', 'K9A2': 'K9 Thunder', 'K9PL / K9': 'K9 Thunder', 'XM1776 (K9)': 'K9 Thunder', 'PHL-16': 'PHL-191 / PHL-16' };
 const reviewMode = () => { try { return /[?&]review\b/.test(window.location.search); } catch (e) { return false; } };
-const videosFor = (n) => asList(VIDEO_LINKS[n] || VIDEO_LINKS[VIDEO_SAME[n]]).filter((c) => c.ok || reviewMode());
+// A clip may carry army: the army whose own version it shows (owner, 4 Dec 2026). Asked for an army, its clips come first,
+// then clips with no army; another army's own clips come last.
+const videosFor = (n, army) => {
+  const list = asList(VIDEO_LINKS[n] || VIDEO_LINKS[VIDEO_SAME[n]]).filter((c) => c.ok || reviewMode());
+  if (!army) return list.filter((c) => !c.army).concat(list.filter((c) => c.army));
+  const rank = (c) => (c.army === army ? 0 : !c.army ? 1 : 2);
+  return list.slice().sort((x, y) => rank(x) - rank(y));
+};
+const armyName = (n, army) => { const sp = EQUIPMENT_SPECS[n]; return (army && sp && sp.names && sp.names[army]) || n; };
 
 // One clip: a still image until tapped, so nothing loads from YouTube (data, cookies) unless the learner asks.
-function VideoClip({ c }) {
+function VideoClip({ c, army }) {
   const { t } = useApp();
   const [play, setPlay] = useState(false);
   const watchUrl = 'https://www.youtube.com/watch?v=' + c.v + (c.s ? '&t=' + c.s + 's' : '');
@@ -3160,7 +3168,7 @@ function VideoClip({ c }) {
       </div>
       <div className="p-3 text-sm space-y-1">
         {(!c.ok || c.warn) && <div className="flex flex-wrap gap-1.5">
-          {!c.ok && <Tag tone="info">Pending review</Tag>}
+          {!c.ok && <Tag tone="info">Pending Review</Tag>}
           {c.warn && <Tag tone="bad">Combat footage</Tag>}
         </div>}
         <div className="font-semibold leading-snug">{c.en || c.t}</div>
@@ -3254,7 +3262,7 @@ function VideoLibrary() {
   const all = [];
   Object.keys(VIDEO_LINKS).sort((a, b) => a.localeCompare(b)).forEach((n) => {
     const m = VIDEO_META[n] || { c: ['Others'], k: '', o: '' };
-    const clips = videosFor(n); if (clips.length) all.push({ n, c: clips[0], m, count: clips.length }); // one tile per system; its card shows every clip
+    const clips = videosFor(n, country && country !== 'Others' ? country : null); if (clips.length) all.push({ n, c: clips[0], m, count: clips.length }); // one tile per system; with a Country picked, that army's own clip leads
   });
   // A clip filed under two systems (e.g. a gun and its resupply vehicle) is shown once.
 
@@ -3282,7 +3290,7 @@ function VideoLibrary() {
       {list.length === 0 ? <Empty>No video matches. Clear a filter or try another word.</Empty> : (
         <div className="grid grid-cols-2 gap-2 sm:gap-3">
           {list.map(({ n, c, m, count }) => (
-            <button key={n + c.v} type="button" onClick={() => go('kit', { n, q: kitQuery(n), tab: 'watch' })}
+            <button key={n + c.v} type="button" onClick={() => go('kit', { n, q: kitQuery(n), tab: 'watch', army: country && country !== 'Others' ? country : undefined })}
               className={`text-left rounded-xl border overflow-hidden min-w-0 ${t.border} ${t.card}`}>
               <div className="relative w-full bg-black" style={{ aspectRatio: '16 / 9' }}>
                 {c.warn ? (
@@ -3298,7 +3306,7 @@ function VideoLibrary() {
                 {count > 1 && <span className="absolute bottom-1.5 right-1.5 rounded bg-black/80 text-white text-xs font-semibold px-1.5 py-0.5">{count} videos</span>}
               </div>
               <div className="p-2.5 sm:p-3">
-                <div className="font-bold text-sm sm:text-base leading-snug break-words">{n}</div>
+                <div className="font-bold text-sm sm:text-base leading-snug break-words">{armyName(n, country)}</div>
                 <div className="text-xs sm:text-sm leading-snug line-clamp-2 mt-0.5">{c.en || c.t}</div>
                 {c.lang && <div className={`text-xs mt-0.5 font-semibold ${t.muted}`}>In {c.lang}</div>}
                 <div className={`text-xs mt-1 ${t.muted} truncate`}>{c.ch}</div>
@@ -3313,14 +3321,14 @@ function VideoLibrary() {
   );
 }
 
-function KitVideos({ clips }) {
+function KitVideos({ clips, army }) {
   const { t } = useApp();
   if (!clips.length) return null;
   return (
     <div>
       <div className={`text-xs font-bold uppercase tracking-widest mb-1 ${t.muted}`}>Watch</div>
       <div className="grid grid-cols-1 gap-3">
-        {clips.map((c) => <VideoClip key={c.v} c={c} />)}
+        {clips.map((c) => <VideoClip key={c.v} c={c} army={army} />)}
       </div>
       {clips.some((c) => c.lang) && <div className={`mt-1 text-xs ${t.muted}`}>Not in English? Captions start in English where YouTube has them. Otherwise tap CC, then Settings › Subtitles › Auto-translate › English.</div>}
       <div className={`mt-1 text-xs ${t.faint}`}>Videos play from YouTube. Their content and any claims in them are the uploader’s, not this app’s.</div>
@@ -3351,7 +3359,7 @@ function KitCard({ k, onClose }) {
   const noOwn = k.army && !byArmy[k.army] && usersOf.includes(k.army) && k.army !== origin;
   const hasPhoto = wiki && typeof wiki === 'object' && wiki.img && !imgFail;
   // Videos sit beside the photo and figures on wider screens; on phones a tab switches between them.
-  const clips = videosFor(k.n);
+  const clips = videosFor(k.n, k.army);
   const [tab, setTab] = useState(k.tab === 'watch' ? 'watch' : 'info');
   const wide = typeof window !== 'undefined' && !!window.matchMedia && window.matchMedia('(min-width: 768px)').matches;
   const split = clips.length > 0 && wide;
@@ -3480,7 +3488,7 @@ function KitCard({ k, onClose }) {
           <span className={t.faint}> (opens outside the app, not checked)</span>
         </div>
       </div>}
-      {showWatch && <div ref={watchRef} className={`min-w-0 scroll-mt-20 ${split ? 'sticky top-20' : ''}`}><KitVideos clips={clips} /></div>}
+      {showWatch && <div ref={watchRef} className={`min-w-0 scroll-mt-20 ${split ? 'sticky top-20' : ''}`}><KitVideos clips={clips} army={k.army} /></div>}
       </div>
       <CardCloseFoot onClose={onClose} />
     </Card>

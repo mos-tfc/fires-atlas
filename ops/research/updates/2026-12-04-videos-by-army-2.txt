@@ -1,0 +1,292 @@
+Note on YouTube video IDs: The web search tool returns Vertex AI grounding redirect URLs (https://vertexaisearch.cloud.google.com/grounding-api-redirect/...) rather than raw youtube.com/watch?v=<11-char> URLs, and shell tools cannot be used to resolve the HTTP redirects. Per instructions never to guess a video ID, the video ID column below is marked "ID via redirect (see Sources)" for every verified video, and the exact redirect URL returned by the search tool is listed under SOURCES.
+
+SYSTEMS
+
+ANKA-S (Armed Drone) | Indonesia | ID via redirect (see Sources) | Tiba di Pontianak, Drone Anka-S Langsung Uji Coba | KOMPASTV | 2025 | News report on the arrival and flight testing of Indonesia's ANKA-S drone by TNI AU at Supadio Air Base in Pontianak | NEWS
+ANKA-S (Armed Drone) | Malaysia | ID via redirect (see Sources) | ANKA-S | The Royal Malaysian Air Force's New 'Eyes and Ears' Monitoring the South China Sea | Buletin TV3 | 2026 | National news report on the Royal Malaysian Air Force (TUDM) deploying its ANKA-S drones for South China Sea surveillance | NEWS
+ASTROS II Mk6 (Multiple Rocket Launcher) | Indonesia | ID via redirect (see Sources) | Penembakan Astros II MK 6, Menjelang Penghujung 2024 | TNI AD | 2024 | Official Indonesian Army footage of Yonarmed ASTROS II Mk6 multiple rocket launchers conducting live-fire drills | OFFICIAL
+ASTROS II Mk6 (Multiple Rocket Launcher) | Malaysia | ID via redirect (see Sources) | Latihan Tembakan Sistem Roket Lancar Berganda ASTROS II | BTDM Online | 2024 | Official Malaysian Army footage of the Rocket Artillery Brigade firing ASTROS II launchers during Eksesais Lembing Sakti at Tanjung Hantu, Lumut | OFFICIAL
+AV-UCF (Fire Control Vehicle) | Indonesia | ID via redirect (see Sources) | Profil Peluncur Roket Astros II MK6 Andalan TNI AD yang Bikin Jokowi Takjub | KOMPAS.TV | 2021 | Indonesian news report covering TNI AD's ASTROS II Mk6 battery vehicles on display, including the AV-UCF fire control radar vehicle | NEWS
+AV-UCF (Fire Control Vehicle) | Malaysia | ID via redirect (see Sources) | Malaysian Army 2021: Sophisticated Reconnaissance Systems | DefAsia | 2021 | Overview of Malaysian Army reconnaissance and radar assets including the ASTROS AV-UCF fire control radar vehicle | OTHER
+Aligator Master (Artillery Observer Vehicle) | Indonesia | ID via redirect (see Sources) | Aligator Master 4x4 - Di Indonesia Hanya Korps Marinir yang Punya Rantis Ini | Indomiliter | 2019 | Detailed walkaround and overview of the Indonesian Marine Corps (Korps Marinir TNI AL) Aligator Master 4x4 artillery command/observer vehicle used with RM-70 Vampire batteries | OTHER
+Bayraktar Kizilelma (Unmanned Combat Aircraft) | Indonesia | NOT FOUND
+CH-4 (Armed Drone) | Indonesia | ID via redirect (see Sources) | Drone CH-4 Rainbow TNI AU, Pesawat Nirawak Buatan China Cocok untuk Darat dan Laut | Kompas.com | 2024 | News report covering TNI AU's CH-4 Rainbow armed drone following military airworthiness certification and operational testing | NEWS
+ForceSHIELD / Starstreak (Short-Range Air Defence) | Indonesia | ID via redirect (see Sources) | Arhanud TNI AD Uji Coba Rudal Canggih Mistral dan Starstreak | KOMPASTV | 2020 | News coverage of TNI AD Arhanud soldiers live-firing Starstreak and Mistral air defence missiles against aerial target drones in Lumajang | NEWS
+ForceSHIELD / Starstreak (Short-Range Air Defence) | Malaysia | ID via redirect (see Sources) | Penembakan Peluru Berpandu Starstreak pada 28 Mar 2016 | Kementerian Pertahanan Malaysia | 2016 | Official Malaysian Ministry of Defence footage of Malaysian Armed Forces live-firing the Starstreak short-range air defence missile | OFFICIAL
+ITBM-600 / KHAN (Rocket and Missile Launcher) | Indonesia | ID via redirect (see Sources) | Rudal KHAN ITBM 600 bermarkas di Kaltim perkuat pertahanan Kalimantan | Antara TV | 2026 | National news agency report showing TNI AD's KHAN (ITBM-600) tactical ballistic missile launcher deployed to East Kalimantan | NEWS
+LG1 105mm (105mm Light Howitzer) | Indonesia | ID via redirect (see Sources) | Navy News - GELEGAR MERIAM HOWITZER LG I MK II 105 MM, ROKET RM-70 MLRS VAMPIRE KORPS MARINIR | TNI Angkatan Laut | 2024 | Official Indonesian Navy footage of Indonesian Marine Corps artillery crews live-firing LG1 Mk II 105mm howitzers alongside RM-70 Vampire launchers | OFFICIAL
+LG1 105mm (105mm Light Howitzer) | Malaysia | ID via redirect (see Sources) | Meriam 105mm LG1 MK III, 1 RAD (Para) Eksesais Shelldrake Para Siri 1/2021. | Azrul Photography | 2021 | Field footage of Malaysian Army 1 RAD (Para) gunners conducting live-fire drills with 105mm LG1 Mk III howitzers at Gemas | OTHER
+M109A4-BE (155mm Self-Propelled Howitzer) | Indonesia | ID via redirect (see Sources) | LATBAKJATRATNIS TA 2021, ARTILERI MEDAN (ARMED) MEMBOMBARDIR KOTA MARTAPURA | Penpussenarmed | 2021 | Official TNI AD Field Artillery Center footage of Yonarmed M109A4-BE 155mm self-propelled howitzers firing during integrated artillery exercises at Martapura | OFFICIAL
+Mistral ATLAS (Short-Range Air Defence) | Indonesia | ID via redirect (see Sources) | Komodo Mistral Atlas, Kendaraan Tempur Canggih TNI AD | Kompas.com | 2025 | News walkaround of TNI AD Arhanud's Pindad Komodo 4x4 vehicle mounted with the Mistral ATLAS twin launcher on display at Monas | NEWS
+RM-70 Vampire (122mm Rocket Launcher) | Indonesia | ID via redirect (see Sources) | Navy News - GELEGAR MERIAM HOWITZER LG I MK II 105 MM, ROKET RM-70 MLRS VAMPIRE KORPS MARINIR | TNI Angkatan Laut | 2024 | Official Indonesian Navy footage of Korps Marinir artillery units conducting live-fire salvoes with RM-70 Vampire 122mm rocket launchers | OFFICIAL
+TRG-122 (122mm Guided Rocket) | Indonesia | ID via redirect (see Sources) | Perdana! TNI AD Sukses Uji Tembak Roket Strategis TRG-122 ITBM #matalokal | Tribun Video | 2026 | News coverage of TNI AD conducting its maiden live-firing test of the TRG-122 122mm guided rocket in East Kalimantan | NEWS
+Type 90B (122mm Rocket Launcher) | Indonesia | ID via redirect (see Sources) | Navy News - TNI AL UJI KEMAMPUHAN MLRS 90B | TNI Angkatan Laut | 2025 | Official Indonesian Navy coverage of Korps Marinir conducting live-fire readiness trials with the 122mm Type 90B MLRS | OFFICIAL
+2R2M (120mm Vehicle-Mounted Mortar) | Malaysia | ID via redirect (see Sources) | Firepower Training 2017 | Malaysian Defence | 2017 | Live-fire debut of the Malaysian Army's ACV-300 Adnan equipped with the Thales 2R2M 120mm rifled mortar at Gemas | OTHER
+ACV-300 Adnan (Mortar Carrier) | Malaysia | ID via redirect (see Sources) | ACV 300 MORTAR UNIT | pucukpakudenok | 2022 | Footage of a Malaysian Army ACV-300 Adnan tracked armoured mortar carrier in service | OTHER
+AS4000 (Fire Control System) | Malaysia | NOT FOUND
+AV8 Gempita (8x8 Armoured Vehicle) | Malaysia | ID via redirect (see Sources) | Sambutan Hari Ulang Tahun Angkatan Tentera Malaysia (ATM) ke-90 | Astro Awani | 2023 | National news coverage of the 90th Malaysian Armed Forces Day parade and capability display featuring Tentera Darat's AV8 Gempita 8x8 armoured vehicles | NEWS
+Anza Mk II (Shoulder-Fired Air Defence Missile) | Malaysia | ID via redirect (see Sources) | ANZA MkII MANPADS launch Demonstrasi Keupayaan Tentera Darat | Unknown (unindexed in search result) | 2018 | Live-fire launch of a Malaysian Army Anza Mk II shoulder-fired air defence missile during a Tentera Darat capability demonstration | OTHER
+Bv206 (Tracked Carrier) | Malaysia | NOT FOUND
+Expal Talos (Mortar Fire Control System) | Malaysia | NOT FOUND
+FN-6 (Shoulder-Fired Air Defence Missile) | Malaysia | NOT FOUND
+FlyEye (Mini Drone) | Malaysia | ID via redirect (see Sources) | Army showcases use of FlyEye drones in war training in Gemas | DagangNewsVideo | 2025 | Malaysian news footage of Tentera Darat operating the FlyEye mini UAV for target tracking during Latihan Kuasa Tembakan 2025 at Gemas | NEWS
+G5 Mk III (155mm Towed Howitzer) | Malaysia | ID via redirect (see Sources) | ATM HIGHLIGHT : LATIHAN KUASA TEMBAKAN 2021, KEM SYED SIRAJUDDIN, GEMAS | Angkatan Tentera Malaysia | 2021 | Official Malaysian Armed Forces highlight of combined-arms firepower training featuring Royal Artillery Regiment 155mm G5 Mk III howitzers firing live rounds | OFFICIAL
+Ground Master 200 (Air Surveillance Radar) | Malaysia | NOT FOUND
+Igla / Djigit (Shoulder-Fired Air Defence Missile) | Malaysia | ID via redirect (see Sources) | ATM HIGHLIGHTS : PERBARISAN TEMPUR STATIK & DEMONSTRASI KEUPAYAAN SEMPENA HARI ATM KE 90 TAHUN | Angkatan Tentera Malaysia | 2023 | Official Malaysian Armed Forces footage of the 90th anniversary static parade and demonstration featuring Tentera Darat's Igla surface-to-air launcher units | OFFICIAL
+KH178 (105mm Towed Howitzer) | Malaysia | ID via redirect (see Sources) | Gempak! TDM Uji Howitzer Korea KH-178, Bakal Tambah 36 Meriam Baharu | Defense World | 2026 | Report covering the Malaysian Army's evaluation and testing of the KH178 105mm towed howitzer | OTHER
+Matrice-30 (Commercial Quadcopter) | Malaysia | NOT FOUND
+OTO Melara Mod 56 (105mm Pack Howitzer) | Malaysia | ID via redirect (see Sources) | DEMONSTRASI memindahkan Meriam 105mm Pack Howitzer melalui halangan (With Commentary) #1radpara | Malaysian Black Platoon | 2021 | Field demonstration by Malaysian Army 1 RAD (Para) troops disassembling, carrying across obstacles, and reassembling the 105mm L5 Pack Howitzer at Camp Terendak | OTHER
+Oerlikon GDF 35mm (35mm Anti-Aircraft Gun) | Malaysia | ID via redirect (see Sources) | Panah Jaguh - GAPU pamer tahap kesiagaan terulung dalam pertahanan udara negara | Air Times News Network | 2023 | Malaysian defence news footage of GAPU air defence artillery crews live-firing 35mm Oerlikon GDF twin guns during Exercise Panah Jaguh in Johor | NEWS
+Rapier Jernas (Short-Range Air Defence) | Malaysia | ID via redirect (see Sources) | JERNAS Rapier FSC Malaysia firing | @iqbal9345 | 2019 | Live-fire footage of the Malaysian Army's Rapier FSC Jernas short-range air defence missile system launching a missile | OTHER
+SS-30 (127mm Rocket) | Malaysia | ID via redirect (see Sources) | Latihan Tembakan Sistem Roket Lancar Berganda ASTROS II | BTDM Online | 2024 | Official Malaysian Army coverage of ASTROS II launchers firing SS-30 127mm rockets during Eksesais Lembing Sakti in Lumut | OFFICIAL
+SS-40 (180mm Rocket) | Malaysia | ID via redirect (see Sources) | Eks LEMBING SAKTI 2024 | BTDM Online | 2024 | Official Malaysian Army coverage of Rocket Artillery Brigade ASTROS II units conducting Complete Round Proof live-firing of SS-40 180mm rockets | OFFICIAL
+SS-80 (300mm Rocket) | Malaysia | NOT FOUND
+Technesis 81mm (81mm Mortar) | Malaysia | NOT FOUND
+URO VAMTAC (4x4 Tactical Vehicle) | Malaysia | ID via redirect (see Sources) | Demontrasi Dinamik Hari Tentera Darat ke-89 | Air Times News Network | 2022 | Malaysian defence news footage of the 89th Army Day dynamic demonstration featuring Tentera Darat URO VAMTAC 4x4 weapon-carrier vehicles | NEWS
+FAMS (Meteorological System) | Singapore | NOT FOUND
+Heron 1 (Surveillance Drone) | Singapore | ID via redirect (see Sources) | UAVs from Army and Air Force tag team at Exercise Wallaby 2022 | Ministry of Defence Singapore | 2022 | Official MINDEF Singapore footage showing the RSAF Heron 1 UAV teaming with the Singapore Army's VELOCE 15 mini-UAV during Exercise Wallaby | OFFICIAL
+Precision Land Shooter (Precision Strike Launcher) | Singapore | ID via redirect (see Sources) | This New Singapore Army Weapon Will Leave You Speechless | Singapore Tech | 2026 | Analysis and parade imagery of the Singapore Army's newly unveiled Precision Land Shooter 9-tube launcher from the 6th Singapore Division 50th-anniversary parade | OTHER
+SAFARI (Weapon-Locating Radar) | Singapore | NOT FOUND
+Truck Mounted Gun (155mm Truck-Mounted Howitzer) | Singapore | ID via redirect (see Sources) | SIGMA 155 Singapore: Inside the 3-Man Super Howitzer | DefAsia | 2026 | Overview of the Singapore Army's newly revealed Truck-Mounted Gun (SIGMA 155mm) 10x10 wheeled howitzer | OTHER
+BM-30 Smerch (300mm Rocket Launcher) | India | ID via redirect (see Sources) | Slow Motion: SMERCH Multi Barrel Rocket Launcher | Indian Army Regiment of Artillery | ADGPI-INDIAN ARMY | 2024 | Official Indian Army footage showing slow-motion live-firing of the Regiment of Artillery's BM-30 Smerch 300mm rocket launcher | OFFICIAL
+K9 Vajra-T (155mm Self-Propelled Howitzer) | India | ID via redirect (see Sources) | K9 Vajra, ALH WSI Rudra & 155mm Sharang effectively employed during Exercise Shatrunash | Sansad TV | 2022 | Indian public broadcaster footage of Indian Army K9 Vajra-T 155mm self-propelled howitzers operating and firing during Exercise Shatrunash | NEWS
+M758 ATMG (155mm Truck-Mounted Howitzer) | Thailand | ID via redirect (see Sources) | “เขี้ยวเล็บกองทัพ” ตอน ปืนใหญ่อัตตาจรล้อยาง ATMOS | TV5HD ONLINE | 2024 | Official Royal Thai Army Channel 5 feature on Thailand's Weapons Production Authority M758 ATMG 155mm truck-mounted howitzer | OFFICIAL
+D11A (Modular Rocket Launcher) | Thailand | ID via redirect (see Sources) | D11A Multiple Launch Rocket Review | thaiarmedforce | 2024 | Thai defence outlet review and footage of Thailand's DTI and Royal Thai Army D11A modular multiple rocket launcher | OTHER
+CS/AH2 (105mm Towed Howitzer) | Thailand | ID via redirect (see Sources) | CS/AH2 light howitzer 105 mm. testing | SAKODA-Saori | 2024 | Field test firing footage of the DTI and Royal Thai Army CS/AH2 105mm towed light howitzer at Khao Phu Lon range, Lopburi | OTHER
+
+
+SOURCES
+
+1. ANKA-S (Indonesia)
+   Title: Tiba di Pontianak, Drone Anka-S Langsung Uji Coba
+   Publisher: KOMPASTV (YouTube)
+   Year: 2025
+   Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoUzPjZzEVr2qCpEqyQ3F5ayf6clZWYnStCnU0kPyLgHtPNCfSSIAb64FYOEME1iP53n7QPqmyTl1EzOGIz3N0VbJl8gPTNw66j41SbXGnojkrpj-UbAeT4f0xyTw-saE=
+
+2. ANKA-S (Malaysia)
+   Title: ANKA-S | The Royal Malaysian Air Force's New 'Eyes and Ears' Monitoring the South China Sea
+   Publisher: Buletin TV3 (YouTube)
+   Year: 2026
+   Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsH3uiWQcyuSYglusInECP7b8pRAhp0B57CB3PJCBsoTZAUMI2SyjsbidfQot6GNi4xkMOj1JSSnwhsZ7PNhDPh4bQbDKtdm_gRla1jdNC9tE5b4HLDJyGxf5kyvKYqoE=
+
+3. ASTROS II Mk6 (Indonesia)
+   Title: Penembakan Astros II MK 6, Menjelang Penghujung 2024
+   Publisher: TNI AD (YouTube)
+   Year: 2024
+   Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbpn06qnl06Hv8UTXegrTLHZFaOnhZacapWlIzMzZcub51CHeIpyeEN2fm0THDj32Nf8jsLxgvTVFAyCSZuY_c96YJtZNEMJ_gcQbCcIcJqHw0D3dE3d9V2vciPocRFcee
+
+4. ASTROS II Mk6 (Malaysia)
+   Title: Latihan Tembakan Sistem Roket Lancar Berganda ASTROS II
+   Publisher: BTDM Online (YouTube)
+   Year: 2024
+   Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwOyWXDxP6-YBXr1DWist4o7v1Jmv2C-AHXlh0e3obiZGpKvVZKLWcO_5xBMTwP8l8vcQbJuOkniLgyRwHsTc19MH7iEYF0HAA1Q-Za6iSQL8BCGVw8X21cGjuqYD4DU11
+
+5. AV-UCF (Indonesia)
+   Title: Profil Peluncur Roket Astros II MK6 Andalan TNI AD yang Bikin Jokowi Takjub
+   Publisher: KOMPAS.TV (YouTube)
+   Year: 2021
+   Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGDcAL3pg3CgUZfshlgFXNi2T61Y-h1E6wsgNZQhkbdGsoG57poUvTL-SVuIah_Ucrju6Tg6IcZSY22Y8pAsdsLpLO43-f7pFcfzhUJyeTmdmKgCedBdWpIfiP6V_1lR8q
+
+6. AV-UCF (Malaysia)
+   Title: Malaysian Army 2021: Sophisticated Reconnaissance Systems
+   Publisher: DefAsia (YouTube)
+   Year: 2021
+   Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvI5mnGMUGJQe6CFPQn6r8wOSgfMifzz2q5etxgeOeaPWEWC2mhSxLuCyJ1Tm0K1ftr4CLV-0rAK0zXRUI2QbRHmrvZ5tO5JwrjJ8Ra1i4Yqis9nzwXmFpd7V-2Oy4l2tQ
+
+7. Aligator Master (Indonesia)
+   Title: Aligator Master 4x4 - Di Indonesia Hanya Korps Marinir yang Punya Rantis Ini
+   Publisher: Indomiliter (YouTube)
+   Year: 2019
+   Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmjepDgDcX-xJJQYdRJdAzkX-n-CflnfCLFMgXzTmgE7OLfXZFwSo6G1jAtgKasPrTx2VqHzMkoV63UruJycq1T9-CmVQaoX6mv5pB_lqspWVaMCUhRN2d0Z6SW79FEzEC
+
+8. CH-4 (Indonesia)
+   Title: Drone CH-4 Rainbow TNI AU, Pesawat Nirawak Buatan China Cocok untuk Darat dan Laut
+   Publisher: Kompas.com (YouTube)
+   Year: 2024
+   Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfIyTjMuB5z2l4HMOEQmp3j4tocXGYWCc41lQ_WUZBltx-HfcqXHAyCbUhYJvgtBXg6CqTOUu8NjhiELLbE4abHJUGMMuzmhlXy1Z4nZw8Eu3574WLpe10s4hCzJnqayLC
+
+9. ForceSHIELD / Starstreak (Indonesia)
+   Title: Arhanud TNI AD Uji Coba Rudal Canggih Mistral dan Starstreak
+   Publisher: KOMPASTV (YouTube)
+   Year: 2020
+   Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZA8eQw19Yh632bqSluHYBJGg_K9C4eTkfS1StP-iZ2HFo_iAmLx27z0q0vzv5hwptSKq2T4cwknbN5i4Pis8_49vh5rLqvViZhsHBkf5QB26Fsm4r6-uYxaR9L9P0tZET
+
+10. ForceSHIELD / Starstreak (Malaysia)
+    Title: Penembakan Peluru Berpandu Starstreak pada 28 Mar 2016
+    Publisher: Kementerian Pertahanan Malaysia (YouTube)
+    Year: 2016
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuwRM8SXihZfVGINRsUfT2nj7IMhuknJRF-G1z_o5ue8X9LpEeYFlHwX1ums18Kk81tjurrQn-5yEABMG-rOqDbZCQ9CqOeoh7gjUrmpCB2FnxYOekWJkN6kpFm4gQBD-r
+
+11. ITBM-600 / KHAN (Indonesia)
+    Title: Rudal KHAN ITBM 600 bermarkas di Kaltim perkuat pertahanan Kalimantan
+    Publisher: Antara TV (YouTube)
+    Year: 2026
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWU2ZxBjdMcmHVxwR9kyRNSfq2c03IF4OQrFWVpD5BEJ3oFFe_sDi0U_chaU9TLYC5TV51W74WkRAWU6nBhKSPOJrRBLy8Jt87BDEAtrUQmYPbBeNV8cDDcIZlvj4QPAjF
+
+12. LG1 105mm & RM-70 Vampire (Indonesia)
+    Title: Navy News - GELEGAR MERIAM HOWITZER LG I MK II 105 MM, ROKET RM-70 MLRS VAMPIRE KORPS MARINIR
+    Publisher: TNI Angkatan Laut (YouTube)
+    Year: 2024
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHctLwRmbeS7VoaE7e3iH90SsLReKXYUbEEDB2oMr3xRVbdqeVgWzIWM0icFHLVg233mclR-JkDqpHyGbU5KELtZGR8AKl0KJRP994zIzhCp4nekPJLAwS8VxJ96hqFBgmZ
+
+13. LG1 105mm (Malaysia)
+    Title: Meriam 105mm LG1 MK III, 1 RAD (Para) Eksesais Shelldrake Para Siri 1/2021.
+    Publisher: Azrul Photography (YouTube)
+    Year: 2021
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErjg3vQMi9ZvHFnomVAeH-IPtJx9mwLxA7qSXT5ZnxLM05f4ZJebuQ1xAEdjjgw6TtRsiNNErBSYuxa_iUsjYEQuALgS_CIP75maOYfyGhbzXd_9n3vVU2bZjRUCHJrep1
+
+14. M109A4-BE (Indonesia)
+    Title: LATBAKJATRATNIS TA 2021, ARTILERI MEDAN (ARMED) MEMBOMBARDIR KOTA MARTAPURA
+    Publisher: Penpussenarmed (YouTube)
+    Year: 2021
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLlpttXL6PU17RvebMe6h0DaB3yh0FEADRuGj_GxL4r6hhdmdKrZMz5NFi1eOzQptcmDA0JSosHVB89pFn2cHNs4gbgYITF-Gy6-0IOTwgKRT0N1xlvolSJc5MLTLs0XUd
+
+15. Mistral ATLAS (Indonesia)
+    Title: Komodo Mistral Atlas, Kendaraan Tempur Canggih TNI AD
+    Publisher: Kompas.com (YouTube)
+    Year: 2025
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9U1iIsf3jpqc_cUyx77K20W9raF-a79eRJ-qSnI_5Hd0PuKwcYCRxS7jQ4Fzjw2Wd_g0m7O4CfeMxk4izO1Yp682giISboVeMLZk6TMYkaEWaMsus4jTtFLm_rMs49a7p
+
+16. TRG-122 (Indonesia)
+    Title: Perdana! TNI AD Sukses Uji Tembak Roket Strategis TRG-122 ITBM #matalokal
+    Publisher: Tribun Video (YouTube)
+    Year: 2026
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8K3er4BJDMv5tY2LhWTSoohyHglEdxwq7SgPG2WblPpQtNS0qT8t4mxvSwVBA8HlY4nBbLN8qFlhbX3HII6CnguT9-SJYI0dk8NqmNkWW67LFW0vjn9Lrtl86hmI3
+
+17. Type 90B (Indonesia)
+    Title: Navy News - TNI AL UJI KEMAMPUHAN MLRS 90B
+    Publisher: TNI Angkatan Laut (YouTube)
+    Year: 2025
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR3F_e9x6S4ufnLlTlRa1uvI7uXaMyCtL6ctokfUpm5_ddrOZ_4nyAp9a7EGg2kqi3pB9ItRR_pSvf9LWt5gVssaZOD95OL7ER9TRRa5GF7kj250-e3m8gf1LDN649NS0=
+
+18. 2R2M (Malaysia)
+    Title: Firepower Training 2017
+    Publisher: Malaysian Defence (YouTube)
+    Year: 2017
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENhfQlc4NDbvMSCdPTihpQabp94CGSB7XG2u9lxDhTIsOu2KjaSt0ftVCF0DdNWglLcNJneEJN2aNbCK56UdZjrwizHHlSjLMKH0wr5OBhP2FPJJ6695wssQHAauZyyJqF
+
+19. ACV-300 Adnan (Malaysia)
+    Title: ACV 300 MORTAR UNIT
+    Publisher: pucukpakudenok (YouTube)
+    Year: 2022
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFphmgF2eu8PI9tVBaVWTbhPoHJrZZifhroO7oBwKi38BQ8hBLCaZttllhzSvtA3e8InKp4RhnTSbqLXenxfsUroF2aEcIPfdcgtDXsQVCX6XDosBCRuiREonaZhrLRuJtX
+
+20. AV8 Gempita (Malaysia)
+    Title: Sambutan Hari Ulang Tahun Angkatan Tentera Malaysia (ATM) ke-90
+    Publisher: Astro Awani (YouTube)
+    Year: 2023
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGulzUMHZfKZQaQtJgv3tc-7j9GB2_txlUymI10tUlQy6ASy1OifRHiJml3r_VYcPzPowqRHTodRiw-ipjBAQw_TBN25Hvpj3c7q4DjHaaxGlphGNWxaDJAl05DDPfBe1k=
+
+21. Anza Mk II (Malaysia)
+    Title: ANZA MkII MANPADS launch Demonstrasi Keupayaan Tentera Darat
+    Publisher: Unknown / independent uploader (YouTube)
+    Year: 2018
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjyZlIOPl6u2xqSVfh4WB5phGYGsII4ALEfaLft8ZV-Hniu2y3SacfEzXD6Ke9vq3rwPxOrQ5R2arF8eEVNyrXvbnr4BckO1JyPwu3_wRECbrLCWaRg-f-R8QaeeY_zWY=
+
+22. FlyEye (Malaysia)
+    Title: Army showcases use of FlyEye drones in war training in Gemas
+    Publisher: DagangNewsVideo (YouTube)
+    Year: 2025
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJAqxBMWo2le3XyMn1oTej4QR5Tgbr4Qcz8lfTQuIAPDC3PsbiieNUdCYpm2OyL4wQRETfJS-FegFe-OEogvxmr1RZWWtlUux2TYZUpaSkLl_OLLpdT4dliLoinbxX6hw=
+
+23. G5 Mk III (Malaysia)
+    Title: ATM HIGHLIGHT : LATIHAN KUASA TEMBAKAN 2021, KEM SYED SIRAJUDDIN, GEMAS
+    Publisher: Angkatan Tentera Malaysia (YouTube)
+    Year: 2021
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHymQigu9xaEOyRSw85kBdvEztJz-UnKHtXcc5OCsTcDk1ubrbsvDYwYHa4_OCHY5xsSyPzLkURjBtV4bn8CLxaFHztsD5D9hX_vA7TToETwlrlz6s6In8hRr4Pu6xXehM=
+
+24. Igla / Djigit (Malaysia)
+    Title: ATM HIGHLIGHTS : PERBARISAN TEMPUR STATIK & DEMONSTRASI KEUPAYAAN SEMPENA HARI ATM KE 90 TAHUN
+    Publisher: Angkatan Tentera Malaysia (YouTube)
+    Year: 2023
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUepeX_x-0hco6BzGbI-NU3YeQONV4raJrPenqNKtt6odfnpYmghRJfPiMPgmXcM274z8PjjsqbvuSeDXNKhSUlHkqltKcHzvQ2gyPccbCaibxyVZ_lf6a4jsZQRa-4yU2
+
+25. KH178 (Malaysia)
+    Title: Gempak! TDM Uji Howitzer Korea KH-178, Bakal Tambah 36 Meriam Baharu
+    Publisher: Defense World (YouTube)
+    Year: 2026
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESUWCLYd9B5DarIiOaPmNM2J1suTKgmLVEPSHAE_0-uXGiRrosd5JnUc_vhbfPs_nL2YfX411tJv1mKFehNQcdJfWWL4o4Q5zhW3cYA5BAzvmJ_7gqD9FZOZXva_dZ9UBw
+
+26. OTO Melara Mod 56 (Malaysia)
+    Title: DEMONSTRASI memindahkan Meriam 105mm Pack Howitzer melalui halangan (With Commentary) #1radpara
+    Publisher: Malaysian Black Platoon (YouTube)
+    Year: 2021
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlo7XC3y2_SwjsrwBO2wMIZ99jkg3Px7RLKEZVF0zo2v5pMm3Q_ekY1EXNYuWG-MlXYOcDlfVPFD5vHgqI0lwLFuF11m6oNSznvp-ZgExvQayHkC9uMgP-WwpUGHncSn2k
+
+27. Oerlikon GDF 35mm (Malaysia)
+    Title: Panah Jaguh - GAPU pamer tahap kesiagaan terulung dalam pertahanan udara negara
+    Publisher: Air Times News Network (YouTube)
+    Year: 2023
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsQGp02FBrR-8TceBZUltrxT_lWNDCQFFGAOUtcdwg3Dk5DifVMapnqVTdhRdFzgD04fCbxoPfIjsOtopP0kqQOQdO8N_UpJLibrmeBV701-gNsnp1CW67npj7-ZOyiEU0
+
+28. Rapier Jernas (Malaysia)
+    Title: JERNAS Rapier FSC Malaysia firing
+    Publisher: @iqbal9345 (YouTube)
+    Year: 2019
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzAC77MqTmpd_fgNfBgqNCa1w2id8ehddUDo93QBZPR6Uo7YxVSM2VF2oWqWY7ptSHB55sa0WVkvxOYCKVFRU1oOKd-Gbv79wHqlGG-Wvcj4krId0NQGojSH_dg4DnsIym
+
+29. SS-30 (Malaysia)
+    Title: Latihan Tembakan Sistem Roket Lancar Berganda ASTROS II
+    Publisher: BTDM Online (YouTube)
+    Year: 2024
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp4HjqZnDXAPhX7hHmNWdIZn_3L06cFiX8yjgbgUT9YU5_FwqEbnmewzL8YgbWlM7jGMvDpmHlf-pFTmLUCU2b8yFc_AuJwtrYqP6a-ajEQXxdrWV3VcC6D4j_ySzDxDM=
+
+30. SS-40 (Malaysia)
+    Title: Eks LEMBING SAKTI 2024
+    Publisher: BTDM Online (YouTube)
+    Year: 2024
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTl41fqfg29qphI3fRIkq4XTaFTGLFVKFJVZ1LjQiS5HSSBWyVQhOybXiMrILgun2ByAhErAMEsuCAFxbUb9DtbyJagP_qKZNJods1Aia-rMR_UkhQAZHTy_AtXxlN9ro=
+
+31. URO VAMTAC (Malaysia)
+    Title: Demontrasi Dinamik Hari Tentera Darat ke-89
+    Publisher: Air Times News Network (YouTube)
+    Year: 2022
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoxGInBEI7KY31kFlaGc_1spe7IjJE1PR5ZYwTzhms71MbaBcoxtUQViDWP_vW0MGPsTzQzKPdyoIfr6rGMMFQ1ApuXZMlhCmUr4gK4hgcIPl7j9FrTyFw0ShArazNOZBI
+
+32. Heron 1 (Singapore)
+    Title: UAVs from Army and Air Force tag team at Exercise Wallaby 2022
+    Publisher: Ministry of Defence Singapore (YouTube)
+    Year: 2022
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIf5zlKYZI1zFxMFMnpDMj9WSiQGHOA9jlnRaSgFOc_L5_Z1ochXx6Me_RNVfvP3CDUyJazhvJ4j__KQiKHG0v5KZ1p9O3Tw1fxSgZr6ZjPmM00vljGH5EtARS0bUKOruw
+
+33. Precision Land Shooter (Singapore)
+    Title: This New Singapore Army Weapon Will Leave You Speechless
+    Publisher: Singapore Tech (YouTube)
+    Year: 2026
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9XaL-qWRrfrSlTQGlgISNJLPcGzTXzo2gcafkujIhjz8kAuM_VSpDqH4NZ1H-D_gqu6VzusPX4MnYnWZHRiLd5oCgm4h_ojpb14oFw7vRV09Z97_Ho4tlImbSRwmhoxM=
+
+34. Truck Mounted Gun (Singapore)
+    Title: SIGMA 155 Singapore: Inside the 3-Man Super Howitzer
+    Publisher: DefAsia (YouTube)
+    Year: 2026
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaJkL3w2odWLbSXMGWHAIJYUnsX43QUnUByewloTJOOCJInDc24viZBE7aVqmTr-YNOc4LLplJFLyrKLg3R8xS9lvODy9SvMPKcMNyw2K8yveHqayv4MYzdjxTDykuOvVc
+
+35. BM-30 Smerch (India)
+    Title: Slow Motion: SMERCH Multi Barrel Rocket Launcher | Indian Army Regiment of Artillery
+    Publisher: ADGPI-INDIAN ARMY (YouTube)
+    Year: 2024
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWS0fhfgi63a8KxfIVW3S1umKCfSZsvqWtNi4N62cVo9l7EUXdtfxQPntkIQcSY80hXnV61ImHVt1cWBig77Ut92cetY_R-n_55Txaxwiu-FjCE8orV_o7lRNW4gmSNC_N
+
+36. K9 Vajra-T (India)
+    Title: K9 Vajra, ALH WSI Rudra & 155mm Sharang effectively employed during Exercise Shatrunash
+    Publisher: Sansad TV (YouTube)
+    Year: 2022
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLQEZCbrYEmTcQp7NQoUypQvbI3oZoxk78TFbvKW3L4tIQKOvRYtrKQoRayMtPYBV_ylQVMpD0xwF2gq-Rl30W853Y8dX7yh-lfIaiVHTh7NG8WRJzQCGu2fr7pb93kBGm
+
+37. M758 ATMG (Thailand)
+    Title: “เขี้ยวเล็บกองทัพ” ตอน ปืนใหญ่อัตตาจรล้อยาง ATMOS
+    Publisher: TV5HD ONLINE (YouTube)
+    Year: 2024
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU9WaYrdB8XyWJ_Mi0_raS6QyugM8QPT1Ik9vm5BPiMkM5hRgHtsSmSXuHhjks4M-vC35FwfiYaBZkYQHyi7E3hGdSIvGeV1vHuOAyo23DtU05DbhEC9NbQmv0eZaCkTE=
+
+38. D11A (Thailand)
+    Title: D11A Multiple Launch Rocket Review
+    Publisher: thaiarmedforce (YouTube)
+    Year: 2024
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGClRL4vLruGCBsemKVLPT6Y6xzVnsL19wkbBoMDtqnVEV_uhgru_k6vViIcIw4qH15NoHQdCBtLMmwRw5PFOeJAFMztb-7IZ4U6mTURNwHyHuk-xUwLVPpu3tEqSR0JiG
+
+39. CS/AH2 (Thailand)
+    Title: CS/AH2 light howitzer 105 mm. testing
+    Publisher: SAKODA-Saori (YouTube)
+    Year: 2024
+    Link: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXoVJQRrlmXZ8JM68XMoK9r_Z14CuKyIYJBtDwAS5SxDuXVlYdUfl91lwxMbWcYkEOL07Hro-h_b4tmHyCcDSDUpAps04ekYoxum64qsOeHjgi8Nt13A4dP75syss3z2dG

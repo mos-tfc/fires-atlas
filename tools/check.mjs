@@ -92,7 +92,11 @@ const main = ['United States', 'Russia', 'South Korea', 'Ukraine', 'China', 'Jap
 let clips = 0, live = 0;
 const vids = new Set();
 for (const [n, list] of Object.entries(D.VIDEO_LINKS)) {
-  if (list.length > 3) fail(`Videos: ${n} has ${list.length} clips; keep at most three per equipment`);
+  // P7 + P50: up to three general clips per equipment, plus up to two of each army's own (owner, 4 Dec 2026: more videos).
+  const general = list.filter((c) => !c.army).length;
+  if (general > 3) fail(`Videos: ${n} has ${general} general clips; keep at most three (P7)`);
+  const perArmy = {}; list.filter((c) => c.army).forEach((c) => { perArmy[c.army] = (perArmy[c.army] || 0) + 1; });
+  for (const [a, k] of Object.entries(perArmy)) if (k > 2) fail(`Videos: ${n} has ${k} clips for ${a}; keep at most two per army (P50)`);
   for (const c of list) if (c.lang && !c.en) fail(`Videos: ${n} clip ${c.v} is marked ${c.lang} but has no English title (en)`);
   if (!kits.has(n)) fail(`VIDEO_LINKS key "${n}" is not an equipment name`);
   for (const c of list) {
@@ -382,6 +386,12 @@ for (const [n, sp] of Object.entries(D.EQUIPMENT_SPECS)) for (const army of Obje
     if (/[.!]$/.test(txt) || txt.split(' ').length > 7) continue; // sentences, not headings
     need('app heading', txt.replace(/[:?]\s*$/, ''));
   }
+}
+
+// P50: a clip tagged with an army shows that army's own version, so the army must use the system.
+for (const [n, list] of Object.entries(D.VIDEO_LINKS)) for (const c of asList(list)) if (c.army) {
+  const users = asList((D.VIDEO_META[n] || {}).c);
+  if (!users.includes(c.army)) fail(`Video ${c.v} for ${n}: army "${c.army}" is not a listed user (P50) - Armourer`);
 }
 
 // P44: What's New is dated. Every change row in a release with `updates` carries a date that has an update row,
